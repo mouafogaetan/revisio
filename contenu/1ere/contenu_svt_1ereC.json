@@ -1,0 +1,505 @@
+{
+  "idClasse": "1re-c",
+  "labelClasse": "Première C",
+  "idMatiere": "svt",
+  "labelMatiere": "SVTEEHB",
+  "iconMatiere": "science",
+  "chapitres": [
+    {
+      "idChapitre": "svt.quelques-voies-de-regeneration-de-l-energie-par-les-organismes",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "SEQ 1 : Quelques voies de régénération de l'énergie par les organismes",
+      "competenceChapitre": "Comprendre comment les organismes dépensent et se procurent l'énergie nécessaire au fonctionnement de leurs cellules, et comment cette énergie est produite (respiration et fermentation).",
+      "exercicesChapitre": "QCM sur les rôles des aliments, les étapes de la digestion, la respiration cellulaire (glycolyse, cycle de Krebs, chaîne respiratoire), les fermentations (alcoolique, lactique, acétique, méthanique), les méthodes de mesure de la dépense énergétique (calorimétrie directe/indirecte), les facteurs de variation et le métabolisme basal, et les apports énergétiques des repas. Analyse de courbes (consommation d'O2, production de CO2/éthanol) pour distinguer respiration et fermentation. Analyse de l'expérience de Pasteur avec les levures. Calculs de l'Intensité Respiratoire (IR) et de la Dépense Énergétique (DE = IR x 20 kJ). Résolution de situation-problème sur la production d'énergie selon la disponibilité en dioxygène.",
+      "lessons": [
+        {
+          "idLesson": "svt.quelques-voies-de-regeneration-de-l-energie-par-les-organismes.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Rappels sur les rôles des aliments et de la digestion",
+          "objectifsLesson": [
+            "Identifier les rôles des aliments (bâtisseurs, énergétiques, protecteurs)",
+            "Décrire les étapes de la digestion et citer les organes impliqués"
+          ]
+        },
+        {
+          "idLesson": "svt.quelques-voies-de-regeneration-de-l-energie-par-les-organismes.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Rappel sur les rôles de l'absorption intestinale et de la circulation sanguine",
+          "objectifsLesson": [
+            "Expliquer le rôle de l'absorption intestinale dans le passage des nutriments dans le sang",
+            "Décrire le rôle de la circulation sanguine dans le transport des nutriments vers les cellules"
+          ]
+        },
+        {
+          "idLesson": "svt.quelques-voies-de-regeneration-de-l-energie-par-les-organismes.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La respiration cellulaire : Les étapes de la dégradation du métabolite",
+          "objectifsLesson": [
+            "Décrire les étapes de la respiration cellulaire (glycolyse, cycle de Krebs, chaîne respiratoire)",
+            "Localiser chaque étape dans la cellule (cytoplasme, mitochondrie)"
+          ]
+        },
+        {
+          "idLesson": "svt.quelques-voies-de-regeneration-de-l-energie-par-les-organismes.l004",
+          "ordreLesson": 4,
+          "titreLesson": "La respiration cellulaire : Rôle des transporteurs et rendement énergétique de la respiration",
+          "objectifsLesson": [
+            "Expliquer le rôle des transporteurs d'électrons (NADH, FADH2) dans la production d'ATP",
+            "Calculer le rendement énergétique de la respiration (environ 40%)"
+          ]
+        },
+        {
+          "idLesson": "svt.quelques-voies-de-regeneration-de-l-energie-par-les-organismes.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Quelques exemples de fermentation",
+          "objectifsLesson": [
+            "Décrire les différents types de fermentation (alcoolique, lactique, acétique, méthanique)",
+            "Identifier les produits de chaque type de fermentation"
+          ]
+        },
+        {
+          "idLesson": "svt.quelques-voies-de-regeneration-de-l-energie-par-les-organismes.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Comparaison respiration-fermentation",
+          "objectifsLesson": [
+            "Comparer la respiration et la fermentation (localisation, présence d'O2, rendement, produits)",
+            "Distinguer respiration et fermentation à partir de courbes expérimentales"
+          ]
+        },
+        {
+          "idLesson": "svt.quelques-voies-de-regeneration-de-l-energie-par-les-organismes.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Évaluation de la dépense énergétique chez l'Homme",
+          "objectifsLesson": [
+            "Connaître les méthodes de mesure de la dépense énergétique (calorimétrie directe et indirecte)",
+            "Calculer l'Intensité Respiratoire (IR) et la Dépense Énergétique (DE)"
+          ]
+        },
+        {
+          "idLesson": "svt.quelques-voies-de-regeneration-de-l-energie-par-les-organismes.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Les facteurs de variation de la dépense énergétique et le métabolisme basal",
+          "objectifsLesson": [
+            "Identifier les facteurs internes et externes de variation de la dépense énergétique",
+            "Définir le Métabolisme de Base (MB) et ses conditions de mesure"
+          ]
+        },
+        {
+          "idLesson": "svt.quelques-voies-de-regeneration-de-l-energie-par-les-organismes.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Apports énergétiques des repas",
+          "objectifsLesson": [
+            "Connaître les valeurs énergétiques des glucides, protides et lipides",
+            "Calculer les apports énergétiques d'un repas et les comparer aux dépenses"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.depense-energetique-des-organismes",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "SEQ 2 : Dépense énergétique des Organismes",
+      "competenceChapitre": "Évaluer la dépense énergétique des organismes et identifier les facteurs de variation ainsi que le métabolisme basal.",
+      "exercicesChapitre": "QCM sur les méthodes de mesure de la dépense énergétique (calorimétrie directe = mesure de la chaleur, indirecte = mesure de l'O2), les facteurs de variation (âge, sexe, masse corporelle, activité physique, température ambiante) et le métabolisme de base. Exercices de calcul de l'Intensité Respiratoire (IR = Volume O2 / (temps en h × masse en kg)) et de la Dépense Énergétique (DE = IR × 20 kJ). Calcul des apports énergétiques d'un repas à partir des valeurs (1g glucides = 17 kJ, 1g protides = 17 kJ, 1g lipides = 37 kJ) et comparaison avec les dépenses pour déterminer l'équilibre énergétique.",
+      "lessons": [
+        {
+          "idLesson": "svt.depense-energetique-des-organismes.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Évaluation de la dépense énergétique chez l'Homme",
+          "objectifsLesson": [
+            "Connaître les méthodes de mesure de la dépense énergétique (calorimétrie directe et indirecte)",
+            "Calculer l'Intensité Respiratoire (IR) et la Dépense Énergétique (DE)"
+          ]
+        },
+        {
+          "idLesson": "svt.depense-energetique-des-organismes.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les facteurs de variation de la dépense énergétique et le métabolisme basal",
+          "objectifsLesson": [
+            "Identifier les facteurs internes et externes de variation de la dépense énergétique",
+            "Définir le Métabolisme de Base (MB) et ses conditions de mesure"
+          ]
+        },
+        {
+          "idLesson": "svt.depense-energetique-des-organismes.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Apports énergétiques des repas",
+          "objectifsLesson": [
+            "Connaître les valeurs énergétiques des glucides, protides et lipides",
+            "Calculer les apports énergétiques d'un repas et les comparer aux dépenses"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.les-accidents-cardiovasculaires",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "SEQ 3 : Les accidents cardiovasculaires",
+      "competenceChapitre": "Comprendre les causes, les symptômes et les moyens de lutte contre les accidents cardiovasculaires (crise cardiaque et AVC).",
+      "exercicesChapitre": "QCM sur les causes et facteurs de risque des accidents cardiovasculaires (obésité, diabète, hypertension, tabagisme, sédentarité, alimentation riche en lipides). Analyse de documents sur les symptômes de la crise cardiaque et de l'AVC. Rédaction d'un texte argumenté ou d'une affiche de sensibilisation sur les moyens de prévention (alimentation équilibrée, activité physique régulière, arrêt du tabac, suivi médical).",
+      "lessons": [
+        {
+          "idLesson": "svt.les-accidents-cardiovasculaires.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Crise cardiaque et accident vasculaire cérébral (AVC)",
+          "objectifsLesson": [
+            "Identifier les causes et les symptômes de la crise cardiaque et de l'AVC",
+            "Connaître les facteurs de risque (obésité, diabète, hypertension, sédentarité)"
+          ]
+        },
+        {
+          "idLesson": "svt.les-accidents-cardiovasculaires.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les moyens de lutte contre l'AVC et la crise cardiaque",
+          "objectifsLesson": [
+            "Proposer des moyens de prévention contre les maladies cardiovasculaires"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.immunologie",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 2,
+      "titreChapitre": "SEQ 4 : Immunologie",
+      "competenceChapitre": "Comprendre comment l'organisme distingue le soi du non-soi, se défend contre les agents pathogènes (dont le VIH) et comment lutter contre le SIDA.",
+      "exercicesChapitre": "QCM sur les marqueurs du soi (CMH/HLA, groupes sanguins ABO et Rhésus) et le non-soi (virus, bactéries, cellules cancéreuses), les cellules immunitaires (granulocytes, monocytes/macrophages, lymphocytes B et T), les voies de transmission du VIH (sang, sperme, sécrétions vaginales) et le mécanisme d'action du VIH (récepteur CD4, transcriptase inverse). Analyse de documents sur les greffes de peau (isogreffe acceptée, greffe rejetée). Analyse de courbes d'évolution des LT4 et de la charge virale pour identifier les 3 phases de la maladie. Rédaction de textes argumentés ou d'affiches de prévention contre le VIH/SIDA. Résolution de situation-problème (cas de Monsieur Kimba ou Henga) : expliquer la séropositivité, l'absence de symptômes en phase asymptomatique et la mort par maladie opportuniste en phase SIDA déclaré.",
+      "lessons": [
+        {
+          "idLesson": "svt.immunologie.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Le soi et le non-soi",
+          "objectifsLesson": [
+            "Distinguer le soi (marqueurs du soi : CMH, groupes sanguins) du non-soi",
+            "Expliquer le mécanisme du rejet de greffe"
+          ]
+        },
+        {
+          "idLesson": "svt.immunologie.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les principales cellules immunitaires",
+          "objectifsLesson": [
+            "Identifier les principales cellules immunitaires (granulocytes, monocytes, lymphocytes B et T)",
+            "Décrire le rôle de chaque type de cellule immunitaire"
+          ]
+        },
+        {
+          "idLesson": "svt.immunologie.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La contamination par le VIH (différentes voies, dépistage du VIH) et Le mécanisme d'action du VIH",
+          "objectifsLesson": [
+            "Connaître les voies de transmission du VIH",
+            "Connaître les moyens de dépistage du VIH",
+            "Expliquer le mécanisme d'action du VIH et sa spécificité pour les LT4"
+          ]
+        },
+        {
+          "idLesson": "svt.immunologie.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Les différentes phases de la maladie",
+          "objectifsLesson": [
+            "Identifier les 3 phases de l'infection par le VIH (primo-infection, asymptomatique, SIDA déclaré)",
+            "Expliquer le lien entre la destruction des LT4 et l'apparition des maladies opportunistes"
+          ]
+        },
+        {
+          "idLesson": "svt.immunologie.l005",
+          "ordreLesson": 5,
+          "titreLesson": "La prévention et le traitement",
+          "objectifsLesson": [
+            "Proposer des moyens de prévention contre le VIH/SIDA",
+            "Expliquer le rôle de la trithérapie dans le traitement du VIH"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.sante-reproductive-problemes-lies-a-la-sante-reproductive-des-jeunes",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 2,
+      "titreChapitre": "La santé reproductive : Les problèmes liés à la santé reproductive des jeunes",
+      "competenceChapitre": "Comprendre les transformations liées à la puberté et identifier les risques liés à une sexualité précoce, aux mutilations génitales et à la consommation de drogues pour protéger la santé reproductive des jeunes.",
+      "exercicesChapitre": "QCM sur les caractères sexuels primaires et secondaires, les conséquences de la sexualité précoce (grossesse précoce, IVG clandestine, IST/VIH, déscolarisation), les types de MGF (excision, infibulation) et les conséquences des drogues (cannabis, tabac, alcool) sur la santé reproductive. Analyse de textes (ex: cas d'Anatolie) pour identifier les causes et conséquences de la sexualité précoce. Analyse de documents sur les MGF et sur les effets du tabac sur les poumons et la fertilité. Exploitation de courbes de température pour déterminer la période d'ovulation et de fécondité. Résolution de situation-problème (cas de Mademoiselle Aboulma) : rédaction d'un texte argumenté ou d'une campagne de sensibilisation pour la santé reproductive des jeunes.",
+      "lessons": [
+        {
+          "idLesson": "svt.sante-reproductive-problemes-lies-a-la-sante-reproductive-des-jeunes.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les causes et les conséquences (IVG, alcoolisme, toxicomanie, mutilations génitales, mariage précoce)",
+          "objectifsLesson": [
+            "Identifier les causes de la sexualité précoce",
+            "Identifier les conséquences des IVG, de l'alcoolisme, de la toxicomanie, des MGF et du mariage précoce sur la santé reproductive"
+          ]
+        },
+        {
+          "idLesson": "svt.sante-reproductive-problemes-lies-a-la-sante-reproductive-des-jeunes.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les moyens de lutte",
+          "objectifsLesson": [
+            "Proposer des moyens de lutte pour la santé reproductive des jeunes"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.education-nutritionnelle",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 2,
+      "titreChapitre": "SEQ 6 : Education nutritionnelle",
+      "competenceChapitre": "Comprendre les principes d'une alimentation équilibrée et les conséquences d'une mauvaise alimentation et de l'inactivité physique sur la santé.",
+      "exercicesChapitre": "QCM sur les 7 groupes d'aliments et leurs rôles (bâtisseurs, énergétiques, protecteurs), les maladies nutritionnelles (Kwashiorkor = carence en protéines, marasme = carence globale, avitaminoses, obésité) et les bienfaits de l'activité physique. Calcul de l'IMC (IMC = Poids / Taille²) et interprétation (normal, surpoids, obésité). Analyse de documents médicaux sur le Kwashiorkor et le marasme. Analyse de graphiques sur le taux de cholestérol (LDL/HDL) et les maladies coronariennes. Résolution de situation-problème : conseils à donner à un adolescent ou à une mère pour équilibrer son alimentation et lutter contre la sédentarité.",
+      "lessons": [
+        {
+          "idLesson": "svt.education-nutritionnelle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les différents groupes d'aliments simples et leurs rôles, L'alimentation équilibrée et les conséquences d'une mauvaise alimentation et de l'inactivité physique",
+          "objectifsLesson": [
+            "Identifier les 7 groupes d'aliments et leurs rôles",
+            "Calculer l'IMC et interpréter le résultat",
+            "Reconnaître les maladies nutritionnelles (Kwashiorkor, marasme, avitaminoses, obésité)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.rayonnement-solaire-et-ses-influences-a-la-surface-de-la-terre",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 2,
+      "titreChapitre": "SEQ 7 : Le rayonnement solaire et ses influences à la surface de la Terre",
+      "competenceChapitre": "Comprendre l'origine de l'énergie solaire, son trajet jusqu'à la Terre, le rôle de l'atmosphère et de l'effet de serre dans la régulation du climat, et les conséquences des activités humaines.",
+      "exercicesChapitre": "QCM sur l'origine de l'énergie solaire (fusion thermonucléaire, E=mc²), la constante solaire, l'albédo, l'effet de serre naturel et les gaz à effet de serre. Analyse de graphiques du bilan radiatif en fonction de la latitude pour expliquer les excédents/déficits thermiques et les transferts de chaleur par les vents et les courants. Analyse d'expériences sur l'effet de serre (deux enceintes avec/sans verre) et sur la convection/densité de l'eau. Résolution de situation-problème : rédaction d'un texte argumenté pour éduquer sur le climat (mécanisme naturel de l'effet de serre, perturbation par les activités humaines, solutions individuelles et collectives).",
+      "lessons": [
+        {
+          "idLesson": "svt.rayonnement-solaire-et-ses-influences-a-la-surface-de-la-terre.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les mouvements atmosphériques",
+          "objectifsLesson": [
+            "Expliquer les mouvements atmosphériques (vents, force de Coriolis, cellules de circulation)",
+            "Analyser le bilan radiatif en fonction de la latitude pour expliquer les transferts de chaleur"
+          ]
+        },
+        {
+          "idLesson": "svt.rayonnement-solaire-et-ses-influences-a-la-surface-de-la-terre.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les mouvements océaniques",
+          "objectifsLesson": [
+            "Distinguer les courants de surface (dus aux vents) des courants profonds (thermohalins)",
+            "Expliquer le rôle des courants dans la régulation du climat"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.alteration-des-roches",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 3,
+      "titreChapitre": "SEQ 8 : L'altération des roches",
+      "competenceChapitre": "Comprendre les processus d'altération, d'érosion, de transport, de sédimentation et de diagenèse, et savoir reconstituer l'histoire géologique d'une région.",
+      "exercicesChapitre": "QCM sur les agents d'altération (physique/chimique) et d'érosion, les milieux de sédimentation et les types de sédiments. Questions à réponses ouvertes pour expliquer l'altération du granite (arène granitique) et des roches calcaires (dissolution), et la diagenèse. Utilisation du diagramme de Hjulström pour déterminer le comportement des particules selon la vitesse du courant. Analyse de l'aspect des grains (arrondis/anguleux) pour déduire le mode de transport. Proposition de moyens de lutte contre l'érosion. Résolution de situation-problème : reconstituer l'histoire d'une région à partir d'une coupe géologique et de données granulométriques.",
+      "lessons": [
+        {
+          "idLesson": "svt.alteration-des-roches.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Altération et érosion des roches",
+          "objectifsLesson": [
+            "Identifier les agents d'altération (physique/chimique) et d'érosion",
+            "Expliquer l'altération du granite (arène granitique) et des roches calcaires (dissolution)"
+          ]
+        },
+        {
+          "idLesson": "svt.alteration-des-roches.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Transport des produits d'altération et d'érosion",
+          "objectifsLesson": [
+            "Utiliser le diagramme de Hjulström pour déterminer le comportement des particules",
+            "Déduire le mode de transport à partir de l'aspect des grains"
+          ]
+        },
+        {
+          "idLesson": "svt.alteration-des-roches.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Sédimentation et diagenèse",
+          "objectifsLesson": [
+            "Identifier les milieux de sédimentation et les types de sédiments",
+            "Expliquer la diagenèse (compaction, cimentation)"
+          ]
+        },
+        {
+          "idLesson": "svt.alteration-des-roches.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Les roches sédimentaires et leur importance géologique ; Les moyens de lutte contre l'altération et l'érosion",
+          "objectifsLesson": [
+            "Expliquer l'importance géologique des roches sédimentaires",
+            "Proposer des moyens de lutte contre l'érosion"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.structure-et-energie-interne-de-la-terre",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 3,
+      "titreChapitre": "SEQ 9 : La structure et l'énergie interne de la Terre",
+      "competenceChapitre": "Comprendre la structure interne de la Terre et l'origine de son énergie interne en utilisant des méthodes indirectes (sismologie, météorites, calcul de densité).",
+      "exercicesChapitre": "QCM sur les ondes sismiques (P, S, L) et leur propagation, les discontinuités (Moho, Gutenberg, Lehman) et la nature des enveloppes internes (lithosphère, asthénosphère, noyau externe liquide, noyau interne solide). Expliquer la zone d'ombre sismique. Analyse de tableaux de vitesses des ondes et de densités pour expliquer l'augmentation de la vitesse avec la profondeur. QCM sur la composition chimique (SiAl, SiMa, NiFe). Analyse de graphiques du flux géothermique. QCM sur les sources d'énergie interne (chaleur initiale, radioactivité) et les modes de dissipation (conduction, convection). Résolution de situation-problème : expliquer comment on connaît l'intérieur de la Terre sans y aller et dessiner un schéma légendé de la structure interne.",
+      "lessons": [
+        {
+          "idLesson": "svt.structure-et-energie-interne-de-la-terre.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La propagation des ondes sismiques",
+          "objectifsLesson": [
+            "Distinguer les ondes P, S et L",
+            "Utiliser les sismogrammes pour calculer le retard des ondes S et localiser un séisme"
+          ]
+        },
+        {
+          "idLesson": "svt.structure-et-energie-interne-de-la-terre.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les enveloppes internes du globe terrestre",
+          "objectifsLesson": [
+            "Identifier les discontinuités (Moho, Gutenberg, Lehman)",
+            "Décrire la nature des enveloppes internes de la Terre"
+          ]
+        },
+        {
+          "idLesson": "svt.structure-et-energie-interne-de-la-terre.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les propriétés physicochimiques des différentes enveloppes du globe terrestre",
+          "objectifsLesson": [
+            "Expliquer l'augmentation de la vitesse des ondes avec la profondeur",
+            "Connaître la composition chimique des enveloppes (SiAl, SiMa, NiFe)"
+          ]
+        },
+        {
+          "idLesson": "svt.structure-et-energie-interne-de-la-terre.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Origine de l'énergie interne du globe terrestre et sa dissipation",
+          "objectifsLesson": [
+            "Identifier les sources d'énergie interne (chaleur initiale, radioactivité)",
+            "Expliquer les modes de dissipation (conduction, convection)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.les-mouvements-des-plaques-lithospheriques",
+      "ordreChapitre": 10,
+      "trimestreChapitre": 3,
+      "titreChapitre": "SEQ 10 : Les mouvements des plaques lithosphériques",
+      "competenceChapitre": "Comprendre la théorie de la dérive des continents et la tectonique des plaques, et expliquer les conséquences des mouvements des plaques.",
+      "exercicesChapitre": "Analyse de documents sur les preuves de la dérive des continents (complémentarité des côtes, fossiles identiques, formations géologiques). QCM sur la théorie de Wegener. QCM sur la définition de la plaque lithosphérique et les types de frontières de plaques (divergentes, convergentes, transformantes). Analyse de cartes de plaques et de vitesses de déplacement. Expliquer les conséquences des mouvements (séismes, volcanisme, formation de montagnes, expansion océanique).",
+      "lessons": [
+        {
+          "idLesson": "svt.les-mouvements-des-plaques-lithospheriques.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La dérive des continents : les preuves de la dérive des continents",
+          "objectifsLesson": [
+            "Citer les preuves de la dérive des continents (complémentarité des côtes, fossiles identiques, formations géologiques)"
+          ]
+        },
+        {
+          "idLesson": "svt.les-mouvements-des-plaques-lithospheriques.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La plaque lithosphérique",
+          "objectifsLesson": [
+            "Définir la plaque lithosphérique",
+            "Distinguer les types de frontières de plaques (divergentes, convergentes, transformantes)"
+          ]
+        },
+        {
+          "idLesson": "svt.les-mouvements-des-plaques-lithospheriques.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les mouvements des plaques",
+          "objectifsLesson": [
+            "Expliquer les conséquences des mouvements des plaques (séismes, volcanisme, formation de montagnes, expansion océanique)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.flux-d-energie-et-cycle-du-carbone-dans-les-ecosystemes",
+      "ordreChapitre": 11,
+      "trimestreChapitre": 3,
+      "titreChapitre": "SEQ 11 : Flux d'énergie et cycle du carbone dans les écosystèmes",
+      "competenceChapitre": "Comprendre comment l'énergie circule de façon unidirectionnelle et comment la matière (carbone) est recyclée en boucle dans les écosystèmes, et comment les activités humaines perturbent ces équilibres.",
+      "exercicesChapitre": "QCM sur le flux d'énergie (unidirectionnel) et le rendement écologique (10%). Analyse de pyramides écologiques (énergies, biomasses, nombres) et explication des cas inversés (milieu aquatique). Étude de schéma du cycle du carbone : identifier les réservoirs (lithosphère, hydrosphère, atmosphère, biosphère) et les flux (photosynthèse, respiration, décomposition, fossilisation). QCM sur le rôle régulateur de l'océan. Résolution de situation-problème : expliquer le paradoxe de la stabilité du CO2 atmosphérique malgré les rejets humains (rôle des puits de carbone : océans, forêts) et alerter sur les limites de ces mécanismes.",
+      "lessons": [
+        {
+          "idLesson": "svt.flux-d-energie-et-cycle-du-carbone-dans-les-ecosystemes.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La dissipation de l'énergie des écosystèmes",
+          "objectifsLesson": [
+            "Expliquer le flux d'énergie (unidirectionnel) et le rendement écologique (10%)",
+            "Analyser les pyramides écologiques et expliquer les cas inversés"
+          ]
+        },
+        {
+          "idLesson": "svt.flux-d-energie-et-cycle-du-carbone-dans-les-ecosystemes.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les modifications du réservoir de carbone, le cycle du carbone et l'influence du flux d'énergie sur le cycle du carbone",
+          "objectifsLesson": [
+            "Identifier les réservoirs et les flux du cycle du carbone",
+            "Expliquer le rôle régulateur de l'océan"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.education-environnementale",
+      "ordreChapitre": 12,
+      "trimestreChapitre": 3,
+      "titreChapitre": "SEQ 12 : Education environnementale",
+      "competenceChapitre": "Comprendre les phénomènes de l'effet de serre et de la destruction de la couche d'ozone, et proposer des moyens de lutte contre le réchauffement climatique.",
+      "exercicesChapitre": "QCM sur le mécanisme de l'effet de serre naturel et son intensification par les GES. Analyse de graphiques (CO2 et température) pour établir la corrélation avec les activités humaines. QCM sur la composition et le rôle de la couche d'ozone, les causes de sa destruction (CFC) et les conséquences (cancers de la peau). Rédaction d'un texte argumenté ou d'une affiche de sensibilisation sur les solutions individuelles et collectives pour lutter contre le réchauffement climatique (transports en commun, énergies renouvelables, reforestation, économies d'énergie).",
+      "lessons": [
+        {
+          "idLesson": "svt.education-environnementale.l001",
+          "ordreLesson": 1,
+          "titreLesson": "L'effet de serre (définition et importance) et ses conséquences",
+          "objectifsLesson": [
+            "Expliquer le mécanisme de l'effet de serre naturel",
+            "Expliquer l'intensification de l'effet de serre par les GES"
+          ]
+        },
+        {
+          "idLesson": "svt.education-environnementale.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Rôle de la couche d'ozone",
+          "objectifsLesson": [
+            "Expliquer le rôle de la couche d'ozone",
+            "Connaître les causes de sa destruction (CFC) et les conséquences (cancers de la peau)"
+          ]
+        },
+        {
+          "idLesson": "svt.education-environnementale.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les moyens de lutte contre le réchauffement climatique",
+          "objectifsLesson": [
+            "Proposer des solutions individuelles et collectives pour lutter contre le réchauffement climatique"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.la-biotechnologie",
+      "ordreChapitre": 13,
+      "trimestreChapitre": 3,
+      "titreChapitre": "SEQ 13 : La biotechnologie",
+      "competenceChapitre": "Comprendre ce qu'est la biotechnologie, ses applications et les enjeux (avantages et inconvénients) des organismes génétiquement modifiés (OGM).",
+      "exercicesChapitre": "QCM sur la définition de la biotechnologie et ses applications (agroalimentaire, santé, environnement). Analyse de documents sur les OGM (avantages et inconvénients : meilleur rendement, réduction des pesticides, mais risques de pollution génétique, apparition de super-ravageurs, effets sur la santé). Questions sur la technique de transgénèse (extraction du gène d'intérêt, insertion dans un plasmide, transfert, sélection et régénération). Rédaction d'un texte argumenté ou d'un slogan sur le débat autour des OGM.",
+      "lessons": [
+        {
+          "idLesson": "svt.la-biotechnologie.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Définition et applications de la biotechnologie",
+          "objectifsLesson": [
+            "Définir la biotechnologie et citer ses applications (agroalimentaire, santé, environnement)",
+            "Analyser les avantages et inconvénients des OGM"
+          ]
+        }
+      ]
+    }
+  ]
+}

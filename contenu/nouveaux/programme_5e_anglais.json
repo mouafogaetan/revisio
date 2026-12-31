@@ -1,0 +1,309 @@
+{
+  "idClasse": "5e",
+  "labelClasse": "Cinquième",
+  "idMatiere": "anglais",
+  "labelMatiere": "Anglais",
+  "iconMatiere": "translate",
+  "chapitres": [
+    {
+      "idChapitre": "anglais.modern-technology-and-communication-5e",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Modern technology and communication",
+      "competenceChapitre": "The learner can use language to keep abreast of modern technology, manage difficulties with appliances, practice politeness on phone/internet, and cope with social media.",
+      "exercicesChapitre": "Exercices d'application sur : Identifying Gadgets and Appliances ; Managing Difficulties with Appliances ; Politeness on the Phone and Internet ; Coping with Social Media….",
+      "lessons": [
+        {
+          "idLesson": "anglais.modern-technology-and-communication-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Identifying Gadgets and Appliances",
+          "objectifsLesson": [
+            "Recognize names of gadgets (smartphone, tablet, laptop, TV, fridge, washing machine).",
+            "Read brochures, captions, and simple presentations with illustrations of appliances.",
+            "Draw and label pictures of gadgets and appliances."
+          ]
+        },
+        {
+          "idLesson": "anglais.modern-technology-and-communication-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Managing Difficulties with Appliances",
+          "objectifsLesson": [
+            "Read basic texts and dialogues for specific information on managing difficulties.",
+            "Use polite expressions on the phone/internet (could you, would you, please, hold on).",
+            "Ask for, obtain, and give information through role-plays about managing appliance problems."
+          ]
+        },
+        {
+          "idLesson": "anglais.modern-technology-and-communication-5e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Politeness on the Phone and Internet",
+          "objectifsLesson": [
+            "Read short texts and conversations portraying polite expressions.",
+            "Use nouns as gerunds (e.g., 'using a phone', 'sending a message').",
+            "Complete and rearrange words and sentences that express politeness."
+          ]
+        },
+        {
+          "idLesson": "anglais.modern-technology-and-communication-5e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Coping with Social Media",
+          "objectifsLesson": [
+            "Read short descriptions, role-plays, and instructions about social media.",
+            "Express likes, dislikes, and problems related to social media.",
+            "Write short messages, chats, and tweets on coping with social media."
+          ]
+        },
+        {
+          "idLesson": "anglais.modern-technology-and-communication-5e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Exchanging Information on Technology",
+          "objectifsLesson": [
+            "Exchange information through dialogues and presentations on gadgets.",
+            "Use reflexive pronouns (myself, yourself, himself, etc.).",
+            "Express future time using 'going to + verb'."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.citizenship-and-cultural-diversity-5e",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Citizenship and cultural diversity",
+      "competenceChapitre": "The learner can use language to explore citizens of the nation and the world, including local customs, cultural practices, and famous African and world leaders.",
+      "exercicesChapitre": "Exercices d'application sur : Local Customs and Cultural Practices ; Aspects of Local Culture ; People and Aspects of Other Cultures ; Famous African and World Leaders….",
+      "lessons": [
+        {
+          "idLesson": "anglais.citizenship-and-cultural-diversity-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Local Customs and Cultural Practices",
+          "objectifsLesson": [
+            "Read fables, legends, folktales, and articles about local customs.",
+            "Listen to stories and descriptions about traditional practices (weddings, funerals, festivals).",
+            "Use pre-modifiers (common adjectives) to modify nouns."
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-cultural-diversity-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Aspects of Local Culture",
+          "objectifsLesson": [
+            "Read songs, poems, and narratives about local culture (dances, food, language, attire).",
+            "Use quantifiers (some, any, no).",
+            "Complete and rearrange descriptive sentences about local culture."
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-cultural-diversity-5e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "People and Aspects of Other Cultures",
+          "objectifsLesson": [
+            "Read stories, narratives, and biographies about people from other cultures.",
+            "Use time adverbials (now, then, later, sometimes, always, already).",
+            "Express thoughts, feelings, and preferences about other cultures."
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-cultural-diversity-5e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Famous African and World Leaders",
+          "objectifsLesson": [
+            "Read speeches, articles, eulogies, and biographies of famous leaders.",
+            "Use the imperative forms (e.g., 'Learn about your history').",
+            "Describe and compare leaders using adjectives."
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-cultural-diversity-5e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Discussing Cultural Diversity",
+          "objectifsLesson": [
+            "Ask for and obtain information about cultural practices.",
+            "Give and exchange information through conversations and presentations.",
+            "Write short paragraphs about a famous leader or cultural aspect."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.environment-health-and-leisure-5e",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Environment, health and leisure",
+      "competenceChapitre": "The learner can use language to create environmental awareness, dispose of garbage properly, recycle used items, and explore interests and hobbies in relation to health.",
+      "exercicesChapitre": "Exercices d'application sur : Keeping the Home, School, and Environment Clean ; Disposing of Household Garbage ; Recycling Used Items ; Leisure and Recreational Activities….",
+      "lessons": [
+        {
+          "idLesson": "anglais.environment-health-and-leisure-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Keeping the Home, School, and Environment Clean",
+          "objectifsLesson": [
+            "Read instructions and guidelines on cleaning the home and school.",
+            "Write short narratives and advice on cleaning the environment.",
+            "Use intensifiers (very, too, so, quite)."
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-health-and-leisure-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Disposing of Household Garbage",
+          "objectifsLesson": [
+            "Read notices and newspaper articles about garbage disposal.",
+            "Use interrogative pronouns (who, what, which).",
+            "Fill out simple forms on disposing household garbage."
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-health-and-leisure-5e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Recycling Used Items",
+          "objectifsLesson": [
+            "Read procedures and processes for recycling with pictures.",
+            "Use cause and effect connectors (as a result, therefore, consequently, so that).",
+            "Write short texts on recycling used items."
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-health-and-leisure-5e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Leisure and Recreational Activities",
+          "objectifsLesson": [
+            "Read illustrated stories and discussions on leisure activities.",
+            "Use verbs expressing likes and dislikes (love, enjoy, like, hate).",
+            "Complete simple reports on recreational activities."
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-health-and-leisure-5e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Health and Hobbies",
+          "objectifsLesson": [
+            "Listen to peers talk about preferred recreational activities.",
+            "Use simple past tense for hobbies and experiences.",
+            "Write short descriptions of hobbies in relation to health."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.jobs-and-professions-5e",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Jobs and professions",
+      "competenceChapitre": "The learner can use language to discuss different jobs, job availability, common tasks, and volunteering in a work environment.",
+      "exercicesChapitre": "Exercices d'application sur : Identifying Different Jobs and Professions ; Describing Common Tasks Associated with Jobs ; Job Availability and Demand ; Volunteering in a Work Environment….",
+      "lessons": [
+        {
+          "idLesson": "anglais.jobs-and-professions-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Identifying Different Jobs and Professions",
+          "objectifsLesson": [
+            "Read advertisements and brochures to identify names of jobs.",
+            "Use adjectives in the correct order.",
+            "Write simple descriptive sentences about different jobs."
+          ]
+        },
+        {
+          "idLesson": "anglais.jobs-and-professions-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Describing Common Tasks Associated with Jobs",
+          "objectifsLesson": [
+            "Read short texts and pamphlets with pictures illustrating tasks.",
+            "Use the present continuous tense.",
+            "Write simple expository sentences on tasks associated with jobs."
+          ]
+        },
+        {
+          "idLesson": "anglais.jobs-and-professions-5e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Job Availability and Demand",
+          "objectifsLesson": [
+            "Read job postings and advertisements about availability.",
+            "Use the first conditional (if + present, future).",
+            "Complete paragraphs and forms on job availability."
+          ]
+        },
+        {
+          "idLesson": "anglais.jobs-and-professions-5e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Volunteering in a Work Environment",
+          "objectifsLesson": [
+            "Read reports on volunteering at different work environments.",
+            "Use conjunctions such as and, but, so, because.",
+            "Write short reports on volunteering experiences."
+          ]
+        },
+        {
+          "idLesson": "anglais.jobs-and-professions-5e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Expressing Opinions About Professions",
+          "objectifsLesson": [
+            "Listen to simple radio or television news reports on jobs.",
+            "Express opinions, preferences, and interests about jobs.",
+            "Role-play conversations about job possibilities and demand."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.interpersonal-relationships-and-home-life-5e",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Interpersonal relationships and home life",
+      "competenceChapitre": "The learner can use language to create interpersonal relationships, describe homes, habits, routines, and household chores.",
+      "exercicesChapitre": "Exercices d'application sur : Meeting and Introducing People ; Identifying Rooms, Furniture, and Furnishings ; Planning Daily Household Chores ; Performing and Discussing Household Activities….",
+      "lessons": [
+        {
+          "idLesson": "anglais.interpersonal-relationships-and-home-life-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Meeting and Introducing People",
+          "objectifsLesson": [
+            "Listen to dialogues and role-plays where people introduce themselves.",
+            "Use modals: can, may, must.",
+            "Complete simple questions and answers about interpersonal relationships."
+          ]
+        },
+        {
+          "idLesson": "anglais.interpersonal-relationships-and-home-life-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Identifying Rooms, Furniture, and Furnishings",
+          "objectifsLesson": [
+            "Read short texts to identify rooms (living room, bedroom, kitchen, bathroom).",
+            "Use prepositions of place (in, at, on, under, beside, near).",
+            "Draw and label pictures of homes, furniture, and furnishings."
+          ]
+        },
+        {
+          "idLesson": "anglais.interpersonal-relationships-and-home-life-5e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Planning Daily Household Chores",
+          "objectifsLesson": [
+            "Read short basic forms and guides on planning household chores.",
+            "Use the simple past tense (affirmative, negative, question forms).",
+            "Fill out simple forms and schedules for daily chores."
+          ]
+        },
+        {
+          "idLesson": "anglais.interpersonal-relationships-and-home-life-5e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Performing and Discussing Household Activities",
+          "objectifsLesson": [
+            "Listen to instructions and songs on performing household chores.",
+            "Use basic phrasal verbs (look up, look for, look after, look down, look into).",
+            "Write short sentences on cleaning different rooms."
+          ]
+        },
+        {
+          "idLesson": "anglais.interpersonal-relationships-and-home-life-5e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Expressing Routines and Habits",
+          "objectifsLesson": [
+            "Read short simple texts (songs, poems, instructions) about daily habits.",
+            "Use adverbs of frequency (daily, always, sometimes, often, rarely, never).",
+            "Write paragraphs on daily routines and habits at home."
+          ]
+        }
+      ]
+    }
+  ]
+}

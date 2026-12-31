@@ -1,0 +1,351 @@
+{
+  "idClasse": "1re-a",
+  "labelClasse": "Première A",
+  "idMatiere": "histoire",
+  "labelMatiere": "Histoire",
+  "iconMatiere": "history_edu",
+  "chapitres": [
+    {
+      "idChapitre": "histoire.la-reconstruction-renaissance-de-l-europe-et-les-revolutions-industrie-1ere-a",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "La reconstruction / Renaissance de l'Europe et les révolutions industrielles",
+      "competenceChapitre": "Comprendre la Renaissance européenne et les transformations industrielles du XVIIIe au XXe siècle",
+      "exercicesChapitre": "Exercices d'application sur : L'Europe de la Renaissance ; L'industrialisation de l'Europe ; Les fondements de l'impérialisme ; La Deuxième Conférence de Berlin.",
+      "lessons": [
+        {
+          "idLesson": "histoire.la-reconstruction-renaissance-de-l-europe-et-les-revolutions-industrie-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "L'Europe de la Renaissance",
+          "objectifsLesson": [
+            "Définir la Renaissance (période de renouveau culturel, scientifique et artistique en Europe)",
+            "Situer la Renaissance dans le temps (XVIe siècle, point de départ: Italie)",
+            "Identifier les facteurs de la Renaissance: redécouverte de la littérature, philosophie et sciences de l'Antiquité; développement des méthodes scientifiques; progrès des mathématiques (calculs numériques et algébriques); affaiblissement du contrôle de l'Église sur les idées",
+            "Présenter les inventions majeures de la Renaissance: imprimerie, poudre à canon, montre, microscope, baromètre",
+            "Expliquer l'expansion de la Renaissance en Europe"
+          ]
+        },
+        {
+          "idLesson": "histoire.la-reconstruction-renaissance-de-l-europe-et-les-revolutions-industrie-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "L'industrialisation de l'Europe",
+          "objectifsLesson": [
+            "Définir la révolution industrielle (ensemble des transformations techniques et économiques dans la production)",
+            "Distinguer la première et la deuxième révolution industrielle",
+            "Première révolution industrielle: période (fin du XVIIIe siècle - milieu du XIXe siècle), invention clé (machine à vapeur par James Watt), source d'énergie principale (charbon), secteurs transformés (textile, métallurgie), pays concernés (Grande-Bretagne, France, Belgique)",
+            "Deuxième révolution industrielle: période (à partir de 1880), nouvelles sources d'énergie (électricité, pétrole), nouvelles industries (chimie, automobile, acier), nouvelles puissances (Allemagne, États-Unis, Japon)",
+            "Connaître les innovations majeures: sidérurgie et métallurgie (convertisseur Bessemer 1856, four Siemens-Martin 1864, électrométallurgie 1886, four électrique 1886)",
+            "Connaître les innovations en chimie de synthèse (colorant artificiel 1856, dynamite 1867, pellicule photographique 1888, aspirine 1899)",
+            "Connaître les innovations en électricité (dynamo industrielle 1871, lampe à incandescence 1879, transport haute tension 1882)",
+            "Connaître les innovations dans les transports et communications (canal de Suez 1869, téléphone 1876, locomotive électrique 1879, moteur Diesel 1893, premier vol aérien 1903)",
+            "Connaître les innovations dans l'image et le son (photographie 1877, cinématographe 1895, TSF 1899)",
+            "Situer la fin de la deuxième révolution industrielle (vers 1945)"
+          ]
+        },
+        {
+          "idLesson": "histoire.la-reconstruction-renaissance-de-l-europe-et-les-revolutions-industrie-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les fondements de l'impérialisme",
+          "objectifsLesson": [
+            "Définir l'impérialisme (domination politique, économique et culturelle d'un pays sur un autre)",
+            "Identifier les fondements économiques de l'impérialisme européen: recherche de matières premières, besoin de débouchés pour les produits manufacturés, placement des capitaux excédentaires, contrôle des routes commerciales",
+            "Présenter les fondements politiques et idéologiques: affirmation de la puissance nationale, rivalités entre puissances européennes, mission civilisatrice (justification idéologique), prestige national"
+          ]
+        },
+        {
+          "idLesson": "histoire.la-reconstruction-renaissance-de-l-europe-et-les-revolutions-industrie-1ere-a.l004",
+          "ordreLesson": 4,
+          "titreLesson": "La Deuxième Conférence de Berlin",
+          "objectifsLesson": [
+            "Situer la conférence de Berlin (15 novembre 1884 - 26 février 1885)",
+            "Identifier les 14 États participants (Europe et Amérique)",
+            "Expliquer le rôle de la conférence dans le partage de l'Afrique",
+            "Comprendre le principe de l'occupation effective",
+            "Analyser les conséquences pour l'Afrique"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "histoire.l-imperialisme-en-afrique-1ere-a",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "L'impérialisme en Afrique",
+      "competenceChapitre": "Analyser les conquêtes coloniales en Afrique et les réactions des populations africaines",
+      "exercicesChapitre": "Exercices d'application sur : Les conquêtes françaises en Afrique ; Les conquêtes anglaises en Afrique ; Les conquêtes des autres puissances ; Les réactions africaines face aux agressions européennes: résistances et collaborations….",
+      "lessons": [
+        {
+          "idLesson": "histoire.l-imperialisme-en-afrique-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les conquêtes françaises en Afrique",
+          "objectifsLesson": [
+            "Présenter les zones d'influence française en Afrique",
+            "Décrire les méthodes de conquête françaises",
+            "Étudier les résistances à la conquête française: El Hadj Oumar Tall en Afrique de l'Ouest, Samory Touré, Rabah en Afrique centrale"
+          ]
+        },
+        {
+          "idLesson": "histoire.l-imperialisme-en-afrique-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les conquêtes anglaises en Afrique",
+          "objectifsLesson": [
+            "Présenter les zones d'influence anglaise en Afrique",
+            "Décrire la stratégie anglaise (du Cap au Caire)",
+            "Étudier les résistances: les Boers en Afrique du Sud (combats contre l'armée anglaise jusqu'en 1902), les Ashanti en Gold Coast, les Zoulous"
+          ]
+        },
+        {
+          "idLesson": "histoire.l-imperialisme-en-afrique-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les conquêtes des autres puissances",
+          "objectifsLesson": [
+            "Présenter les conquêtes allemandes: Cameroun, Togo, Namibie, Tanganyika; rôle de Gustav Nachtigal au Cameroun (1884)",
+            "Présenter les conquêtes portugaises (Angola, Mozambique)",
+            "Présenter les conquêtes belges (Congo)",
+            "Présenter les conquêtes italiennes: tentative de conquête de l'Éthiopie, défaite italienne à Adoua (1896)"
+          ]
+        },
+        {
+          "idLesson": "histoire.l-imperialisme-en-afrique-1ere-a.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Les réactions africaines face aux agressions européennes: résistances et collaborations",
+          "objectifsLesson": [
+            "Distinguer résistance armée et collaboration",
+            "Présenter Samory Touré (1830-1900): empire s'étendant de la côte du Libéria au Fouta, armée de 35 000 hommes (sofas) et 3000 cavaliers, 6000 fusils modernes achetés aux Anglais, résistance contre les Français à partir de 1881, traité signé avec la France le 28 mars 1886 à Kénieba-Koura",
+            "Présenter Rabah: résistance contre les Français en Afrique centrale, combats dans la région du Tchad",
+            "Présenter les Boers: résistance contre l'armée anglaise en Afrique du Sud, vaincus en 1902 (guerre des Boers)",
+            "Présenter Ménélik II (Éthiopie): victoire décisive contre l'armée italienne à Adoua le 1er mars 1896, préservation de l'indépendance de l'Éthiopie",
+            "Présenter les résistances au Cameroun: résistance des Douala (bonbarnement de Bonabéri, destruction du quartier Joss, 18 décembre 1884), résistance des Bakwéri, résistance des Bassa, résistance des Bamoun et Foulbé",
+            "Présenter les collaborations: chefs ayant signé des traités avec les Européens, motifs des collaborations (calculs politiques, méconnaissance des enjeux)"
+          ]
+        },
+        {
+          "idLesson": "histoire.l-imperialisme-en-afrique-1ere-a.l005",
+          "ordreLesson": 5,
+          "titreLesson": "L'exploitation économique des colonies",
+          "objectifsLesson": [
+            "Décrire le système d'exploitation coloniale",
+            "Présenter les travaux forcés (milliers de victimes)",
+            "Analyser le pillage systématique des ressources",
+            "Étudier les expropriations des terres",
+            "Comprendre les conséquences démographiques (mortalité)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "histoire.l-imperialisme-en-asie-1ere-a",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 2,
+      "titreChapitre": "L'impérialisme en Asie",
+      "competenceChapitre": "Comprendre l'impact de l'impérialisme européen en Asie (Chine, Inde, Indochine)",
+      "exercicesChapitre": "Exercices d'application sur : La Chine des traités inégaux ; L'impérialisme européen en Inde et en Indochine.",
+      "lessons": [
+        {
+          "idLesson": "histoire.l-imperialisme-en-asie-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La Chine des traités inégaux",
+          "objectifsLesson": [
+            "Présenter la situation de la Chine au XIXe siècle",
+            "Définir les 'traités inégaux' (imposés par les puissances occidentales)",
+            "Analyser les conséquences de l'impérialisme sur la Chine",
+            "Étudier les réactions chinoises (révoltes, tentatives de modernisation)"
+          ]
+        },
+        {
+          "idLesson": "histoire.l-imperialisme-en-asie-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "L'impérialisme européen en Inde et en Indochine",
+          "objectifsLesson": [
+            "Présenter la colonisation britannique de l'Inde (Compagnie des Indes, Raj britannique)",
+            "Analyser les méthodes de domination",
+            "Étudier la résistance indienne (révolte des Cipayes, 1857)",
+            "Présenter la colonisation française en Indochine",
+            "Décrire les conséquences pour les populations locales"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "histoire.la-premiere-guerre-mondiale-et-la-crise-economique-1ere-a",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 2,
+      "titreChapitre": "La Première Guerre mondiale et la crise économique",
+      "competenceChapitre": "Analyser les causes, le déroulement et les conséquences de la Première Guerre mondiale ainsi que la crise de 1929",
+      "exercicesChapitre": "Exercices d'application sur : La Première Guerre mondiale ; L'Afrique dans la Première Guerre mondiale ; Le règlement de la Première Guerre mondiale ; La crise économique de 1929….",
+      "lessons": [
+        {
+          "idLesson": "histoire.la-premiere-guerre-mondiale-et-la-crise-economique-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La Première Guerre mondiale",
+          "objectifsLesson": [
+            "Situer la Première Guerre mondiale dans le temps (1914-1918)",
+            "Identifier les causes lointaines: rivalités économiques et coloniales entre puissances, système d'alliances (Triple Alliance / Triple Entente), nationalisme exacerbé, course aux armements",
+            "Identifier les causes immédiates: assassinat de l'archiduc François-Ferdinand (héritier d'Autriche-Hongrie) le 28 juin 1914 à Sarajevo par Gavrilo Princip (membre de la société secrète serbe 'La Main Noire')",
+            "Présenter les crises précurseures: crises marocaines (1905 et 1911), crises balkaniques (1908-1913), guerres balkaniques (1912-1913)",
+            "Décrire le déroulement de la guerre: les phases de la guerre, les fronts (Est et Ouest), la bataille de Verdun (1916)",
+            "Présenter la participation africaine: les tirailleurs sénégalais et autres soldats africains, le rôle des colonies dans l'effort de guerre"
+          ]
+        },
+        {
+          "idLesson": "histoire.la-premiere-guerre-mondiale-et-la-crise-economique-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "L'Afrique dans la Première Guerre mondiale",
+          "objectifsLesson": [
+            "Analyser la participation des colonies africaines",
+            "Étudier les conséquences de la guerre sur les colonies",
+            "Comprendre l'impact sur les consciences africaines"
+          ]
+        },
+        {
+          "idLesson": "histoire.la-premiere-guerre-mondiale-et-la-crise-economique-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Le règlement de la Première Guerre mondiale",
+          "objectifsLesson": [
+            "Présenter l'armistice du 11 novembre 1918",
+            "Présenter le traité de Versailles (28 juin 1919)",
+            "Présenter les clauses territoriales du traité de Versailles: restitution de l'Alsace-Lorraine à la France, démembrement de l'Allemagne, perte des colonies allemandes",
+            "Présenter les clauses militaires: réduction de l'armée allemande, démilitarisation de la Rhénanie, interdiction de l'aviation et des chars",
+            "Présenter les clauses économiques: réparations imposées à l'Allemagne, saisie de la flotte marchande",
+            "Expliquer le sort des colonies allemandes confiées à la France et à l'Angleterre sous forme de 'mandats' de la Société des Nations (SDN), partage du Cameroun et du Togo entre la France et l'Angleterre",
+            "Présenter la création de la SDN: objectif (maintenir la paix dans le monde), faiblesses"
+          ]
+        },
+        {
+          "idLesson": "histoire.la-premiere-guerre-mondiale-et-la-crise-economique-1ere-a.l004",
+          "ordreLesson": 4,
+          "titreLesson": "La crise économique de 1929",
+          "objectifsLesson": [
+            "Présenter les causes de la crise de 1929 (surproduction, spéculation boursière)",
+            "Décrire le krach boursier de Wall Street (octobre 1929)",
+            "Analyser la propagation de la crise dans le monde",
+            "Étudier les conséquences sociales (chômage, pauvreté)"
+          ]
+        },
+        {
+          "idLesson": "histoire.la-premiere-guerre-mondiale-et-la-crise-economique-1ere-a.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Résolution de la crise",
+          "objectifsLesson": [
+            "Présenter le New Deal aux États-Unis",
+            "Analyser les politiques de relance en Europe",
+            "Étudier les conséquences politiques (montée des extrémismes)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "histoire.le-cameroun-de-la-fin-du-xvie-siecle-au-debut-du-xxe-siecle-un-espace-1ere-a",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Le Cameroun de la fin du XVIe siècle au début du XXe siècle: un espace en construction",
+      "competenceChapitre": "Comprendre l'histoire du Cameroun précolonial et colonial jusqu'au mandat franco-britannique",
+      "exercicesChapitre": "Exercices d'application sur : Les mouvements migratoires des peuples ; La formation des premières entités politiques ; L'organisation d'une chefferie où se trouve l'établissement ; Le patrimoine culturel du territoire de l'apprenant….",
+      "lessons": [
+        {
+          "idLesson": "histoire.le-cameroun-de-la-fin-du-xvie-siecle-au-debut-du-xxe-siecle-un-espace-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les mouvements migratoires des peuples",
+          "objectifsLesson": [
+            "Identifier les principaux groupes ethniques du Cameroun",
+            "Retracer les grandes migrations: migrations des populations du Nord (Peuls, Haoussa), migrations des populations de l'Ouest (Bamiléké, Bamoun), migrations des populations côtières (Douala, Sawa)",
+            "Comprendre les causes de ces migrations (recherche de terres, pressions démographiques, conflits)"
+          ]
+        },
+        {
+          "idLesson": "histoire.le-cameroun-de-la-fin-du-xvie-siecle-au-debut-du-xxe-siecle-un-espace-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La formation des premières entités politiques",
+          "objectifsLesson": [
+            "Définir 'société étatique' (organisation politique centralisée avec institutions)",
+            "Présenter les caractéristiques d'une société étatique: autorité centrale (chef, roi, lamido, fon), hiérarchie sociale, institutions politiques, lois et coutumes, territoire délimité",
+            "Étudier des exemples d'organisations politiques au Cameroun précolonial: Royaume Bamoun, Lamidats du Nord, Chefferies bamiléké, Sociétés lignagères de l'Est et du Sud"
+          ]
+        },
+        {
+          "idLesson": "histoire.le-cameroun-de-la-fin-du-xvie-siecle-au-debut-du-xxe-siecle-un-espace-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "L'organisation d'une chefferie où se trouve l'établissement",
+          "objectifsLesson": [
+            "Observer une chefferie locale",
+            "Décrire son organisation (chef, notables, société secrète)",
+            "Analyser son fonctionnement (succession, justice, administration)"
+          ]
+        },
+        {
+          "idLesson": "histoire.le-cameroun-de-la-fin-du-xvie-siecle-au-debut-du-xxe-siecle-un-espace-1ere-a.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Le patrimoine culturel du territoire de l'apprenant",
+          "objectifsLesson": [
+            "Identifier les éléments du patrimoine culturel local",
+            "Décrire les traditions, les danses, les rites",
+            "Comprendre l'importance de la préservation du patrimoine"
+          ]
+        },
+        {
+          "idLesson": "histoire.le-cameroun-de-la-fin-du-xvie-siecle-au-debut-du-xxe-siecle-un-espace-1ere-a.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Le Cameroun au centre des intérêts européens",
+          "objectifsLesson": [
+            "Expliquer la convoitise du Cameroun par les Européens au XIXe siècle",
+            "Présenter le rôle des commerçants: firmes commerciales (Woermann, Jantzen et Thormählen), commerce de l'huile de palme, de l'ivoire, du caoutchouc",
+            "Présenter le rôle des explorateurs: explorations allemandes et anglaises, renseignements sur les ressources et les populations",
+            "Présenter le rôle des missionnaires"
+          ]
+        },
+        {
+          "idLesson": "histoire.le-cameroun-de-la-fin-du-xvie-siecle-au-debut-du-xxe-siecle-un-espace-1ere-a.l006",
+          "ordreLesson": 6,
+          "titreLesson": "La constitution de l'entité territoriale 'Cameroun' au XIXe siècle",
+          "objectifsLesson": [
+            "Définir le terme 'traité' (accord formel entre deux parties)",
+            "Présenter les traités ayant conduit à la constitution du Cameroun: traité germano-douala signé le 12 juillet 1884, signataires (Gustav Nachtigal pour l'Allemagne, chefs douala King Lock Priso et Bell), négociations menées par le contre-amiral Knorr et Johannes Voss",
+            "Comprendre le contexte international: Conférence de Berlin (1884-1885), doctrine de l'occupation effective"
+          ]
+        },
+        {
+          "idLesson": "histoire.le-cameroun-de-la-fin-du-xvie-siecle-au-debut-du-xxe-siecle-un-espace-1ere-a.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Le Cameroun face à une administration étrangère",
+          "objectifsLesson": [
+            "Décrire l'administration allemande au Cameroun (1884-1916)",
+            "Analyser les méthodes de domination: contrôle direct et indirect, lutte contre les résistances, mise en place d'une administration coloniale",
+            "Étudier les révoltes contre l'administration allemande: révolte des Douala (contre l'extension du contrôle à l'intérieur), résistance des Bakwéri, résistance des Bassa"
+          ]
+        },
+        {
+          "idLesson": "histoire.le-cameroun-de-la-fin-du-xvie-siecle-au-debut-du-xxe-siecle-un-espace-1ere-a.l008",
+          "ordreLesson": 8,
+          "titreLesson": "La partition du Cameroun: une conséquence de la Première Guerre mondiale",
+          "objectifsLesson": [
+            "Expliquer le déroulement de la guerre au Cameroun (1914-1916)",
+            "Présenter la défaite allemande et la reddition",
+            "Décrire le partage du Cameroun entre la France et l'Angleterre",
+            "Présenter le système des mandats de la SDN"
+          ]
+        },
+        {
+          "idLesson": "histoire.le-cameroun-de-la-fin-du-xvie-siecle-au-debut-du-xxe-siecle-un-espace-1ere-a.l009",
+          "ordreLesson": 9,
+          "titreLesson": "La vie des Camerounais dans le territoire sous administration française",
+          "objectifsLesson": [
+            "Décrire l'administration française au Cameroun oriental",
+            "Analyser les conditions de vie: travaux forcés, impôts (capitation), culture obligatoire (cacao, café), réquisitions",
+            "Étudier les mouvements de contestation"
+          ]
+        },
+        {
+          "idLesson": "histoire.le-cameroun-de-la-fin-du-xvie-siecle-au-debut-du-xxe-siecle-un-espace-1ere-a.l010",
+          "ordreLesson": 10,
+          "titreLesson": "La vie des Camerounais dans le territoire sous administration anglaise",
+          "objectifsLesson": [
+            "Décrire l'administration anglaise au Cameroun occidental (Southern Cameroons)",
+            "Analyser le système d'indirect rule",
+            "Comparer les conditions de vie avec la partie française",
+            "Étudier l'évolution politique du Southern Cameroons"
+          ]
+        }
+      ]
+    }
+  ]
+}

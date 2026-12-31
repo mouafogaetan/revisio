@@ -1,0 +1,331 @@
+{
+  "idClasse": "2nd-a",
+  "labelClasse": "Seconde A",
+  "idMatiere": "maths",
+  "labelMatiere": "Mathématiques",
+  "iconMatiere": "calculate",
+  "chapitres": [
+    {
+      "idChapitre": "maths.calculs-dans-ir-2nd-a",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Calculs dans IR",
+      "competenceChapitre": "L'élève sera capable de maîtriser les sous-ensembles de IR, d'effectuer des opérations sur les nombres réels, de comparer des nombres réels, d'utiliser les valeurs absolues, de manipuler les puissances et de réaliser des calculs approchés.",
+      "exercicesChapitre": "Exercices d'application sur : IR et ses sous-ensembles ; Opérations dans IR ; Comparaisons dans IR ; Valeur absolue d'un réel….",
+      "lessons": [
+        {
+          "idLesson": "maths.calculs-dans-ir-2nd-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "IR et ses sous-ensembles",
+          "objectifsLesson": [
+            "Distinguer les ensembles N, Z, D, Q et IR.",
+            "Savoir que √2 est un nombre irrationnel.",
+            "Déterminer le plus petit ensemble d'appartenance d'un nombre donné.",
+            "Utiliser la notation des intervalles."
+          ]
+        },
+        {
+          "idLesson": "maths.calculs-dans-ir-2nd-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Opérations dans IR",
+          "objectifsLesson": [
+            "Effectuer des additions, soustractions, multiplications et divisions de nombres réels.",
+            "Respecter les règles de priorité des opérations.",
+            "Maîtriser les règles de calcul avec les radicaux (√(ab) = √a × √b, √(a/b) = √a/√b).",
+            "Rendre rationnel un dénominateur contenant une racine carrée.",
+            "Utiliser les règles de calcul sur les puissances."
+          ]
+        },
+        {
+          "idLesson": "maths.calculs-dans-ir-2nd-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Comparaisons dans IR",
+          "objectifsLesson": [
+            "Comparer deux nombres réels en utilisant le signe de leur différence.",
+            "Utiliser les propriétés des inégalités (addition, multiplication par un réel positif ou négatif).",
+            "Comparer deux nombres positifs en utilisant leurs carrés.",
+            "Encadrer une somme, une différence, un produit, un quotient ou une racine carrée.",
+            "Déterminer la troncature et l'arrondi d'un nombre réel."
+          ]
+        },
+        {
+          "idLesson": "maths.calculs-dans-ir-2nd-a.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Valeur absolue d'un réel",
+          "objectifsLesson": [
+            "Calculer la valeur absolue d'un nombre réel (|x| = distance à zéro).",
+            "Utiliser les propriétés : |ab| = |a|×|b|, |a/b| = |a|/|b|.",
+            "Résoudre des équations et inéquations du type |ax + b| = c, |ax + b| < c, |ax + b| > c.",
+            "Interpréter |a - b| comme la distance entre deux points sur une droite graduée."
+          ]
+        },
+        {
+          "idLesson": "maths.calculs-dans-ir-2nd-a.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Puissance à exposant entier relatif",
+          "objectifsLesson": [
+            "Utiliser les règles de calcul sur les puissances : a^n × a^m = a^(n+m), (a^n)^m = a^(nm), a^n / a^m = a^(n-m).",
+            "Manipuler les puissances à exposants négatifs (a^(-n) = 1/a^n).",
+            "Écrire un nombre en notation scientifique (a × 10^n avec 1 ≤ a < 10)."
+          ]
+        },
+        {
+          "idLesson": "maths.calculs-dans-ir-2nd-a.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Calcul approché",
+          "objectifsLesson": [
+            "Déterminer une valeur approchée d'un nombre réel à une précision donnée.",
+            "Connaître la notion d'approximation décimale d'ordre n par défaut et par excès.",
+            "Déterminer l'arrondi d'ordre n d'un nombre.",
+            "Déterminer l'ordre de grandeur d'un nombre (arrondi de la notation scientifique)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.calcul-litteral-2nd-a",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Calcul littéral",
+      "competenceChapitre": "L'élève sera capable de développer, réduire et factoriser des expressions littérales, de simplifier des fractions rationnelles et de résoudre des équations du premier degré.",
+      "exercicesChapitre": "Exercices d'application sur : Diverses factorisations simples ; Développement des polynômes ; Simplification des fractions rationnelles.",
+      "lessons": [
+        {
+          "idLesson": "maths.calcul-litteral-2nd-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Diverses factorisations simples",
+          "objectifsLesson": [
+            "Factoriser une expression littérale en trouvant un facteur commun.",
+            "Factoriser en utilisant les identités remarquables : (a+b)² = a²+2ab+b², (a-b)² = a²-2ab+b², (a-b)(a+b) = a²-b².",
+            "Mettre un polynôme du second degré sous forme canonique.",
+            "Reconnaître si un polynôme du second degré est factorisable ou non."
+          ]
+        },
+        {
+          "idLesson": "maths.calcul-litteral-2nd-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Développement des polynômes",
+          "objectifsLesson": [
+            "Développer et réduire une expression littérale (distributivité simple et double).",
+            "Calculer la valeur numérique d'une expression littérale pour une valeur donnée.",
+            "Ordonner un polynôme suivant les puissances croissantes ou décroissantes."
+          ]
+        },
+        {
+          "idLesson": "maths.calcul-litteral-2nd-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Simplification des fractions rationnelles",
+          "objectifsLesson": [
+            "Déterminer la condition d'existence d'une fraction rationnelle (dénominateur ≠ 0).",
+            "Simplifier une fraction rationnelle en factorisant numérateur et dénominateur, puis en éliminant les facteurs communs.",
+            "Reconnaître une fonction homographique (quotient de deux polynômes de degré 1)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.equations-et-inequations-dans-ir-2nd-a",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Équations et inéquations dans IR",
+      "competenceChapitre": "L'élève sera capable de résoudre des équations et inéquations du premier degré, des équations se ramenant au premier degré, d'étudier le signe d'un binôme et de résoudre des systèmes d'équations linéaires.",
+      "exercicesChapitre": "Exercices d'application sur : Équations dont la résolution se ramène à celle d'équations du premier degré ; Tableau des signes d'un binôme ax + b ; Systèmes d'équations linéaires dans IR² ; Inéquations du premier degré dans IR² et systèmes d'inéquations linéaires….",
+      "lessons": [
+        {
+          "idLesson": "maths.equations-et-inequations-dans-ir-2nd-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Équations dont la résolution se ramène à celle d'équations du premier degré",
+          "objectifsLesson": [
+            "Résoudre une équation du type ax + b = 0.",
+            "Résoudre une équation du type (ax+b)(cx+d) = 0 (produit nul).",
+            "Résoudre une équation du type (ax+b)/(cx+d) = e.",
+            "Résoudre une équation avec valeurs absolues du type |ax+b| = c."
+          ]
+        },
+        {
+          "idLesson": "maths.equations-et-inequations-dans-ir-2nd-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Tableau des signes d'un binôme ax + b",
+          "objectifsLesson": [
+            "Étudier le signe d'un binôme du premier degré (ax+b).",
+            "Dresser le tableau de signe de ax+b.",
+            "Utiliser le tableau de signe pour résoudre une inéquation du type (ax+b)(cx+d) > 0 ou (ax+b)/(cx+d) > 0."
+          ]
+        },
+        {
+          "idLesson": "maths.equations-et-inequations-dans-ir-2nd-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Systèmes d'équations linéaires dans IR²",
+          "objectifsLesson": [
+            "Résoudre un système de deux équations linéaires à deux inconnues par la méthode de substitution.",
+            "Résoudre un système de deux équations linéaires à deux inconnues par la méthode de combinaison (addition).",
+            "Résoudre des problèmes (achats, prix, quantités) se ramenant à un système d'équations."
+          ]
+        },
+        {
+          "idLesson": "maths.equations-et-inequations-dans-ir-2nd-a.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Inéquations du premier degré dans IR² et systèmes d'inéquations linéaires",
+          "objectifsLesson": [
+            "Résoudre une inéquation du premier degré à deux inconnues (ax+by+c > 0).",
+            "Représenter graphiquement l'ensemble des points solutions d'une inéquation (demi-plan).",
+            "Représenter l'ensemble solution d'un système d'inéquations (intersection de demi-plans)."
+          ]
+        },
+        {
+          "idLesson": "maths.equations-et-inequations-dans-ir-2nd-a.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Résolution graphique des systèmes linéaires d'équations du premier degré dans IR²",
+          "objectifsLesson": [
+            "Représenter graphiquement deux droites d'équations données.",
+            "Déterminer graphiquement le point d'intersection de deux droites (solution du système).",
+            "Savoir que si deux droites sont parallèles, le système n'a pas de solution.",
+            "Savoir que si deux droites sont confondues, le système a une infinité de solutions."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.situations-de-proportionnalite-2nd-a",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Situations de proportionnalité",
+      "competenceChapitre": "L'élève sera capable de reconnaître une situation de proportionnalité, de compléter un tableau de proportionnalité, de calculer un pourcentage et d'utiliser une échelle.",
+      "exercicesChapitre": "Exercices d'application sur : Situations de proportionnalité.",
+      "lessons": [
+        {
+          "idLesson": "maths.situations-de-proportionnalite-2nd-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Situations de proportionnalité",
+          "objectifsLesson": [
+            "Reconnaître un tableau de proportionnalité.",
+            "Compléter un tableau de proportionnalité.",
+            "Justifier une situation de proportionnalité (coefficient constant).",
+            "Calculer un pourcentage (a% d'une quantité).",
+            "Calculer le pourcentage d'une quantité par rapport à une autre.",
+            "Calculer une valeur après une augmentation ou une réduction de x%.",
+            "Déterminer et utiliser l'échelle d'une carte ou d'un plan (coefficient de proportionnalité)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.statistiques-2nd-a",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Statistiques",
+      "competenceChapitre": "L'élève sera capable de construire un tableau des effectifs ou des fréquences, de déterminer le mode et la moyenne, et de représenter graphiquement une série statistique.",
+      "exercicesChapitre": "Exercices d'application sur : Tableau des effectifs ou des fréquences ; Mode, moyenne ; Diagrammes statistiques.",
+      "lessons": [
+        {
+          "idLesson": "maths.statistiques-2nd-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Tableau des effectifs ou des fréquences",
+          "objectifsLesson": [
+            "Construire un tableau d'effectifs et de fréquences pour une série statistique discrète.",
+            "Calculer la fréquence d'une modalité (fréquence = effectif/effectif total).",
+            "Calculer la fréquence en pourcentage.",
+            "Déterminer le mode (valeur la plus fréquente) d'une série statistique."
+          ]
+        },
+        {
+          "idLesson": "maths.statistiques-2nd-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Mode, moyenne",
+          "objectifsLesson": [
+            "Calculer la moyenne arithmétique d'une série statistique (pondérée).",
+            "Interpréter le mode et la moyenne dans le contexte du problème.",
+            "Savoir qu'on ne peut pas calculer la moyenne d'une série à caractère qualitatif."
+          ]
+        },
+        {
+          "idLesson": "maths.statistiques-2nd-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Diagrammes statistiques",
+          "objectifsLesson": [
+            "Construire un diagramme à bâtons (pour une série discrète).",
+            "Construire un diagramme à bandes (horizontales ou verticales).",
+            "Construire un diagramme circulaire (calcul des angles : α = (effectif/effectif total) × 360°).",
+            "Construire un diagramme semi-circulaire (calcul des angles : α = (effectif/effectif total) × 180°).",
+            "Construire et interpréter un pictogramme (utilisation de symboles ou de dessins)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.fonctions-2nd-a",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Fonctions",
+      "competenceChapitre": "L'élève sera capable de définir une fonction, de déterminer son ensemble de définition, de calculer des images et des antécédents, d'étudier le sens de variation et de représenter graphiquement une fonction affine.",
+      "exercicesChapitre": "Exercices d'application sur : Fonctions et applications ; Taux d'accroissement d'une fonction ; Ensemble de définition, sens de variation et courbe des fonctions affines (x → ax + b).",
+      "lessons": [
+        {
+          "idLesson": "maths.fonctions-2nd-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Fonctions et applications",
+          "objectifsLesson": [
+            "Définir une fonction numérique (ensemble de départ, ensemble d'arrivée, image, antécédent).",
+            "Distinguer une fonction d'une application (domaine de définition = ensemble de départ).",
+            "Déterminer l'ensemble de définition d'une fonction (condition d'existence).",
+            "Calculer l'image d'un nombre et déterminer son ou ses antécédents.",
+            "Déterminer le sens de variation (croissant/décroissant) d'une fonction sur un intervalle."
+          ]
+        },
+        {
+          "idLesson": "maths.fonctions-2nd-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Taux d'accroissement d'une fonction",
+          "objectifsLesson": [
+            "Calculer le taux d'accroissement (ou taux de variation) d'une fonction entre deux points : T = (f(b)-f(a))/(b-a).",
+            "Utiliser le signe du taux d'accroissement pour déterminer le sens de variation (T ≥ 0 → croissante, T ≤ 0 → décroissante)."
+          ]
+        },
+        {
+          "idLesson": "maths.fonctions-2nd-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Ensemble de définition, sens de variation et courbe des fonctions affines (x → ax + b)",
+          "objectifsLesson": [
+            "Définir une fonction affine (f(x) = ax + b) et une fonction linéaire (f(x) = ax).",
+            "Déterminer l'ensemble de définition d'une fonction affine (IR).",
+            "Déterminer le sens de variation d'une fonction affine (a > 0 → croissante, a < 0 → décroissante, a = 0 → constante).",
+            "Tracer la courbe représentative d'une fonction affine (droite de coefficient directeur a et d'ordonnée à l'origine b).",
+            "Résoudre graphiquement f(x) = 0, f(x) = k."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.denombrement-2nd-a",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Dénombrement",
+      "competenceChapitre": "L'élève sera capable d'utiliser les premiers outils de dénombrement (diagramme de Venn, tableaux à double entrée, arbres de choix) pour compter le nombre de possibilités dans une situation donnée.",
+      "exercicesChapitre": "Exercices d'application sur : Premiers outils élémentaires de dénombrement : Diagramme de Venn, Tableaux à double entrée ; Premiers éléments de dénombrement : Arbre de choix, Arbre des parties.",
+      "lessons": [
+        {
+          "idLesson": "maths.denombrement-2nd-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Premiers outils élémentaires de dénombrement : Diagramme de Venn, Tableaux à double entrée",
+          "objectifsLesson": [
+            "Réaliser un diagramme de Venn (patates) pour représenter des ensembles et leurs intersections.",
+            "Déterminer le cardinal (nombre d'éléments) d'un ensemble fini.",
+            "Utiliser la formule : Card(A ∪ B) = Card(A) + Card(B) - Card(A ∩ B).",
+            "Déterminer le complémentaire d'un ensemble (Card(CᴮA) = Card(B) - Card(A) si A ⊂ B).",
+            "Utiliser un tableau à double entrée pour dénombrer des choix (produit cartésien)."
+          ]
+        },
+        {
+          "idLesson": "maths.denombrement-2nd-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Premiers éléments de dénombrement : Arbre de choix, Arbre des parties",
+          "objectifsLesson": [
+            "Construire un arbre de choix (arbre pondéré) pour représenter les différentes étapes d'une expérience ou d'un choix.",
+            "Utiliser l'arbre de choix pour dénombrer le nombre total de possibilités (principe multiplicatif).",
+            "Compter le nombre de façons de s'habiller (choix de vêtements), de composer un repas (choix de plats)."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,486 @@
+{
+  "idClasse": "tle-a",
+  "labelClasse": "Terminale A",
+  "idMatiere": "philo",
+  "labelMatiere": "Philosophie",
+  "iconMatiere": "psychology",
+  "chapitres": [
+    {
+      "idChapitre": "philo.etude-thematique-de-deux-periodes-de-l-histoire-de-la-philosophie-tle-a",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Étude thématique de deux périodes de l'histoire de la philosophie",
+      "competenceChapitre": "Étudier l'histoire de la philosophie à travers ses grandes périodes.",
+      "exercicesChapitre": "Exercices d'application sur : La période patristique et médiévale : Dieu, la foi, la raison ; La période moderne : rationalisme, empirisme et existentialisme.",
+      "lessons": [
+        {
+          "idLesson": "philo.etude-thematique-de-deux-periodes-de-l-histoire-de-la-philosophie-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La période patristique et médiévale : Dieu, la foi, la raison",
+          "objectifsLesson": [
+            "Comprendre les grands débats de la philosophie médiévale : rapport foi/raison, preuves de l'existence de Dieu, problème des universaux.",
+            "Connaître les thèses fondamentales de Saint Augustin (la foi précède la raison, la cité de Dieu) et de Thomas d'Aquin (harmonie entre foi et raison, preuves de l'existence de Dieu).",
+            "Distinguer la philosophie patristique de la philosophie scolastique."
+          ]
+        },
+        {
+          "idLesson": "philo.etude-thematique-de-deux-periodes-de-l-histoire-de-la-philosophie-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La période moderne : rationalisme, empirisme et existentialisme",
+          "objectifsLesson": [
+            "Distinguer les courants majeurs de la philosophie moderne.",
+            "Comprendre le rationalisme cartésien (le cogito, l'évidence, la raison comme fondement de la connaissance).",
+            "Comprendre l'empirisme (Hume, Locke) : la connaissance vient de l'expérience sensible.",
+            "Comprendre l'existentialisme (Kierkegaard, Sartre) : l'existence précède l'essence, la liberté comme fondement."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.etude-d-uvre-essai-sur-la-problematique-philosophique-dans-l-afrique-a-tle-a",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Étude d'œuvre – Essai sur la problématique philosophique dans l'Afrique actuelle de Marcien Towa",
+      "competenceChapitre": "Étudier l'histoire de la philosophie à travers ses grandes périodes et les œuvres majeures de la philosophie africaine.",
+      "exercicesChapitre": "Exercices d'application sur : Éléments biobibliographiques de l'auteur ; Étude des thématiques et problématiques de l'œuvre ; Exposés des élèves, critique et valeur didactique de l'œuvre.",
+      "lessons": [
+        {
+          "idLesson": "philo.etude-d-uvre-essai-sur-la-problematique-philosophique-dans-l-afrique-a-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Éléments biobibliographiques de l'auteur",
+          "objectifsLesson": [
+            "Situer Marcien Towa dans le contexte de la philosophie africaine (critique de l'ethnophilosophie).",
+            "Présenter les grandes lignes de son œuvre et de son engagement pour une philosophie authentiquement africaine."
+          ]
+        },
+        {
+          "idLesson": "philo.etude-d-uvre-essai-sur-la-problematique-philosophique-dans-l-afrique-a-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Étude des thématiques et problématiques de l'œuvre",
+          "objectifsLesson": [
+            "Analyser la critique towienne de l'ethnophilosophie (dilution de la philosophie dans la culture).",
+            "Comprendre la distinction entre philosophie et culture.",
+            "Saisir la question de l'affirmation de soi et de la négation du passé comme médiation nécessaire pour une réelle affirmation."
+          ]
+        },
+        {
+          "idLesson": "philo.etude-d-uvre-essai-sur-la-problematique-philosophique-dans-l-afrique-a-tle-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Exposés des élèves, critique et valeur didactique de l'œuvre",
+          "objectifsLesson": [
+            "Favoriser l'expression orale et l'argumentation à travers des exposés.",
+            "Évaluer la pertinence et l'actualité de la pensée de Marcien Towa pour l'Afrique contemporaine."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.etude-d-uvre-de-la-mediocrite-a-l-excellence-d-ebenezer-njoh-mouelle-tle-a",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Étude d'œuvre – De la médiocrité à l'excellence d'Ebénézer Njoh-Mouelle",
+      "competenceChapitre": "Étudier l'histoire de la philosophie à travers ses grandes périodes et les œuvres majeures de la philosophie africaine.",
+      "exercicesChapitre": "Exercices d'application sur : Éléments biobibliographiques de l'auteur ; Étude des thématiques et problématiques de l'œuvre ; Exposés des élèves, critique et valeur didactique de l'œuvre.",
+      "lessons": [
+        {
+          "idLesson": "philo.etude-d-uvre-de-la-mediocrite-a-l-excellence-d-ebenezer-njoh-mouelle-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Éléments biobibliographiques de l'auteur",
+          "objectifsLesson": [
+            "Présenter Ebénézer Njoh-Mouelle et le contexte de rédaction de son essai sur le développement.",
+            "Comprendre sa critique du développement conçu uniquement en termes matériels."
+          ]
+        },
+        {
+          "idLesson": "philo.etude-d-uvre-de-la-mediocrite-a-l-excellence-d-ebenezer-njoh-mouelle-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Étude des thématiques et problématiques de l'œuvre",
+          "objectifsLesson": [
+            "Analyser les concepts clés : médiocrité, excellence, développement, signification humaine, aliénation, libération.",
+            "Comprendre la distinction entre bien-être (jouissance) et bien-se-faire (dynamisme créateur).",
+            "Saisir la critique du sous-développement culturel et l'importance du développement de l'individu."
+          ]
+        },
+        {
+          "idLesson": "philo.etude-d-uvre-de-la-mediocrite-a-l-excellence-d-ebenezer-njoh-mouelle-tle-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Exposés des élèves, critique et valeur didactique de l'œuvre",
+          "objectifsLesson": [
+            "Approfondir la compréhension de l'œuvre par des présentations orales.",
+            "Discuter de sa pertinence pour comprendre les défis du développement en Afrique."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.l-argumentation-tle-a",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 1,
+      "titreChapitre": "L'argumentation",
+      "competenceChapitre": "Maîtriser les outils de la logique (argumentation, démonstration).",
+      "exercicesChapitre": "Exercices d'application sur : Définition, structure et exemples d'argumentation ; Types d'arguments.",
+      "lessons": [
+        {
+          "idLesson": "philo.l-argumentation-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Définition, structure et exemples d'argumentation",
+          "objectifsLesson": [
+            "Définir l'argumentation.",
+            "Distinguer ses éléments constitutifs : thèse, arguments, exemples.",
+            "Analyser des argumentations simples."
+          ]
+        },
+        {
+          "idLesson": "philo.l-argumentation-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Types d'arguments",
+          "objectifsLesson": [
+            "Identifier et utiliser différents types d'arguments : argument logique (rationnel), argument d'autorité, argument ad hominem, argument par analogie, argument a contrario."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.la-demonstration-et-la-methode-tle-a",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 1,
+      "titreChapitre": "La démonstration et la méthode",
+      "competenceChapitre": "Maîtriser les outils de la logique (argumentation, démonstration).",
+      "exercicesChapitre": "Exercices d'application sur : La démonstration ; La méthode.",
+      "lessons": [
+        {
+          "idLesson": "philo.la-demonstration-et-la-methode-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La démonstration",
+          "objectifsLesson": [
+            "Distinguer démonstration (rigueur mathématique) et argumentation (persuasion).",
+            "Comprendre les principes de la démonstration : axiomes, règles d'inférence."
+          ]
+        },
+        {
+          "idLesson": "philo.la-demonstration-et-la-methode-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La méthode",
+          "objectifsLesson": [
+            "Étudier différentes conceptions de la méthode en philosophie : méthode cartésienne (doute méthodique, évidence), méthode expérimentale (observation, induction), méthode dialectique (thèse, antithèse, synthèse)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.methodologie-des-exercices-philosophiques-tle-a",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Méthodologie des exercices philosophiques",
+      "competenceChapitre": "Maîtriser les exercices philosophiques fondamentaux (commentaire de texte et dissertation).",
+      "exercicesChapitre": "Exercices d'application sur : Travaux dirigés – La dissertation philosophique ; Travaux dirigés – Le commentaire de texte philosophique.",
+      "lessons": [
+        {
+          "idLesson": "philo.methodologie-des-exercices-philosophiques-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Travaux dirigés – La dissertation philosophique",
+          "objectifsLesson": [
+            "Consolider la maîtrise de la dissertation : analyse du sujet, problématisation, construction du plan dialectique, argumentation, rédaction."
+          ]
+        },
+        {
+          "idLesson": "philo.methodologie-des-exercices-philosophiques-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Travaux dirigés – Le commentaire de texte philosophique",
+          "objectifsLesson": [
+            "Consolider la méthode du commentaire : lecture analytique, dégagement de la thèse, explication du texte, réfutation, réinterprétation."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.passion-et-raison-tle-a",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Passion et raison",
+      "competenceChapitre": "Approfondir les notions fondamentales de la philosophie générale.",
+      "exercicesChapitre": "Exercices d'application sur : Les passions : définition et manifestations ; Éducation des passions.",
+      "lessons": [
+        {
+          "idLesson": "philo.passion-et-raison-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les passions : définition et manifestations",
+          "objectifsLesson": [
+            "Définir la notion de passion (affect puissant qui peut dominer la raison).",
+            "Identifier ses différentes manifestations : amour, haine, peur, désir.",
+            "Distinguer passion et émotion."
+          ]
+        },
+        {
+          "idLesson": "philo.passion-et-raison-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Éducation des passions",
+          "objectifsLesson": [
+            "Interroger la possibilité de maîtriser ou d'éduquer les passions.",
+            "Étudier différentes conceptions : le stoïcisme (maîtrise de soi), Spinoza (comprendre les passions pour les dépasser), la psychanalyse (refoulement, sublimation)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.la-liberte-et-la-responsabilite-tle-a",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 2,
+      "titreChapitre": "La liberté et la responsabilité",
+      "competenceChapitre": "Approfondir les notions fondamentales de la philosophie générale.",
+      "exercicesChapitre": "Exercices d'application sur : Définition des concepts de liberté et de responsabilité ; La liberté comme fondement de la responsabilité.",
+      "lessons": [
+        {
+          "idLesson": "philo.la-liberte-et-la-responsabilite-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Définition des concepts de liberté et de responsabilité",
+          "objectifsLesson": [
+            "Définir la liberté : liberté d'indifférence, liberté autonome (Kant).",
+            "Définir la responsabilité : imputabilité, obligation morale."
+          ]
+        },
+        {
+          "idLesson": "philo.la-liberte-et-la-responsabilite-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La liberté comme fondement de la responsabilité",
+          "objectifsLesson": [
+            "Analyser le lien conceptuel entre liberté et responsabilité.",
+            "Montrer qu'être libre, c'est être responsable de ses actes (Sartre)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.la-nature-et-la-culture-tle-a",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 2,
+      "titreChapitre": "La nature et la culture",
+      "competenceChapitre": "Approfondir les grandes notions de la philosophie générale.",
+      "exercicesChapitre": "Exercices d'application sur : La nature (définition, idée de nature humaine) ; La culture (définition, opposition nature/culture).",
+      "lessons": [
+        {
+          "idLesson": "philo.la-nature-et-la-culture-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La nature (définition, idée de nature humaine)",
+          "objectifsLesson": [
+            "Définir la nature (ce qui est inné, universel).",
+            "Interroger l'existence d'une nature humaine (philosophie antique, existentialisme)."
+          ]
+        },
+        {
+          "idLesson": "philo.la-nature-et-la-culture-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La culture (définition, opposition nature/culture)",
+          "objectifsLesson": [
+            "Définir la culture comme ce qui s'oppose à la nature (acquis, transformations).",
+            "Analyser les rapports dialectiques entre nature et culture."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.l-art-et-le-travail-tle-a",
+      "ordreChapitre": 10,
+      "trimestreChapitre": 2,
+      "titreChapitre": "L'art et le travail",
+      "competenceChapitre": "Approfondir les grandes notions de la philosophie générale.",
+      "exercicesChapitre": "Exercices d'application sur : Définition des concepts d'art et de travail ; La raison d'être et la finalité de l'art et du travail.",
+      "lessons": [
+        {
+          "idLesson": "philo.l-art-et-le-travail-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Définition des concepts d'art et de travail",
+          "objectifsLesson": [
+            "Distinguer l'art (création, recherche du beau) du travail (production, utilité).",
+            "Définir le travail comme activité transformatrice de la nature et de soi-même."
+          ]
+        },
+        {
+          "idLesson": "philo.l-art-et-le-travail-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La raison d'être et la finalité de l'art et du travail",
+          "objectifsLesson": [
+            "Interroger les fonctions de l'art : expression, catharsis, critique sociale.",
+            "Interroger les fonctions du travail : aliénation (Marx) ou épanouissement (Hegel)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.la-science-tle-a",
+      "ordreChapitre": 11,
+      "trimestreChapitre": 2,
+      "titreChapitre": "La science",
+      "competenceChapitre": "Approfondir les grandes notions de la philosophie générale.",
+      "exercicesChapitre": "Exercices d'application sur : Définition, objet et méthode de la science ; Valeur de la science.",
+      "lessons": [
+        {
+          "idLesson": "philo.la-science-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Définition, objet et méthode de la science",
+          "objectifsLesson": [
+            "Définir la science comme connaissance rationnelle et méthodique du réel.",
+            "Distinguer sciences formelles (mathématiques), sciences expérimentales (physique, chimie) et sciences humaines (sociologie, psychologie)."
+          ]
+        },
+        {
+          "idLesson": "philo.la-science-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Valeur de la science",
+          "objectifsLesson": [
+            "Interroger la valeur de la science : progrès technique, vérité, mais aussi limites et risques éthiques (bioéthique, intelligence artificielle)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.les-types-de-science-tle-a",
+      "ordreChapitre": 12,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Les types de science",
+      "competenceChapitre": "Approfondir les grandes notions de la philosophie générale.",
+      "exercicesChapitre": "Exercices d'application sur : Les mathématiques ; Les sciences de la matière et les problèmes de la bioéthique.",
+      "lessons": [
+        {
+          "idLesson": "philo.les-types-de-science-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les mathématiques",
+          "objectifsLesson": [
+            "Réfléchir sur la nature des mathématiques : langage, vérités universelles, rapport au réel."
+          ]
+        },
+        {
+          "idLesson": "philo.les-types-de-science-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les sciences de la matière et les problèmes de la bioéthique",
+          "objectifsLesson": [
+            "Introduire les enjeux éthiques soulevés par les sciences : clonage, OGM, intelligence artificielle, etc."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.les-sciences-humaines-tle-a",
+      "ordreChapitre": 13,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Les sciences humaines",
+      "competenceChapitre": "Approfondir les grandes notions de la philosophie générale.",
+      "exercicesChapitre": "Exercices d'application sur : Spécificité des sciences humaines.",
+      "lessons": [
+        {
+          "idLesson": "philo.les-sciences-humaines-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Spécificité des sciences humaines",
+          "objectifsLesson": [
+            "Interroger la possibilité et les méthodes d'une science de l'homme.",
+            "Discuter la distinction expliquer/comprendre."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.l-espace-et-le-temps-tle-a",
+      "ordreChapitre": 14,
+      "trimestreChapitre": 3,
+      "titreChapitre": "L'espace et le temps",
+      "competenceChapitre": "Approfondir les grandes notions de la philosophie générale.",
+      "exercicesChapitre": "Exercices d'application sur : L'espace ; Le temps.",
+      "lessons": [
+        {
+          "idLesson": "philo.l-espace-et-le-temps-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "L'espace",
+          "objectifsLesson": [
+            "Réfléchir sur la nature de l'espace : réalité physique (Newton) ou forme a priori de la sensibilité (Kant)."
+          ]
+        },
+        {
+          "idLesson": "philo.l-espace-et-le-temps-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Le temps",
+          "objectifsLesson": [
+            "Distinguer temps objectif (mesurable) et temps vécu (conscience, mémoire, projet – Bergson, Heidegger)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.l-existence-et-la-mort-tle-a",
+      "ordreChapitre": 15,
+      "trimestreChapitre": 3,
+      "titreChapitre": "L'existence et la mort",
+      "competenceChapitre": "Approfondir les grandes notions de la philosophie générale.",
+      "exercicesChapitre": "Exercices d'application sur : Le sens de l'existence humaine ; La mort et la question de la vie future.",
+      "lessons": [
+        {
+          "idLesson": "philo.l-existence-et-la-mort-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Le sens de l'existence humaine",
+          "objectifsLesson": [
+            "Interroger la question du sens de la vie : bonheur (philosophie antique), liberté et engagement (Sartre), absurdité (Camus)."
+          ]
+        },
+        {
+          "idLesson": "philo.l-existence-et-la-mort-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La mort et la question de la vie future",
+          "objectifsLesson": [
+            "Réfléchir sur la mort comme fin de l'existence et sur les représentations de l'au-delà (philosophie, religions)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.dieu-et-la-religion-tle-a",
+      "ordreChapitre": 16,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Dieu et la religion",
+      "competenceChapitre": "Approfondir les grandes notions de la philosophie générale.",
+      "exercicesChapitre": "Exercices d'application sur : L'existence de Dieu ; La valeur de la religion.",
+      "lessons": [
+        {
+          "idLesson": "philo.dieu-et-la-religion-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "L'existence de Dieu",
+          "objectifsLesson": [
+            "Étudier les arguments classiques pour et contre l'existence de Dieu : argument cosmologique (Thomas d'Aquin), argument ontologique (Anselme, Descartes), pari de Pascal."
+          ]
+        },
+        {
+          "idLesson": "philo.dieu-et-la-religion-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La valeur de la religion",
+          "objectifsLesson": [
+            "Analyser les fonctions de la religion : explication du monde, fondement de la morale, consolation, aliénation (Marx)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.conclusion-generale-l-homme-et-l-histoire-tle-a",
+      "ordreChapitre": 17,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Conclusion générale – L'homme et l'histoire",
+      "competenceChapitre": "Conclure sur la question de l'homme et de l'histoire.",
+      "exercicesChapitre": "Exercices d'application sur : La vision matérialiste de l'histoire ; La vision idéaliste de l'histoire.",
+      "lessons": [
+        {
+          "idLesson": "philo.conclusion-generale-l-homme-et-l-histoire-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La vision matérialiste de l'histoire",
+          "objectifsLesson": [
+            "Présenter la conception matérialiste de l'histoire (Marx) : l'histoire comme lutte des classes, le moteur économique (infrastructure)."
+          ]
+        },
+        {
+          "idLesson": "philo.conclusion-generale-l-homme-et-l-histoire-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La vision idéaliste de l'histoire",
+          "objectifsLesson": [
+            "Présenter la conception idéaliste de l'histoire (Hegel) : l'histoire comme progression de l'Esprit (Geist) vers la liberté."
+          ]
+        }
+      ]
+    }
+  ]
+}

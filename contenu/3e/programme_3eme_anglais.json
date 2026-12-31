@@ -1,0 +1,599 @@
+{
+  "idClasse": "3eme",
+  "labelClasse": "Troisième",
+  "idMatiere": "anglais",
+  "labelMatiere": "Anglais",
+  "iconMatiere": "translate",
+  "chapitres": [
+    {
+      "idChapitre": "anglais.family-and-social-life-3e",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Family and Social Life",
+      "competenceChapitre": "Communicate about relations with peers, neighbours and other cultures and religions in Cameroon, showing tolerance and acceptance.",
+      "exercicesChapitre": "Listening and reading comprehension; role-plays on interacting with peers; grammar drills (present tenses, adjuncts, ellipsis, articles); vocabulary tasks; composition; integration activities, evaluation and remediation.",
+      "lessons": [
+        {
+          "idLesson": "anglais.family-and-social-life.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Speaking: Interacting with peers from other tribes and cultures in Cameroon",
+          "objectifsLesson": [
+            "Exchange information with peers from other tribes and cultures",
+            "Use polite and appropriate expressions"
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Grammar: Revision of the present tenses",
+          "objectifsLesson": [
+            "Review the form and use of the present tenses",
+            "Use them accurately in context"
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Vocabulary: Tribes and cultures in Cameroon",
+          "objectifsLesson": [
+            "Use words and expressions related to tribes and cultures",
+            "Describe a cultural practice"
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Listening: Socialising with friends and neighbours of other religions",
+          "objectifsLesson": [
+            "Identify the main ideas of a spoken text",
+            "Pick out specific information"
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Grammar: Adjuncts (while, for, neither…nor, either…or, only, also, never, ever, although)",
+          "objectifsLesson": [
+            "Understand the meaning of these words",
+            "Use them correctly in sentences"
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Vocabulary: Socialising with neighbours of other religions",
+          "objectifsLesson": [
+            "Use words and expressions related to socialising and religions",
+            "Talk respectfully about other beliefs"
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Reading: Tolerating and accepting others",
+          "objectifsLesson": [
+            "Skim and scan texts on tolerance",
+            "Infer meaning from context"
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Grammar: Ellipsis (e.g. Ndongo loves Ngum, and so does Ekwalla)",
+          "objectifsLesson": [
+            "Use so and neither to avoid repetition",
+            "Choose the correct auxiliary"
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Vocabulary: Tolerating and accepting others",
+          "objectifsLesson": [
+            "Use words and expressions related to tolerance",
+            "Express acceptance and respect"
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Grammar: Definite and indefinite articles (a, an, the)",
+          "objectifsLesson": [
+            "Distinguish the uses of a, an and the",
+            "Use articles correctly"
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Vocabulary: Taking part in cross-national celebrations",
+          "objectifsLesson": [
+            "Use words and expressions related to celebrations",
+            "Describe a national or international celebration"
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Writing: Cross-national celebrations",
+          "objectifsLesson": [
+            "Plan and write a coherent composition",
+            "Describe a celebration and one's participation"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.economic-life-and-occupations-3e",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Economic Life and Occupations",
+      "competenceChapitre": "Communicate about going to a restaurant, finding accommodation, getting best buys and taking part in leisure activities.",
+      "exercicesChapitre": "Listening and reading comprehension; restaurant and accommodation role-plays; grammar drills (comparatives, purpose, complex sentences, gerunds); vocabulary tasks; composition; integration activities, evaluation and remediation.",
+      "lessons": [
+        {
+          "idLesson": "anglais.economic-life-and-occupations.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Speaking: Going to the restaurant",
+          "objectifsLesson": [
+            "Order food and drinks politely",
+            "Take part in a customer-and-waiter role-play"
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Grammar: Revision of comparatives",
+          "objectifsLesson": [
+            "Form comparatives of adjectives",
+            "Compare dishes, prices and services"
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Vocabulary: The restaurant",
+          "objectifsLesson": [
+            "Use words and expressions related to a restaurant",
+            "Read and understand a menu"
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Listening: Enquiring about accommodation",
+          "objectifsLesson": [
+            "Identify information on rooms, prices and conditions",
+            "Note down specific details"
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Grammar: Simple expressions of purpose",
+          "objectifsLesson": [
+            "Use to, in order to and so as to",
+            "State the purpose of an action"
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Vocabulary: Enquiring about accommodation",
+          "objectifsLesson": [
+            "Use words and expressions related to accommodation",
+            "Ask appropriate questions"
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Reading: Finding best buys",
+          "objectifsLesson": [
+            "Extract information on prices and quality",
+            "Compare offers and justify a choice"
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Grammar: Complex sentences (coordination and subordination)",
+          "objectifsLesson": [
+            "Join clauses with coordinators and subordinators",
+            "Express cause, contrast and condition"
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Vocabulary: What to consider for best buys",
+          "objectifsLesson": [
+            "Use words and expressions related to shopping",
+            "Discuss criteria for a good purchase"
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Grammar: Gerunds",
+          "objectifsLesson": [
+            "Form and use gerunds",
+            "Use gerunds after verbs and prepositions"
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Vocabulary: Leisure activities",
+          "objectifsLesson": [
+            "Use words and expressions related to leisure",
+            "Talk about hobbies and preferences"
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Writing: Participating in leisure activities",
+          "objectifsLesson": [
+            "Plan and write a coherent composition",
+            "Describe a leisure activity and its benefits"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.environment-well-being-and-health-3e",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Environment, Well-Being and Health",
+      "competenceChapitre": "Communicate about environmental issues, weather, climate change and waste management.",
+      "exercicesChapitre": "Listening and reading comprehension on the environment; discussions; grammar drills (relative clauses, reported speech, conditionals, structures with adjectives); vocabulary tasks; composition; integration activities, evaluation and remediation.",
+      "lessons": [
+        {
+          "idLesson": "anglais.environment-well-being-and-health.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Speaking: Environmental issues",
+          "objectifsLesson": [
+            "Exchange information about environmental problems",
+            "Suggest solutions"
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-well-being-and-health.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Grammar: Relative clauses",
+          "objectifsLesson": [
+            "Use relative pronouns correctly",
+            "Combine sentences with relative clauses"
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-well-being-and-health.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Vocabulary: Environmental issues",
+          "objectifsLesson": [
+            "Use words and expressions related to the environment",
+            "Describe a local environmental problem"
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-well-being-and-health.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Listening: Weather conditions",
+          "objectifsLesson": [
+            "Understand weather reports",
+            "Pick out specific information"
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-well-being-and-health.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Grammar: Direct and indirect speech",
+          "objectifsLesson": [
+            "Change direct speech into reported speech",
+            "Make the necessary changes of tense, pronouns and time markers"
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-well-being-and-health.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Vocabulary: Weather conditions",
+          "objectifsLesson": [
+            "Use words and expressions related to the weather",
+            "Describe the weather and seasons"
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-well-being-and-health.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Reading: Climate change and global warming",
+          "objectifsLesson": [
+            "Identify causes and effects",
+            "Infer meaning from context"
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-well-being-and-health.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Grammar: First and second conditionals",
+          "objectifsLesson": [
+            "Form the first and second conditionals",
+            "Distinguish real from hypothetical situations"
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-well-being-and-health.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Vocabulary: Climate change and global warming",
+          "objectifsLesson": [
+            "Use words and expressions related to climate change",
+            "Explain its effects"
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-well-being-and-health.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Grammar: More difficult structures with adjectives (how + adjective, superlative, too…to)",
+          "objectifsLesson": [
+            "Use how + adjective and superlatives",
+            "Express excess with too…to"
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-well-being-and-health.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Vocabulary: Garbage collection and recycling services",
+          "objectifsLesson": [
+            "Use words and expressions related to waste and recycling",
+            "Describe waste management services"
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-well-being-and-health.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Writing: Garbage collection and recycling services",
+          "objectifsLesson": [
+            "Plan and write a coherent composition",
+            "Propose ways to manage waste"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.citizenship-and-human-rights-3e",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Citizenship and Human Rights",
+      "competenceChapitre": "Communicate about gender equality, democracy, polls and school elections as responsible citizens.",
+      "exercicesChapitre": "Listening and reading comprehension on citizenship; debates and mock elections; grammar drills (active and passive voice, question tags, word order, phrasal verbs); vocabulary tasks; composition; integration activities, evaluation and remediation.",
+      "lessons": [
+        {
+          "idLesson": "anglais.citizenship-and-human-rights.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Speaking: Volunteering in gender equality promotion activities",
+          "objectifsLesson": [
+            "Exchange information about volunteering",
+            "Express opinions on gender equality"
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Grammar: Revision of the active and passive voices",
+          "objectifsLesson": [
+            "Change active sentences into passive ones",
+            "Choose the appropriate voice"
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Vocabulary: Gender equality promotion activities",
+          "objectifsLesson": [
+            "Use words and expressions related to gender equality",
+            "Describe a volunteering activity"
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Listening: Training activities and courses on democracy",
+          "objectifsLesson": [
+            "Identify the main ideas of a spoken text",
+            "Note down key information"
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Grammar: Question tags",
+          "objectifsLesson": [
+            "Form question tags correctly",
+            "Use them to check or confirm information"
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Vocabulary: Training activities and courses on democracy",
+          "objectifsLesson": [
+            "Use words and expressions related to democracy",
+            "Explain basic democratic principles"
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Reading: Taking part in polls and surveys",
+          "objectifsLesson": [
+            "Understand texts about polls and surveys",
+            "Interpret simple results"
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Grammar: Word order in questions",
+          "objectifsLesson": [
+            "Identify the correct word order",
+            "Form yes/no and WH questions"
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Vocabulary: Taking part in polls and surveys",
+          "objectifsLesson": [
+            "Use words and expressions related to polls",
+            "Design simple survey questions"
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Grammar: Phrasal verbs",
+          "objectifsLesson": [
+            "Understand common phrasal verbs",
+            "Use them in context"
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Vocabulary: Campaigning and voting for school prefects",
+          "objectifsLesson": [
+            "Use words and expressions related to elections",
+            "Describe an election process"
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Writing: Campaigning and voting for school prefects",
+          "objectifsLesson": [
+            "Plan and write a coherent composition",
+            "Present a campaign programme"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.media-and-communication-3e",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Media and Communication",
+      "competenceChapitre": "Communicate about telephone and internet services, service quality, digital devices and video games.",
+      "exercicesChapitre": "Listening and reading comprehension on ICTs; complaint and subscription role-plays; grammar drills (phrasal verbs, comparatives, conditionals, sequence markers); vocabulary tasks; composition; integration activities, evaluation and remediation.",
+      "lessons": [
+        {
+          "idLesson": "anglais.media-and-communication.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Speaking: Subscribing to telephone and internet service packages",
+          "objectifsLesson": [
+            "Ask for and give information about service packages",
+            "Take part in a customer role-play"
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Grammar: Phrasal verbs related to ICTs",
+          "objectifsLesson": [
+            "Understand ICT phrasal verbs",
+            "Use them correctly"
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Vocabulary: Subscribing to telephone and internet service packages",
+          "objectifsLesson": [
+            "Use words and expressions related to subscriptions",
+            "Compare offers"
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Listening: Complaining about service quality",
+          "objectifsLesson": [
+            "Identify the problem and the request in a complaint",
+            "Recognise polite complaint expressions"
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Grammar: Revision of the comparatives of adjectives",
+          "objectifsLesson": [
+            "Form comparatives correctly",
+            "Compare services and products"
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Vocabulary: Complaining about service quality",
+          "objectifsLesson": [
+            "Use words and expressions related to complaints",
+            "Formulate a polite complaint"
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Reading: Difficulties with smartphones, tablets and the latest gadgets",
+          "objectifsLesson": [
+            "Skim and scan texts on digital devices",
+            "Identify problems and solutions"
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Grammar: Revision of the first and second conditionals",
+          "objectifsLesson": [
+            "Use the first and second conditionals",
+            "Give advice about technical problems"
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Vocabulary: Difficulties with smartphones, tablets and the latest gadgets",
+          "objectifsLesson": [
+            "Use words and expressions related to digital devices",
+            "Describe a technical difficulty"
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Grammar: Revision of sequence markers",
+          "objectifsLesson": [
+            "Use sequence markers",
+            "Organise instructions and narratives"
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Vocabulary: Relaxing with video games and computers",
+          "objectifsLesson": [
+            "Use words and expressions related to video games",
+            "Talk about advantages and risks"
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Writing: Relaxing with video games, computers and phones",
+          "objectifsLesson": [
+            "Plan and write a coherent composition",
+            "Give a balanced opinion"
+          ]
+        }
+      ]
+    }
+  ]
+}

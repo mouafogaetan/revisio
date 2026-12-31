@@ -1,0 +1,149 @@
+{
+  "idClasse": "1re-a",
+  "labelClasse": "Première A",
+  "idMatiere": "allemand",
+  "labelMatiere": "Allemand",
+  "iconMatiere": "translate",
+  "chapitres": [
+    {
+      "idChapitre": "allemand.vie-familiale-et-integration-sociale-1ere-a",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Vie familiale et intégration sociale",
+      "competenceChapitre": "Den Schüler / die Schülerin dazu bringen, über Familienkonflikte, soziale Probleme (Alkoholismus, Tabagismus, Prostitution) und die Förderung des familiären Gleichgewichts nachzudenken.",
+      "exercicesChapitre": "Exercices d'application sur : Familienkonflikte und Dialog ; Soziale Probleme der Jugendlichen.",
+      "lessons": [
+        {
+          "idLesson": "allemand.vie-familiale-et-integration-sociale-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Familienkonflikte und Dialog",
+          "objectifsLesson": [
+            "Über Familienkonflikte, Missverständnisse und Streit sprechen.",
+            "Argumentieren, vermitteln und Kompromisse in der Familie finden.",
+            "Grammatik: Die koordinierenden Konjunktionen (und, oder, aber, denn) und der kausale Nebensatz mit weil.",
+            "Wortschatz: Familie, Ehe, Konflikte, Erziehung.",
+            "Projekt: Ein Plakat oder einen Slogan für den Frieden in der Familie gestalten."
+          ]
+        },
+        {
+          "idLesson": "allemand.vie-familiale-et-integration-sociale-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Soziale Probleme der Jugendlichen",
+          "objectifsLesson": [
+            "Über Jugendprobleme sprechen (Alkoholismus, Tabagismus, Jugendkriminalität, Prostitution).",
+            "Ratschläge und Warnungen formulieren.",
+            "Grammatik: Der Imperativ und die Modalverben (sollen, müssen, können, wollen) im Präsens und Präteritum.",
+            "Projekt: Eine Debatte oder eine Tabelle-Runde über die Gefahren von Suchtmitteln organisieren."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "allemand.wirtschaftliches-leben-1ere-a",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Wirtschaftliches Leben",
+      "competenceChapitre": "Die Schüler mit der Produktion von Gütern und Dienstleistungen vertraut machen sowie sie auf das Berufsleben und die Wirtschaftswelt vorbereiten.",
+      "exercicesChapitre": "Exercices d'application sur : Berufswelt und Ausbildung.",
+      "lessons": [
+        {
+          "idLesson": "allemand.wirtschaftliches-leben-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Berufswelt und Ausbildung",
+          "objectifsLesson": [
+            "Über Berufe, Zukunftspläne und die Bedeutung der Fortbildung sprechen.",
+            "Vor- und Nachteile eines Berufes verstehen und diskutieren.",
+            "Einen formellen Brief (Bewerbungsschreiben) und einen Lebenslauf (CV) verfassen.",
+            "Grammatik: Der Konjunktiv II (würde, hätte, wäre) für Wünsche und Bedingungen sowie konditionale Nebensätze mit wenn.",
+            "Projekt: Ein Bewerbungsdossier für ein Praktikum erstellen."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "allemand.umwelt-gesundheit-und-wohlbefinden-1ere-a",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Umwelt, Gesundheit und Wohlbefinden",
+      "competenceChapitre": "Förderung des Bewusstseins für Umweltschutz, nachhaltige Entwicklung, persönliche Hygiene und traditionelle Medizin.",
+      "exercicesChapitre": "Exercices d'application sur : Umweltschutz und Ökotourismus ; Gesundheit und Lebensweise.",
+      "lessons": [
+        {
+          "idLesson": "allemand.umwelt-gesundheit-und-wohlbefinden-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Umweltschutz und Ökotourismus",
+          "objectifsLesson": [
+            "Über Umweltprobleme (Klimawandel, Verschmutzung) und Lösungen (Reboisement, Mülltrennung) sprechen.",
+            "Die Vorteile des Ökotourismus und der erneuerbaren Energien beschreiben.",
+            "Grammatik: Das Passiv (werden + Partizip II) und die Finalsätze mit damit oder um... zu.",
+            "Projekt: Einen Artikel über Umweltschutzaktionen in der Schule für die Schulzeitung schreiben."
+          ]
+        },
+        {
+          "idLesson": "allemand.umwelt-gesundheit-und-wohlbefinden-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Gesundheit und Lebensweise",
+          "objectifsLesson": [
+            "Über Krankheiten (Diabetes, Adipositas), Hygiene und gesunde Ernährung sprechen.",
+            "Über die Rolle der traditionellen und modernen Medizin diskutieren.",
+            "Grammatik: Systematische Wiederholung der Präpositionen mit Dativ und Akkusativ (Wechselpräpositionen).",
+            "Projekt: Ein Interview mit einem Arzt oder traditionellen Heiler (Tradipraktiker) vorbereiten."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "allemand.medien-und-kommunikation-1ere-a",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Medien und Kommunikation",
+      "competenceChapitre": "Die Schüler zur kritischen und effizienten Nutzung von Medien und Informations- und Kommunikationstechnologien (IKT) anregen.",
+      "exercicesChapitre": "Exercices d'application sur : Massenmedien und Internet im Alltag.",
+      "lessons": [
+        {
+          "idLesson": "allemand.medien-und-kommunikation-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Massenmedien und Internet im Alltag",
+          "objectifsLesson": [
+            "Medien (Fernsehen, Radio, Zeitungen, soziale Netzwerke) beschreiben und vergleichen.",
+            "Vor- und Nachteile des Internets und der Smartphones für Jugendliche diskutieren.",
+            "Grammatik: Komparativ und Superlativ der Adjektive, Relativpronomen im Nominativ und Akkusativ.",
+            "Projekt: Eine kleine Schulzeitungsbeilage oder einen Werbespot entwerfen."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "allemand.staatsburgerkunde-und-weltoffeneheit-1ere-a",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Staatsbürgerkunde und Weltoffeneheit",
+      "competenceChapitre": "Entwicklung eines patriotischen Bewusstseins, Bekämpfung von Vandalismus und Terrorismus, sowie Vorbereitung auf das Leben in einer multikulturellen Gesellschaft.",
+      "exercicesChapitre": "Exercices d'application sur : Kamerunische Kultur und Interkulturalität ; Landflucht, Migration und Frieden.",
+      "lessons": [
+        {
+          "idLesson": "allemand.staatsburgerkunde-und-weltoffeneheit-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Kamerunische Kultur und Interkulturalität",
+          "objectifsLesson": [
+            "Kamerunische Traditionen, Feste und Bräuche beschreiben und mit denen der deutschsprachigen Länder vergleichen.",
+            "Über kulturelle Vielfalt, Toleranz und das Zusammenleben sprechen.",
+            "Grammatik: Die konzessiven Nebensätze mit obwohl.",
+            "Projekt: Ein Referat über einen kulturellen Aspekt Kameruns oder eines deutschsprachigen Landes halten."
+          ]
+        },
+        {
+          "idLesson": "allemand.staatsburgerkunde-und-weltoffeneheit-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Landflucht, Migration und Frieden",
+          "objectifsLesson": [
+            "Über Landflucht (Exode rural), Auswanderung (Emigration) und ihre Folgen sprechen.",
+            "Vandalismus und Terrorismus verurteilen und eine Kultur des Friedens fördern.",
+            "Grammatik: Die indirekte Rede (Konjunktiv I / Weitergabe von Informationen) und Höflichkeitsformen.",
+            "Projekt: Eine Talk-Show über bewährte Praktiken zur Integration in einem neuen Umfeld organisieren."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "idClasse": "4e",
+  "labelClasse": "Quatrième",
+  "idMatiere": "espagnol",
+  "labelMatiere": "Espagnol",
+  "iconMatiere": "translate",
+  "chapitres": [
+    {
+      "idChapitre": "espagnol.saludar-presentarse-y-conocer-a-los-demas-4e",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Saludar, presentarse y conocer a los demás",
+      "competenceChapitre": "L'apprenant peut saluer, se présenter et échanger des informations simples sur son identité et celle des autres.",
+      "exercicesChapitre": "Exercices d'application sur : Saludar y presentarse ; Presentar a otras personas ; En clase.",
+      "lessons": [
+        {
+          "idLesson": "espagnol.saludar-presentarse-y-conocer-a-los-demas-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Saludar y presentarse",
+          "objectifsLesson": [
+            "Utiliser les formules de salutation et de présentation.",
+            "Dire son nom, son âge, sa classe et son origine.",
+            "Comprendre et produire de courtes interactions orales."
+          ]
+        },
+        {
+          "idLesson": "espagnol.saludar-presentarse-y-conocer-a-los-demas-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Presentar a otras personas",
+          "objectifsLesson": [
+            "Présenter un camarade ou un membre de la famille.",
+            "Poser et répondre à des questions simples.",
+            "Employer le vocabulaire de base de l'identité."
+          ]
+        },
+        {
+          "idLesson": "espagnol.saludar-presentarse-y-conocer-a-los-demas-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "En clase",
+          "objectifsLesson": [
+            "Comprendre les consignes de classe.",
+            "Nommer le matériel scolaire.",
+            "Participer à de courts échanges en classe."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "espagnol.la-vida-escolar-y-cotidiana-4e",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "La vida escolar y cotidiana",
+      "competenceChapitre": "L'apprenant peut parler de sa vie scolaire et de ses activités quotidiennes dans des situations simples de communication.",
+      "exercicesChapitre": "Exercices d'application sur : Mi horario ; Mi rutina diaria ; Los hobbies y el tiempo libre.",
+      "lessons": [
+        {
+          "idLesson": "espagnol.la-vida-escolar-y-cotidiana-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Mi horario",
+          "objectifsLesson": [
+            "Lire et dire l'emploi du temps.",
+            "Nommer les matières scolaires.",
+            "Parler des activités à l'école."
+          ]
+        },
+        {
+          "idLesson": "espagnol.la-vida-escolar-y-cotidiana-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Mi rutina diaria",
+          "objectifsLesson": [
+            "Décrire une journée ordinaire.",
+            "Employer les verbes fréquents au présent.",
+            "Raconter des activités quotidiennes simples."
+          ]
+        },
+        {
+          "idLesson": "espagnol.la-vida-escolar-y-cotidiana-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Los hobbies y el tiempo libre",
+          "objectifsLesson": [
+            "Parler de ses loisirs.",
+            "Exprimer ses goûts et ses préférences.",
+            "Poser des questions sur les loisirs."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "espagnol.la-familia-los-amigos-y-el-entorno-4e",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 2,
+      "titreChapitre": "La familia, los amigos y el entorno",
+      "competenceChapitre": "L'apprenant peut décrire sa famille, ses amis et son environnement proche.",
+      "exercicesChapitre": "Exercices d'application sur : Mi familia ; Mis amigos ; Mi casa y mi barrio.",
+      "lessons": [
+        {
+          "idLesson": "espagnol.la-familia-los-amigos-y-el-entorno-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Mi familia",
+          "objectifsLesson": [
+            "Présenter les membres de la famille.",
+            "Employer le vocabulaire de la parenté.",
+            "Décrire une famille de manière simple."
+          ]
+        },
+        {
+          "idLesson": "espagnol.la-familia-los-amigos-y-el-entorno-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Mis amigos",
+          "objectifsLesson": [
+            "Parler de ses amis.",
+            "Décrire une personne physiquement et moralement.",
+            "Utiliser des adjectifs simples."
+          ]
+        },
+        {
+          "idLesson": "espagnol.la-familia-los-amigos-y-el-entorno-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Mi casa y mi barrio",
+          "objectifsLesson": [
+            "Décrire sa maison et son quartier.",
+            "Nommer les lieux de l'environnement proche.",
+            "Donner des indications de direction."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "espagnol.comprar-comer-y-cuidar-la-salud-4e",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Comprar, comer y cuidar la salud",
+      "competenceChapitre": "L'apprenant peut communiquer dans des situations de la vie courante liées aux achats, à l'alimentation et à la santé.",
+      "exercicesChapitre": "Exercices d'application sur : Ir de compras ; Comer y beber ; La salud y la higiene.",
+      "lessons": [
+        {
+          "idLesson": "espagnol.comprar-comer-y-cuidar-la-salud-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Ir de compras",
+          "objectifsLesson": [
+            "Demander et dire le prix d'un article.",
+            "Nommer des produits courants.",
+            "Faire un petit dialogue dans un magasin."
+          ]
+        },
+        {
+          "idLesson": "espagnol.comprar-comer-y-cuidar-la-salud-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Comer y beber",
+          "objectifsLesson": [
+            "Parler des repas et des aliments.",
+            "Exprimer ses goûts alimentaires.",
+            "Comprendre de courts textes sur l'alimentation."
+          ]
+        },
+        {
+          "idLesson": "espagnol.comprar-comer-y-cuidar-la-salud-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La salud y la higiene",
+          "objectifsLesson": [
+            "Parler de la santé et de l'hygiène.",
+            "Donner des conseils simples.",
+            "Comprendre des messages de prévention."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "espagnol.cultura-fiestas-y-viajes-4e",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Cultura, fiestas y viajes",
+      "competenceChapitre": "L'apprenant peut échanger sur des fêtes, des traditions et des déplacements simples dans un contexte hispanophone.",
+      "exercicesChapitre": "Exercices d'application sur : Fiestas y tradiciones ; Viajes y medios de transporte ; España y América Latina.",
+      "lessons": [
+        {
+          "idLesson": "espagnol.cultura-fiestas-y-viajes-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Fiestas y tradiciones",
+          "objectifsLesson": [
+            "Parler des fêtes et traditions.",
+            "Comparer certaines pratiques culturelles.",
+            "Lire de courts textes culturels."
+          ]
+        },
+        {
+          "idLesson": "espagnol.cultura-fiestas-y-viajes-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Viajes y medios de transporte",
+          "objectifsLesson": [
+            "Nommer les moyens de transport.",
+            "Demander et donner un itinéraire simple.",
+            "Utiliser des expressions utiles pour voyager."
+          ]
+        },
+        {
+          "idLesson": "espagnol.cultura-fiestas-y-viajes-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "España y América Latina",
+          "objectifsLesson": [
+            "Découvrir quelques pays hispanophones.",
+            "Identifier des éléments culturels simples.",
+            "Développer l'ouverture interculturelle."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "espagnol.gramatica-vocabulario-y-escritura-4e",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Gramática, vocabulario y escritura",
+      "competenceChapitre": "L'apprenant peut consolider les bases grammaticales, lexicales et rédactionnelles nécessaires à la communication en espagnol.",
+      "exercicesChapitre": "Exercices d'application sur : Los verbos en presente ; Los artículos, los sustantivos y los pronombres ; Preguntas y respuestas ; Escribir textos cortos.",
+      "lessons": [
+        {
+          "idLesson": "espagnol.gramatica-vocabulario-y-escritura-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Los verbos en presente",
+          "objectifsLesson": [
+            "Conjuguer les verbes courants au présent.",
+            "Utiliser correctement les verbes dans de courtes phrases.",
+            "Reconnaître les verbes réguliers les plus fréquents."
+          ]
+        },
+        {
+          "idLesson": "espagnol.gramatica-vocabulario-y-escritura-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Los artículos, los sustantivos y los pronombres",
+          "objectifsLesson": [
+            "Employer les articles et les noms correctement.",
+            "Utiliser les pronoms personnels de base.",
+            "Construire des phrases simples correctes."
+          ]
+        },
+        {
+          "idLesson": "espagnol.gramatica-vocabulario-y-escritura-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Preguntas y respuestas",
+          "objectifsLesson": [
+            "Former des questions simples.",
+            "Répondre avec des phrases complètes.",
+            "Utiliser les mots interrogatifs fréquents."
+          ]
+        },
+        {
+          "idLesson": "espagnol.gramatica-vocabulario-y-escritura-4e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Escribir textos cortos",
+          "objectifsLesson": [
+            "Rédiger de courts messages, dialogues et paragraphes.",
+            "Respecter l'ordre des mots dans la phrase simple.",
+            "Réinvestir le vocabulaire appris."
+          ]
+        }
+      ]
+    }
+  ]
+}

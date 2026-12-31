@@ -1,0 +1,584 @@
+{
+  "idClasse": "4e",
+  "labelClasse": "Quatrième",
+  "idMatiere": "pct",
+  "labelMatiere": "PCT",
+  "iconMatiere": "science",
+  "chapitres": [
+    {
+      "idChapitre": "pct.quelques-proprietes-caracteristiques-de-la-matiere-4e",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Quelques propriétés caractéristiques de la matière",
+      "competenceChapitre": "L'élève sera capable d'identifier les changements d'état de la matière, de distinguer les conducteurs des isolants, de classer les matériaux selon leur dureté et leur comportement magnétique.",
+      "exercicesChapitre": "Exercices d'application sur : Température de changement d'état ; Conductibilité électrique et dureté ; Magnétisme et matériaux magnétiques.",
+      "lessons": [
+        {
+          "idLesson": "pct.quelques-proprietes-caracteristiques-de-la-matiere-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Température de changement d'état",
+          "objectifsLesson": [
+            "Identifier les trois états physiques de la matière (solide, liquide, gaz).",
+            "Définir la température de changement d'état comme une constante physique.",
+            "Connaître les températures de fusion (0°C) et d'ébullition (100°C) de l'eau.",
+            "Décrire les changements d'état : fusion, solidification, vaporisation, liquéfaction, sublimation, condensation.",
+            "Utiliser les relations de conversion entre les unités de température (°C, °K, °F)."
+          ]
+        },
+        {
+          "idLesson": "pct.quelques-proprietes-caracteristiques-de-la-matiere-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Conductibilité électrique et dureté",
+          "objectifsLesson": [
+            "Définir la conductibilité électrique comme l'aptitude d'un matériau à laisser passer le courant.",
+            "Distinguer les conducteurs (fer, aluminium, cuivre) des isolants (sucre, sel, plastique).",
+            "Définir la dureté comme la capacité d'un matériau à résister à l'abrasion et à la rayure.",
+            "Classer les matériaux en familles : plastiques, métaux, céramiques, composites."
+          ]
+        },
+        {
+          "idLesson": "pct.quelques-proprietes-caracteristiques-de-la-matiere-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Magnétisme et matériaux magnétiques",
+          "objectifsLesson": [
+            "Définir un objet ferromagnétique (attiré par un aimant).",
+            "Citer les matériaux ferromagnétiques (fer, nickel, cobalt, manganèse et leurs alliages).",
+            "Distinguer les aimants des objets ferromagnétiques et des objets non ferromagnétiques."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.les-aimants-le-champ-magnetique-terrestre-4e",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Les aimants, le champ magnétique terrestre",
+      "competenceChapitre": "L'élève sera capable de décrire les propriétés des aimants, d'utiliser la boussole et de comprendre le champ magnétique terrestre.",
+      "exercicesChapitre": "Exercices d'application sur : Les aimants et leurs pôles ; Champ magnétique et lignes de champ ; Le champ magnétique terrestre et la boussole.",
+      "lessons": [
+        {
+          "idLesson": "pct.les-aimants-le-champ-magnetique-terrestre-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les aimants et leurs pôles",
+          "objectifsLesson": [
+            "Définir un aimant comme un corps capable d'attirer certains objets métalliques.",
+            "Distinguer les aimants naturels (magnétite) des aimants artificiels.",
+            "Identifier les deux pôles d'un aimant : Nord (N) et Sud (S).",
+            "Énoncer la règle : deux pôles de même nom se repoussent, deux pôles de noms différents s'attirent."
+          ]
+        },
+        {
+          "idLesson": "pct.les-aimants-le-champ-magnetique-terrestre-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Champ magnétique et lignes de champ",
+          "objectifsLesson": [
+            "Définir le champ magnétique comme l'espace où s'exercent des forces magnétiques.",
+            "Représenter les lignes de champ magnétique (sortent par le pôle Nord, entrent par le pôle Sud)."
+          ]
+        },
+        {
+          "idLesson": "pct.les-aimants-le-champ-magnetique-terrestre-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Le champ magnétique terrestre et la boussole",
+          "objectifsLesson": [
+            "Savoir que la Terre se comporte comme un aimant géant.",
+            "Décrire la boussole et son aiguille aimantée (indique le Nord magnétique).",
+            "Définir la déclinaison magnétique (angle entre le Nord magnétique et le Nord géographique).",
+            "Utiliser une boussole pour s'orienter (déterminer le cap)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.notion-de-reaction-chimique-4e",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Notion de réaction chimique",
+      "competenceChapitre": "L'élève sera capable d'identifier une réaction chimique, de décrire les combustions et d'écrire une équation-bilan.",
+      "exercicesChapitre": "Exercices d'application sur : Transformation chimique et combustion ; Généralisation : équation-bilan.",
+      "lessons": [
+        {
+          "idLesson": "pct.notion-de-reaction-chimique-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Transformation chimique et combustion",
+          "objectifsLesson": [
+            "Définir une transformation chimique.",
+            "Identifier les réactifs et les produits d'une réaction chimique.",
+            "Décrire la combustion d'une bougie (paraffine + dioxygène → dioxyde de carbone + carbone + eau).",
+            "Décrire la combustion du butane (butane + dioxygène → dioxyde de carbone + eau).",
+            "Décrire la combustion du soufre (soufre + dioxygène → dioxyde de soufre).",
+            "Décrire la combustion du carbone (carbone + dioxygène → dioxyde de carbone).",
+            "Distinguer une combustion complète (flamme bleue, pas de fumée) d'une combustion incomplète (fumée noire, monoxyde de carbone)."
+          ]
+        },
+        {
+          "idLesson": "pct.notion-de-reaction-chimique-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Généralisation : équation-bilan",
+          "objectifsLesson": [
+            "Définir une réaction chimique comme une transformation où des corps disparaissent et de nouveaux apparaissent.",
+            "Définir un réactif (corps qui disparaît) et un produit (corps qui apparaît).",
+            "Définir une réaction exothermique (dégage de la chaleur).",
+            "Écrire une équation-bilan : Réactifs → Produits."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.notion-d-element-chimique-4e",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Notion d'élément chimique",
+      "competenceChapitre": "L'élève sera capable d'identifier un élément chimique, de connaître ses symboles et d'utiliser la classification périodique.",
+      "exercicesChapitre": "Exercices d'application sur : Élément chimique et corps purs ; Symboles des éléments chimiques.",
+      "lessons": [
+        {
+          "idLesson": "pct.notion-d-element-chimique-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Élément chimique et corps purs",
+          "objectifsLesson": [
+            "Définir un élément chimique comme un constituant commun à plusieurs corps purs.",
+            "Distinguer un corps pur simple (constitué d'un seul élément) d'un corps pur composé (constitué de plusieurs éléments).",
+            "Citer des exemples de corps purs simples (H₂, O₂, N₂, Cl₂) et composés (CO₂, CH₄, SO₂, H₂O, NH₃)."
+          ]
+        },
+        {
+          "idLesson": "pct.notion-d-element-chimique-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Symboles des éléments chimiques",
+          "objectifsLesson": [
+            "Connaître les symboles des éléments chimiques (H, C, O, N, S, Cl, Ca, Na, K, etc.).",
+            "Savoir que le symbole commence par une majuscule (et une minuscule si nécessaire).",
+            "Lire une case du tableau de classification périodique (numéro atomique Z, symbole, nom, masse molaire)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.types-de-circuits-electriques-en-courant-continu-4e",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Types de circuits électriques en courant continu",
+      "competenceChapitre": "L'élève sera capable de réaliser et d'analyser des circuits électriques en série et en dérivation, et de connaître les symboles normalisés.",
+      "exercicesChapitre": "Exercices d'application sur : Éléments d'un circuit électrique ; Montage en série ; Montage en dérivation (parallèle).",
+      "lessons": [
+        {
+          "idLesson": "pct.types-de-circuits-electriques-en-courant-continu-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Éléments d'un circuit électrique",
+          "objectifsLesson": [
+            "Connaître les symboles normalisés des composants électriques (générateur, lampe, moteur, interrupteur, résistor, fusible, etc.).",
+            "Distinguer les deux pôles d'une pile (positif +, négatif -)."
+          ]
+        },
+        {
+          "idLesson": "pct.types-de-circuits-electriques-en-courant-continu-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Montage en série",
+          "objectifsLesson": [
+            "Définir un montage en série (dipôles branchés les uns à la suite des autres).",
+            "Savoir que l'ordre des dipôles n'influence pas leur fonctionnement.",
+            "Savoir que le fonctionnement des dipôles dépend de leur nombre.",
+            "Savoir que la mise hors-circuit d'un dipôle arrête le fonctionnement des autres."
+          ]
+        },
+        {
+          "idLesson": "pct.types-de-circuits-electriques-en-courant-continu-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Montage en dérivation (parallèle)",
+          "objectifsLesson": [
+            "Définir un montage en dérivation (au moins deux boucles).",
+            "Définir un nœud et une branche.",
+            "Savoir que le fonctionnement des dipôles ne dépend pas de leur nombre.",
+            "Savoir que la mise hors-circuit d'un dipôle n'arrête pas le fonctionnement des autres."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.l-intensite-du-courant-electrique-4e",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 1,
+      "titreChapitre": "L'intensité du courant électrique",
+      "competenceChapitre": "L'élève sera capable de mesurer l'intensité du courant et d'appliquer les lois de l'intensité dans les circuits en série et en dérivation.",
+      "exercicesChapitre": "Exercices d'application sur : Mesure de l'intensité ; Lois de l'intensité.",
+      "lessons": [
+        {
+          "idLesson": "pct.l-intensite-du-courant-electrique-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Mesure de l'intensité",
+          "objectifsLesson": [
+            "Définir l'intensité du courant (I) comme une grandeur électrique.",
+            "Connaître l'unité de l'intensité : l'ampère (A).",
+            "Savoir que l'ampèremètre se monte en série.",
+            "Calculer l'intensité à partir de la lecture et du calibre : I = (lecture × calibre) / déviation maximale."
+          ]
+        },
+        {
+          "idLesson": "pct.l-intensite-du-courant-electrique-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Lois de l'intensité",
+          "objectifsLesson": [
+            "Énoncer la loi d'unicité des intensités dans un circuit en série (I est la même partout).",
+            "Énoncer la loi d'additivité des intensités dans un circuit en dérivation (Ibranche principale = I₁ + I₂)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.la-tension-electrique-4e",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 2,
+      "titreChapitre": "La tension électrique",
+      "competenceChapitre": "L'élève sera capable de mesurer la tension et d'appliquer les lois de la tension dans les circuits en série et en dérivation.",
+      "exercicesChapitre": "Exercices d'application sur : Mesure de la tension ; Lois de la tension.",
+      "lessons": [
+        {
+          "idLesson": "pct.la-tension-electrique-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Mesure de la tension",
+          "objectifsLesson": [
+            "Définir la tension (U) comme la différence d'état électrique entre deux points.",
+            "Connaître l'unité de la tension : le volt (V).",
+            "Savoir que le voltmètre se monte en dérivation."
+          ]
+        },
+        {
+          "idLesson": "pct.la-tension-electrique-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Lois de la tension",
+          "objectifsLesson": [
+            "Énoncer la loi d'additivité des tensions dans un circuit en série (Ugénérateur = U₁ + U₂).",
+            "Énoncer la loi d'unicité des tensions dans un circuit en dérivation (U est la même aux bornes de tous les dipôles en dérivation)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.la-resistance-electrique-4e",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 2,
+      "titreChapitre": "La résistance électrique",
+      "competenceChapitre": "L'élève sera capable de déterminer la résistance d'un résistor et d'appliquer la loi d'Ohm.",
+      "exercicesChapitre": "Exercices d'application sur : Détermination de la résistance ; Loi d'Ohm.",
+      "lessons": [
+        {
+          "idLesson": "pct.la-resistance-electrique-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Détermination de la résistance",
+          "objectifsLesson": [
+            "Définir la résistance (R) d'un résistor.",
+            "Connaître l'unité de la résistance : l'ohm (Ω).",
+            "Déterminer la résistance à l'aide d'un ohmmètre (monté en dérivation).",
+            "Déterminer la résistance à l'aide du code des couleurs (pour les résistors à 4 ou 5 bagues)."
+          ]
+        },
+        {
+          "idLesson": "pct.la-resistance-electrique-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Loi d'Ohm",
+          "objectifsLesson": [
+            "Énoncer la loi d'Ohm : U = R × I.",
+            "Utiliser la loi d'Ohm pour calculer la tension, la résistance ou l'intensité."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.le-poids-d-un-corps-4e",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Le poids d'un corps",
+      "competenceChapitre": "L'élève sera capable de définir le poids d'un corps, de déterminer ses caractéristiques et d'établir la relation entre poids et masse.",
+      "exercicesChapitre": "Exercices d'application sur : Définition et caractéristiques du poids ; Relation entre poids et masse.",
+      "lessons": [
+        {
+          "idLesson": "pct.le-poids-d-un-corps-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Définition et caractéristiques du poids",
+          "objectifsLesson": [
+            "Définir le poids (P) comme la force d'attraction de la Terre sur un corps.",
+            "Connaître les caractéristiques du poids : direction verticale, sens du haut vers le bas, point d'application (centre de gravité G).",
+            "Savoir que le poids se mesure avec un dynamomètre et s'exprime en newton (N)."
+          ]
+        },
+        {
+          "idLesson": "pct.le-poids-d-un-corps-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Relation entre poids et masse",
+          "objectifsLesson": [
+            "Utiliser la relation : P = m × g.",
+            "Savoir que g est l'intensité de la pesanteur (en N/kg).",
+            "Savoir que g varie selon le lieu, contrairement à la masse."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.la-poussee-d-archimede-4e",
+      "ordreChapitre": 10,
+      "trimestreChapitre": 2,
+      "titreChapitre": "La poussée d'archimède",
+      "competenceChapitre": "L'élève sera capable de définir la poussée d'Archimède, d'énoncer le théorème et d'expliquer le principe de flottaison.",
+      "exercicesChapitre": "Exercices d'application sur : Mise en évidence de la poussée d'Archimède ; Théorème d'Archimède ; Principe de flottaison.",
+      "lessons": [
+        {
+          "idLesson": "pct.la-poussee-d-archimede-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Mise en évidence de la poussée d'Archimède",
+          "objectifsLesson": [
+            "Mettre en évidence la poussée d'Archimède (diminution de l'allongement d'un ressort lorsqu'on immerge un objet).",
+            "Savoir que la poussée d'Archimède dépend de la nature du fluide et du volume immergé."
+          ]
+        },
+        {
+          "idLesson": "pct.la-poussee-d-archimede-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Théorème d'Archimède",
+          "objectifsLesson": [
+            "Énoncer le théorème d'Archimède.",
+            "Connaître les caractéristiques de la poussée d'Archimède : verticale, du bas vers le haut, égale au poids du liquide déplacé."
+          ]
+        },
+        {
+          "idLesson": "pct.la-poussee-d-archimede-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Principe de flottaison",
+          "objectifsLesson": [
+            "Expliquer pourquoi un corps flotte ou coule (comparaison entre le poids P et la poussée F).",
+            "Citer des applications de la poussée d'Archimède (navires, sous-marins)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.principe-des-actions-reciproques-4e",
+      "ordreChapitre": 11,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Principe des actions réciproques",
+      "competenceChapitre": "L'élève sera capable d'énoncer le principe des actions réciproques et de l'appliquer à l'équilibre d'un solide.",
+      "exercicesChapitre": "Exercices d'application sur : Principe des actions réciproques ; Équilibre d'un solide.",
+      "lessons": [
+        {
+          "idLesson": "pct.principe-des-actions-reciproques-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Principe des actions réciproques",
+          "objectifsLesson": [
+            "Énoncer le principe des actions réciproques : F(A/B) = -F(B/A).",
+            "Savoir que les deux forces ont même direction, même intensité mais des sens contraires."
+          ]
+        },
+        {
+          "idLesson": "pct.principe-des-actions-reciproques-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Équilibre d'un solide",
+          "objectifsLesson": [
+            "Analyser l'équilibre d'un solide posé sur un plan horizontal (P + R = 0).",
+            "Analyser l'équilibre d'un solide suspendu à un fil (P + T = 0).",
+            "Analyser l'équilibre d'un solide suspendu à un ressort (P + T = 0 avec T = K(l - l₀))."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.chimie-et-protection-de-l-environnement-4e",
+      "ordreChapitre": 12,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Chimie et protection de l'environnement",
+      "competenceChapitre": "L'élève sera capable d'identifier des produits chimiques de la vie courante, de comprendre le rôle des engrais et de lutter contre la pollution.",
+      "exercicesChapitre": "Exercices d'application sur : Les champs d'application de la chimie ; Les engrais ; Lutte contre la pollution de l'air ; Lutte contre la pollution des sols….",
+      "lessons": [
+        {
+          "idLesson": "pct.chimie-et-protection-de-l-environnement-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les champs d'application de la chimie",
+          "objectifsLesson": [
+            "Définir la chimie comme l'étude des transformations chimiques.",
+            "Citer des exemples de produits chimiques utilisés au quotidien (savons, engrais, carburants, médicaments, etc.).",
+            "Relier des produits chimiques à leurs industries de fabrication (ALUCAM, SONARA, NOSA, etc.)."
+          ]
+        },
+        {
+          "idLesson": "pct.chimie-et-protection-de-l-environnement-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les engrais",
+          "objectifsLesson": [
+            "Définir la fertilisation et un engrais.",
+            "Connaître les trois éléments fertilisants principaux : Azote (N), Phosphore (P), Potassium (K).",
+            "Lire et interpréter une formule d'engrais (exemple : NPK 20-10-10).",
+            "Calculer la masse d'engrais nécessaire pour une culture."
+          ]
+        },
+        {
+          "idLesson": "pct.chimie-et-protection-de-l-environnement-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Lutte contre la pollution de l'air",
+          "objectifsLesson": [
+            "Définir la pollution et un polluant.",
+            "Citer les sources de la pollution de l'air (vents, éruptions volcaniques, feux de brousse, radioactivité).",
+            "Citer les conséquences de la pollution de l'air (maladies, effet de serre).",
+            "Proposer des moyens de lutte contre la pollution de l'air."
+          ]
+        },
+        {
+          "idLesson": "pct.chimie-et-protection-de-l-environnement-4e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Lutte contre la pollution des sols",
+          "objectifsLesson": [
+            "Définir la pollution du sol.",
+            "Citer les polluants du sol (matières plastiques, pétroles, engrais chimiques).",
+            "Citer les conséquences de la pollution des sols (érosion, maladies, pollution des eaux).",
+            "Proposer des moyens de lutte (tri, recyclage, reboisement)."
+          ]
+        },
+        {
+          "idLesson": "pct.chimie-et-protection-de-l-environnement-4e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Lutte contre la pollution des eaux",
+          "objectifsLesson": [
+            "Définir la pollution des eaux.",
+            "Citer les sources de pollution des eaux (rejets domestiques, industriels, agricoles).",
+            "Citer les moyens de lutte contre la pollution des eaux."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.generalites-sur-le-dessin-technique-4e",
+      "ordreChapitre": 13,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Généralités sur le dessin technique",
+      "competenceChapitre": "L'élève sera capable d'utiliser les instruments de dessin, de connaître les formats, les traits et les règles de cotation.",
+      "exercicesChapitre": "Exercices d'application sur : Dessin technique et instruments ; Les traits et l'écriture ; Les formats et l'échelle ; La cotation.",
+      "lessons": [
+        {
+          "idLesson": "pct.generalites-sur-le-dessin-technique-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Dessin technique et instruments",
+          "objectifsLesson": [
+            "Définir le dessin technique (langage graphique universel).",
+            "Connaître les instruments de dessin et leurs fonctions (compas, équerre, règle, etc.).",
+            "Identifier les types de dessin : croquis, schéma, perspective, projection."
+          ]
+        },
+        {
+          "idLesson": "pct.generalites-sur-le-dessin-technique-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les traits et l'écriture",
+          "objectifsLesson": [
+            "Connaître les types de traits (trait fort, trait interrompu court, trait fin, trait mixte fin) et leurs utilisations.",
+            "Connaître les règles de l'écriture bâton."
+          ]
+        },
+        {
+          "idLesson": "pct.generalites-sur-le-dessin-technique-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les formats et l'échelle",
+          "objectifsLesson": [
+            "Connaître les formats normalisés (A0, A1, A2, A3, A4, A5).",
+            "Définir l'échelle d'un dessin (E = longueur dessin / longueur réelle).",
+            "Distinguer l'échelle vraie grandeur (1:1), de réduction (1:x) et d'agrandissement (x:1)."
+          ]
+        },
+        {
+          "idLesson": "pct.generalites-sur-le-dessin-technique-4e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "La cotation",
+          "objectifsLesson": [
+            "Définir la cotation et la cote.",
+            "Identifier les éléments de la cotation (ligne d'attache, ligne de cote, flèches, cote).",
+            "Respecter les règles de cotation (cote sans unité, ligne de cote parallèle à l'élément, etc.)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.representation-en-perspective-cavaliere-4e",
+      "ordreChapitre": 14,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Représentation en perspective cavalière",
+      "competenceChapitre": "L'élève sera capable de réaliser la perspective cavalière d'un objet simple.",
+      "exercicesChapitre": "Exercices d'application sur : Principes de la perspective cavalière ; Méthode d'exécution.",
+      "lessons": [
+        {
+          "idLesson": "pct.representation-en-perspective-cavaliere-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Principes de la perspective cavalière",
+          "objectifsLesson": [
+            "Définir la perspective cavalière (projection oblique).",
+            "Définir les fuyantes (traits perpendiculaires au plan de projection).",
+            "Connaître les caractéristiques de la perspective cavalière : angle de fuite α, coefficient de réduction K ou R."
+          ]
+        },
+        {
+          "idLesson": "pct.representation-en-perspective-cavaliere-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Méthode d'exécution",
+          "objectifsLesson": [
+            "Calculer la longueur des fuyantes : l = L × E × K.",
+            "Représenter un polyèdre en perspective cavalière.",
+            "Représenter une forme cylindrique en perspective cavalière (face principale et face arrière en cercles, tangentes communes)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.representation-en-projection-orthogonale-4e",
+      "ordreChapitre": 15,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Représentation en projection orthogonale",
+      "competenceChapitre": "L'élève sera capable de représenter un objet en projection orthogonale et de lire les six vues.",
+      "exercicesChapitre": "Exercices d'application sur : Principe de la projection orthogonale ; Méthode de projection.",
+      "lessons": [
+        {
+          "idLesson": "pct.representation-en-projection-orthogonale-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Principe de la projection orthogonale",
+          "objectifsLesson": [
+            "Définir la projection orthogonale.",
+            "Connaître les six vues (vue de face, vue de gauche, vue de droite, vue de dessus, vue de dessous, vue arrière).",
+            "Savoir que les vues occupent une position invariable par rapport à la vue de face."
+          ]
+        },
+        {
+          "idLesson": "pct.representation-en-projection-orthogonale-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Méthode de projection",
+          "objectifsLesson": [
+            "Appliquer la méthode de projection (placer la pièce dans le cube de projection, projeter sur les faces).",
+            "Construire les trois vues principales (face, gauche, dessus) à partir d'une perspective cavalière.",
+            "Représenter le cube de projection."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.realisation-d-un-projet-simple-4e",
+      "ordreChapitre": 16,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Réalisation d'un projet simple",
+      "competenceChapitre": "L'élève sera capable d'identifier les étapes de réalisation d'un projet et de calculer les coûts et bénéfices.",
+      "exercicesChapitre": "Exercices d'application sur : Définitions et types de projets ; Étapes de réalisation d'un projet.",
+      "lessons": [
+        {
+          "idLesson": "pct.realisation-d-un-projet-simple-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Définitions et types de projets",
+          "objectifsLesson": [
+            "Définir un projet.",
+            "Distinguer projet technique et projet économique."
+          ]
+        },
+        {
+          "idLesson": "pct.realisation-d-un-projet-simple-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Étapes de réalisation d'un projet",
+          "objectifsLesson": [
+            "Décrire les différentes étapes : identification des besoins, étude d'opportunité, étude de faisabilité, mise en œuvre, évaluation.",
+            "Définir le cahier des charges."
+          ]
+        }
+      ]
+    }
+  ]
+}

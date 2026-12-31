@@ -1,0 +1,431 @@
+{
+  "idClasse": "5e",
+  "labelClasse": "Cinquième",
+  "idMatiere": "svt",
+  "labelMatiere": "SVTEEHB",
+  "iconMatiere": "science",
+  "chapitres": [
+    {
+      "idChapitre": "svt.l-importance-de-la-reproduction-dans-la-pratique-de-l-elevage-5e",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "L'importance de la reproduction dans la pratique de l'élevage",
+      "competenceChapitre": "L'élève sera capable de comprendre les mécanismes de la reproduction animale et d'expliquer comment l'Homme peut améliorer la production animale par la maîtrise de la reproduction.",
+      "exercicesChapitre": "Exercices d'application sur : Caractères sexuels et distinction mâle/femelle chez les animaux ; Rencontre des partenaires sexuels et parade nuptiale ; Les organes reproducteurs et les gamètes ; La fécondation….",
+      "lessons": [
+        {
+          "idLesson": "svt.l-importance-de-la-reproduction-dans-la-pratique-de-l-elevage-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Caractères sexuels et distinction mâle/femelle chez les animaux",
+          "objectifsLesson": [
+            "Distinguer le mâle de la femelle chez les animaux (caractères morphologiques).",
+            "Définir un animal hermaphrodite (possède les deux sexes) et un animal gonochorique (un seul sexe).",
+            "Citer des exemples d'animaux hermaphrodites (escargot, tænia) et gonochoriques."
+          ]
+        },
+        {
+          "idLesson": "svt.l-importance-de-la-reproduction-dans-la-pratique-de-l-elevage-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Rencontre des partenaires sexuels et parade nuptiale",
+          "objectifsLesson": [
+            "Décrire les signaux utilisés par les animaux pour attirer un partenaire (chants, lumière, parades).",
+            "Donner des exemples de parades nuptiales (scorpion, criquet, lampyre)."
+          ]
+        },
+        {
+          "idLesson": "svt.l-importance-de-la-reproduction-dans-la-pratique-de-l-elevage-5e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les organes reproducteurs et les gamètes",
+          "objectifsLesson": [
+            "Décrire l'appareil reproducteur mâle (testicules, spermiductes, pénis) et ses fonctions.",
+            "Décrire l'appareil reproducteur femelle (ovaires, oviductes, utérus, vagin) et ses fonctions.",
+            "Définir les gamètes : spermatozoïde (gamète mâle) et ovule (gamète femelle)."
+          ]
+        },
+        {
+          "idLesson": "svt.l-importance-de-la-reproduction-dans-la-pratique-de-l-elevage-5e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "La fécondation",
+          "objectifsLesson": [
+            "Définir la fécondation (fusion d'un gamète mâle et d'un gamète femelle pour former une cellule-œuf).",
+            "Distinguer la fécondation externe (animaux aquatiques) de la fécondation interne (animaux terrestres).",
+            "Décrire les étapes de la fécondation (attraction, pénétration, fusion des noyaux).",
+            "Définir l'insémination artificielle."
+          ]
+        },
+        {
+          "idLesson": "svt.l-importance-de-la-reproduction-dans-la-pratique-de-l-elevage-5e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Devenir de la cellule-œuf après fécondation",
+          "objectifsLesson": [
+            "Distinguer les ovipares (pondent des œufs), les vivipares (mettent au monde des petits) et les ovovivipares.",
+            "Décrire la structure de l'œuf de poule (coquille, blanc, jaune, germe, chambre à air).",
+            "Expliquer le développement de l'œuf de poule (incubation, éclosion).",
+            "Décrire le développement chez les vivipares (gestation, mise bas).",
+            "Distinguer le développement direct du développement indirect (avec métamorphose).",
+            "Définir la mue et la métamorphose (cas du criquet et du papillon)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.amelioration-de-la-qualite-des-sols-5e",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Amélioration de la qualité des sols",
+      "competenceChapitre": "L'élève sera capable d'identifier les propriétés d'un sol, de reconnaître les qualités d'un bon sol agricole et de proposer des techniques d'amélioration.",
+      "exercicesChapitre": "Exercices d'application sur : Propriétés et qualités du sol ; Techniques d'amélioration du sol.",
+      "lessons": [
+        {
+          "idLesson": "svt.amelioration-de-la-qualite-des-sols-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Propriétés et qualités du sol",
+          "objectifsLesson": [
+            "Définir la texture du sol (sableux, argileux, limoneux).",
+            "Distinguer les structures du sol : compacte, particulaire, granuleuse.",
+            "Énumérer les qualités d'un bon sol agricole (meuble, riche en sels minéraux, perméable, dépourvu de parasites).",
+            "Savoir que les meilleurs sols sont à structure granuleuse."
+          ]
+        },
+        {
+          "idLesson": "svt.amelioration-de-la-qualite-des-sols-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Techniques d'amélioration du sol",
+          "objectifsLesson": [
+            "Définir la jachère, l'assolement, le drainage et l'irrigation.",
+            "Distinguer les engrais chimiques (ex: NPK 20-10-10) des engrais organiques (compost, fientes).",
+            "Citer les avantages et inconvénients des engrais chimiques et organiques."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.amelioration-de-la-production-animale-et-vegetale-5e",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Amélioration de la production animale et végétale",
+      "competenceChapitre": "L'élève sera capable d'identifier les maladies des plantes et des animaux d'élevage, et de proposer des méthodes de lutte.",
+      "exercicesChapitre": "Exercices d'application sur : Maladies des plantes et méthodes de lutte ; Maladies des animaux d'élevage et méthodes de lutte.",
+      "lessons": [
+        {
+          "idLesson": "svt.amelioration-de-la-production-animale-et-vegetale-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Maladies des plantes et méthodes de lutte",
+          "objectifsLesson": [
+            "Citer les principaux parasites et ennemis des plantes (champignons, virus, insectes, vers, oiseaux, rongeurs).",
+            "Décrire les manifestations des maladies des plantes (taches, jaunissement, pourriture, perforations).",
+            "Proposer des méthodes de lutte (fongicides, insecticides, rotation des cultures, choix des semences saines)."
+          ]
+        },
+        {
+          "idLesson": "svt.amelioration-de-la-production-animale-et-vegetale-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Maladies des animaux d'élevage et méthodes de lutte",
+          "objectifsLesson": [
+            "Citer les principales maladies des bovins (helminthise, peste bovine, ascaridiose).",
+            "Citer les principales maladies des porcs (peste porcine, cysticercose).",
+            "Citer les principales maladies des petits ruminants (douve du foie, téniasis).",
+            "Décrire les symptômes et les agents responsables de ces maladies.",
+            "Proposer des moyens de lutte (déparasitage, vaccination, isolement, hygiène)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.lecture-et-exploitation-des-inscriptions-sur-les-produits-de-consommat-5e",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Lecture et exploitation des inscriptions sur les produits de consommation",
+      "competenceChapitre": "L'élève sera capable de distinguer un corps pur d'un mélange, de séparer les constituants d'un mélange et d'interpréter une notice sur un produit de consommation.",
+      "exercicesChapitre": "Exercices d'application sur : Corps purs et mélanges ; Séparation des constituants d'un mélange ; Interprétation d'une notice sur un produit de consommation.",
+      "lessons": [
+        {
+          "idLesson": "svt.lecture-et-exploitation-des-inscriptions-sur-les-produits-de-consommat-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Corps purs et mélanges",
+          "objectifsLesson": [
+            "Définir un corps pur (constitué d'une seule sorte de molécule).",
+            "Distinguer un corps pur simple (un seul élément) d'un corps pur composé (plusieurs éléments).",
+            "Définir un mélange (constitué de plusieurs sortes de molécules).",
+            "Distinguer un mélange homogène (constituants non distinguables) d'un mélange hétérogène (constituants distinguables)."
+          ]
+        },
+        {
+          "idLesson": "svt.lecture-et-exploitation-des-inscriptions-sur-les-produits-de-consommat-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Séparation des constituants d'un mélange",
+          "objectifsLesson": [
+            "Décrire la technique de l'évaporation (séparer un solide dissous d'un liquide).",
+            "Décrire la technique de la distillation (séparer les constituants d'un mélange homogène).",
+            "Décrire la technique de la décantation (laisser les particules les plus lourdes se déposer).",
+            "Décrire la technique de la filtration (utiliser un papier filtre pour retenir les solides)."
+          ]
+        },
+        {
+          "idLesson": "svt.lecture-et-exploitation-des-inscriptions-sur-les-produits-de-consommat-5e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Interprétation d'une notice sur un produit de consommation",
+          "objectifsLesson": [
+            "Lire et interpréter une notice (conditions de conservation, date limite, ingrédients, quantité, fabricant, mode d'emploi).",
+            "Identifier les pictogrammes de dangerosité sur un produit."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.sante-de-la-reproduction-5e",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Santé de la reproduction",
+      "competenceChapitre": "L'élève sera capable de comprendre les mécanismes de la reproduction humaine, de maîtriser les méthodes de contraception et de connaître les comportements néfastes à la santé reproductive.",
+      "exercicesChapitre": "Exercices d'application sur : De la fécondation à l'accouchement ; Maîtrise de la reproduction humaine ; Comportements néfastes à la santé de la reproduction ; Les MST et le VIH/SIDA.",
+      "lessons": [
+        {
+          "idLesson": "svt.sante-de-la-reproduction-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "De la fécondation à l'accouchement",
+          "objectifsLesson": [
+            "Définir la puberté comme l'ensemble des transformations marquant le passage de l'enfance à l'adolescence.",
+            "Décrire le parcours du zygote (de la fécondation à la nidation).",
+            "Définir la nidation (implantation du zygote dans l'utérus).",
+            "Définir la gestation (grossesse) et l'accouchement.",
+            "Définir la lactation (production et libération du lait par les glandes mammaires)."
+          ]
+        },
+        {
+          "idLesson": "svt.sante-de-la-reproduction-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Maîtrise de la reproduction humaine",
+          "objectifsLesson": [
+            "Citer les méthodes pour favoriser les naissances (insémination artificielle, FIVETE).",
+            "Citer les méthodes pour empêcher les naissances (abstinence périodique, pilules contraceptives, préservatifs)."
+          ]
+        },
+        {
+          "idLesson": "svt.sante-de-la-reproduction-5e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Comportements néfastes à la santé de la reproduction",
+          "objectifsLesson": [
+            "Citer les conséquences de la consommation de drogues sur la santé reproductive.",
+            "Citer les pratiques déviantes (mutilations génitales, repassage des seins, mariages précoces, curetage).",
+            "Citer les pratiques sexuelles non responsables (rapports précoces, viol, inceste, pédophilie, homosexualité, zoophilie)."
+          ]
+        },
+        {
+          "idLesson": "svt.sante-de-la-reproduction-5e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Les MST et le VIH/SIDA",
+          "objectifsLesson": [
+            "Définir une MST (Maladie Sexuellement Transmissible).",
+            "Citer les principales MST (gonococcie, chlamydiose, syphilis, hépatite, SIDA).",
+            "Définir le SIDA (Syndrome de l'Immunodéficience Acquise) et le VIH (Virus de l'Immunodéficience Humaine).",
+            "Décrire le mécanisme d'action du VIH (destruction des lymphocytes T4).",
+            "Citer les trois voies de transmission du VIH (sexuelle, sanguine, placentaire).",
+            "Distinguer un séropositif (porteur du virus mais asymptomatique) d'un sidéen (manifeste la maladie).",
+            "Citer les moyens de lutte contre le VIH/SIDA (éducation, abstinence, fidélité, dépistage, prise en charge)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.sante-de-l-alimentation-5e",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Santé de l'alimentation",
+      "competenceChapitre": "L'élève sera capable de connaître les groupes d'aliments, leurs rôles, les besoins de l'organisme et les maladies nutritionnelles.",
+      "exercicesChapitre": "Exercices d'application sur : Les groupes d'aliments et leurs rôles ; Besoins qualitatifs et quantitatifs de l'organisme ; Maladies nutritionnelles ; Intoxications alimentaires et conservation des aliments.",
+      "lessons": [
+        {
+          "idLesson": "svt.sante-de-l-alimentation-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les groupes d'aliments et leurs rôles",
+          "objectifsLesson": [
+            "Citer les cinq groupes d'aliments simples (glucides, lipides, protides, vitamines, sels minéraux et eau).",
+            "Classer les aliments selon leur rôle : énergétiques (glucides, lipides), plastiques (protides, sels minéraux, eau), fonctionnels (vitamines, sels minéraux, eau).",
+            "Définir une carence alimentaire et une maladie par carence."
+          ]
+        },
+        {
+          "idLesson": "svt.sante-de-l-alimentation-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Besoins qualitatifs et quantitatifs de l'organisme",
+          "objectifsLesson": [
+            "Définir la ration alimentaire (quantité et qualité d'aliments nécessaire par jour).",
+            "Citer les besoins quantitatifs (eau : 2-2,5L/j ; protides : 65-90g/j chez les jeunes adultes).",
+            "Énoncer les qualités d'une bonne ration alimentaire (variée, équilibrée, suffisante, régulière)."
+          ]
+        },
+        {
+          "idLesson": "svt.sante-de-l-alimentation-5e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Maladies nutritionnelles",
+          "objectifsLesson": [
+            "Définir une maladie nutritionnelle.",
+            "Citer les maladies par carence (rachitisme, xérophtalmie, goitre, scorbut, pellagre, béri-béri, marasme, kwashiorkor).",
+            "Citer les maladies par excès (obésité, maladies cardio-vasculaires, diabète).",
+            "Proposer des moyens de lutte contre les carences et les excès alimentaires."
+          ]
+        },
+        {
+          "idLesson": "svt.sante-de-l-alimentation-5e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Intoxications alimentaires et conservation des aliments",
+          "objectifsLesson": [
+            "Définir une intoxication alimentaire.",
+            "Citer les types d'intoxications (botulisme, salmonellose, saturnisme, empoisonnement).",
+            "Citer les méthodes de conservation des aliments (séchage, salage, congélation, antiseptiques)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.organisation-d-un-voyage-5e",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Organisation d'un voyage",
+      "competenceChapitre": "L'élève sera capable de comprendre la notion de mouvement, de vitesse et d'utiliser des moyens d'orientation.",
+      "exercicesChapitre": "Exercices d'application sur : Les voies et moyens de déplacement ; Les forces et leurs effets ; La vitesse ; Les moyens d'orientation.",
+      "lessons": [
+        {
+          "idLesson": "svt.organisation-d-un-voyage-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les voies et moyens de déplacement",
+          "objectifsLesson": [
+            "Définir le mouvement (changement de position d'un corps par rapport à un référentiel).",
+            "Citer les voies de déplacement (routière, aérienne, maritime/ fluviale, ferrée).",
+            "Citer les moyens de déplacement correspondants (voiture, avion, bateau, train)."
+          ]
+        },
+        {
+          "idLesson": "svt.organisation-d-un-voyage-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les forces et leurs effets",
+          "objectifsLesson": [
+            "Définir une force comme une action mécanique exercée sur un corps.",
+            "Distinguer l'effet statique (maintien au repos, déformation) de l'effet dynamique (mise en mouvement).",
+            "Représenter une force par une flèche (direction, sens, point d'application, intensité en Newton)."
+          ]
+        },
+        {
+          "idLesson": "svt.organisation-d-un-voyage-5e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La vitesse",
+          "objectifsLesson": [
+            "Définir la vitesse moyenne (Vm = d/t).",
+            "Calculer une vitesse moyenne (en m/s ou km/h).",
+            "Définir la vitesse instantanée (vitesse à un instant précis, lue sur le compteur)."
+          ]
+        },
+        {
+          "idLesson": "svt.organisation-d-un-voyage-5e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Les moyens d'orientation",
+          "objectifsLesson": [
+            "Décrire la boussole (instrument d'orientation à aiguille aimantée).",
+            "Savoir que l'aiguille de la boussole indique le Nord magnétique.",
+            "Utiliser une carte routière pour s'orienter."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.lutte-contre-le-rechauffement-climatique-5e",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Lutte contre le réchauffement climatique",
+      "competenceChapitre": "L'élève sera capable de comprendre l'effet de serre, le réchauffement climatique et de proposer des actions pour limiter ce phénomène.",
+      "exercicesChapitre": "Exercices d'application sur : Effet de serre et réchauffement climatique ; Causes et conséquences du réchauffement climatique ; Actions pour limiter le réchauffement climatique.",
+      "lessons": [
+        {
+          "idLesson": "svt.lutte-contre-le-rechauffement-climatique-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Effet de serre et réchauffement climatique",
+          "objectifsLesson": [
+            "Définir l'effet de serre (réchauffement de la Terre par son propre rayonnement).",
+            "Citer les gaz à effet de serre (CO2, H2O, CH4, CFC).",
+            "Distinguer l'effet de serre (naturel) du réchauffement climatique (exagération de l'effet de serre)."
+          ]
+        },
+        {
+          "idLesson": "svt.lutte-contre-le-rechauffement-climatique-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Causes et conséquences du réchauffement climatique",
+          "objectifsLesson": [
+            "Citer les causes du réchauffement climatique (activité humaine, phénomènes naturels).",
+            "Citer les conséquences environnementales (changements climatiques, inondations, sécheresse, destruction de la faune et de la flore).",
+            "Citer les conséquences sur la santé humaine (cancers de la peau, cataractes)."
+          ]
+        },
+        {
+          "idLesson": "svt.lutte-contre-le-rechauffement-climatique-5e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Actions pour limiter le réchauffement climatique",
+          "objectifsLesson": [
+            "Proposer des actions pour limiter le réchauffement climatique (réduire l'utilisation des énergies non renouvelables, éviter les feux de brousse, reboisement)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.lutte-contre-la-pollution-des-sols-5e",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Lutte contre la pollution des sols",
+      "competenceChapitre": "L'élève sera capable d'identifier les sources de pollution des sols et de proposer des moyens de lutte.",
+      "exercicesChapitre": "Exercices d'application sur : La pollution des sols.",
+      "lessons": [
+        {
+          "idLesson": "svt.lutte-contre-la-pollution-des-sols-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La pollution des sols",
+          "objectifsLesson": [
+            "Définir la pollution des sols (dégradation par des substances chimiques ou biologiques).",
+            "Citer les polluants du sol (plastiques, pétroles, engrais chimiques, produits phytosanitaires).",
+            "Proposer des moyens de lutte contre la pollution des sols (tri, recyclage, reboisement, utilisation modérée des engrais)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.protection-de-la-biodiversite-5e",
+      "ordreChapitre": 10,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Protection de la biodiversité",
+      "competenceChapitre": "L'élève sera capable de comprendre la notion d'énergie et de protéger la biodiversité.",
+      "exercicesChapitre": "Exercices d'application sur : Notion d'énergie et biodiversité.",
+      "lessons": [
+        {
+          "idLesson": "svt.protection-de-la-biodiversite-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Notion d'énergie et biodiversité",
+          "objectifsLesson": [
+            "Définir l'énergie (capacité à produire un travail ou à modifier une température).",
+            "Citer les formes d'énergie.",
+            "Définir la biodiversité et citer les causes de sa disparition.",
+            "Proposer des actions pour protéger la biodiversité."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.entretien-et-maintenance-des-systemes-5e",
+      "ordreChapitre": 11,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Entretien et maintenance des systèmes",
+      "competenceChapitre": "L'élève sera capable de comprendre les principes de l'entretien et de la maintenance des systèmes techniques.",
+      "exercicesChapitre": "Exercices d'application sur : Entretien et maintenance.",
+      "lessons": [
+        {
+          "idLesson": "svt.entretien-et-maintenance-des-systemes-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Entretien et maintenance",
+          "objectifsLesson": [
+            "Définir la maintenance (ensemble des actions pour maintenir ou rétablir un système).",
+            "Distinguer la maintenance préventive de la maintenance corrective.",
+            "Citer les outils et techniques de maintenance."
+          ]
+        }
+      ]
+    }
+  ]
+}

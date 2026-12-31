@@ -1,0 +1,298 @@
+{
+  "idClasse": "tle-a",
+  "labelClasse": "Terminale A",
+  "idMatiere": "allemand",
+  "labelMatiere": "Allemand",
+  "iconMatiere": "translate",
+  "chapitres": [
+    {
+      "idChapitre": "allemand.die-rolle-der-frau-tle-a",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Die rolle der frau",
+      "competenceChapitre": "Die Schüler können die Rolle der Frau in der Gesellschaft analysieren, Traditionen hinterfragen und Unterschiede zwischen Dorf und Stadt erkennen.",
+      "exercicesChapitre": "Exercices d'application sur : Die Frau in der Gesellschaft (Dorf vs. Stadt) ; Traditionen und Herausforderungen (Witwenriten, Erbschaft).",
+      "lessons": [
+        {
+          "idLesson": "allemand.die-rolle-der-frau-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Die Frau in der Gesellschaft (Dorf vs. Stadt)",
+          "objectifsLesson": [
+            "Texte oder Erfahrungsberichte über die Rolle und Stellung der Frau in deutschsprachigen Gesellschaften lesen und verstehen.",
+            "Unterschiede zwischen ländlichem und städtischem Raum erkennen.",
+            "Die eigene Meinung zur Entwicklung dieser Rollen äußern.",
+            "Grammatik: Komparation der Adjektive (gut – besser – am besten; viel – mehr – am meisten); Vergleichssätze (während, im Gegensatz zu, im Vergleich zu); temporale Konjunktionen (früher, heute, heutzutage, damals).",
+            "Wortschatz: die Ehefrau, der Ehemann, die alleinerziehende Mutter, die Hausfrau, die berufstätige Frau; die Karriere, der Arbeitsplatz, die Teilzeitarbeit, die Vollzeitarbeit; die Gleichberechtigung, die Tradition, die Rolle, das Vorurteil."
+          ]
+        },
+        {
+          "idLesson": "allemand.die-rolle-der-frau-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Traditionen und Herausforderungen (Witwenriten, Erbschaft)",
+          "objectifsLesson": [
+            "Audio- oder schriftliche Dokumente verstehen, die Traditionen im Zusammenhang mit Witwenschaft und Erbschaftsfragen beschreiben.",
+            "Diese mit anderen Traditionen vergleichen.",
+            "Über die gesellschaftlichen Folgen dieser Praktiken diskutieren.",
+            "Grammatik: Relativsätze (die Witwe, deren Mann gestorben ist; das Erbe, das ihr zusteht); Präpositionen mit Genitiv (wegen des Erbes, aufgrund der Tradition, trotz des Widerstands); Konjunktiv II der Höflichkeit / Irrealität (Man sollte diese Traditionen hinterfragen).",
+            "Wortschatz: der Brauch, das Ritual, die Zeremonie, die Witwenriten; das Erbe, die Erbschaft, der Erbe, das Testament, die Nachfolge; der Witwer, die Witwe, der verstorbene Mann, die Schwiegereltern."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "allemand.vielfalt-und-integration-tle-a",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Vielfalt und integration",
+      "competenceChapitre": "Die Schüler können über Minderheiten, Integration und kulturelle Identität diskutieren.",
+      "exercicesChapitre": "Exercices d'application sur : Minderheiten in deutschsprachigen Ländern ; Integration und kulturelle Identität.",
+      "lessons": [
+        {
+          "idLesson": "allemand.vielfalt-und-integration-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Minderheiten in deutschsprachigen Ländern",
+          "objectifsLesson": [
+            "Artikel oder Reportagen über die Situation ethnischer, kultureller oder sexueller Minderheiten analysieren.",
+            "Über Konzepte wie Integration, Diskriminierung und Vielfalt diskutieren.",
+            "Grammatik: Passiv (Präsens, Präteritum) – werden diskriminiert, wurden ausgegrenzt; indirekte Rede (Konjunktiv I) – Sie sage, dass sie diskriminiert werde; Adjektivdeklination – ethnische Minderheiten, kulturelle Vielfalt, sexuelle Orientierung.",
+            "Wortschatz: die ethnische Minderheit, die sexuelle Orientierung, die Integration, die Diskriminierung; die Vielfalt, die Toleranz, die Ausgrenzung, der Rassismus, die Vorurteile; die Menschenrechte, die Gleichstellung, der Schutz, die Teilhabe."
+          ]
+        },
+        {
+          "idLesson": "allemand.vielfalt-und-integration-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Integration und kulturelle Identität",
+          "objectifsLesson": [
+            "Faktoren identifizieren, die die Integration fördern oder behindern.",
+            "Über die Herausforderungen diskutieren, die mit der Bewahrung der eigenen kulturellen Identität in einem neuen Land verbunden sind.",
+            "Grammatik: Modalverben (müssen, sollen, können, dürfen); kausale Konjunktionen (weil, da, denn); Präpositionen (mit der Kultur, ohne Identität, für die Integration).",
+            "Wortschatz: sich anpassen, die Anpassung, die Sprachkenntnisse, der Arbeitsmarkt; die Herkunft, die Heimat, die Tradition, die Kultur, die Werte; der Einwanderer, die Auswanderung, die Fremde, die Heimat."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "allemand.management-und-finanzen-tle-a",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Management und finanzen",
+      "competenceChapitre": "Die Schüler können über Finanzmanagement, Projekte, Marketing und ethische Fragen sprechen.",
+      "exercicesChapitre": "Exercices d'application sur : Budget und Projektmanagement ; Marketing, Werbung und Ethik.",
+      "lessons": [
+        {
+          "idLesson": "allemand.management-und-finanzen-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Budget und Projektmanagement",
+          "objectifsLesson": [
+            "Dokumente über Finanzmanagement (Familien-, Vereins-, Unternehmensbudget) verstehen.",
+            "Sich über die Planung und Verwaltung von Projekten äußern.",
+            "Grammatik: Finalsätze (um … zu, damit); Nominalisierung (planen → die Planung; verwalten → die Verwaltung); Präteritum der Modalverben (wollte, konnte, musste, sollte).",
+            "Wortschatz: das Einkommen, die Ausgaben, der Gewinn, der Verlust, die Kosten; das Projekt, die Planung, die Finanzierung, die Umsetzung, die Schulgenossenschaft; die Investition, die Kalkulation, die Bilanz, die Liquidität."
+          ]
+        },
+        {
+          "idLesson": "allemand.management-und-finanzen-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Marketing, Werbung und Ethik",
+          "objectifsLesson": [
+            "Werbeanzeigen und Dokumente über Marketingstrategien analysieren.",
+            "Über ethische Probleme im Zusammenhang mit Korruption, Schmuggel und Produktfälschung diskutieren.",
+            "Grammatik: Indefinitpronomen (man, alle, einige, viele); konzessive Konjunktionen (obwohl, trotzdem, jedoch); Adjektive als Nomen (der/die/das Gute, das Böse, die Armen, die Reichen).",
+            "Wortschatz: die Werbung, die Zielgruppe, die Strategie, das Image, die Marke; die Korruption, der Schmuggel, die Fälschung, die Verantwortung, die Moral; der Verbraucher, der Konsum, der Markt, der Wettbewerb."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "allemand.globale-wirtschaftsbeziehungen-tle-a",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Globale wirtschaftsbeziehungen",
+      "competenceChapitre": "Die Schüler können über Entwicklungshilfe, Handelsbeziehungen und globale wirtschaftliche Herausforderungen sprechen.",
+      "exercicesChapitre": "Exercices d'application sur : Entwicklungshilfe und Handelsbeziehungen.",
+      "lessons": [
+        {
+          "idLesson": "allemand.globale-wirtschaftsbeziehungen-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Entwicklungshilfe und Handelsbeziehungen",
+          "objectifsLesson": [
+            "Texte über Import/Export, die Börse, Wechselkurse und die Auswirkungen der Entwicklungshilfe studieren.",
+            "Die globalen wirtschaftlichen Herausforderungen verstehen.",
+            "Grammatik: Futur I (wird … werden, wird … exportieren); Präpositionen mit Dativ und Akkusativ (in die Länder, nach Europa, aus Afrika); Vergleiche (je … desto).",
+            "Wortschatz: der Import, der Export, die Handelsbeziehungen, der Zoll, der Wechselkurs; die Entwicklungshilfe, das Entwicklungsland, das Industrieland, die Wirtschaft; die Globalisierung, die Krise, der Markt, die Konkurrenz."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "allemand.umweltschutz-tle-a",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Umweltschutz",
+      "competenceChapitre": "Die Schüler können über Abfallwirtschaft, Recycling, Industrieverschmutzung und Klimawandel diskutieren.",
+      "exercicesChapitre": "Exercices d'application sur : Abfallwirtschaft und Recycling ; Industrie, Verschmutzung und Klimawandel.",
+      "lessons": [
+        {
+          "idLesson": "allemand.umweltschutz-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Abfallwirtschaft und Recycling",
+          "objectifsLesson": [
+            "Dokumente über Mülltrennung und Recyclingsysteme in Deutschland verstehen.",
+            "Diese mit lokalen Praktiken vergleichen und über ihre Wirksamkeit diskutieren.",
+            "Grammatik: Trennbare Verben (trennen → abtrennen; werfen → wegwerfen; sortieren → aussortieren); Zustandspassiv (ist getrennt, wird recycelt); Modalverben der Notwendigkeit (müssen, sollen).",
+            "Wortschatz: der Abfall, die Mülltrennung, der Restmüll, der Plastikmüll, die Biotonne; recyceln, die Wiederverwertung, der Rohstoff, die Deponie; die Umweltverschmutzung, die Nachhaltigkeit, die Ressourcen."
+          ]
+        },
+        {
+          "idLesson": "allemand.umweltschutz-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Industrie, Verschmutzung und Klimawandel",
+          "objectifsLesson": [
+            "Artikel oder Reportagen über die Umweltfolgen der Industrie analysieren.",
+            "Über mögliche Lösungen diskutieren.",
+            "Grammatik: Adjektivdeklination nach unbestimmten Artikeln (eine starke Verschmutzung, ein großes Problem); Kausalsätze (weil, da, denn); Komposita (die Luftverschmutzung, die Klimaerwärmung, der CO2-Ausstoß).",
+            "Wortschatz: die Fabrik, die Emission, der Schadstoff, die Abgase; die Klimaerwärmung, der Treibhauseffekt, die Erderwärmung; erneuerbare Energien, die Energiewende, die Reduzierung, die Umweltpolitik."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "allemand.gesundheit-tle-a",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Gesundheit",
+      "competenceChapitre": "Die Schüler können über Krankheiten, traditionelle Medizin und Gesundheitssysteme sprechen.",
+      "exercicesChapitre": "Exercices d'application sur : Krankheiten und traditionelle Medizin.",
+      "lessons": [
+        {
+          "idLesson": "allemand.gesundheit-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Krankheiten und traditionelle Medizin",
+          "objectifsLesson": [
+            "Texte über Gesundheitssysteme und medizinische Ansätze (traditionell vs. modern) lesen.",
+            "Erfahrungsberichte über Behandlungswege verstehen.",
+            "Grammatik: Konjunktiv II der Vergangenheit (hätte … sollen, wäre … gewesen); Fragesätze (Welche Behandlung? Wie wird das geheilt?); Pronomen (man, einem, einem – unpersönlich).",
+            "Wortschatz: die Malaria, die Cholera, der Husten, das Fieber, die Infektion; die traditionelle Medizin, der Heiler, die Heilpflanze, die Behandlung; das Krankenhaus, der Arzt, die Apotheke, die Krankenversicherung."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "allemand.information-und-ihre-risiken-tle-a",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Information und ihre risiken",
+      "competenceChapitre": "Die Schüler können über Medien, Informationszuverlässigkeit und Cyberkriminalität diskutieren.",
+      "exercicesChapitre": "Exercices d'application sur : Informationsmanagement und Zuverlässigkeit ; Cyberkriminalität und Schutz.",
+      "lessons": [
+        {
+          "idLesson": "allemand.information-und-ihre-risiken-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Informationsmanagement und Zuverlässigkeit",
+          "objectifsLesson": [
+            "Presseartikel, Nachrichtensendungen oder Nachrichten-Websites analysieren.",
+            "Die Bedeutung von Zuverlässigkeit und Auswahl von Informationen verstehen.",
+            "Grammatik: Indirekte Rede (Konjunktiv I) – Er sage, dass …; Adjektivdeklination (zuverlässige Quellen, aktuelle Nachrichten); Präpositionen (laut dem Artikel, nach der Sendung).",
+            "Wortschatz: die Presse, die Zeitung, der Nachrichtensender, die Website, der Journalist; die Quelle, die Nachricht, die Zuverlässigkeit, die Wahrheit, die Falschmeldung; verbreiten, informieren, recherchieren, analysieren."
+          ]
+        },
+        {
+          "idLesson": "allemand.information-und-ihre-risiken-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Cyberkriminalität und Schutz",
+          "objectifsLesson": [
+            "Dokumente über die Gefahren des Internets lesen.",
+            "Über Schutzmöglichkeiten diskutieren.",
+            "Grammatik: Reflexive Verben (sich schützen, sich vorsehen, sich informieren); Konjunktiv II (Ratschläge) – Man sollte vorsichtig sein. Man könnte …; Infinitivsätze (um zu + Infinitiv).",
+            "Wortschatz: der Betrug, das Hacking, das Cybermobbing, die Identität; das Passwort, die Firewall, die Privatsphäre, die Sicherheit; das Surfen, die E-Mail, die sozialen Medien, der Chat."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "allemand.neue-formen-der-kommunikation-tle-a",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Neue formen der kommunikation",
+      "competenceChapitre": "Die Schüler können über Online-Kurse und digitale Bildung sprechen.",
+      "exercicesChapitre": "Exercices d'application sur : Online-Kurse und digitale Bildung.",
+      "lessons": [
+        {
+          "idLesson": "allemand.neue-formen-der-kommunikation-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Online-Kurse und digitale Bildung",
+          "objectifsLesson": [
+            "Online-Lernplattformen (E-Learning) entdecken.",
+            "Über die Vor- und Nachteile der digitalen Bildung diskutieren.",
+            "Grammatik: Vergleichssätze (als, wie); Konjunktionen (sowohl … als auch, nicht nur … sondern auch); Futur I (wird … lernen, wird … nutzen).",
+            "Wortschatz: der Online-Kurs, die Plattform, der Fernunterricht, das digitale Klassenzimmer; die Videokonferenz, die Software, die App, die Internetverbindung; die digitale Bildung, die Chancen, die Risiken, die Flexibilität."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "allemand.kultur-und-politik-tle-a",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Kultur und politik",
+      "competenceChapitre": "Die Schüler können über kulturelles Leben, politische Systeme und Freiheiten diskutieren.",
+      "exercicesChapitre": "Exercices d'application sur : Kulturelles Leben ; Politische Systeme und Freiheiten.",
+      "lessons": [
+        {
+          "idLesson": "allemand.kultur-und-politik-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Kulturelles Leben",
+          "objectifsLesson": [
+            "Aspekte des kulturellen Lebens in deutschsprachigen Ländern entdecken und präsentieren.",
+            "Mit den eigenen kulturellen Traditionen vergleichen.",
+            "Grammatik: Relativsätze (der Karneval, der in Köln gefeiert wird); Indefinitpronomen (alle, viele, manche); Temporalsätze (wenn, als, während).",
+            "Wortschatz: die Literatur, die Musik, der Tanz, das Fest, der Karneval; der Brauch, die Feier, die Tradition, das Erbe; Deutschland, Österreich, die Schweiz, die Region."
+          ]
+        },
+        {
+          "idLesson": "allemand.kultur-und-politik-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Politische Systeme und Freiheiten",
+          "objectifsLesson": [
+            "Einfache Texte über verschiedene politische Systeme lesen.",
+            "Über individuelle und kollektive Freiheiten in verschiedenen Gesellschaften diskutieren.",
+            "Grammatik: Passiv mit Modalverb (kann gewählt werden, muss respektiert werden); Infinitivsätze mit zu (es ist wichtig, … zu wählen); Konjunktiv II (Wünsche, Träume) – Ich wünschte, dass …",
+            "Wortschatz: die Demokratie, die Oligarchie, die Gerontokratie, das System; die Meinungsfreiheit, die Pressefreiheit, die Menschenrechte; der Bürger, der Bürgersinn, die Partizipation, die Wahl."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "allemand.revisionen-und-prufungsvorbereitung-tle-a",
+      "ordreChapitre": 10,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Revisionen und prüfungsvorbereitung",
+      "competenceChapitre": "Die Schüler können sich auf die Prüfungen vorbereiten und alle gelernten Strukturen anwenden.",
+      "exercicesChapitre": "Exercices d'application sur : Allgemeine Wiederholungen ; Simulation der Prüfung.",
+      "lessons": [
+        {
+          "idLesson": "allemand.revisionen-und-prufungsvorbereitung-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Allgemeine Wiederholungen",
+          "objectifsLesson": [
+            "Die wichtigsten Punkte des Programms im Hinblick auf die Prüfungen wiederholen.",
+            "Sich auf die Prüfungsformate (Leseverstehen, Mediation, Schriftlicher Ausdruck, Strukturen) vorbereiten.",
+            "Grammatik: Alle Zeitformen (Präsens, Präteritum, Perfekt, Plusquamperfekt, Futur I); Alle Satzarten (Hauptsatz, Nebensatz: kausal, temporal, konzessiv, relativ, indirekt); Alle Wortarten (Verben, Nomen, Adjektive, Präpositionen, Konjunktionen).",
+            "Wortschatz: Wortschatz aller Module (Familienleben, Wirtschaft, Umwelt, Gesundheit, Medien, Kultur, Politik); Themenbezogene Redemittel (Meinung äußern, vergleichen, analysieren, argumentieren)."
+          ]
+        },
+        {
+          "idLesson": "allemand.revisionen-und-prufungsvorbereitung-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Simulation der Prüfung",
+          "objectifsLesson": [
+            "Vollständige Prüfungen unter realen Bedingungen durchführen.",
+            "Die Ergebnisse analysieren und gezielte Fördermaßnahmen vorschlagen.",
+            "Grammatik: Wiederholung der Fehlerschwerpunkte; Intensivtraining (indirekte Rede, Passiv, Konjunktiv II, Relativsätze).",
+            "Wortschatz: Prüfungsrelevante Themen (Auswanderung, Integration, Umwelt, Frau, Wirtschaft, Medien); Formulierungshilfen für die schriftliche Produktion (Einleitung, Überleitung, Schluss)."
+          ]
+        }
+      ]
+    }
+  ]
+}

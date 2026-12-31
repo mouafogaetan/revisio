@@ -1,0 +1,257 @@
+{
+  "idClasse": "1re-c",
+  "labelClasse": "Première C",
+  "idMatiere": "philo",
+  "labelMatiere": "Philosophie",
+  "iconMatiere": "psychology",
+  "chapitres": [
+    {
+      "idChapitre": "philo.qu-est-ce-que-la-philosophie-1ere",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Qu'est-ce que la philosophie ?",
+      "competenceChapitre": "Comprendre la nature, l'origine, la méthode et l'importance de la philosophie.",
+      "exercicesChapitre": "Définitions ; comparaison des formes de savoir ; analyse de textes ; débats.",
+      "lessons": [
+        {
+          "idLesson": "philo.qu-est-ce-que-la-philosophie-1ere.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Définitions de la philosophie",
+          "objectifsLesson": [
+            "Définir la philosophie comme amour de la sagesse (philo-sophia)",
+            "Distinguer la philosophie du mythe, de la religion et de la science"
+          ]
+        },
+        {
+          "idLesson": "philo.qu-est-ce-que-la-philosophie-1ere.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Origine et objet de la philosophie",
+          "objectifsLesson": [
+            "Expliquer les conditions d'émergence de la philosophie en Grèce antique",
+            "Identifier son objet : l'être, la connaissance, l'action, la société"
+          ]
+        },
+        {
+          "idLesson": "philo.qu-est-ce-que-la-philosophie-1ere.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La méthode de la philosophie",
+          "objectifsLesson": [
+            "Décrire le questionnement, l'analyse, la conceptualisation et l'argumentation",
+            "Distinguer la méthode philosophique de la méthode scientifique"
+          ]
+        },
+        {
+          "idLesson": "philo.qu-est-ce-que-la-philosophie-1ere.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Importance de la philosophie",
+          "objectifsLesson": [
+            "Montrer son utilité dans la vie quotidienne",
+            "Analyser son rôle dans la formation de l'esprit critique"
+          ]
+        },
+        {
+          "idLesson": "philo.qu-est-ce-que-la-philosophie-1ere.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Rapport entre la philosophie et la science",
+          "objectifsLesson": [
+            "Distinguer les démarches philosophique et scientifique",
+            "Analyser leur complémentarité"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.la-philosophie-antique-1ere",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "La philosophie antique",
+      "competenceChapitre": "Découvrir les grandes figures et les courants de la pensée antique.",
+      "exercicesChapitre": "Exposés ; tableaux comparatifs ; explication de textes.",
+      "lessons": [
+        {
+          "idLesson": "philo.la-philosophie-antique-1ere.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La philosophie de la période pharaonique",
+          "objectifsLesson": [
+            "Présenter la sagesse égyptienne et la Maât (ordre, justice, vérité)",
+            "Analyser son influence sur la philosophie grecque"
+          ]
+        },
+        {
+          "idLesson": "philo.la-philosophie-antique-1ere.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les présocratiques : Héraclite et Parménide",
+          "objectifsLesson": [
+            "Expliquer la thèse du devenir chez Héraclite",
+            "Expliquer la thèse de l'être immobile chez Parménide",
+            "Comparer les deux conceptions"
+          ]
+        },
+        {
+          "idLesson": "philo.la-philosophie-antique-1ere.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Socrate et Platon",
+          "objectifsLesson": [
+            "Expliquer l'ironie et la maïeutique de Socrate",
+            "Analyser la théorie platonicienne des Idées et l'allégorie de la caverne"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.la-logique-classique-1ere",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "La logique classique",
+      "competenceChapitre": "Maîtriser les règles du raisonnement valide.",
+      "exercicesChapitre": "Exercices sur les concepts et les jugements ; syllogismes ; détection d'erreurs de raisonnement.",
+      "lessons": [
+        {
+          "idLesson": "philo.la-logique-classique-1ere.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Définition de la logique",
+          "objectifsLesson": [
+            "Définir la logique",
+            "Distinguer la validité d'un raisonnement de la vérité de son contenu"
+          ]
+        },
+        {
+          "idLesson": "philo.la-logique-classique-1ere.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Importance de la logique",
+          "objectifsLesson": [
+            "Montrer son rôle dans la structuration de la pensée",
+            "Analyser son importance dans l'argumentation"
+          ]
+        },
+        {
+          "idLesson": "philo.la-logique-classique-1ere.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Le concept",
+          "objectifsLesson": [
+            "Définir le concept",
+            "Distinguer compréhension et extension"
+          ]
+        },
+        {
+          "idLesson": "philo.la-logique-classique-1ere.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Le jugement",
+          "objectifsLesson": [
+            "Définir le jugement",
+            "Distinguer les différents types de jugements"
+          ]
+        },
+        {
+          "idLesson": "philo.la-logique-classique-1ere.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Le raisonnement",
+          "objectifsLesson": [
+            "Distinguer déduction, induction et analogie",
+            "Construire et évaluer un syllogisme"
+          ]
+        },
+        {
+          "idLesson": "philo.la-logique-classique-1ere.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Les principes logiques de la pensée",
+          "objectifsLesson": [
+            "Énoncer les principes d'identité, de non-contradiction, du tiers exclu et de raison suffisante",
+            "Expliquer leur rôle"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.la-dissertation-philosophique-1ere",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 2,
+      "titreChapitre": "La dissertation philosophique",
+      "competenceChapitre": "Produire une dissertation philosophique cohérente et argumentée.",
+      "exercicesChapitre": "Analyse de sujets ; rédaction d'introductions, de parties et de conclusions.",
+      "lessons": [
+        {
+          "idLesson": "philo.la-dissertation-philosophique-1ere.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Généralités",
+          "objectifsLesson": [
+            "Présenter la dissertation et sa structure",
+            "Analyser un sujet et définir ses termes clés"
+          ]
+        },
+        {
+          "idLesson": "philo.la-dissertation-philosophique-1ere.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Introduction",
+          "objectifsLesson": [
+            "Rédiger l'amorce, le problème, la problématique et l'annonce du plan"
+          ]
+        },
+        {
+          "idLesson": "philo.la-dissertation-philosophique-1ere.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Thèse",
+          "objectifsLesson": [
+            "Construire une première position argumentée",
+            "Mobiliser des références d'auteurs et des exemples"
+          ]
+        },
+        {
+          "idLesson": "philo.la-dissertation-philosophique-1ere.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Antithèse",
+          "objectifsLesson": [
+            "Montrer les limites de la thèse",
+            "Développer des arguments opposés"
+          ]
+        },
+        {
+          "idLesson": "philo.la-dissertation-philosophique-1ere.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Synthèse et conclusion",
+          "objectifsLesson": [
+            "Dépasser l'opposition entre thèse et antithèse",
+            "Rédiger un bilan, une réponse au problème et une ouverture"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.l-exercice-sur-texte-1ere",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 3,
+      "titreChapitre": "L'exercice sur texte",
+      "competenceChapitre": "Lire, comprendre et analyser un texte philosophique.",
+      "exercicesChapitre": "Lecture de textes ; réponses aux questions ; essai personnel.",
+      "lessons": [
+        {
+          "idLesson": "philo.l-exercice-sur-texte-1ere.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Généralités",
+          "objectifsLesson": [
+            "Présenter les étapes de l'exercice",
+            "Identifier le thème, le problème, la thèse et la structure logique"
+          ]
+        },
+        {
+          "idLesson": "philo.l-exercice-sur-texte-1ere.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Réponses aux questions",
+          "objectifsLesson": [
+            "Répondre avec précision aux questions de compréhension",
+            "Définir les concepts en contexte"
+          ]
+        },
+        {
+          "idLesson": "philo.l-exercice-sur-texte-1ere.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Essai personnel",
+          "objectifsLesson": [
+            "Discuter la thèse de l'auteur",
+            "Développer une réflexion personnelle argumentée"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,399 @@
+{
+  "idClasse": "4e",
+  "labelClasse": "Quatrième",
+  "idMatiere": "svt",
+  "labelMatiere": "SVTEEHB",
+  "iconMatiere": "science",
+  "chapitres": [
+    {
+      "idChapitre": "svt.amelioration-de-la-production-alimentaire-4e",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Amélioration de la production alimentaire",
+      "competenceChapitre": "L'élève sera capable de comprendre les besoins nutritifs des êtres vivants, d'expliquer l'origine de la matière des êtres vivants et de proposer des moyens d'améliorer la production alimentaire.",
+      "exercicesChapitre": "Exercices d'application sur : Besoins nutritifs des végétaux ; Besoins nutritifs des animaux ; Production de la matière animale ; Production de la matière végétale.",
+      "lessons": [
+        {
+          "idLesson": "svt.amelioration-de-la-production-alimentaire-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Besoins nutritifs des végétaux",
+          "objectifsLesson": [
+            "Distinguer les besoins nutritifs des végétaux chlorophylliens (lumière, eau, sels minéraux) et des végétaux non chlorophylliens (matière organique).",
+            "Concevoir un protocole expérimental pour déterminer les besoins nutritifs des végétaux.",
+            "Exploiter les résultats d’une expérience pour identifier les besoins des végétaux."
+          ]
+        },
+        {
+          "idLesson": "svt.amelioration-de-la-production-alimentaire-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Besoins nutritifs des animaux",
+          "objectifsLesson": [
+            "Déterminer les aliments consommés par les animaux.",
+            "Identifier le régime alimentaire d’un animal (carnivore, herbivore, omnivore, insectivore).",
+            "Expliquer les besoins nutritifs des animaux en fonction de leur régime alimentaire."
+          ]
+        },
+        {
+          "idLesson": "svt.amelioration-de-la-production-alimentaire-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Production de la matière animale",
+          "objectifsLesson": [
+            "Définir la croissance comme un paramètre traduisant la production de matière.",
+            "Mesurer des paramètres de croissance (taille, masse, poids) chez les animaux.",
+            "Distinguer la croissance des animaux vertébrés de celle des invertébrés."
+          ]
+        },
+        {
+          "idLesson": "svt.amelioration-de-la-production-alimentaire-4e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Production de la matière végétale",
+          "objectifsLesson": [
+            "Mesurer des paramètres de croissance chez les végétaux (taille, masse, nombre de feuilles).",
+            "Tracer et interpréter des courbes de croissance végétale.",
+            "Conclure sur la qualité et la quantité de la production végétale."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.protection-de-la-biodiversite-4e",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Protection de la biodiversité",
+      "competenceChapitre": "L'élève sera capable de recenser les espèces animales et végétales, de comprendre les causes de la diminution de la biodiversité et de proposer des moyens de lutte.",
+      "exercicesChapitre": "Exercices d'application sur : Biodiversité et recensement des espèces ; Diminution de la biodiversité : causes et moyens de lutte.",
+      "lessons": [
+        {
+          "idLesson": "svt.protection-de-la-biodiversite-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Biodiversité et recensement des espèces",
+          "objectifsLesson": [
+            "Définir la biodiversité et les notions d'écosystème et d'espèce.",
+            "Recenser les espèces animales et végétales de sa localité.",
+            "Classer les espèces selon leur rareté ou leur abondance."
+          ]
+        },
+        {
+          "idLesson": "svt.protection-de-la-biodiversite-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Diminution de la biodiversité : causes et moyens de lutte",
+          "objectifsLesson": [
+            "Citer les causes de la diminution de la biodiversité (destruction des habitats, pollution, espèces invasives, surexploitation).",
+            "Pratiquer le reboisement et les techniques culturales responsables.",
+            "Concevoir des outils de sensibilisation sur la préservation de la biodiversité."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.appareil-moteur-et-securisme-4e",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Appareil moteur et sécurisme",
+      "competenceChapitre": "L'élève sera capable de comprendre la structure et le rôle de l'appareil moteur, d'identifier les accidents et de pratiquer les premiers soins.",
+      "exercicesChapitre": "Exercices d'application sur : Organes de l'appareil moteur ; Accidents de l'appareil moteur et secourisme ; Hygiène préventive de l'appareil moteur.",
+      "lessons": [
+        {
+          "idLesson": "svt.appareil-moteur-et-securisme-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Organes de l'appareil moteur",
+          "objectifsLesson": [
+            "Décrire la structure et le rôle des os (squelette).",
+            "Décrire la structure et le rôle des muscles (tissu musculaire).",
+            "Décrire la structure et le rôle des articulations.",
+            "Schématiser un os, un muscle ou une articulation à partir d'un cliché ou d'une dissection."
+          ]
+        },
+        {
+          "idLesson": "svt.appareil-moteur-et-securisme-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Accidents de l'appareil moteur et secourisme",
+          "objectifsLesson": [
+            "Identifier les accidents des os (fractures, déformations).",
+            "Identifier les accidents des muscles (élongation, crampe, déchirure).",
+            "Identifier les accidents des articulations (entorse, luxation).",
+            "Pratiquer les techniques d'immobilisation et de bandage des membres.",
+            "Pratiquer les massages appropriés en cas de secourisme."
+          ]
+        },
+        {
+          "idLesson": "svt.appareil-moteur-et-securisme-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Hygiène préventive de l'appareil moteur",
+          "objectifsLesson": [
+            "Expliquer le rôle de l'alimentation dans le fonctionnement des muscles et des articulations.",
+            "Expliquer l'importance des exercices physiques et du sport pour la santé de l'appareil moteur.",
+            "Concevoir des outils de sensibilisation sur l'importance du sport."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.la-peau-4e",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 1,
+      "titreChapitre": "La peau",
+      "competenceChapitre": "L'élève sera capable de comprendre la structure et les rôles de la peau, d'identifier les maladies liées au décapsage de la peau et de pratiquer l'hygiène corporelle.",
+      "exercicesChapitre": "Exercices d'application sur : Structure et rôles de la peau ; Maladies liées au décapsage de la peau et hygiène.",
+      "lessons": [
+        {
+          "idLesson": "svt.la-peau-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Structure et rôles de la peau",
+          "objectifsLesson": [
+            "Décrire la structure de la peau (épiderme, derme, hypoderme).",
+            "Énumérer les rôles de la peau (protection, thermorégulation, sensation).",
+            "Choisir des aliments qui permettent d'entretenir la peau."
+          ]
+        },
+        {
+          "idLesson": "svt.la-peau-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Maladies liées au décapsage de la peau et hygiène",
+          "objectifsLesson": [
+            "Citer les maladies liées au décapsage de la peau (cancers, brûlures, dermatoses).",
+            "Choisir et utiliser des produits de toilette adaptés.",
+            "Pratiquer une hygiène corporelle rigoureuse."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.systeme-nerveux-4e",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Système nerveux",
+      "competenceChapitre": "L'élève sera capable de comprendre l'organisation et le rôle du système nerveux, de lutter contre la fatigue nerveuse et les toxiques.",
+      "exercicesChapitre": "Exercices d'application sur : Organisation du système nerveux ; Fatigue nerveuse et moyens de lutte ; Les toxicomanies et leurs effets sur le système nerveux.",
+      "lessons": [
+        {
+          "idLesson": "svt.systeme-nerveux-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Organisation du système nerveux",
+          "objectifsLesson": [
+            "Décrire l'organisation sommaire du système nerveux (système nerveux central et périphérique).",
+            "Disséquer le système nerveux d'un petit mammifère.",
+            "Schématiser une unité de réflexe."
+          ]
+        },
+        {
+          "idLesson": "svt.systeme-nerveux-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Fatigue nerveuse et moyens de lutte",
+          "objectifsLesson": [
+            "Définir la fatigue nerveuse.",
+            "Citer les effets de la fatigue nerveuse sur le système nerveux.",
+            "Proposer des moyens de lutte contre la fatigue nerveuse."
+          ]
+        },
+        {
+          "idLesson": "svt.systeme-nerveux-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les toxicomanies et leurs effets sur le système nerveux",
+          "objectifsLesson": [
+            "Définir une substance nocive et un toxique.",
+            "Citer les effets des drogues sur le système nerveux.",
+            "Citer les effets du tabac sur le système nerveux.",
+            "Citer les effets de l'alcool sur le système nerveux.",
+            "Proposer des moyens de lutte contre la toxicomanie."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.l-appareil-digestif-et-la-digestion-4e",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 2,
+      "titreChapitre": "L'appareil digestif et la digestion",
+      "competenceChapitre": "L'élève sera capable de comprendre l'organisation de l'appareil digestif, le mécanisme de la digestion et l'importance de l'hygiène digestive.",
+      "exercicesChapitre": "Exercices d'application sur : Organisation de l'appareil digestif ; Rôle de l'appareil digestif ; Hygiène de la digestion.",
+      "lessons": [
+        {
+          "idLesson": "svt.l-appareil-digestif-et-la-digestion-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Organisation de l'appareil digestif",
+          "objectifsLesson": [
+            "Décrire l'organisation de l'appareil digestif humain (tube digestif et glandes annexes).",
+            "Disséquer l'appareil digestif d'un petit mammifère.",
+            "Schématiser les organes de l'appareil digestif."
+          ]
+        },
+        {
+          "idLesson": "svt.l-appareil-digestif-et-la-digestion-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Rôle de l'appareil digestif",
+          "objectifsLesson": [
+            "Distinguer la digestion mécanique (broyage) de la digestion chimique (enzymes).",
+            "Expliquer le rôle des enzymes dans la digestion.",
+            "Expliquer le rôle du système digestif dans l'absorption intestinale."
+          ]
+        },
+        {
+          "idLesson": "svt.l-appareil-digestif-et-la-digestion-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Hygiène de la digestion",
+          "objectifsLesson": [
+            "Pratiquer des règles d'hygiène alimentaire.",
+            "Proposer des techniques de cuisson permettant de conserver les nutriments.",
+            "Proposer des menus palliatifs en cas de carence ou d'excès."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.maladies-emergentes-liees-a-l-alimentation-4e",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Maladies émergentes liées à l'alimentation",
+      "competenceChapitre": "L'élève sera capable d'identifier les maladies émergentes liées à l'alimentation et de proposer des moyens de lutte.",
+      "exercicesChapitre": "Exercices d'application sur : Maladies par excès et par carence ; Maladies du péril fécal.",
+      "lessons": [
+        {
+          "idLesson": "svt.maladies-emergentes-liees-a-l-alimentation-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Maladies par excès et par carence",
+          "objectifsLesson": [
+            "Définir l'obésité et l'anémie.",
+            "Définir une maladie par carence et une maladie par excès.",
+            "Citer les maladies par excès et par carence liées à l'alimentation (carences en fer, vitamines).",
+            "Proposer des moyens de lutte contre ces maladies."
+          ]
+        },
+        {
+          "idLesson": "svt.maladies-emergentes-liees-a-l-alimentation-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Maladies du péril fécal",
+          "objectifsLesson": [
+            "Citer les maladies du péril fécal (choléra, poliomyélite, typhoïde, ambiase).",
+            "Décrire les modes de transmission de ces maladies.",
+            "Identifier les symptômes de ces maladies.",
+            "Proposer des moyens de lutte et d'hygiène."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.ist-et-vih-sida-4e",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Ist et vih/sida",
+      "competenceChapitre": "L'élève sera capable de connaître les IST, de comprendre le mode d'action du VIH et de pratiquer des mesures de prévention.",
+      "exercicesChapitre": "Exercices d'application sur : Infections Sexuellement Transmissibles (IST) ; Vih/sida.",
+      "lessons": [
+        {
+          "idLesson": "svt.ist-et-vih-sida-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Infections Sexuellement Transmissibles (IST)",
+          "objectifsLesson": [
+            "Définir une IST (Infection Sexuellement Transmissible).",
+            "Citer les principales IST (herpès génital, trichomonas, candidose génitale, verrues génitales).",
+            "Identifier les symptômes des IST.",
+            "Proposer des moyens de prévention et de traitement."
+          ]
+        },
+        {
+          "idLesson": "svt.ist-et-vih-sida-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Vih/sida",
+          "objectifsLesson": [
+            "Définir le VIH (Virus de l'Immunodéficience Humaine) et le SIDA (Syndrome de l'Immunodéficience Acquise).",
+            "Décrire les modes de transmission du VIH (sexuelle, sanguine, materno-fœtale).",
+            "Décrire le mode d'action du VIH (destruction des lymphocytes).",
+            "Citer les moyens de prévention et de traitement (dépistage, préservatifs, trithérapie).",
+            "Assister une personne affectée par le VIH/SIDA."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.phenomenes-volcaniques-4e",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Phénomènes volcaniques",
+      "competenceChapitre": "L'élève sera capable de comprendre les phénomènes volcaniques, leurs causes et les moyens de prévention.",
+      "exercicesChapitre": "Exercices d'application sur : Éruption volcanique ; Prévention des risques volcaniques.",
+      "lessons": [
+        {
+          "idLesson": "svt.phenomenes-volcaniques-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Éruption volcanique",
+          "objectifsLesson": [
+            "Décrire les différentes phases d'une éruption volcanique.",
+            "Distinguer les différents types de dynamisme volcanique (effusif, explosif).",
+            "Déterminer les caractéristiques des roches volcaniques."
+          ]
+        },
+        {
+          "idLesson": "svt.phenomenes-volcaniques-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Prévention des risques volcaniques",
+          "objectifsLesson": [
+            "Citer les types de risques volcaniques.",
+            "Proposer des moyens de prévention et de protection."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.ressources-energetiques-4e",
+      "ordreChapitre": 10,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Ressources énergétiques",
+      "competenceChapitre": "L'élève sera capable d'identifier les ressources énergétiques, de comprendre leur utilisation et de promouvoir le développement durable.",
+      "exercicesChapitre": "Exercices d'application sur : Les ressources énergétiques ; Développement durable et gestion des ressources.",
+      "lessons": [
+        {
+          "idLesson": "svt.ressources-energetiques-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les ressources énergétiques",
+          "objectifsLesson": [
+            "Définir une ressource énergétique.",
+            "Distinguer les énergies fossiles (pétrole, charbon, gaz naturel) des énergies renouvelables.",
+            "Citer les ressources minières du Cameroun (or, fer, bauxite, pétrole).",
+            "Expliquer l'importance des ressources énergétiques pour l'économie."
+          ]
+        },
+        {
+          "idLesson": "svt.ressources-energetiques-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Développement durable et gestion des ressources",
+          "objectifsLesson": [
+            "Définir le développement durable.",
+            "Proposer des actions pour une gestion raisonnée des ressources minières.",
+            "Promouvoir l'utilisation des énergies renouvelables."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.protection-des-ecosystemes-4e",
+      "ordreChapitre": 11,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Protection des écosystèmes",
+      "competenceChapitre": "L'élève sera capable de comprendre l'organisation d'un écosystème, de connaître les causes de sa dégradation et de proposer des actions de restauration.",
+      "exercicesChapitre": "Exercices d'application sur : Écosystème aquatique ; Dégradation et restauration des écosystèmes.",
+      "lessons": [
+        {
+          "idLesson": "svt.protection-des-ecosystemes-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Écosystème aquatique",
+          "objectifsLesson": [
+            "Décrire la structure d'un écosystème aquatique.",
+            "Expliquer les relations d'interdépendance entre les êtres vivants d'un écosystème.",
+            "Définir la chaîne alimentaire et le réseau trophique."
+          ]
+        },
+        {
+          "idLesson": "svt.protection-des-ecosystemes-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Dégradation et restauration des écosystèmes",
+          "objectifsLesson": [
+            "Citer les activités humaines qui détruisent les écosystèmes aquatiques (pollution, surexploitation).",
+            "Proposer des actions de restauration et de conservation de la biodiversité.",
+            "Sensibiliser à la protection des écosystèmes."
+          ]
+        }
+      ]
+    }
+  ]
+}

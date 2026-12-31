@@ -1,0 +1,338 @@
+{
+  "idClasse": "1re-c",
+  "labelClasse": "Première C",
+  "idMatiere": "histoire",
+  "labelMatiere": "Histoire",
+  "iconMatiere": "history_edu",
+  "chapitres": [
+    {
+      "idChapitre": "histoire.la-reconstruction-renaissance-de-l-europe-et-les-revolutions-industrielles-1ere",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "La reconstruction/renaissance de l'Europe et les révolutions industrielles",
+      "competenceChapitre": "Analyser les transformations de l'Europe et leurs liens avec l'impérialisme.",
+      "exercicesChapitre": "Frises chronologiques ; analyse de documents ; cartes ; composition.",
+      "lessons": [
+        {
+          "idLesson": "histoire.la-reconstruction-renaissance-de-l-europe-et-les-revolutions-industrielles-1ere.l001",
+          "ordreLesson": 1,
+          "titreLesson": "L'Europe de la Renaissance",
+          "objectifsLesson": [
+            "Définir et situer la Renaissance",
+            "Identifier ses facteurs",
+            "Présenter les grandes inventions et la diffusion du mouvement"
+          ]
+        },
+        {
+          "idLesson": "histoire.la-reconstruction-renaissance-de-l-europe-et-les-revolutions-industrielles-1ere.l002",
+          "ordreLesson": 2,
+          "titreLesson": "L'industrialisation de l'Europe",
+          "objectifsLesson": [
+            "Définir la révolution industrielle",
+            "Distinguer la première et la deuxième révolution industrielle",
+            "Présenter les innovations, les sources d'énergie et les puissances industrielles"
+          ]
+        },
+        {
+          "idLesson": "histoire.la-reconstruction-renaissance-de-l-europe-et-les-revolutions-industrielles-1ere.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les fondements de l'impérialisme européen",
+          "objectifsLesson": [
+            "Définir l'impérialisme",
+            "Identifier ses fondements économiques, politiques et idéologiques"
+          ]
+        },
+        {
+          "idLesson": "histoire.la-reconstruction-renaissance-de-l-europe-et-les-revolutions-industrielles-1ere.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Dossier : La deuxième conférence de Berlin",
+          "objectifsLesson": [
+            "Situer la conférence de Berlin (1884-1885) et ses participants",
+            "Expliquer le principe de l'occupation effective",
+            "Analyser ses conséquences pour l'Afrique"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "histoire.l-imperialisme-en-afrique-1ere",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "L'impérialisme en Afrique",
+      "competenceChapitre": "Expliquer la conquête, les réactions africaines et l'exploitation coloniale.",
+      "exercicesChapitre": "Cartes des conquêtes ; biographies de résistants ; analyse de documents ; composition.",
+      "lessons": [
+        {
+          "idLesson": "histoire.l-imperialisme-en-afrique-1ere.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les conquêtes françaises",
+          "objectifsLesson": [
+            "Présenter les zones conquises et les méthodes françaises",
+            "Identifier les principales résistances"
+          ]
+        },
+        {
+          "idLesson": "histoire.l-imperialisme-en-afrique-1ere.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les conquêtes anglaises",
+          "objectifsLesson": [
+            "Présenter les zones conquises et la stratégie du Cap au Caire",
+            "Identifier les résistances (Boers, Ashanti, Zoulous)"
+          ]
+        },
+        {
+          "idLesson": "histoire.l-imperialisme-en-afrique-1ere.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les conquêtes des autres puissances",
+          "objectifsLesson": [
+            "Présenter les conquêtes allemandes, portugaises, belges et italiennes",
+            "Expliquer la victoire éthiopienne d'Adoua (1896)"
+          ]
+        },
+        {
+          "idLesson": "histoire.l-imperialisme-en-afrique-1ere.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Les réactions africaines face aux agressions européennes : résistances et collaborations",
+          "objectifsLesson": [
+            "Distinguer résistance et collaboration",
+            "Étudier les résistances de Samory Touré, de Rabah et de Ménélik II"
+          ]
+        },
+        {
+          "idLesson": "histoire.l-imperialisme-en-afrique-1ere.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Les réactions africaines face aux agressions européennes : résistances et collaborations (suite et fin)",
+          "objectifsLesson": [
+            "Étudier les résistances au Cameroun",
+            "Expliquer les formes et les motifs de la collaboration"
+          ]
+        },
+        {
+          "idLesson": "histoire.l-imperialisme-en-afrique-1ere.l006",
+          "ordreLesson": 6,
+          "titreLesson": "L'exploitation économique des colonies",
+          "objectifsLesson": [
+            "Décrire le système d'exploitation coloniale",
+            "Analyser les travaux forcés, les expropriations et le pillage des ressources"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "histoire.l-imperialisme-en-asie-1ere",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 2,
+      "titreChapitre": "L'impérialisme en Asie",
+      "competenceChapitre": "Analyser la domination européenne en Asie et les réactions qu'elle suscite.",
+      "exercicesChapitre": "Cartes ; analyse de documents ; tableaux comparatifs.",
+      "lessons": [
+        {
+          "idLesson": "histoire.l-imperialisme-en-asie-1ere.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La Chine : des traités inégaux à l'éveil du nationalisme",
+          "objectifsLesson": [
+            "Définir les traités inégaux",
+            "Analyser leurs conséquences",
+            "Étudier les réactions chinoises et l'éveil du nationalisme"
+          ]
+        },
+        {
+          "idLesson": "histoire.l-imperialisme-en-asie-1ere.l002",
+          "ordreLesson": 2,
+          "titreLesson": "L'impérialisme européen en Inde et en Indochine",
+          "objectifsLesson": [
+            "Présenter la domination britannique en Inde et la révolte des Cipayes (1857)",
+            "Présenter la colonisation française en Indochine",
+            "Analyser les conséquences pour les populations"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "histoire.la-premiere-guerre-mondiale-et-la-crise-economique-de-1929-1ere",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 2,
+      "titreChapitre": "La Première Guerre mondiale et la crise économique de 1929",
+      "competenceChapitre": "Expliquer la Grande Guerre, son règlement et la crise de 1929.",
+      "exercicesChapitre": "Frises ; cartes ; analyse de documents et de statistiques ; composition.",
+      "lessons": [
+        {
+          "idLesson": "histoire.la-premiere-guerre-mondiale-et-la-crise-economique-de-1929-1ere.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La Première Guerre mondiale",
+          "objectifsLesson": [
+            "Identifier les causes lointaines et immédiates",
+            "Décrire les grandes phases de la guerre (1914-1918)"
+          ]
+        },
+        {
+          "idLesson": "histoire.la-premiere-guerre-mondiale-et-la-crise-economique-de-1929-1ere.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Dossier : L'Afrique dans la Première Guerre mondiale",
+          "objectifsLesson": [
+            "Analyser la participation des Africains à l'effort de guerre",
+            "Étudier les conséquences pour les colonies"
+          ]
+        },
+        {
+          "idLesson": "histoire.la-premiere-guerre-mondiale-et-la-crise-economique-de-1929-1ere.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Le règlement de la Première Guerre mondiale",
+          "objectifsLesson": [
+            "Présenter l'armistice et le traité de Versailles",
+            "Analyser ses clauses territoriales, militaires et économiques"
+          ]
+        },
+        {
+          "idLesson": "histoire.la-premiere-guerre-mondiale-et-la-crise-economique-de-1929-1ere.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Le règlement de la Première Guerre mondiale (suite et fin)",
+          "objectifsLesson": [
+            "Expliquer la création de la Société des Nations et ses faiblesses",
+            "Expliquer le système des mandats sur les anciennes colonies allemandes"
+          ]
+        },
+        {
+          "idLesson": "histoire.la-premiere-guerre-mondiale-et-la-crise-economique-de-1929-1ere.l005",
+          "ordreLesson": 5,
+          "titreLesson": "La crise économique de 1929",
+          "objectifsLesson": [
+            "Présenter les causes de la crise",
+            "Décrire le krach de Wall Street"
+          ]
+        },
+        {
+          "idLesson": "histoire.la-premiere-guerre-mondiale-et-la-crise-economique-de-1929-1ere.l006",
+          "ordreLesson": 6,
+          "titreLesson": "La crise économique de 1929 (suite et fin)",
+          "objectifsLesson": [
+            "Analyser la propagation mondiale de la crise",
+            "Étudier ses conséquences économiques et sociales"
+          ]
+        },
+        {
+          "idLesson": "histoire.la-premiere-guerre-mondiale-et-la-crise-economique-de-1929-1ere.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Dossier : La résolution de la crise économique de 1929",
+          "objectifsLesson": [
+            "Présenter le New Deal",
+            "Analyser les politiques de relance en Europe et la montée des extrémismes"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "histoire.le-cameroun-a-la-veille-de-la-colonisation-1ere",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Le Cameroun à la veille de la colonisation",
+      "competenceChapitre": "Montrer comment le territoire camerounais s'est peuplé, organisé et constitué.",
+      "exercicesChapitre": "Cartes des migrations ; enquêtes de terrain ; analyse de traités ; exposés.",
+      "lessons": [
+        {
+          "idLesson": "histoire.le-cameroun-a-la-veille-de-la-colonisation-1ere.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les mouvements migratoires des peuples",
+          "objectifsLesson": [
+            "Identifier les principaux groupes de peuples",
+            "Retracer les grandes migrations et leurs causes"
+          ]
+        },
+        {
+          "idLesson": "histoire.le-cameroun-a-la-veille-de-la-colonisation-1ere.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La constitution des premières entités politiques",
+          "objectifsLesson": [
+            "Présenter les caractéristiques d'une société étatique",
+            "Étudier le royaume bamoun, les lamidats, les chefferies et les sociétés lignagères"
+          ]
+        },
+        {
+          "idLesson": "histoire.le-cameroun-a-la-veille-de-la-colonisation-1ere.l003",
+          "ordreLesson": 3,
+          "titreLesson": "TD : L'organisation d'une chefferie de la localité où se trouve l'établissement",
+          "objectifsLesson": [
+            "Décrire l'organisation d'une chefferie",
+            "Analyser son fonctionnement (succession, justice, administration)"
+          ]
+        },
+        {
+          "idLesson": "histoire.le-cameroun-a-la-veille-de-la-colonisation-1ere.l004",
+          "ordreLesson": 4,
+          "titreLesson": "TD : Le patrimoine culturel du terroir de l'apprenant",
+          "objectifsLesson": [
+            "Identifier les éléments du patrimoine local",
+            "Expliquer l'importance de sa préservation"
+          ]
+        },
+        {
+          "idLesson": "histoire.le-cameroun-a-la-veille-de-la-colonisation-1ere.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Le Cameroun au centre des intérêts européens",
+          "objectifsLesson": [
+            "Expliquer les convoitises européennes au XIXe siècle",
+            "Présenter le rôle des commerçants, des explorateurs et des missionnaires"
+          ]
+        },
+        {
+          "idLesson": "histoire.le-cameroun-a-la-veille-de-la-colonisation-1ere.l006",
+          "ordreLesson": 6,
+          "titreLesson": "La constitution de l'entité territoriale « Cameroun » au XIXe siècle",
+          "objectifsLesson": [
+            "Présenter le traité germano-douala du 12 juillet 1884, signé notamment par les rois Bell et Akwa avec des firmes allemandes",
+            "Expliquer l'opposition de Lock Priso",
+            "Retracer la délimitation du territoire"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "histoire.promouvoir-l-integration-nationale-1ere",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Promouvoir l'intégration nationale",
+      "competenceChapitre": "Expliquer le vécu des Camerounais sous les administrations étrangères pour promouvoir l'intégration nationale.",
+      "exercicesChapitre": "Analyse de documents ; cartes de la partition ; tableaux comparatifs ; débats.",
+      "lessons": [
+        {
+          "idLesson": "histoire.promouvoir-l-integration-nationale-1ere.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les Camerounais face à une administration étrangère",
+          "objectifsLesson": [
+            "Décrire l'administration allemande (1884-1916)",
+            "Étudier les résistances à cette administration"
+          ]
+        },
+        {
+          "idLesson": "histoire.promouvoir-l-integration-nationale-1ere.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La partition du Cameroun : une conséquence de la Première Guerre mondiale",
+          "objectifsLesson": [
+            "Retracer la guerre au Cameroun (1914-1916)",
+            "Décrire le partage entre la France et la Grande-Bretagne et les mandats"
+          ]
+        },
+        {
+          "idLesson": "histoire.promouvoir-l-integration-nationale-1ere.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La vie des Camerounais dans le territoire sous administration française",
+          "objectifsLesson": [
+            "Décrire l'administration française",
+            "Analyser les travaux forcés, les impôts et les réquisitions",
+            "Étudier les contestations"
+          ]
+        },
+        {
+          "idLesson": "histoire.promouvoir-l-integration-nationale-1ere.l004",
+          "ordreLesson": 4,
+          "titreLesson": "La vie des Camerounais dans le territoire sous administration anglaise",
+          "objectifsLesson": [
+            "Expliquer l'indirect rule",
+            "Comparer les conditions de vie avec la partie française",
+            "Étudier l'évolution politique du Southern Cameroons"
+          ]
+        }
+      ]
+    }
+  ]
+}

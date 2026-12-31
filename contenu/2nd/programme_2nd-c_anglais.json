@@ -1,0 +1,599 @@
+{
+  "idClasse": "2nd-c",
+  "labelClasse": "Seconde C",
+  "idMatiere": "anglais",
+  "labelMatiere": "Anglais",
+  "iconMatiere": "translate",
+  "chapitres": [
+    {
+      "idChapitre": "anglais.family-and-social-life-2nd",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Family and Social Life",
+      "competenceChapitre": "Communicate about emergency services, locating places, reporting emergencies and solving community problems.",
+      "exercicesChapitre": "Listening and reading comprehension on emergencies; role-plays using simple maps; grammar drills (problem areas, WH questions, prepositions, polite forms); vocabulary tasks; composition; integration activities, evaluation and remediation.",
+      "lessons": [
+        {
+          "idLesson": "anglais.family-and-social-life.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Listening: Locating and using the services of emergency help agencies",
+          "objectifsLesson": [
+            "Identify key information about emergency services",
+            "Follow instructions given by an agency"
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Grammar: Revision of problem areas",
+          "objectifsLesson": [
+            "Identify and correct recurrent grammatical errors",
+            "Use basic structures accurately"
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Vocabulary: Emergency help agencies",
+          "objectifsLesson": [
+            "Use words and expressions related to emergency services",
+            "Name agencies and their roles"
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Speaking: Using simple maps to locate places",
+          "objectifsLesson": [
+            "Ask for and give directions",
+            "Describe the location of places on a map"
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Grammar: WH questions",
+          "objectifsLesson": [
+            "Form WH questions correctly",
+            "Ask for specific information"
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Vocabulary: Using maps to locate places",
+          "objectifsLesson": [
+            "Use words and expressions related to maps and directions",
+            "Describe a route"
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Reading: Reporting an emergency outside the home",
+          "objectifsLesson": [
+            "Skim and scan texts on emergencies",
+            "Identify the steps for reporting an emergency"
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Grammar: Prepositions of place, direction and state",
+          "objectifsLesson": [
+            "Distinguish the three types of prepositions",
+            "Use them correctly in context"
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Vocabulary: Reporting an emergency outside the home",
+          "objectifsLesson": [
+            "Use words and expressions related to emergencies",
+            "Report an incident clearly"
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Grammar: Polite forms",
+          "objectifsLesson": [
+            "Use polite requests and offers",
+            "Adapt the register to the situation"
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Vocabulary: Getting involved in solving community problems",
+          "objectifsLesson": [
+            "Use words and expressions related to volunteering",
+            "Describe community problems"
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Writing: Getting involved in solving community problems",
+          "objectifsLesson": [
+            "Plan and write a coherent composition",
+            "Propose ways of volunteering"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.economic-life-and-occupations-2nd",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Economic Life and Occupations",
+      "competenceChapitre": "Communicate about purchasing goods and services, means of payment and consumer protection.",
+      "exercicesChapitre": "Listening and reading comprehension on shopping and payment; cheque-writing and cashier role-plays; grammar drills (comparatives, gerunds, purpose, subordination); vocabulary tasks; composition; integration activities, evaluation and remediation.",
+      "lessons": [
+        {
+          "idLesson": "anglais.economic-life-and-occupations.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Listening: Methods of purchasing goods and services, including catalogues and online purchasing",
+          "objectifsLesson": [
+            "Identify and compare methods of purchasing",
+            "Pick out specific information"
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Grammar: Comparative forms (as…as, comparative of adjectives + than)",
+          "objectifsLesson": [
+            "Form comparative structures",
+            "Compare goods and services"
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Vocabulary: Purchasing goods and services",
+          "objectifsLesson": [
+            "Use words and expressions related to purchasing",
+            "Discuss the advantages of each method"
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Speaking: Writing a cheque",
+          "objectifsLesson": [
+            "Exchange information about writing a cheque",
+            "Fill in a cheque correctly"
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Grammar: Gerunds",
+          "objectifsLesson": [
+            "Form and use gerunds",
+            "Use gerunds after verbs and prepositions"
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Vocabulary: Writing cheques",
+          "objectifsLesson": [
+            "Use words and expressions related to cheques and banking",
+            "Explain the parts of a cheque"
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Reading: Responding to a cashier's questions about means of payment",
+          "objectifsLesson": [
+            "Understand texts on means of payment",
+            "Identify appropriate responses"
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Grammar: Simple expressions of purpose",
+          "objectifsLesson": [
+            "Use to, in order to and so as to",
+            "State the purpose of an action"
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Vocabulary: Means of payment",
+          "objectifsLesson": [
+            "Use words and expressions related to payment",
+            "Take part in a dialogue with a cashier"
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Grammar: Revision of complex sentences (subordinating conjunctions)",
+          "objectifsLesson": [
+            "Identify main and subordinate clauses",
+            "Use subordinating conjunctions"
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Vocabulary: Fraudulent practices and consumer protection resources",
+          "objectifsLesson": [
+            "Use words and expressions related to fraud",
+            "Name consumer protection resources"
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Writing: Consumer protection resources against fraudulent practices",
+          "objectifsLesson": [
+            "Plan and write a coherent composition",
+            "Explain what to do when faced with fraud"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.environment-well-being-and-health-2nd",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Environment, Well-Being and Health",
+      "competenceChapitre": "Communicate about food safety, substance abuse, first aid and accident prevention.",
+      "exercicesChapitre": "Listening and reading comprehension on health and safety; discussions; grammar drills (relative clauses, reported speech, conditionals, present perfect); vocabulary tasks; composition; integration activities, evaluation and remediation.",
+      "lessons": [
+        {
+          "idLesson": "anglais.environment-well-being-and-health.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Listening: Handling, preparing and storing food safely",
+          "objectifsLesson": [
+            "Follow instructions on food safety",
+            "Pick out specific information"
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-well-being-and-health.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Grammar: Relative clauses",
+          "objectifsLesson": [
+            "Use relative pronouns correctly",
+            "Combine sentences with relative clauses"
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-well-being-and-health.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Vocabulary: Handling, preparing and storing food safely",
+          "objectifsLesson": [
+            "Use words and expressions related to food safety",
+            "Give hygiene advice"
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-well-being-and-health.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Speaking: Problems related to drugs, tobacco and alcohol and where to get treatment",
+          "objectifsLesson": [
+            "Exchange information about substance abuse",
+            "Suggest where to seek help"
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-well-being-and-health.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Grammar: Direct and indirect speech",
+          "objectifsLesson": [
+            "Change direct speech into reported speech",
+            "Make the necessary changes"
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-well-being-and-health.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Vocabulary: Drugs, tobacco and alcohol",
+          "objectifsLesson": [
+            "Use words and expressions related to substance abuse",
+            "Describe its effects"
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-well-being-and-health.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Reading: Procedures for simple first aid",
+          "objectifsLesson": [
+            "Understand and order procedures",
+            "Interpret instructions"
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-well-being-and-health.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Grammar: First and second conditionals",
+          "objectifsLesson": [
+            "Form the first and second conditionals",
+            "Distinguish real from hypothetical situations"
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-well-being-and-health.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Vocabulary: Simple first aid",
+          "objectifsLesson": [
+            "Use words and expressions related to first aid",
+            "Explain a first aid procedure"
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-well-being-and-health.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Grammar: Present perfect and present perfect continuous",
+          "objectifsLesson": [
+            "Distinguish the two tenses",
+            "Use them accurately"
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-well-being-and-health.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Vocabulary: Safety measures that prevent accidents and injuries",
+          "objectifsLesson": [
+            "Use words and expressions related to safety",
+            "Describe preventive measures"
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-well-being-and-health.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Writing: Safety signs and measures that prevent accidents and injuries",
+          "objectifsLesson": [
+            "Plan and write a coherent composition",
+            "Explain safety signs and measures"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.citizenship-and-human-rights-2nd",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Citizenship and Human Rights",
+      "competenceChapitre": "Communicate about civic rights and responsibilities, infractions and procedures for reporting crimes.",
+      "exercicesChapitre": "Listening and reading comprehension on rights and the law; debates; grammar drills (phrasal verbs, word order, structures with adjectives, modals of obligation); vocabulary tasks; composition; integration activities, evaluation and remediation.",
+      "lessons": [
+        {
+          "idLesson": "anglais.citizenship-and-human-rights.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Listening: Legal and civic rights and responsibilities",
+          "objectifsLesson": [
+            "Identify rights and responsibilities",
+            "Understand the main ideas of a spoken text"
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Grammar: Phrasal verbs",
+          "objectifsLesson": [
+            "Understand common phrasal verbs",
+            "Use them in context"
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Vocabulary: Legal and civic rights and responsibilities",
+          "objectifsLesson": [
+            "Use words and expressions related to rights",
+            "Discuss civic duties"
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Speaking: Legal rights and obligations in domestic relationships",
+          "objectifsLesson": [
+            "Exchange information about rights and obligations",
+            "Express opinions respectfully"
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Grammar: Word order in simple expressions of purpose",
+          "objectifsLesson": [
+            "Order words correctly",
+            "Express purpose"
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Vocabulary: Rights and obligations in domestic relationships",
+          "objectifsLesson": [
+            "Use words and expressions related to family law",
+            "Describe obligations"
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Reading: Common infractions and legal consequences",
+          "objectifsLesson": [
+            "Skim and scan legal texts",
+            "Relate infractions to consequences"
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Grammar: More difficult structures with adjectives (how + adjective, superlative, too…to)",
+          "objectifsLesson": [
+            "Use how + adjective and superlatives",
+            "Express excess with too…to"
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Vocabulary: Common infractions and legal consequences",
+          "objectifsLesson": [
+            "Use words and expressions related to offences and penalties",
+            "Describe an infraction"
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Grammar: Modals of obligation (should, must, it is advisable to)",
+          "objectifsLesson": [
+            "Express obligation and advice",
+            "Choose the appropriate modal"
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Vocabulary: Procedures for reporting problems and crimes",
+          "objectifsLesson": [
+            "Use words and expressions related to reporting crimes",
+            "Explain a procedure"
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Writing: Procedures for reporting problems and crimes",
+          "objectifsLesson": [
+            "Plan and write a coherent composition",
+            "Present the steps clearly"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.media-and-communication-2nd",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Media and Communication",
+      "competenceChapitre": "Communicate about cyberbullying, critical reading of social media and cybercrime.",
+      "exercicesChapitre": "Listening and reading comprehension on the media; discussions on fact and opinion; general grammar revision; vocabulary tasks; composition and letter writing; integration activities, evaluation and remediation.",
+      "lessons": [
+        {
+          "idLesson": "anglais.media-and-communication.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Listening: Finding out about and coping with cyberbullying",
+          "objectifsLesson": [
+            "Identify the main ideas of texts on cyberbullying",
+            "Suggest ways of coping"
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Grammar: General revision of grammar notions",
+          "objectifsLesson": [
+            "Review the main grammar points",
+            "Correct common errors"
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Vocabulary: Cyberbullying",
+          "objectifsLesson": [
+            "Use words and expressions related to cyberbullying",
+            "Describe a situation and a response"
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Speaking: Fact and opinion, fiction and non-fiction, and point of view in social media",
+          "objectifsLesson": [
+            "Distinguish fact from opinion",
+            "Identify a point of view in a message"
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Grammar: General revision",
+          "objectifsLesson": [
+            "Use previously studied structures accurately",
+            "Identify and correct errors"
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Vocabulary: Fact, opinion and point of view in social media messages",
+          "objectifsLesson": [
+            "Use words and expressions related to media analysis",
+            "Discuss the reliability of a message"
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Grammar: General revision (2)",
+          "objectifsLesson": [
+            "Consolidate the grammar notions studied during the year",
+            "Apply them in context"
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Vocabulary: Detecting cybercrime (scamming and hacking)",
+          "objectifsLesson": [
+            "Use words and expressions related to cybercrime",
+            "Recognise warning signs"
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Writing: Compositions on detecting cybercrime",
+          "objectifsLesson": [
+            "Plan and write a coherent composition",
+            "Give advice against scamming and hacking"
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Grammar: Review of conditionals",
+          "objectifsLesson": [
+            "Use the different types of conditionals",
+            "Express consequences and advice"
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Grammar: Review of adverbs of frequency",
+          "objectifsLesson": [
+            "Use adverbs such as often, rarely and occasionally",
+            "Place them correctly in sentences"
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Writing: Letters about detecting cybercrime",
+          "objectifsLesson": [
+            "Respect the format of a letter",
+            "Explain how to detect cybercrime"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,959 @@
+{
+  "idClasse": "5e",
+  "labelClasse": "Cinquième",
+  "idMatiere": "francais",
+  "labelMatiere": "Français",
+  "iconMatiere": "menu_book",
+  "chapitres": [
+    {
+      "idChapitre": "francais.module-1-la-vie-quotidienne-5e",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Module 1 : La vie quotidienne",
+      "competenceChapitre": "L'élève est capable de raconter un événement de la vie quotidienne en utilisant les temps du récit et un vocabulaire approprié.",
+      "exercicesChapitre": "Exercices d'application sur : Les classes des mots ; La phrase simple ; Les temps du récit ; Le style direct et le style indirect….",
+      "lessons": [
+        {
+          "idLesson": "francais.module-1-la-vie-quotidienne-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les classes des mots",
+          "objectifsLesson": [
+            "Identifier les différentes classes grammaticales (noms, verbes, adjectifs, déterminants, pronoms, prépositions, adverbes, conjonctions).",
+            "Distinguer les mots variables des mots invariables.",
+            "Classer des mots selon leur nature grammaticale."
+          ]
+        },
+        {
+          "idLesson": "francais.module-1-la-vie-quotidienne-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La phrase simple",
+          "objectifsLesson": [
+            "Identifier les constituants essentiels de la phrase simple (sujet, verbe, complément).",
+            "Distinguer phrase verbale et phrase non verbale.",
+            "Transformer une phrase simple en phrase complexe par juxtaposition ou coordination."
+          ]
+        },
+        {
+          "idLesson": "francais.module-1-la-vie-quotidienne-5e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les temps du récit",
+          "objectifsLesson": [
+            "Identifier le passé simple et l'imparfait dans un récit.",
+            "Comprendre la différence entre action ponctuelle (passé simple) et description ou action habituelle (imparfait).",
+            "Utiliser correctement le passé simple et l'imparfait pour raconter un événement passé."
+          ]
+        },
+        {
+          "idLesson": "francais.module-1-la-vie-quotidienne-5e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Le style direct et le style indirect",
+          "objectifsLesson": [
+            "Reconnaître le style direct (guillemets, tirets, verbes de parole).",
+            "Transformer un discours direct en discours indirect en opérant les changements nécessaires (personnes, temps, adverbes).",
+            "Maîtriser l'emploi de la conjonction 'que' pour introduire le discours indirect."
+          ]
+        },
+        {
+          "idLesson": "francais.module-1-la-vie-quotidienne-5e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "L'alphabet phonétique international",
+          "objectifsLesson": [
+            "Connaître les symboles de l'alphabet phonétique international correspondant aux sons du français.",
+            "Lire et écrire la transcription phonétique d'un mot simple.",
+            "Faire le lien entre graphie et phonie pour améliorer sa prononciation et son orthographe."
+          ]
+        },
+        {
+          "idLesson": "francais.module-1-la-vie-quotidienne-5e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Les voyelles, les consonnes, les semi-voyelles",
+          "objectifsLesson": [
+            "Identifier et classer les voyelles orales et nasales.",
+            "Identifier et classer les consonnes (sourdes/sonores).",
+            "Reconnaître les semi-voyelles [j], [w], [ɥ] dans des mots comme 'fille', 'oui', 'lui'."
+          ]
+        },
+        {
+          "idLesson": "francais.module-1-la-vie-quotidienne-5e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "La ponctuation",
+          "objectifsLesson": [
+            "Maîtriser l'emploi des signes de ponctuation forts (point, point d'interrogation, point d'exclamation).",
+            "Maîtriser l'emploi des signes de ponctuation faibles (virgule, point-virgule, deux-points).",
+            "Comprendre le rôle sémantique et syntaxique de la ponctuation."
+          ]
+        },
+        {
+          "idLesson": "francais.module-1-la-vie-quotidienne-5e.l008",
+          "ordreLesson": 8,
+          "titreLesson": "La transcription phonétique",
+          "objectifsLesson": [
+            "Transcrire phonétiquement un court énoncé en français standard.",
+            "Identifier les particularités de prononciation (liaison, élision, enchaînement).",
+            "Utiliser le dictionnaire pour vérifier la prononciation d'un mot."
+          ]
+        },
+        {
+          "idLesson": "francais.module-1-la-vie-quotidienne-5e.l009",
+          "ordreLesson": 9,
+          "titreLesson": "La formation des mots",
+          "objectifsLesson": [
+            "Distinguer racine, préfixe et suffixe.",
+            "Former des mots dérivés par préfixation et suffixation.",
+            "Comprendre le sens d'un mot inconnu à partir de sa formation."
+          ]
+        },
+        {
+          "idLesson": "francais.module-1-la-vie-quotidienne-5e.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Les champs lexicaux (famille et milieu scolaire)",
+          "objectifsLesson": [
+            "Définir la notion de champ lexical.",
+            "Identifier et produire des champs lexicaux relatifs à la famille et au milieu scolaire.",
+            "Utiliser le vocabulaire de la famille et de l'école à bon escient."
+          ]
+        },
+        {
+          "idLesson": "francais.module-1-la-vie-quotidienne-5e.l011",
+          "ordreLesson": 11,
+          "titreLesson": "L'impératif",
+          "objectifsLesson": [
+            "Identifier le mode impératif et ses valeurs (ordre, conseil, interdiction, prière).",
+            "Conjuguer les verbes du 1er, 2ème et 3ème groupe à l'impératif présent.",
+            "Respecter les particularités de l'impératif (absence de sujet, formes particulières pour 'er')."
+          ]
+        },
+        {
+          "idLesson": "francais.module-1-la-vie-quotidienne-5e.l012",
+          "ordreLesson": 12,
+          "titreLesson": "L'infinitif",
+          "objectifsLesson": [
+            "Identifier la forme infinitive des verbes.",
+            "Distinguer l'infinitif en -er, -ir, -oir, -re.",
+            "Employer l'infinitif comme un nom ou après une préposition."
+          ]
+        },
+        {
+          "idLesson": "francais.module-1-la-vie-quotidienne-5e.l013",
+          "ordreLesson": 13,
+          "titreLesson": "La narration : les indicateurs chronologiques",
+          "objectifsLesson": [
+            "Identifier et utiliser les connecteurs temporels (d'abord, ensuite, puis, enfin, soudain, plus tard).",
+            "Organiser les événements d'un récit dans l'ordre chronologique.",
+            "Utiliser les indicateurs de temps pour structurer un récit."
+          ]
+        },
+        {
+          "idLesson": "francais.module-1-la-vie-quotidienne-5e.l014",
+          "ordreLesson": 14,
+          "titreLesson": "Le schéma narratif / Le schéma des actants",
+          "objectifsLesson": [
+            "Identifier les cinq étapes du schéma narratif (situation initiale, élément perturbateur, péripéties, élément de résolution, situation finale).",
+            "Identifier les six actants du schéma actantiel selon Greimas (sujet, objet, destinataire, adjuvant, opposant).",
+            "Appliquer le schéma narratif à la production d'un court récit."
+          ]
+        },
+        {
+          "idLesson": "francais.module-1-la-vie-quotidienne-5e.l015",
+          "ordreLesson": 15,
+          "titreLesson": "Produire un devoir de narration (l'introduction)",
+          "objectifsLesson": [
+            "Rédiger une introduction efficace pour un récit.",
+            "Planter le décor (époque, lieu, personnage) et présenter la situation initiale.",
+            "Créer une attente chez le lecteur."
+          ]
+        },
+        {
+          "idLesson": "francais.module-1-la-vie-quotidienne-5e.l016",
+          "ordreLesson": 16,
+          "titreLesson": "Raconter une histoire",
+          "objectifsLesson": [
+            "Raconter oralement un événement vécu ou une histoire connue de manière cohérente.",
+            "Utiliser un débit et une intonation adaptés pour capter l'attention de l'auditoire.",
+            "Employer les temps du récit (imparfait/passé simple ou passé composé) à l'oral."
+          ]
+        },
+        {
+          "idLesson": "francais.module-1-la-vie-quotidienne-5e.l017",
+          "ordreLesson": 17,
+          "titreLesson": "Lecture méthodique et suivie",
+          "objectifsLesson": [
+            "Lire et analyser des textes variés en rapport avec la vie quotidienne.",
+            "Identifier les caractéristiques d'un récit de vie ou d'une autobiographie.",
+            "Rendre compte oralement ou par écrit de sa lecture suivie."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.module-2-la-vie-socio-culturelle-5e",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Module 2 : La vie socio-culturelle",
+      "competenceChapitre": "L'élève est capable de participer à un débat et d'enrichir une narration par des descriptions et des portraits.",
+      "exercicesChapitre": "Exercices d'application sur : L'accord du verbe avec son sujet ; Les types de phrases ; L'accord de l'adjectif qualificatif ; Verbes d'action / verbes d'état….",
+      "lessons": [
+        {
+          "idLesson": "francais.module-2-la-vie-socio-culturelle-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "L'accord du verbe avec son sujet",
+          "objectifsLesson": [
+            "Appliquer la règle d'accord du verbe avec son sujet (personne, nombre).",
+            "Identifier le sujet même lorsqu'il est inversé ou éloigné du verbe.",
+            "Accorder le verbe avec un sujet collectif ou un sujet composé."
+          ]
+        },
+        {
+          "idLesson": "francais.module-2-la-vie-socio-culturelle-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les types de phrases",
+          "objectifsLesson": [
+            "Distinguer les quatre types de phrases : déclarative, interrogative, impérative, exclamative.",
+            "Connaître les formes de phrases associées (affirmative/négative).",
+            "Utiliser à bon escient les différents types de phrases selon l'intention de communication."
+          ]
+        },
+        {
+          "idLesson": "francais.module-2-la-vie-socio-culturelle-5e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "L'accord de l'adjectif qualificatif",
+          "objectifsLesson": [
+            "Accorder l'adjectif qualificatif en genre et en nombre avec le nom qu'il qualifie.",
+            "Connaître les cas particuliers d'accord des adjectifs de couleur et des adjectifs composés.",
+            "Accorder l'adjectif avec plusieurs noms."
+          ]
+        },
+        {
+          "idLesson": "francais.module-2-la-vie-socio-culturelle-5e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Verbes d'action / verbes d'état",
+          "objectifsLesson": [
+            "Distinguer verbes d'action (expriment un procès) et verbes d'état (expriment un état, attribut du sujet).",
+            "Identifier l'attribut du sujet avec les verbes d'état (être, paraître, sembler, devenir, etc.).",
+            "Transformer une phrase avec un verbe d'état en utilisant un adjectif attribut."
+          ]
+        },
+        {
+          "idLesson": "francais.module-2-la-vie-socio-culturelle-5e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "La phrase complexe (la subordonnée relative sujet)",
+          "objectifsLesson": [
+            "Distinguer phrase simple et phrase complexe.",
+            "Identifier la proposition subordonnée relative et son antécédent.",
+            "Maîtriser l'emploi des pronoms relatifs simples (qui, que, quoi, dont, où) notamment 'qui' et 'que' comme sujets."
+          ]
+        },
+        {
+          "idLesson": "francais.module-2-la-vie-socio-culturelle-5e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Les homophones grammaticaux",
+          "objectifsLesson": [
+            "Distinguer les principaux homophones grammaticaux : a/à, on/ont, son/sont, se/ce, ces/ses, etc.",
+            "Appliquer la méthode de remplacement pour choisir la forme correcte.",
+            "Éviter les erreurs courantes liées aux homophones."
+          ]
+        },
+        {
+          "idLesson": "francais.module-2-la-vie-socio-culturelle-5e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "L'accord du participe passé avec l'auxiliaire 'être'",
+          "objectifsLesson": [
+            "Appliquer la règle d'accord du participe passé conjugué avec l'auxiliaire 'être' (accord en genre et nombre avec le sujet).",
+            "Identifier le sujet du verbe.",
+            "Appliquer cette règle aux verbes pronominaux (cas simples)."
+          ]
+        },
+        {
+          "idLesson": "francais.module-2-la-vie-socio-culturelle-5e.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Le sens propre / Le sens figuré",
+          "objectifsLesson": [
+            "Distinguer le sens propre (sens premier, littéral) du sens figuré (sens imagé).",
+            "Identifier des expressions courantes employées au sens figuré.",
+            "Utiliser le dictionnaire pour vérifier le sens d'une expression."
+          ]
+        },
+        {
+          "idLesson": "francais.module-2-la-vie-socio-culturelle-5e.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Les champs lexicaux relatifs à la vie socio-culturelle",
+          "objectifsLesson": [
+            "Identifier le vocabulaire des loisirs, des fêtes et traditions, des arts et spectacles.",
+            "Utiliser un vocabulaire précis pour décrire une activité culturelle.",
+            "Enrichir son lexique pour commenter une sortie scolaire (musée, théâtre, concert)."
+          ]
+        },
+        {
+          "idLesson": "francais.module-2-la-vie-socio-culturelle-5e.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Le subjonctif",
+          "objectifsLesson": [
+            "Identifier le mode subjonctif et son emploi (souhait, doute, nécessité, émotion).",
+            "Conjuguer les verbes courants au subjonctif présent.",
+            "Construire des phrases avec 'il faut que', 'je veux que', 'bien que' suivis du subjonctif."
+          ]
+        },
+        {
+          "idLesson": "francais.module-2-la-vie-socio-culturelle-5e.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Le conditionnel",
+          "objectifsLesson": [
+            "Identifier le mode conditionnel et ses valeurs (souhait, hypothèse, politesse).",
+            "Conjuguer les verbes au conditionnel présent.",
+            "Construire des phrases hypothétiques avec 'si' suivi de l'imparfait et le conditionnel présent."
+          ]
+        },
+        {
+          "idLesson": "francais.module-2-la-vie-socio-culturelle-5e.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Développer une narration",
+          "objectifsLesson": [
+            "Prolonger un récit en ajoutant des péripéties cohérentes avec la situation initiale.",
+            "Créer une progression dramatique et un effet de tension.",
+            "Respecter l'unité de temps, de lieu et d'action."
+          ]
+        },
+        {
+          "idLesson": "francais.module-2-la-vie-socio-culturelle-5e.l013",
+          "ordreLesson": 13,
+          "titreLesson": "Enrichir la narration (description, portrait, caricature, discours)",
+          "objectifsLesson": [
+            "Rédiger une description d'un lieu ou d'un objet.",
+            "Faire le portrait physique et moral d'un personnage.",
+            "Rédiger un petit discours ou des paroles de personnage pour dynamiser le récit."
+          ]
+        },
+        {
+          "idLesson": "francais.module-2-la-vie-socio-culturelle-5e.l014",
+          "ordreLesson": 14,
+          "titreLesson": "Conclure une narration",
+          "objectifsLesson": [
+            "Rédiger une situation finale cohérente avec le déroulement du récit.",
+            "Apporter une chute (heureuse, malheureuse, ou morale).",
+            "Faire un retour sur le sens du récit (leçon, ouverture)."
+          ]
+        },
+        {
+          "idLesson": "francais.module-2-la-vie-socio-culturelle-5e.l015",
+          "ordreLesson": 15,
+          "titreLesson": "Le débat : stratégies d'écoute et de prise de parole",
+          "objectifsLesson": [
+            "Écouter activement les arguments des autres participants.",
+            "Formuler clairement son opinion et ses arguments.",
+            "Respecter les règles du débat (temps de parole, respect des idées d'autrui)."
+          ]
+        },
+        {
+          "idLesson": "francais.module-2-la-vie-socio-culturelle-5e.l016",
+          "ordreLesson": 16,
+          "titreLesson": "Compte rendu oral et commentaire de l'image",
+          "objectifsLesson": [
+            "Restituer de manière structurée le contenu d'un film, d'une sortie ou d'un texte.",
+            "Décrire et analyser une image fixe ou animée (publicité, photographie, tableau).",
+            "Exprimer son ressenti et son opinion sur une œuvre."
+          ]
+        },
+        {
+          "idLesson": "francais.module-2-la-vie-socio-culturelle-5e.l017",
+          "ordreLesson": 17,
+          "titreLesson": "La récitation : technique de mémorisation et de déclamation",
+          "objectifsLesson": [
+            "Mémoriser un poème ou un extrait de théâtre.",
+            "Maîtriser la respiration, l'articulation et le rythme pour une déclamation expressive.",
+            "Interpréter le texte en respectant la ponctuation et le sens."
+          ]
+        },
+        {
+          "idLesson": "francais.module-2-la-vie-socio-culturelle-5e.l018",
+          "ordreLesson": 18,
+          "titreLesson": "Lecture méthodique et suivie",
+          "objectifsLesson": [
+            "Lire et analyser des textes en rapport avec la vie socio-culturelle.",
+            "Analyser le portrait d'un personnage et la description d'un milieu social.",
+            "Rendre compte de sa lecture suivie à l'oral ou à l'écrit."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.module-3-citoyennete-et-environnement-5e",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Module 3 : Citoyenneté et environnement",
+      "competenceChapitre": "L'élève est capable de défendre un point de vue en construisant une argumentation structurée.",
+      "exercicesChapitre": "Exercices d'application sur : La subordonnée relative ; Les formes de phrases (phrase négative, passive, emphatique) ; Les homophones lexicaux ; L'accord du participe passé avec l'auxiliaire 'avoir'….",
+      "lessons": [
+        {
+          "idLesson": "francais.module-3-citoyennete-et-environnement-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La subordonnée relative",
+          "objectifsLesson": [
+            "Identifier la proposition subordonnée relative et son antécédent.",
+            "Maîtriser l'emploi des pronoms relatifs simples et composés (lequel, auquel, duquel).",
+            "Utiliser la subordonnée relative pour enrichir une phrase."
+          ]
+        },
+        {
+          "idLesson": "francais.module-3-citoyennete-et-environnement-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les formes de phrases (phrase négative, passive, emphatique)",
+          "objectifsLesson": [
+            "Transformer une phrase affirmative en phrase négative.",
+            "Transformer une phrase active en phrase passive (et inversement).",
+            "Construire une phrase emphatique (c'est...qui, c'est...que) pour mettre en valeur un élément."
+          ]
+        },
+        {
+          "idLesson": "francais.module-3-citoyennete-et-environnement-5e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les homophones lexicaux",
+          "objectifsLesson": [
+            "Distinguer les homophones lexicaux (exemples : 'ver', 'verre', 'vert', 'vers' ; 'saut', 'seau', 'sot').",
+            "Utiliser le contexte pour choisir le bon mot.",
+            "Maîtriser l'orthographe lexicale des mots fréquents."
+          ]
+        },
+        {
+          "idLesson": "francais.module-3-citoyennete-et-environnement-5e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "L'accord du participe passé avec l'auxiliaire 'avoir'",
+          "objectifsLesson": [
+            "Appliquer la règle d'accord du participe passé avec l'auxiliaire 'avoir' (accord avec le complément d'objet direct s'il est placé avant).",
+            "Identifier le complément d'objet direct et sa position par rapport au verbe.",
+            "Éviter les erreurs fréquentes d'accord du participe passé."
+          ]
+        },
+        {
+          "idLesson": "francais.module-3-citoyennete-et-environnement-5e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Défendre un point de vue",
+          "objectifsLesson": [
+            "Formuler clairement sa thèse (ce que l'on veut démontrer).",
+            "Produire des arguments pertinents pour soutenir sa thèse.",
+            "Anticiper et réfuter les arguments adverses."
+          ]
+        },
+        {
+          "idLesson": "francais.module-3-citoyennete-et-environnement-5e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Organiser une argumentation : thèse, arguments, exemples, connecteurs logiques",
+          "objectifsLesson": [
+            "Structurer son argumentation en paragraphes distincts.",
+            "Utiliser des connecteurs logiques (donc, car, en effet, cependant, néanmoins, par conséquent).",
+            "Illustrer ses arguments par des exemples concrets."
+          ]
+        },
+        {
+          "idLesson": "francais.module-3-citoyennete-et-environnement-5e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "L'exposé oral",
+          "objectifsLesson": [
+            "Préparer un exposé oral sur un sujet (recherche, plan, notes).",
+            "Présenter l'exposé de manière claire et structurée.",
+            "Gérer son temps de parole et répondre aux questions des auditeurs."
+          ]
+        },
+        {
+          "idLesson": "francais.module-3-citoyennete-et-environnement-5e.l008",
+          "ordreLesson": 8,
+          "titreLesson": "La poésie (rime, rythme, sonorités)",
+          "objectifsLesson": [
+            "Identifier les rimes (suivies, embrassées, croisées) et le rythme dans un poème.",
+            "Repérer les sonorités (allitérations, assonances) et analyser leur effet.",
+            "Lire un poème à voix haute en respectant son rythme."
+          ]
+        },
+        {
+          "idLesson": "francais.module-3-citoyennete-et-environnement-5e.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Synonymes et antonymes",
+          "objectifsLesson": [
+            "Identifier et utiliser des synonymes (mots de sens voisin) pour enrichir son expression.",
+            "Identifier et utiliser des antonymes (mots de sens opposé) pour créer des contrastes.",
+            "Utiliser le dictionnaire des synonymes et des antonymes."
+          ]
+        },
+        {
+          "idLesson": "francais.module-3-citoyennete-et-environnement-5e.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Les champs lexicaux relatifs à la citoyenneté et à l'environnement",
+          "objectifsLesson": [
+            "Maîtriser le vocabulaire de la citoyenneté (droit, devoir, liberté, responsabilité).",
+            "Maîtriser le vocabulaire de l'environnement (pollution, recyclage, développement durable).",
+            "Utiliser ce vocabulaire pour argumenter sur des sujets de société."
+          ]
+        },
+        {
+          "idLesson": "francais.module-3-citoyennete-et-environnement-5e.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Les temps simples de l'indicatif",
+          "objectifsLesson": [
+            "Connaître la conjugaison des temps simples de l'indicatif (présent, imparfait, passé simple, futur simple).",
+            "Identifier la valeur de chaque temps dans un texte.",
+            "Utiliser correctement le présent, l'imparfait et le futur simple."
+          ]
+        },
+        {
+          "idLesson": "francais.module-3-citoyennete-et-environnement-5e.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Le mode participe",
+          "objectifsLesson": [
+            "Identifier le participe présent et le participe passé.",
+            "Distinguer le participe présent de l'adjectif verbal (accord).",
+            "Utiliser le participe passé dans la construction des temps composés."
+          ]
+        },
+        {
+          "idLesson": "francais.module-3-citoyennete-et-environnement-5e.l013",
+          "ordreLesson": 13,
+          "titreLesson": "Lecture méthodique et suivie",
+          "objectifsLesson": [
+            "Lire et analyser des textes argumentatifs en rapport avec la citoyenneté et l'environnement.",
+            "Identifier la thèse, les arguments et les exemples dans un texte argumentatif.",
+            "Rendre compte de sa lecture suivie et faire un exposé sur un ouvrage."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.module-4-vie-economique-5e",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Module 4 : Vie économique",
+      "competenceChapitre": "L'élève est capable de réfuter un point de vue et de produire différents types d'écrits informatifs.",
+      "exercicesChapitre": "Exercices d'application sur : La subordonnée complétive ; La subordonnée circonstancielle (temps, lieu, manière) ; Les degrés de signification de l'adjectif qualificatif (les superlatifs) ; La voix active / la voix passive….",
+      "lessons": [
+        {
+          "idLesson": "francais.module-4-vie-economique-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La subordonnée complétive",
+          "objectifsLesson": [
+            "Identifier la proposition subordonnée complétive introduite par 'que'.",
+            "Distinguer la subordonnée complétive de la subordonnée relative.",
+            "Employer la subordonnée complétive comme complément d'objet direct du verbe principal."
+          ]
+        },
+        {
+          "idLesson": "francais.module-4-vie-economique-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La subordonnée circonstancielle (temps, lieu, manière)",
+          "objectifsLesson": [
+            "Identifier les subordonnées circonstancielles de temps (quand, lorsque, pendant que), de lieu (où) et de manière (comme, ainsi que).",
+            "Comprendre la valeur ajoutée de ces subordonnées dans une phrase complexe.",
+            "Utiliser les conjonctions de subordination appropriées."
+          ]
+        },
+        {
+          "idLesson": "francais.module-4-vie-economique-5e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les degrés de signification de l'adjectif qualificatif (les superlatifs)",
+          "objectifsLesson": [
+            "Identifier les degrés de comparaison (positif, comparatif, superlatif).",
+            "Construire le superlatif absolu et le superlatif relatif.",
+            "Utiliser le superlatif pour exprimer le degré le plus élevé d'une qualité."
+          ]
+        },
+        {
+          "idLesson": "francais.module-4-vie-economique-5e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "La voix active / la voix passive",
+          "objectifsLesson": [
+            "Distinguer une phrase active d'une phrase passive.",
+            "Transformer une phrase active en phrase passive et inversement.",
+            "Comprendre l'effet de style produit par l'utilisation de la voix passive."
+          ]
+        },
+        {
+          "idLesson": "francais.module-4-vie-economique-5e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Les homophones grammaticaux (suite)",
+          "objectifsLesson": [
+            "Distinguer les homophones grammaticaux moins courants : peu/peut/peuvent, près/prêt, tôt/taux, etc.",
+            "Appliquer des astuces mnémotechniques pour éviter les confusions.",
+            "Corriger les erreurs d'homophones dans un texte."
+          ]
+        },
+        {
+          "idLesson": "francais.module-4-vie-economique-5e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Le pluriel des noms",
+          "objectifsLesson": [
+            "Connaître les règles générales de formation du pluriel des noms (ajout de -s, -x).",
+            "Connaître les cas particuliers (noms en -au, -eu, -al, -ail).",
+            "Maîtriser le pluriel des noms composés."
+          ]
+        },
+        {
+          "idLesson": "francais.module-4-vie-economique-5e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Les champs lexicaux relatifs à la vie économique",
+          "objectifsLesson": [
+            "Maîtriser le vocabulaire du travail (métier, salaire, chômage, syndicat).",
+            "Maîtriser le vocabulaire de l'entreprise (production, vente, bénéfice, investissement).",
+            "Maîtriser le vocabulaire de l'économie locale (artisanat, petit commerce, agriculture)."
+          ]
+        },
+        {
+          "idLesson": "francais.module-4-vie-economique-5e.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Les verbes transitifs et intransitifs",
+          "objectifsLesson": [
+            "Distinguer les verbes transitifs (directs ou indirects) des verbes intransitifs.",
+            "Identifier le complément d'objet direct et indirect.",
+            "Utiliser correctement les verbes selon leur construction."
+          ]
+        },
+        {
+          "idLesson": "francais.module-4-vie-economique-5e.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Les verbes du 3ème groupe",
+          "objectifsLesson": [
+            "Identifier les verbes du 3ème groupe (tous les verbes n'appartenant pas au 1er ou au 2ème groupe).",
+            "Connaître la conjugaison des verbes irréguliers les plus courants (aller, venir, faire, dire, pouvoir, vouloir, etc.).",
+            "Employer correctement ces verbes aux temps fondamentaux."
+          ]
+        },
+        {
+          "idLesson": "francais.module-4-vie-economique-5e.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Réfuter un point de vue",
+          "objectifsLesson": [
+            "Identifier les arguments adverses dans un débat.",
+            "Construire une réfutation efficace en utilisant des arguments logiques.",
+            "Employer des connecteurs d'opposition (mais, cependant, au contraire, en revanche)."
+          ]
+        },
+        {
+          "idLesson": "francais.module-4-vie-economique-5e.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Conclure une argumentation",
+          "objectifsLesson": [
+            "Rédiger une conclusion qui rappelle la thèse et résume les arguments principaux.",
+            "Proposer une ouverture ou une solution.",
+            "Utiliser des connecteurs de conclusion (donc, par conséquent, en somme, finalement)."
+          ]
+        },
+        {
+          "idLesson": "francais.module-4-vie-economique-5e.l012",
+          "ordreLesson": 12,
+          "titreLesson": "L'information (article de journal, annonce, lettre, panneau, dépliant, courriel, message de détresse)",
+          "objectifsLesson": [
+            "Identifier les caractéristiques des différents écrits informatifs.",
+            "Rédiger une courte information selon le format attendu (article, annonce, lettre formelle).",
+            "Adapter son style et son vocabulaire au support et au destinataire."
+          ]
+        },
+        {
+          "idLesson": "francais.module-4-vie-economique-5e.l013",
+          "ordreLesson": 13,
+          "titreLesson": "Le débat (approfondissement) et le compte rendu oral",
+          "objectifsLesson": [
+            "Participer activement à un débat en défendant sa position et en réfutant celle des autres.",
+            "Prendre des notes pendant un débat pour en faire un compte rendu oral structuré.",
+            "Synthétiser les différentes positions sans prendre parti."
+          ]
+        },
+        {
+          "idLesson": "francais.module-4-vie-economique-5e.l014",
+          "ordreLesson": 14,
+          "titreLesson": "L'exposé oral et le commentaire de l'image",
+          "objectifsLesson": [
+            "Préparer et présenter un exposé oral sur un sujet économique.",
+            "Analyser une image (graphique, tableau, photographie) à caractère économique.",
+            "Commenter une image en lien avec le thème du module."
+          ]
+        },
+        {
+          "idLesson": "francais.module-4-vie-economique-5e.l015",
+          "ordreLesson": 15,
+          "titreLesson": "Lecture méthodique et suivie",
+          "objectifsLesson": [
+            "Lire et analyser des textes en rapport avec la vie économique.",
+            "Identifier les enjeux économiques et sociaux dans un texte littéraire ou documentaire.",
+            "Rendre compte de sa lecture suivie à l'oral ou à l'écrit."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.module-5-bien-etre-et-sante-5e",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Module 5 : Bien-être et santé",
+      "competenceChapitre": "L'élève est capable de rédiger une lettre et de comprendre les enjeux de la santé et du bien-être.",
+      "exercicesChapitre": "Exercices d'application sur : La phrase déclarative et interrogative ; Les pronoms relatifs ; Les pronoms personnels ; Les registres de langue….",
+      "lessons": [
+        {
+          "idLesson": "francais.module-5-bien-etre-et-sante-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La phrase déclarative et interrogative",
+          "objectifsLesson": [
+            "Maîtriser la construction de la phrase déclarative (affirmation, information).",
+            "Maîtriser les trois formes d'interrogation (intonation, est-ce que, inversion).",
+            "Choisir la forme interrogative appropriée selon le contexte et le registre de langue."
+          ]
+        },
+        {
+          "idLesson": "francais.module-5-bien-etre-et-sante-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les pronoms relatifs",
+          "objectifsLesson": [
+            "Maîtriser l'emploi des pronoms relatifs simples (qui, que, quoi, dont, où).",
+            "Maîtriser l'emploi des pronoms relatifs composés (lequel, auquel, duquel).",
+            "Éviter les répétitions en utilisant les pronoms relatifs."
+          ]
+        },
+        {
+          "idLesson": "francais.module-5-bien-etre-et-sante-5e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les pronoms personnels",
+          "objectifsLesson": [
+            "Identifier et utiliser les pronoms personnels sujets, COD, COI, réfléchis, toniques.",
+            "Maîtriser l'ordre des pronoms dans la phrase (me/te/se/le/la/les/lui/leur/y/en).",
+            "Remplacer un groupe nominal par le pronom personnel approprié."
+          ]
+        },
+        {
+          "idLesson": "francais.module-5-bien-etre-et-sante-5e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Les registres de langue",
+          "objectifsLesson": [
+            "Distinguer les trois registres de langue (familier, courant, soutenu).",
+            "Reconnaître les marques lexicales et syntaxiques de chaque registre.",
+            "Adapter son registre de langue à la situation de communication."
+          ]
+        },
+        {
+          "idLesson": "francais.module-5-bien-etre-et-sante-5e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Le pluriel des noms en 'au' et en 'eu'",
+          "objectifsLesson": [
+            "Appliquer la règle de formation du pluriel des noms se terminant par '-au' et '-eu' (ajout de -x).",
+            "Connaître les exceptions (pneus, bleus, etc.).",
+            "Écrire correctement ces noms au pluriel."
+          ]
+        },
+        {
+          "idLesson": "francais.module-5-bien-etre-et-sante-5e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Les homophones lexicaux (suite)",
+          "objectifsLesson": [
+            "Distinguer les homophones lexicaux courants (aile/elle, père/paire/par, mer/mère/maire).",
+            "Utiliser le dictionnaire pour lever les ambigüités.",
+            "Éviter les erreurs fréquentes à l'écrit."
+          ]
+        },
+        {
+          "idLesson": "francais.module-5-bien-etre-et-sante-5e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Les temps du subjonctif",
+          "objectifsLesson": [
+            "Connaître la conjugaison du subjonctif présent et passé.",
+            "Identifier les emplois du subjonctif (souhait, doute, nécessité, émotion).",
+            "Utiliser le subjonctif après les conjonctions comme 'bien que', 'pour que', 'afin que'."
+          ]
+        },
+        {
+          "idLesson": "francais.module-5-bien-etre-et-sante-5e.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Les verbes du 3ème groupe (approfondissement)",
+          "objectifsLesson": [
+            "Maîtriser la conjugaison des verbes irréguliers du 3ème groupe aux temps fondamentaux.",
+            "Connaître les particularités de conjugaison des verbes en -aindre, -eindre, -oindre.",
+            "Employer correctement les verbes comme 'résoudre', 'conclure', 'coudre'."
+          ]
+        },
+        {
+          "idLesson": "francais.module-5-bien-etre-et-sante-5e.l009",
+          "ordreLesson": 9,
+          "titreLesson": "La lettre privée",
+          "objectifsLesson": [
+            "Identifier les éléments constitutifs d'une lettre privée (lieu, date, formule d'appel, corps de la lettre, formule de politesse, signature).",
+            "Rédiger une lettre personnelle pour raconter des nouvelles ou exprimer des sentiments.",
+            "Adapter le ton et le vocabulaire selon le destinataire."
+          ]
+        },
+        {
+          "idLesson": "francais.module-5-bien-etre-et-sante-5e.l010",
+          "ordreLesson": 10,
+          "titreLesson": "La lettre officielle",
+          "objectifsLesson": [
+            "Identifier les codes de la lettre officielle (en-tête, objet, références, formules impersonnelles).",
+            "Rédiger une lettre de demande (information, rendez-vous, stage).",
+            "Utiliser un vocabulaire soutenu et des tournures impersonnelles."
+          ]
+        },
+        {
+          "idLesson": "francais.module-5-bien-etre-et-sante-5e.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Le débat et les stratégies d'écoute et de prise de parole",
+          "objectifsLesson": [
+            "Approfondir les techniques d'écoute active (reformulation, questions de clarification).",
+            "Gérer son temps de parole et respecter celui des autres.",
+            "Argumenter de manière structurée et convaincante."
+          ]
+        },
+        {
+          "idLesson": "francais.module-5-bien-etre-et-sante-5e.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Les techniques d'écoute et la dramatisation",
+          "objectifsLesson": [
+            "Pratiquer l'écoute active dans des situations de communication variées.",
+            "Jouer une courte saynète sur un thème lié à la santé (consultation médicale, prévention).",
+            "Maîtriser l'intonation et le langage non verbal pour incarner un personnage."
+          ]
+        },
+        {
+          "idLesson": "francais.module-5-bien-etre-et-sante-5e.l013",
+          "ordreLesson": 13,
+          "titreLesson": "Lecture méthodique et suivie",
+          "objectifsLesson": [
+            "Lire et analyser des textes en rapport avec le bien-être et la santé.",
+            "Identifier les enjeux sanitaires dans un texte littéraire ou documentaire.",
+            "Rendre compte de sa lecture suivie et échanger avec ses camarades."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.module-6-media-et-communication-5e",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Module 6 : Média et communication",
+      "competenceChapitre": "L'élève est capable de comprendre et de produire des textes médiatiques variés.",
+      "exercicesChapitre": "Exercices d'application sur : La voix pronominale ; La subordonnée circonstancielle (cause, conséquence, but) ; La phrase exclamative et impérative ; Les négations particulières….",
+      "lessons": [
+        {
+          "idLesson": "francais.module-6-media-et-communication-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La voix pronominale",
+          "objectifsLesson": [
+            "Identifier les verbes pronominaux et les conjuguer aux temps simples.",
+            "Distinguer les verbes pronominaux réfléchis, réciproques et subjectifs.",
+            "Maîtriser l'accord du participe passé des verbes pronominaux."
+          ]
+        },
+        {
+          "idLesson": "francais.module-6-media-et-communication-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La subordonnée circonstancielle (cause, conséquence, but)",
+          "objectifsLesson": [
+            "Identifier les subordonnées circonstancielles de cause (parce que, puisque), de conséquence (si bien que, de sorte que), de but (pour que, afin que).",
+            "Utiliser les conjonctions de subordination appropriées.",
+            "Enrichir ses phrases en exprimant des relations logiques complexes."
+          ]
+        },
+        {
+          "idLesson": "francais.module-6-media-et-communication-5e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La phrase exclamative et impérative",
+          "objectifsLesson": [
+            "Maîtriser la construction de la phrase exclamative (sentiment, jugement).",
+            "Maîtriser la construction de la phrase impérative (ordre, conseil, interdiction).",
+            "Utiliser ces types de phrases pour exprimer des émotions ou donner des instructions."
+          ]
+        },
+        {
+          "idLesson": "francais.module-6-media-et-communication-5e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Les négations particulières",
+          "objectifsLesson": [
+            "Identifier et utiliser les négations restrictives (ne...que).",
+            "Identifier et utiliser les négations absolues (ne...aucun, ne...personne, ne...rien, ne...nulle part).",
+            "Identifier et utiliser les négations composées (ne...plus, ne...guère, ne...jamais)."
+          ]
+        },
+        {
+          "idLesson": "francais.module-6-media-et-communication-5e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Le pluriel des mots composés",
+          "objectifsLesson": [
+            "Appliquer les règles de formation du pluriel des noms composés.",
+            "Identifier la nature des éléments composant le mot (nom+nom, nom+adjectif, verbe+nom, etc.).",
+            "Écrire correctement les mots composés au pluriel."
+          ]
+        },
+        {
+          "idLesson": "francais.module-6-media-et-communication-5e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Le pluriel des adjectifs de couleur",
+          "objectifsLesson": [
+            "Appliquer la règle d'invariabilité des adjectifs de couleur issus de noms (marron, orange, cerise).",
+            "Accorder les adjectifs de couleur simples (vert, bleu, rouge, jaune, noir, blanc).",
+            "Accorder les adjectifs de couleur composés (bleu clair, vert foncé, etc.)."
+          ]
+        },
+        {
+          "idLesson": "francais.module-6-media-et-communication-5e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Le sens propre / le sens figuré (approfondissement)",
+          "objectifsLesson": [
+            "Approfondir la distinction entre sens propre et sens figuré.",
+            "Identifier les figures de style fondées sur le sens figuré (métaphore, comparaison, personnification).",
+            "Utiliser le sens figuré pour enrichir son expression écrite et orale."
+          ]
+        },
+        {
+          "idLesson": "francais.module-6-media-et-communication-5e.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Les champs lexicaux relatifs aux médias et à la communication",
+          "objectifsLesson": [
+            "Maîtriser le vocabulaire de la presse (journal, article, une, rubrique, éditorial).",
+            "Maîtriser le vocabulaire de l'audiovisuel (émission, reportage, journal télévisé, interview).",
+            "Maîtriser le vocabulaire des nouvelles technologies (réseaux sociaux, messagerie, internet)."
+          ]
+        },
+        {
+          "idLesson": "francais.module-6-media-et-communication-5e.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Le mode impératif et le mode infinitif (approfondissement)",
+          "objectifsLesson": [
+            "Conjuguer tous les verbes à l'impératif présent et passé.",
+            "Employer l'impératif dans des contextes variés (recette, notice, conseil).",
+            "Utiliser l'infinitif pour exprimer un ordre (Ne pas fumer) ou une intention."
+          ]
+        },
+        {
+          "idLesson": "francais.module-6-media-et-communication-5e.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Le reportage et le texte publicitaire",
+          "objectifsLesson": [
+            "Identifier les caractéristiques du reportage (témoignage, enquête, style vivant).",
+            "Identifier les caractéristiques du texte publicitaire (slogan, argumentaire, incitation à l'achat).",
+            "Rédiger un court reportage ou un petit texte publicitaire."
+          ]
+        },
+        {
+          "idLesson": "francais.module-6-media-et-communication-5e.l011",
+          "ordreLesson": 11,
+          "titreLesson": "L'information (article de journal, communiqué, avis, annonce, dépliant, courrier électronique)",
+          "objectifsLesson": [
+            "Produire un article de journal simple (titre, chapô, corps de l'article).",
+            "Rédiger un communiqué de presse, un avis ou une annonce.",
+            "Rédiger un courrier électronique formel ou informel selon le contexte."
+          ]
+        },
+        {
+          "idLesson": "francais.module-6-media-et-communication-5e.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Le dessin (la caricature)",
+          "objectifsLesson": [
+            "Analyser une caricature en identifiant les éléments déformés et le message véhiculé.",
+            "Comprendre le rôle satirique et critique de la caricature dans les médias.",
+            "Réaliser une petite caricature pour illustrer un fait d'actualité."
+          ]
+        },
+        {
+          "idLesson": "francais.module-6-media-et-communication-5e.l013",
+          "ordreLesson": 13,
+          "titreLesson": "Lecture méthodique et suivie",
+          "objectifsLesson": [
+            "Lire et analyser des textes médiatiques variés (presse, publicité, reportage).",
+            "Identifier les biais et le point de vue de l'auteur dans un article de presse.",
+            "Rendre compte de sa lecture suivie et la mettre en lien avec l'actualité."
+          ]
+        }
+      ]
+    }
+  ]
+}

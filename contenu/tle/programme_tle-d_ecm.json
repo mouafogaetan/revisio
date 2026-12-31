@@ -1,0 +1,188 @@
+{
+  "idClasse": "tle-d",
+  "labelClasse": "Terminale D",
+  "idMatiere": "ecm",
+  "labelMatiere": "Éducation Civique et Morale",
+  "iconMatiere": "public",
+  "chapitres": [
+    {
+      "idChapitre": "ecm.les-principes-de-la-diplomatie-camerounaise-tle",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Les principes de la diplomatie camerounaise",
+      "competenceChapitre": "Analyser les concepts des relations internationales et les principes qui guident la diplomatie camerounaise.",
+      "exercicesChapitre": "Questions de définitions ; classement des acteurs et des formes de coopération ; analyse de documents ; débat sur l'assistance humanitaire ; production écrite.",
+      "lessons": [
+        {
+          "idLesson": "ecm.les-principes-de-la-diplomatie-camerounaise-tle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Le concept de relations internationales",
+          "objectifsLesson": [
+            "Définir les relations internationales",
+            "Distinguer les principaux acteurs (États, ONG, organisations internationales)",
+            "Analyser les domaines de coopération (économique, culturel, militaire, sportif)"
+          ]
+        },
+        {
+          "idLesson": "ecm.les-principes-de-la-diplomatie-camerounaise-tle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les aspects et les formes de la coopération internationale",
+          "objectifsLesson": [
+            "Identifier les types de coopération (bilatérale, multilatérale, décentralisée)",
+            "Analyser leurs domaines d'application",
+            "Comprendre l'importance des échanges entre les peuples"
+          ]
+        },
+        {
+          "idLesson": "ecm.les-principes-de-la-diplomatie-camerounaise-tle.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Dossier : L'assistance humanitaire",
+          "objectifsLesson": [
+            "Discuter du rôle du Cameroun dans l'assistance humanitaire",
+            "Analyser les enjeux liés à l'aide internationale"
+          ]
+        },
+        {
+          "idLesson": "ecm.les-principes-de-la-diplomatie-camerounaise-tle.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Les principes de la diplomatie camerounaise",
+          "objectifsLesson": [
+            "Énoncer et expliquer les grands principes de l'action extérieure du Cameroun",
+            "Analyser la place du Cameroun sur la scène internationale"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "ecm.le-cameroun-dans-la-cooperation-multilaterale-tle",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Le Cameroun dans la coopération multilatérale",
+      "competenceChapitre": "Évaluer l'engagement du Cameroun auprès de ses partenaires et au sein des organisations internationales et régionales.",
+      "exercicesChapitre": "Questions de cours ; analyse de documents ; tableaux comparatifs des partenariats ; études de cas sur la gestion des conflits ; débats ; correction de texte ; production écrite.",
+      "lessons": [
+        {
+          "idLesson": "ecm.le-cameroun-dans-la-cooperation-multilaterale-tle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Le Cameroun et l'Organisation des Nations Unies",
+          "objectifsLesson": [
+            "Décrire la place du Cameroun au sein de l'ONU",
+            "Analyser la coopération entre le Cameroun et les institutions de l'ONU"
+          ]
+        },
+        {
+          "idLesson": "ecm.le-cameroun-dans-la-cooperation-multilaterale-tle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Dossier : La participation du Cameroun dans les missions des Nations Unies",
+          "objectifsLesson": [
+            "Identifier les missions des Nations Unies auxquelles le Cameroun participe",
+            "Analyser la contribution du Cameroun au maintien de la paix"
+          ]
+        },
+        {
+          "idLesson": "ecm.le-cameroun-dans-la-cooperation-multilaterale-tle.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Le Cameroun et l'Organisation internationale de la Francophonie, le Commonwealth et la Conférence des États islamiques",
+          "objectifsLesson": [
+            "Expliquer l'importance de l'appartenance du Cameroun à ces organisations",
+            "Analyser les avantages de la Francophonie et du Commonwealth",
+            "Présenter la Conférence des États islamiques, devenue Organisation de la coopération islamique, et la place du Cameroun en son sein"
+          ]
+        },
+        {
+          "idLesson": "ecm.le-cameroun-dans-la-cooperation-multilaterale-tle.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Le Cameroun et la France, le Cameroun et la Grande-Bretagne",
+          "objectifsLesson": [
+            "Analyser les relations du Cameroun avec ses deux anciennes puissances tutélaires",
+            "Comparer ces deux relations"
+          ]
+        },
+        {
+          "idLesson": "ecm.le-cameroun-dans-la-cooperation-multilaterale-tle.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Le Cameroun et les pays asiatiques : la Chine, le Japon",
+          "objectifsLesson": [
+            "Caractériser les relations de coopération du Cameroun avec la Chine et le Japon",
+            "Identifier les principaux domaines de partenariat",
+            "Évaluer les avantages et les limites de ces partenariats"
+          ]
+        },
+        {
+          "idLesson": "ecm.le-cameroun-dans-la-cooperation-multilaterale-tle.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Le Cameroun et les pays d'Amérique : USA, Brésil",
+          "objectifsLesson": [
+            "Caractériser les relations de coopération du Cameroun avec les États-Unis et le Brésil",
+            "Identifier les principaux domaines de partenariat",
+            "Évaluer les retombées de ces relations pour le Cameroun"
+          ]
+        },
+        {
+          "idLesson": "ecm.le-cameroun-dans-la-cooperation-multilaterale-tle.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Dossier : L'aide au développement",
+          "objectifsLesson": [
+            "Évaluer les avantages et les limites de l'aide au développement pour le Cameroun",
+            "Analyser les effets pervers de l'aide"
+          ]
+        },
+        {
+          "idLesson": "ecm.le-cameroun-dans-la-cooperation-multilaterale-tle.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Le Cameroun et l'Union africaine",
+          "objectifsLesson": [
+            "Analyser l'historique et les objectifs de l'Union africaine",
+            "Situer le rôle et l'engagement du Cameroun au sein de l'Union africaine"
+          ]
+        },
+        {
+          "idLesson": "ecm.le-cameroun-dans-la-cooperation-multilaterale-tle.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Le Cameroun dans sa sous-région",
+          "objectifsLesson": [
+            "Montrer l'importance de l'intégration sous-régionale (CEMAC, CEEAC) pour le développement et la stabilité du Cameroun",
+            "Analyser les réalisations de la CEMAC"
+          ]
+        },
+        {
+          "idLesson": "ecm.le-cameroun-dans-la-cooperation-multilaterale-tle.l010",
+          "ordreLesson": 10,
+          "titreLesson": "TD : La contribution du Cameroun dans la gestion des conflits en Afrique",
+          "objectifsLesson": [
+            "Analyser des cas concrets d'implication du Cameroun dans la résolution des crises",
+            "Évaluer le rôle du Cameroun dans la médiation et le maintien de la paix"
+          ]
+        },
+        {
+          "idLesson": "ecm.le-cameroun-dans-la-cooperation-multilaterale-tle.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Dossier : Les problèmes du Cameroun dans les relations internationales",
+          "objectifsLesson": [
+            "Identifier et discuter des difficultés du Cameroun sur la scène internationale",
+            "Analyser les enjeux liés à la dépendance économique"
+          ]
+        },
+        {
+          "idLesson": "ecm.le-cameroun-dans-la-cooperation-multilaterale-tle.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Le Cameroun et l'Union européenne",
+          "objectifsLesson": [
+            "Caractériser les relations de coopération entre le Cameroun et l'Union européenne",
+            "Identifier les accords et les domaines de partenariat"
+          ]
+        },
+        {
+          "idLesson": "ecm.le-cameroun-dans-la-cooperation-multilaterale-tle.l013",
+          "ordreLesson": 13,
+          "titreLesson": "Dossier : Le COPAX (Conseil de paix et de sécurité de l'Afrique centrale)",
+          "objectifsLesson": [
+            "Présenter le COPAX, ses missions et ses organes",
+            "Analyser son rôle dans la prévention et la gestion des conflits en Afrique centrale",
+            "Situer la contribution du Cameroun au sein du COPAX"
+          ]
+        }
+      ]
+    }
+  ]
+}

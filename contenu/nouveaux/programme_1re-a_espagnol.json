@@ -1,0 +1,202 @@
+{
+  "idClasse": "1re-a",
+  "labelClasse": "Première A",
+  "idMatiere": "espagnol",
+  "labelMatiere": "Espagnol",
+  "iconMatiere": "translate",
+  "chapitres": [
+    {
+      "idChapitre": "espagnol.primer-trimestre-septiembre-noviembre-1ere-a",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Primer trimestre (Septiembre – Noviembre)",
+      "competenceChapitre": "Reflexionar sobre la vida familiar, los problemas sociales y el medio ambiente.",
+      "exercicesChapitre": "Exercices d'application sur : Presentación de las familias y conflictos familiares ; Los vicios sociales ; Estatuto y problemas de la mujer ; Polución, protección del medio ambiente y gestión de la energía….",
+      "lessons": [
+        {
+          "idLesson": "espagnol.primer-trimestre-septiembre-noviembre-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Presentación de las familias y conflictos familiares",
+          "objectifsLesson": [
+            "Presentar a los miembros de la familia.",
+            "Describir las relaciones familiares.",
+            "Expresar y analizar conflictos entre padres e hijos (como en el texto FELICITAS en alemán, adaptado al español)."
+          ]
+        },
+        {
+          "idLesson": "espagnol.primer-trimestre-septiembre-noviembre-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Los vicios sociales",
+          "objectifsLesson": [
+            "Identificar y describir problemas sociales (delincuencia, drogadicción, etc.).",
+            "Expresar opiniones sobre estos problemas."
+          ]
+        },
+        {
+          "idLesson": "espagnol.primer-trimestre-septiembre-noviembre-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Estatuto y problemas de la mujer",
+          "objectifsLesson": [
+            "Hablar sobre el papel de la mujer en la sociedad.",
+            "Analizar problemas como la violencia de género, el matrimonio precoz (relacionado con el texto de Malala)."
+          ]
+        },
+        {
+          "idLesson": "espagnol.primer-trimestre-septiembre-noviembre-1ere-a.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Polución, protección del medio ambiente y gestión de la energía",
+          "objectifsLesson": [
+            "Describir los problemas ambientales (basura plástica, contaminación).",
+            "Proponer soluciones para proteger el medio ambiente."
+          ]
+        },
+        {
+          "idLesson": "espagnol.primer-trimestre-septiembre-noviembre-1ere-a.l005",
+          "ordreLesson": 5,
+          "titreLesson": "El impacto de los cambios climáticos en la salud",
+          "objectifsLesson": [
+            "Relacionar el clima con la salud (enfermedades como el cólera, paludismo).",
+            "Explicar las consecuencias del calentamiento global."
+          ]
+        },
+        {
+          "idLesson": "espagnol.primer-trimestre-septiembre-noviembre-1ere-a.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Ocio y deportes",
+          "objectifsLesson": [
+            "Hablar sobre actividades de ocio.",
+            "Describir los beneficios del deporte para la salud."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "espagnol.segundo-trimestre-noviembre-enero-1ere-a",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Segundo trimestre (Noviembre – Enero)",
+      "competenceChapitre": "Reflexionar sobre la cultura, el patrimonio, las actividades económicas y los problemas del mundo rural.",
+      "exercicesChapitre": "Exercices d'application sur : Problemas identitarios, culturales, religiosos e integración social ; Cultura y preservación del patrimonio ; Problemas del mundo rural ; Las actividades económicas y sociedad de consumo….",
+      "lessons": [
+        {
+          "idLesson": "espagnol.segundo-trimestre-noviembre-enero-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Problemas identitarios, culturales, religiosos e integración social",
+          "objectifsLesson": [
+            "Analizar los problemas de identidad y convivencia.",
+            "Discutir sobre el tribalismo y sus consecuencias."
+          ]
+        },
+        {
+          "idLesson": "espagnol.segundo-trimestre-noviembre-enero-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Cultura y preservación del patrimonio",
+          "objectifsLesson": [
+            "Definir el patrimonio cultural.",
+            "Proponer medidas para preservar el patrimonio camerunés."
+          ]
+        },
+        {
+          "idLesson": "espagnol.segundo-trimestre-noviembre-enero-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Problemas del mundo rural",
+          "objectifsLesson": [
+            "Identificar los problemas ecológicos y económicos de las zonas rurales.",
+            "Proponer soluciones para el bienestar de la población."
+          ]
+        },
+        {
+          "idLesson": "espagnol.segundo-trimestre-noviembre-enero-1ere-a.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Las actividades económicas y sociedad de consumo",
+          "objectifsLesson": [
+            "Describir actividades económicas (turismo, comercio).",
+            "Analizar las ventajas y desventajas del turismo (relacionado con el texto sobre turismo)."
+          ]
+        },
+        {
+          "idLesson": "espagnol.segundo-trimestre-noviembre-enero-1ere-a.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Los intercambios comerciales",
+          "objectifsLesson": [
+            "Hablar sobre el comercio nacional e internacional.",
+            "Discutir los beneficios de la producción local."
+          ]
+        },
+        {
+          "idLesson": "espagnol.segundo-trimestre-noviembre-enero-1ere-a.l006",
+          "ordreLesson": 6,
+          "titreLesson": "El turismo",
+          "objectifsLesson": [
+            "Describir las ventajas y desventajas del turismo.",
+            "Expresar opiniones sobre el impacto del turismo en el medio ambiente."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "espagnol.tercer-trimestre-enero-marzo-1ere-a",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Tercer trimestre (Enero – Marzo)",
+      "competenceChapitre": "Reflexionar sobre los medios de comunicación, la educación, la inmigración y la corrupción.",
+      "exercicesChapitre": "Exercices d'application sur : Medios de comunicación y oportunidades ; Utilización responsable de los medios de comunicación ; Correspondencia – la carta formal ; Correspondencia – la carta informal….",
+      "lessons": [
+        {
+          "idLesson": "espagnol.tercer-trimestre-enero-marzo-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Medios de comunicación y oportunidades",
+          "objectifsLesson": [
+            "Analizar el papel de los medios de comunicación.",
+            "Distinguir entre información fiable y desinformación."
+          ]
+        },
+        {
+          "idLesson": "espagnol.tercer-trimestre-enero-marzo-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Utilización responsable de los medios de comunicación",
+          "objectifsLesson": [
+            "Discutir sobre el uso responsable de las redes sociales.",
+            "Reflexionar sobre los peligros de la desinformación."
+          ]
+        },
+        {
+          "idLesson": "espagnol.tercer-trimestre-enero-marzo-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Correspondencia – la carta formal",
+          "objectifsLesson": [
+            "Escribir una carta formal (solicitud, reclamación).",
+            "Utilizar las fórmulas de cortesía adecuadas."
+          ]
+        },
+        {
+          "idLesson": "espagnol.tercer-trimestre-enero-marzo-1ere-a.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Correspondencia – la carta informal",
+          "objectifsLesson": [
+            "Escribir una carta o correo electrónico a un amigo.",
+            "Dar noticias y describir experiencias personales."
+          ]
+        },
+        {
+          "idLesson": "espagnol.tercer-trimestre-enero-marzo-1ere-a.l005",
+          "ordreLesson": 5,
+          "titreLesson": "La corrupción en el ámbito profesional",
+          "objectifsLesson": [
+            "Definir la corrupción y sus consecuencias.",
+            "Proponer soluciones para combatir la corrupción."
+          ]
+        },
+        {
+          "idLesson": "espagnol.tercer-trimestre-enero-marzo-1ere-a.l006",
+          "ordreLesson": 6,
+          "titreLesson": "La inmigración clandestina",
+          "objectifsLesson": [
+            "Analizar las causas y consecuencias de la emigración clandestina.",
+            "Proponer soluciones para erradicar este fenómeno."
+          ]
+        }
+      ]
+    }
+  ]
+}

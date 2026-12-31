@@ -1,0 +1,629 @@
+{
+  "idClasse": "tle-c",
+  "labelClasse": "Terminale C",
+  "idMatiere": "physique",
+  "labelMatiere": "Physique",
+  "iconMatiere": "bolt",
+  "chapitres": [
+    {
+      "idChapitre": "physique.mesures-et-incertitudes",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Rappels sur les mesures et incertitudes",
+      "competenceChapitre": "Évaluer et exprimer l'incertitude associée à une mesure.",
+      "exercicesChapitre": "Identification des types d'erreurs ; calculs d'incertitudes absolues et relatives ; écriture d'un résultat avec les chiffres significatifs ; exploitation de séries de mesures.",
+      "lessons": [
+        {
+          "idLesson": "physique.mesures-et-incertitudes.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Erreur et incertitude sur la mesure",
+          "objectifsLesson": [
+            "Distinguer erreurs systématiques et aléatoires",
+            "Calculer les incertitudes absolue et relative",
+            "Exprimer correctement le résultat d'une mesure"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.equations-aux-dimensions",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Équations aux dimensions",
+      "competenceChapitre": "Utiliser l'analyse dimensionnelle pour vérifier et établir des relations physiques.",
+      "exercicesChapitre": "Détermination de la dimension et de l'unité de grandeurs ; vérification de l'homogénéité de formules ; recherche des exposants d'une loi.",
+      "lessons": [
+        {
+          "idLesson": "physique.equations-aux-dimensions.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Dimensions d'une grandeur et homogénéité d'une relation",
+          "objectifsLesson": [
+            "Utiliser les unités du Système international",
+            "Déterminer la dimension d'une grandeur",
+            "Vérifier l'homogénéité d'une relation"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.interaction-gravitationnelle",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Interaction gravitationnelle",
+      "competenceChapitre": "Exploiter la loi de l'attraction universelle et la notion de champ de gravitation.",
+      "exercicesChapitre": "Calculs de forces gravitationnelles ; représentation de vecteurs force et champ ; variation du champ avec l'altitude ; recherche de points d'équilibre.",
+      "lessons": [
+        {
+          "idLesson": "physique.interaction-gravitationnelle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Force de gravitation et loi d'attraction universelle",
+          "objectifsLesson": [
+            "Énoncer la loi de l'attraction universelle",
+            "Représenter et calculer la force entre deux corps"
+          ]
+        },
+        {
+          "idLesson": "physique.interaction-gravitationnelle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Champ de gravitation",
+          "objectifsLesson": [
+            "Définir le champ de gravitation",
+            "Calculer le champ créé par une masse ponctuelle ou sphérique",
+            "Exprimer sa variation avec l'altitude"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.interaction-electrique",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Interaction électrique",
+      "competenceChapitre": "Analyser les interactions entre charges électriques et caractériser le champ électrostatique.",
+      "exercicesChapitre": "Interprétation d'expériences d'électrisation ; application de la loi de Coulomb ; composition vectorielle de forces et de champs ; calcul du champ et de la tension dans un condensateur plan.",
+      "lessons": [
+        {
+          "idLesson": "physique.interaction-electrique.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Charge électrique, électrisation et loi de Coulomb",
+          "objectifsLesson": [
+            "Décrire les modes d'électrisation",
+            "Énoncer la loi de Coulomb",
+            "Calculer et représenter les forces électrostatiques"
+          ]
+        },
+        {
+          "idLesson": "physique.interaction-electrique.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Champ électrostatique et champ à l'intérieur d'un condensateur",
+          "objectifsLesson": [
+            "Définir le champ électrostatique",
+            "Calculer le champ créé par des charges ponctuelles",
+            "Caractériser le champ uniforme d'un condensateur plan et utiliser E = U/d"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.interaction-magnetique",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Interaction magnétique",
+      "competenceChapitre": "Caractériser le champ magnétique et les forces électromagnétiques.",
+      "exercicesChapitre": "Représentation de lignes de champ ; détermination du sens par les règles d'orientation ; calculs du champ créé par des conducteurs ; forces de Laplace et de Lorentz.",
+      "lessons": [
+        {
+          "idLesson": "physique.interaction-magnetique.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Force magnétique et champ magnétique créé par un courant",
+          "objectifsLesson": [
+            "Mettre en évidence la force magnétique",
+            "Caractériser le champ magnétique",
+            "Calculer le champ créé par un fil, une bobine et un solénoïde"
+          ]
+        },
+        {
+          "idLesson": "physique.interaction-magnetique.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Interaction entre conducteurs parcourus par des courants et force de Lorentz",
+          "objectifsLesson": [
+            "Appliquer la loi de Laplace",
+            "Calculer la force entre deux conducteurs parallèles",
+            "Déterminer les caractéristiques de la force de Lorentz"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.lois-de-newton",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Les lois de Newton sur le mouvement",
+      "competenceChapitre": "Décrire un mouvement et appliquer les lois de Newton.",
+      "exercicesChapitre": "Calculs de vecteurs vitesse et accélération ; choix du référentiel et bilan des forces ; application des théorèmes de la dynamique à des solides.",
+      "lessons": [
+        {
+          "idLesson": "physique.lois-de-newton.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Paramètres cinématiques, lois de Newton et dynamique des solides",
+          "objectifsLesson": [
+            "Définir les vecteurs position, vitesse et accélération",
+            "Énoncer les trois lois de Newton",
+            "Appliquer le théorème du centre d'inertie à un solide"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.mouvements-dans-le-champ-de-pesanteur",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Application des lois de Newton aux mouvements dans un champ de pesanteur",
+      "competenceChapitre": "Appliquer les lois de Newton à des mouvements rectilignes, paraboliques et circulaires.",
+      "exercicesChapitre": "Chute verticale et tirs de projectiles ; pendule conique ; virages relevés ; vitesse, période et altitude de satellites.",
+      "lessons": [
+        {
+          "idLesson": "physique.mouvements-dans-le-champ-de-pesanteur.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Mouvement rectiligne",
+          "objectifsLesson": [
+            "Étudier la chute verticale d'un solide",
+            "Établir les équations horaires",
+            "Déterminer vitesses, durées et altitudes"
+          ]
+        },
+        {
+          "idLesson": "physique.mouvements-dans-le-champ-de-pesanteur.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Mouvement plan",
+          "objectifsLesson": [
+            "Établir les équations horaires d'un projectile",
+            "Déterminer l'équation de la trajectoire",
+            "Calculer la portée et la flèche"
+          ]
+        },
+        {
+          "idLesson": "physique.mouvements-dans-le-champ-de-pesanteur.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Pendule conique, véhicule dans un virage et satellite",
+          "objectifsLesson": [
+            "Étudier le pendule conique",
+            "Déterminer les conditions de circulation dans un virage",
+            "Calculer la vitesse et la période d'un satellite"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.mouvements-de-particules-chargees",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Application des lois de Newton aux mouvements des particules chargées",
+      "competenceChapitre": "Prévoir le mouvement d'une particule chargée dans un champ électrique ou magnétique uniforme.",
+      "exercicesChapitre": "Équations horaires et déviation dans un champ électrique ; rayon et période dans un champ magnétique ; applications (oscilloscope, spectrographe de masse, cyclotron).",
+      "lessons": [
+        {
+          "idLesson": "physique.mouvements-de-particules-chargees.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Mouvement dans un champ électrique uniforme",
+          "objectifsLesson": [
+            "Établir les équations du mouvement",
+            "Déterminer la trajectoire",
+            "Calculer la déviation d'une particule"
+          ]
+        },
+        {
+          "idLesson": "physique.mouvements-de-particules-chargees.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Mouvement dans un champ magnétique uniforme",
+          "objectifsLesson": [
+            "Montrer que le mouvement peut être circulaire uniforme",
+            "Calculer le rayon et la période",
+            "Exploiter des applications techniques"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.pendules",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Application des lois de Newton aux pendules",
+      "competenceChapitre": "Étudier les systèmes oscillants mécaniques à l'aide des lois de Newton.",
+      "exercicesChapitre": "Établissement d'équations différentielles ; calculs de périodes et de fréquences ; exploitation d'équations horaires et de courbes ; étude de l'amortissement et de la résonance.",
+      "lessons": [
+        {
+          "idLesson": "physique.pendules.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Généralités sur les systèmes oscillants",
+          "objectifsLesson": [
+            "Définir un oscillateur",
+            "Définir période, fréquence et amplitude",
+            "Identifier les types d'oscillateurs"
+          ]
+        },
+        {
+          "idLesson": "physique.pendules.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Pendule en translation",
+          "objectifsLesson": [
+            "Établir l'équation différentielle d'un pendule élastique",
+            "Déterminer sa période",
+            "Étudier son énergie"
+          ]
+        },
+        {
+          "idLesson": "physique.pendules.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Pendule en rotation",
+          "objectifsLesson": [
+            "Appliquer la relation fondamentale de la dynamique en rotation",
+            "Établir l'équation différentielle",
+            "Déterminer la période d'un pendule de torsion ou pesant"
+          ]
+        },
+        {
+          "idLesson": "physique.pendules.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Pendule simple, oscillations amorties et résonance",
+          "objectifsLesson": [
+            "Établir la période d'un pendule simple",
+            "Distinguer les régimes d'amortissement",
+            "Décrire le phénomène de résonance"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.condensateur",
+      "ordreChapitre": 10,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Le condensateur",
+      "competenceChapitre": "Étudier le comportement d'un condensateur et ses applications.",
+      "exercicesChapitre": "Courbes de charge et de décharge ; relations q = CU ; capacité d'un condensateur plan ; associations en série et en parallèle ; calculs d'énergie.",
+      "lessons": [
+        {
+          "idLesson": "physique.condensateur.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Symbole normalisé, charge, décharge et capacité",
+          "objectifsLesson": [
+            "Représenter un condensateur",
+            "Interpréter sa charge et sa décharge",
+            "Définir et calculer la capacité"
+          ]
+        },
+        {
+          "idLesson": "physique.condensateur.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Condensateur plan, association et énergie emmagasinée",
+          "objectifsLesson": [
+            "Exprimer la capacité d'un condensateur plan",
+            "Calculer une capacité équivalente",
+            "Calculer l'énergie emmagasinée"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.circuit-rlc",
+      "ordreChapitre": 11,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Circuits RC, RL, LC et RLC",
+      "competenceChapitre": "Étudier les circuits en régime transitoire et sinusoïdal.",
+      "exercicesChapitre": "Constantes de temps ; équations différentielles ; période propre ; régimes d'oscillations ; impédance et résonance ; calculs de puissances.",
+      "lessons": [
+        {
+          "idLesson": "physique.circuit-rlc.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Circuits RC, RL et LC",
+          "objectifsLesson": [
+            "Étudier les régimes transitoires",
+            "Déterminer une constante de temps",
+            "Établir l'équation différentielle et la période propre d'un circuit LC"
+          ]
+        },
+        {
+          "idLesson": "physique.circuit-rlc.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Circuit RLC, oscillations électriques libres et forcées",
+          "objectifsLesson": [
+            "Établir l'équation différentielle",
+            "Distinguer les régimes d'oscillations libres",
+            "Caractériser les oscillations forcées"
+          ]
+        },
+        {
+          "idLesson": "physique.circuit-rlc.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Réponse en intensité d'un circuit RLC et puissance en régime sinusoïdal",
+          "objectifsLesson": [
+            "Calculer l'impédance et le déphasage",
+            "Étudier la résonance d'intensité",
+            "Calculer les puissances et le facteur de puissance"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.dipoles-commandes-et-capteurs",
+      "ordreChapitre": 12,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Étude de quelques dipôles commandés et capteurs",
+      "competenceChapitre": "Choisir et utiliser un capteur adapté à une grandeur physique.",
+      "exercicesChapitre": "Identification de capteurs ; exploitation de caractéristiques (thermistance, photorésistance) ; choix d'un composant pour un montage.",
+      "lessons": [
+        {
+          "idLesson": "physique.dipoles-commandes-et-capteurs.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Définition, principe de captage et exemples de dipôles commandés et capteurs",
+          "objectifsLesson": [
+            "Définir un capteur et un dipôle commandé",
+            "Expliquer le principe de captage d'une grandeur",
+            "Citer des exemples et leurs usages"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.chaines-electroniques",
+      "ordreChapitre": 13,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Les chaînes électroniques",
+      "competenceChapitre": "Analyser et schématiser une chaîne électronique.",
+      "exercicesChapitre": "Identification des blocs d'une chaîne ; construction de schémas fonctionnels ; analyse d'exemples d'automatismes.",
+      "lessons": [
+        {
+          "idLesson": "physique.chaines-electroniques.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Éléments d'une chaîne électronique, schématisation et exemples",
+          "objectifsLesson": [
+            "Identifier les éléments d'une chaîne",
+            "Schématiser une chaîne",
+            "Analyser des exemples concrets"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.ondes-mecaniques",
+      "ordreChapitre": 14,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Ondes mécaniques",
+      "competenceChapitre": "Caractériser la propagation des ondes mécaniques.",
+      "exercicesChapitre": "Caractérisation d'ondes ; calculs de célérité, période et longueur d'onde ; comparaison des états vibratoires ; observation au stroboscope.",
+      "lessons": [
+        {
+          "idLesson": "physique.ondes-mecaniques.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Stroboscopie",
+          "objectifsLesson": [
+            "Expliquer le principe de la stroboscopie",
+            "Déterminer des conditions d'immobilité et de mouvement apparents",
+            "Mesurer une fréquence"
+          ]
+        },
+        {
+          "idLesson": "physique.ondes-mecaniques.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Ondes progressives transversales et longitudinales",
+          "objectifsLesson": [
+            "Distinguer les deux types d'ondes",
+            "Définir célérité, période et longueur d'onde",
+            "Établir l'équation d'une onde progressive"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.superposition-des-ondes-mecaniques",
+      "ordreChapitre": 15,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Superposition des ondes mécaniques",
+      "competenceChapitre": "Interpréter la superposition d'ondes et les interférences.",
+      "exercicesChapitre": "Application du principe de superposition ; détermination de la nature d'un point ; recherche des franges d'amplitude maximale et minimale.",
+      "lessons": [
+        {
+          "idLesson": "physique.superposition-des-ondes-mecaniques.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Principe de superposition et interférences",
+          "objectifsLesson": [
+            "Énoncer le principe de superposition",
+            "Établir les conditions d'interférences",
+            "Déterminer l'amplitude en un point"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.aspect-ondulatoire-de-la-lumiere",
+      "ordreChapitre": 16,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Aspect ondulatoire de la lumière",
+      "competenceChapitre": "Interpréter la diffraction et les interférences lumineuses.",
+      "exercicesChapitre": "Exploitation de figures de diffraction ; calculs d'écart angulaire ; expérience des fentes de Young et calculs d'interfrange.",
+      "lessons": [
+        {
+          "idLesson": "physique.aspect-ondulatoire-de-la-lumiere.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Diffraction et interférences lumineuses",
+          "objectifsLesson": [
+            "Décrire la diffraction",
+            "Interpréter les interférences lumineuses",
+            "Calculer une interfrange et une longueur d'onde"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.effet-doppler",
+      "ordreChapitre": 17,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Effet Doppler",
+      "competenceChapitre": "Expliquer l'effet Doppler et ses applications.",
+      "exercicesChapitre": "Calculs de fréquences perçues et de vitesses ; analyse de situations (radar, échographie, astronomie).",
+      "lessons": [
+        {
+          "idLesson": "physique.effet-doppler.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Manifestations de l'effet Doppler et applications technologiques",
+          "objectifsLesson": [
+            "Décrire l'effet Doppler",
+            "Calculer une fréquence perçue",
+            "Citer des applications technologiques"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.effet-photoelectrique",
+      "ordreChapitre": 18,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Aspect corpusculaire de la lumière : effet photoélectrique",
+      "competenceChapitre": "Interpréter l'effet photoélectrique à l'aide du photon.",
+      "exercicesChapitre": "Calculs d'énergie de photons, de travail d'extraction, de seuil, d'énergie cinétique maximale et de potentiel d'arrêt ; exploitation de courbes.",
+      "lessons": [
+        {
+          "idLesson": "physique.effet-photoelectrique.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Définitions et étude expérimentale",
+          "objectifsLesson": [
+            "Décrire l'effet photoélectrique",
+            "Définir le photon, le travail d'extraction et la fréquence seuil",
+            "Appliquer la relation d'Einstein"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.effet-compton",
+      "ordreChapitre": 19,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Effet Compton",
+      "competenceChapitre": "Interpréter l'effet Compton comme une manifestation corpusculaire de la lumière.",
+      "exercicesChapitre": "Calculs de variation de longueur d'onde, d'angle de diffusion et d'énergie transférée à l'électron.",
+      "lessons": [
+        {
+          "idLesson": "physique.effet-compton.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Définition et relation entre les longueurs d'onde des photons incident et diffusé",
+          "objectifsLesson": [
+            "Décrire l'effet Compton",
+            "Utiliser la relation donnant la variation de longueur d'onde",
+            "Calculer l'énergie transférée à l'électron"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.niveaux-d-energie-de-l-atome-d-hydrogene",
+      "ordreChapitre": 20,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Niveaux d'énergie de l'atome d'hydrogène",
+      "competenceChapitre": "Interpréter le spectre de l'hydrogène par la quantification de l'énergie.",
+      "exercicesChapitre": "Diagrammes de niveaux d'énergie ; calculs de longueurs d'onde émises ou absorbées ; identification de séries spectrales ; énergie d'ionisation.",
+      "lessons": [
+        {
+          "idLesson": "physique.niveaux-d-energie-de-l-atome-d-hydrogene.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Spectre et transitions",
+          "objectifsLesson": [
+            "Exploiter les niveaux d'énergie",
+            "Relier transition et longueur d'onde",
+            "Distinguer spectres d'émission et d'absorption"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.noyau-atomique",
+      "ordreChapitre": 21,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Le noyau atomique",
+      "competenceChapitre": "Analyser la composition et la stabilité des noyaux.",
+      "exercicesChapitre": "Composition de noyaux ; calculs de défaut de masse et d'énergie de liaison ; comparaison de stabilités ; courbe d'Aston.",
+      "lessons": [
+        {
+          "idLesson": "physique.noyau-atomique.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Nucléons, isotopes, énergie de liaison et stabilité",
+          "objectifsLesson": [
+            "Décrire la composition d'un noyau",
+            "Définir des isotopes",
+            "Calculer l'énergie de liaison",
+            "Comparer la stabilité des noyaux"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.radioactivite",
+      "ordreChapitre": 22,
+      "trimestreChapitre": 3,
+      "titreChapitre": "La radioactivité",
+      "competenceChapitre": "Exploiter les lois de la radioactivité et connaître ses applications.",
+      "exercicesChapitre": "Équations de désintégration ; calculs avec la loi de décroissance, la demi-vie et l'activité ; datation et applications.",
+      "lessons": [
+        {
+          "idLesson": "physique.radioactivite.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Généralités et types de réactions nucléaires",
+          "objectifsLesson": [
+            "Définir la radioactivité",
+            "Distinguer les types de désintégrations",
+            "Écrire les équations avec les lois de conservation"
+          ]
+        },
+        {
+          "idLesson": "physique.radioactivite.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Activité d'une source, loi de décroissance et applications",
+          "objectifsLesson": [
+            "Appliquer la loi de décroissance",
+            "Calculer l'activité et la demi-vie",
+            "Citer des applications"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.reactions-nucleaires-provoquees",
+      "ordreChapitre": 23,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Réactions nucléaires provoquées",
+      "competenceChapitre": "Distinguer et exploiter les réactions nucléaires provoquées.",
+      "exercicesChapitre": "Équations de fission, de fusion et de transmutation ; calculs de l'énergie libérée.",
+      "lessons": [
+        {
+          "idLesson": "physique.reactions-nucleaires-provoquees.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Différents types de réactions nucléaires provoquées",
+          "objectifsLesson": [
+            "Distinguer transmutation, fission et fusion",
+            "Écrire les équations",
+            "Calculer l'énergie libérée"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.protection-contre-le-rayonnement",
+      "ordreChapitre": 24,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Stratégie de protection contre le rayonnement",
+      "competenceChapitre": "Adopter une conduite responsable face aux rayonnements.",
+      "exercicesChapitre": "Analyse de situations d'exposition ; distinction entre irradiation et contamination ; proposition de mesures de protection.",
+      "lessons": [
+        {
+          "idLesson": "physique.protection-contre-le-rayonnement.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Dangers des rayonnements radioactifs et méthodes de radioprotection",
+          "objectifsLesson": [
+            "Identifier les dangers de l'exposition",
+            "Distinguer irradiation et contamination",
+            "Proposer des méthodes de radioprotection"
+          ]
+        }
+      ]
+    }
+  ]
+}

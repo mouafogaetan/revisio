@@ -1,0 +1,578 @@
+{
+  "idClasse": "1re-a",
+  "labelClasse": "Première A",
+  "idMatiere": "francais",
+  "labelMatiere": "Français",
+  "iconMatiere": "menu_book",
+  "chapitres": [
+    {
+      "idChapitre": "francais.chapitre-1-les-parametres-de-la-communication-1ere-a",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Chapitre 1: Les paramètres de la communication",
+      "competenceChapitre": "Maîtriser les paramètres fondamentaux de la communication (émetteur, récepteur, référent) et analyser les relations entre les interlocuteurs",
+      "exercicesChapitre": "Exercices d'application sur : L'émetteur et le récepteur ; La relation émetteur-récepteur ; La pluralité des voix énonciatives ; Le référent.",
+      "lessons": [
+        {
+          "idLesson": "francais.chapitre-1-les-parametres-de-la-communication-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "L'émetteur et le récepteur",
+          "objectifsLesson": [
+            "Définir l'émetteur (celui qui produit l'énoncé, le locuteur)",
+            "Définir le récepteur (celui à qui l'énoncé est destiné, le destinataire)",
+            "Identifier les indices permettant de reconnaître l'émetteur: pronoms personnels de la 1ère personne (je, nous), adjectifs possessifs (mon, ma, mes, notre, nos), verbes conjugués à la 1ère personne, marques d'énonciation (interjections, modalisateurs)",
+            "Identifier les indices permettant de reconnaître le récepteur: pronoms personnels de la 2ème personne (tu, vous), adjectifs possessifs (ton, ta, tes, votre, vos), verbes conjugués à la 2ème personne, apostrophes, interpellations"
+          ]
+        },
+        {
+          "idLesson": "francais.chapitre-1-les-parametres-de-la-communication-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La relation émetteur-récepteur",
+          "objectifsLesson": [
+            "Déterminer la nature de la relation entre les interlocuteurs: relation familiale (père-fille, mère-fille, etc.), relation amoureuse, relation hiérarchique, relation amicale, relation conflictuelle",
+            "Analyser l'attitude de l'émetteur vis-à-vis du récepteur: attitude de reproche, de plainte; attitude de séduction, de manipulation; attitude de respect, de soumission; attitude de domination, d'autorité"
+          ]
+        },
+        {
+          "idLesson": "francais.chapitre-1-les-parametres-de-la-communication-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La pluralité des voix énonciatives",
+          "objectifsLesson": [
+            "Identifier les différents émetteurs dans un texte",
+            "Distinguer le narrateur des personnages",
+            "Comprendre le phénomène des discours rapportés (direct, indirect, indirect libre)",
+            "Expliquer l'effet produit par la pluralité des voix: polyphonie, richesses des points de vue, effet de réel, complexité psychologique des personnages"
+          ]
+        },
+        {
+          "idLesson": "francais.chapitre-1-les-parametres-de-la-communication-1ere-a.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Le référent",
+          "objectifsLesson": [
+            "Définir le référent (ce dont on parle, le sujet du discours)",
+            "Identifier le référent principal du texte",
+            "Déterminer l'attitude des émetteurs vis-à-vis du référent: admiration, vénération; critique, reproche; indifférence; crainte, peur"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.chapitre-2-les-fonctions-du-langage-1ere-a",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Chapitre 2: Les fonctions du langage",
+      "competenceChapitre": "Identifier et analyser les différentes fonctions du langage dans un texte selon le modèle de Jakobson",
+      "exercicesChapitre": "Exercices d'application sur : Les différentes fonctions du langage (d'après Jakobson) ; La fonction expressive ; La fonction conative.",
+      "lessons": [
+        {
+          "idLesson": "francais.chapitre-2-les-fonctions-du-langage-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les différentes fonctions du langage (d'après Jakobson)",
+          "objectifsLesson": [
+            "Connaître les six fonctions du langage: fonction expressive (ou émotive) centrée sur l'émetteur; fonction conative (ou impressive) centrée sur le récepteur; fonction référentielle (ou dénotative) centrée sur le référent; fonction phatique centrée sur le canal; fonction métalinguistique centrée sur le code; fonction poétique centrée sur le message",
+            "Identifier la fonction dominante dans un passage",
+            "Analyser l'intention du locuteur révélée par cette fonction"
+          ]
+        },
+        {
+          "idLesson": "francais.chapitre-2-les-fonctions-du-langage-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La fonction expressive",
+          "objectifsLesson": [
+            "Reconnaître les indices de la fonction expressive: pronoms de la 1ère personne, interjections (Ô!, Ah!, Hélas!), modalisateurs (adverbes d'opinion, verbes de sentiment), ponctuation expressive (!, ...), vocabulaire affectif",
+            "Interpréter les sentiments exprimés (joie, tristesse, colère, regret, culpabilité, etc.)"
+          ]
+        },
+        {
+          "idLesson": "francais.chapitre-2-les-fonctions-du-langage-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La fonction conative",
+          "objectifsLesson": [
+            "Reconnaître les indices de la fonction conative: pronoms de la 2ème personne, impératifs (conseils, ordres, prières), apostrophes, interpellations, phrases interrogatives (questions rhétoriques), phrases exclamatives",
+            "Analyser l'intention de l'émetteur: persuader, convaincre, manipuler, faire agir"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.chapitre-3-les-temps-et-modes-verbaux-1ere-a",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Chapitre 3: Les temps et modes verbaux",
+      "competenceChapitre": "Maîtriser l'identification, la formation et les valeurs des temps et modes verbaux, ainsi que les règles de concordance",
+      "exercicesChapitre": "Exercices d'application sur : Les temps du passé (imparfait, passé simple, plus-que-parfait) ; Les modes (indicatif, subjonctif, impératif, conditionnel) ; La concordance des temps.",
+      "lessons": [
+        {
+          "idLesson": "francais.chapitre-3-les-temps-et-modes-verbaux-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les temps du passé (imparfait, passé simple, plus-que-parfait)",
+          "objectifsLesson": [
+            "Identifier l'imparfait de l'indicatif: formation; valeurs: description, action en cours dans le passé, habitude, durée",
+            "Identifier le passé simple de l'indicatif: formation; valeurs: action ponctuelle, achevée, de premier plan dans le récit",
+            "Identifier le plus-que-parfait: formation; valeur: action antérieure à une autre action passée",
+            "Analyser l'alternance des temps dans un récit: imparfait (arrière-plan, description) / passé simple (premier plan, actions); justification de l'alternance par la structure narrative"
+          ]
+        },
+        {
+          "idLesson": "francais.chapitre-3-les-temps-et-modes-verbaux-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les modes (indicatif, subjonctif, impératif, conditionnel)",
+          "objectifsLesson": [
+            "Distinguer les différents modes",
+            "L'impératif: ordre, conseil, prière",
+            "Le conditionnel: valeurs (hypothèse, souhait, atténuation, futur dans le passé)",
+            "Le subjonctif: valeurs (subjectivité, doute, souhait, incertitude, après certaines conjonctions); emploi après 'il faut que', 'avant que', 'pour que'"
+          ]
+        },
+        {
+          "idLesson": "francais.chapitre-3-les-temps-et-modes-verbaux-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La concordance des temps",
+          "objectifsLesson": [
+            "Comprendre les règles de concordance des temps dans la phrase complexe",
+            "Analyser l'emploi des temps dans les subordonnées"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.chapitre-4-la-phrase-et-la-ponctuation-1ere-a",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Chapitre 4: La phrase et la ponctuation",
+      "competenceChapitre": "Identifier les types de phrases, maîtriser la ponctuation et analyser les connecteurs logiques",
+      "exercicesChapitre": "Exercices d'application sur : Les types de phrases ; La ponctuation ; Les connecteurs logiques.",
+      "lessons": [
+        {
+          "idLesson": "francais.chapitre-4-la-phrase-et-la-ponctuation-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les types de phrases",
+          "objectifsLesson": [
+            "Distinguer les différents types de phrases: phrase déclarative (énonce un fait); phrase interrogative (pose une question) avec interrogation totale (réponse oui/non) et interrogation partielle (avec mot interrogatif); phrase exclamative (exprime une émotion forte); phrase impérative (exprime un ordre, un conseil)",
+            "Analyser l'intention de communication révélée par le type de phrase"
+          ]
+        },
+        {
+          "idLesson": "francais.chapitre-4-la-phrase-et-la-ponctuation-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La ponctuation",
+          "objectifsLesson": [
+            "Connaître le rôle des différents signes de ponctuation: point (fin de phrase déclarative); point d'interrogation (fin de phrase interrogative); point d'exclamation (émotion, surprise, ordre); virgule (pause, énumération, mise en relief); point-virgule (pause plus marquée); deux-points (explication, énumération, citation); points de suspension (hésitation, sous-entendu, interruption); guillemets (citation, discours rapporté)",
+            "Identifier le signe de ponctuation dominant dans un passage",
+            "Analyser l'effet produit par son emploi"
+          ]
+        },
+        {
+          "idLesson": "francais.chapitre-4-la-phrase-et-la-ponctuation-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les connecteurs logiques",
+          "objectifsLesson": [
+            "Définir un connecteur logique (mot ou expression qui établit une relation entre des propositions)",
+            "Identifier les différents connecteurs: conjonctions de coordination (mais, ou, et, donc, or, ni, car); conjonctions de subordination (parce que, bien que, si, quand, etc.); adverbes de liaison (cependant, néanmoins, ainsi, etc.)",
+            "Déterminer la valeur du connecteur: addition (et); opposition (mais, cependant); cause (car, parce que); conséquence (donc, ainsi); explication (car, en effet); condition (si); but (pour que); temps (quand, lorsque)",
+            "Analyser l'emploi du connecteur dans le texte (ce qu'il implique dans la logique du discours)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.chapitre-5-les-champs-lexicaux-1ere-a",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Chapitre 5: Les champs lexicaux",
+      "competenceChapitre": "Construire et analyser les champs lexicaux dans un texte pour en dégager le sens",
+      "exercicesChapitre": "Exercices d'application sur : Notion de champ lexical ; Construction et analyse des champs lexicaux.",
+      "lessons": [
+        {
+          "idLesson": "francais.chapitre-5-les-champs-lexicaux-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Notion de champ lexical",
+          "objectifsLesson": [
+            "Définir le champ lexical (ensemble de mots se rapportant à un même thème)",
+            "Construire un champ lexical à partir d'un texte",
+            "Justifier l'appartenance d'un mot à un champ lexical"
+          ]
+        },
+        {
+          "idLesson": "francais.chapitre-5-les-champs-lexicaux-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Construction et analyse des champs lexicaux",
+          "objectifsLesson": [
+            "Repérer les mots appartenant à un même thème",
+            "Construire le champ lexical de: la douleur, l'apaisement, la recherche, la souffrance, la richesse, la religion, la tristesse, la plainte, l'amour, la rupture",
+            "Analyser le rapport entre les champs lexicaux dans un texte: opposition, contraste; complémentarité; évolution, transformation; association significative"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.chapitre-6-la-denotation-et-la-connotation-1ere-a",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Chapitre 6: La dénotation et la connotation",
+      "competenceChapitre": "Distinguer le sens dénoté et le sens connoté d'un mot, analyser le vocabulaire appréciatif",
+      "exercicesChapitre": "Exercices d'application sur : Le sens dénoté ; Le sens connoté ; Le vocabulaire appréciatif.",
+      "lessons": [
+        {
+          "idLesson": "francais.chapitre-6-la-denotation-et-la-connotation-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Le sens dénoté",
+          "objectifsLesson": [
+            "Définir la dénotation (sens premier, objectif, du dictionnaire)",
+            "Identifier le sens dénoté d'un mot"
+          ]
+        },
+        {
+          "idLesson": "francais.chapitre-6-la-denotation-et-la-connotation-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Le sens connoté",
+          "objectifsLesson": [
+            "Définir la connotation (sens subjectif, contextuel, secondaire)",
+            "Distinguer sens dénoté et sens connoté",
+            "Analyser la connotation d'un mot dans son contexte",
+            "Interpréter ce que l'emploi d'un mot connote exprime: sentiments, émotions; jugements de valeur; symbolique"
+          ]
+        },
+        {
+          "idLesson": "francais.chapitre-6-la-denotation-et-la-connotation-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Le vocabulaire appréciatif",
+          "objectifsLesson": [
+            "Définir le vocabulaire appréciatif (mots qui expriment un jugement de valeur)",
+            "Distinguer vocabulaire mélioratif (valorisation) et péjoratif (dévalorisation)",
+            "Relever le vocabulaire appréciatif dans un texte",
+            "Analyser l'image ou l'impression produite par ce vocabulaire"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.chapitre-7-l-analyse-semantique-des-expressions-1ere-a",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Chapitre 7: L'analyse sémantique des expressions",
+      "competenceChapitre": "Interpréter le sens des expressions figurées dans un texte",
+      "exercicesChapitre": "Exercices d'application sur : L'interprétation des expressions figurées.",
+      "lessons": [
+        {
+          "idLesson": "francais.chapitre-7-l-analyse-semantique-des-expressions-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "L'interprétation des expressions figurées",
+          "objectifsLesson": [
+            "Analyser le sens des expressions imagées: 'sentait son cœur battre dans ses pieds' (douleur intense, souffrance physique extrême); 'le reste, ce n'est que des histoires' (indifférence, mépris pour ce qui n'est pas essentiel); 'cri de détresse' (appel à l'aide, expression d'une souffrance morale)",
+            "Expliquer l'idée impliquée par l'expression pour le personnage"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.chapitre-8-les-types-de-textes-1ere-a",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Chapitre 8: Les types de textes",
+      "competenceChapitre": "Identifier et distinguer les différents types de textes à partir d'indices précis",
+      "exercicesChapitre": "Exercices d'application sur : Les différents types de textes.",
+      "lessons": [
+        {
+          "idLesson": "francais.chapitre-8-les-types-de-textes-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les différents types de textes",
+          "objectifsLesson": [
+            "Connaître les principaux types de textes: texte narratif (raconte une histoire, verbes d'action, repères temporels, personnages; fonction: raconter, divertir, captiver); texte descriptif (décrit un lieu/personnage/atmosphère, verbes d'état, adjectifs, compléments de lieu; fonction: faire voir, créer une atmosphère); texte argumentatif (défend une thèse, connecteurs logiques, modalisateurs; fonction: persuader, convaincre); texte explicatif (explique un phénomène, définitions, reformulations; fonction: informer, faire comprendre); texte injonctif (donne des ordres/conseils, impératifs, infinitifs; fonction: faire agir, guider)",
+            "Identifier le type dominant d'un texte à partir d'indices précis"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.chapitre-9-les-figures-de-style-1ere-a",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Chapitre 9: Les figures de style",
+      "competenceChapitre": "Reconnaître et analyser les principales figures de style dans un texte littéraire",
+      "exercicesChapitre": "Exercices d'application sur : Les figures d'analogie ; Les figures d'insistance et d'amplification ; Les figures d'atténuation et d'opposition ; Analyse des figures de style.",
+      "lessons": [
+        {
+          "idLesson": "francais.chapitre-9-les-figures-de-style-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les figures d'analogie",
+          "objectifsLesson": [
+            "Définir et reconnaître la comparaison (rapproche deux éléments avec un outil de comparaison: comme, tel, semblable à)",
+            "Définir et reconnaître la métaphore (comparaison sans outil de comparaison, assimilation directe)",
+            "Définir et reconnaître la personnification (attribue des caractéristiques humaines à un objet ou un animal)"
+          ]
+        },
+        {
+          "idLesson": "francais.chapitre-9-les-figures-de-style-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les figures d'insistance et d'amplification",
+          "objectifsLesson": [
+            "Définir et reconnaître la répétition (reprise d'un même mot ou groupe de mots)",
+            "Définir et reconnaître l'anaphore (répétition d'un mot ou groupe en début de phrase ou de vers)",
+            "Définir et reconnaître l'hyperbole (exagération expressive)",
+            "Définir et reconnaître l'accumulation (énumération de termes)",
+            "Définir et reconnaître la gradation (succession de termes d'intensité croissante ou décroissante)"
+          ]
+        },
+        {
+          "idLesson": "francais.chapitre-9-les-figures-de-style-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les figures d'atténuation et d'opposition",
+          "objectifsLesson": [
+            "Définir et reconnaître l'antithèse (opposition de deux idées)",
+            "Définir et reconnaître l'oxymore (alliance de mots contradictoires)",
+            "Définir et reconnaître l'euphémisme (atténuation d'une idée désagréable)",
+            "Définir et reconnaître la litote (dire moins pour suggérer plus)"
+          ]
+        },
+        {
+          "idLesson": "francais.chapitre-9-les-figures-de-style-1ere-a.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Analyse des figures de style",
+          "objectifsLesson": [
+            "Identifier une figure de style dans un extrait",
+            "Analyser ce que la figure traduit ou exprime: intensité d'un sentiment; image d'un personnage; vision du monde; émotion particulière"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.chapitre-10-les-tonalites-registres-1ere-a",
+      "ordreChapitre": 10,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Chapitre 10: Les tonalités (registres)",
+      "competenceChapitre": "Identifier et analyser les différentes tonalités d'un texte littéraire",
+      "exercicesChapitre": "Exercices d'application sur : Les différentes tonalités.",
+      "lessons": [
+        {
+          "idLesson": "francais.chapitre-10-les-tonalites-registres-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les différentes tonalités",
+          "objectifsLesson": [
+            "Définir une tonalité (atmosphère, impression globale produite par un texte)",
+            "Connaître les principales tonalités: tonalité pathétique (suscite la compassion, l'émotion, la pitié; indices: vocabulaire de la souffrance, exclamations, hyperboles); tonalité tragique (exprime un destin inéluctable, des forces supérieures; indices: vocabulaire de la fatalité, du destin); tonalité lyrique (exprime les sentiments personnels, l'intimité; indices: pronoms 'je', vocabulaire affectif, exclamations); tonalité épique (célèbre des héros, des actions exceptionnelles; indices: hyperboles, accumulations, vocabulaire héroïque); tonalité ironique (se moque, critique en disant le contraire; indices: antiphrase, exagération, guillemets); tonalité polémique (débat, attaque, critique violente; indices: vocabulaire agressif, questions rhétoriques); tonalité didactique (enseigne, explique, transmet un savoir)",
+            "Identifier la tonalité dominante d'un passage à partir d'indices",
+            "Analyser ce que l'auteur vise par l'emploi de cette tonalité"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.la-contraction-de-texte-resume-analyse-1ere-a",
+      "ordreChapitre": 11,
+      "trimestreChapitre": 3,
+      "titreChapitre": "La contraction de texte (résumé/analyse)",
+      "competenceChapitre": "Maîtriser les techniques de contraction et d'analyse de texte pour le sujet de type I.",
+      "exercicesChapitre": "Exercices d'application sur : Principes généraux de la contraction ; Les règles de la contraction ; La méthodologie de la contraction ; Les particularités selon les années.",
+      "lessons": [
+        {
+          "idLesson": "francais.la-contraction-de-texte-resume-analyse-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Principes généraux de la contraction",
+          "objectifsLesson": [
+            "Comprendre ce qu'est une contraction de texte (reformulation condensée et fidèle d'un texte).",
+            "Respecter le nombre de mots imposé avec la marge tolérée.",
+            "Indiquer le nombre exact de mots utilisés à la fin du résumé.",
+            "Conserver les idées essentielles et le plan du texte original.",
+            "Ne pas introduire d'idées personnelles ni de commentaires."
+          ]
+        },
+        {
+          "idLesson": "francais.la-contraction-de-texte-resume-analyse-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les règles de la contraction",
+          "objectifsLesson": [
+            "Respecter la fidélité : respecter la pensée de l'auteur, ne pas déformer ses idées.",
+            "Respecter l'objectivité : ne pas porter de jugement, ne pas commenter.",
+            "Respecter la clarté : produire un texte cohérent et compréhensible.",
+            "Respecter la concision : éliminer les détails, les exemples secondaires, les répétitions.",
+            "Maîtriser la reformulation : utiliser ses propres mots, ne pas recopier des phrases entières."
+          ]
+        },
+        {
+          "idLesson": "francais.la-contraction-de-texte-resume-analyse-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La méthodologie de la contraction",
+          "objectifsLesson": [
+            "Étape 1 : Lecture attentive et compréhension globale du texte.",
+            "Étape 2 : Repérage de la structure (introduction, développement, conclusion).",
+            "Étape 3 : Identification des idées principales de chaque paragraphe.",
+            "Étape 4 : Distinction entre idées essentielles et idées secondaires/exemples.",
+            "Étape 5 : Rédaction du résumé en respectant le plan logique.",
+            "Étape 6 : Comptage des mots et vérification du nombre.",
+            "Étape 7 : Relecture pour vérifier la fidélité et la clarté."
+          ]
+        },
+        {
+          "idLesson": "francais.la-contraction-de-texte-resume-analyse-1ere-a.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Les particularités selon les années",
+          "objectifsLesson": [
+            "Maîtriser le résumé simple (2021, 2023, 2024, 2025) : condenser le texte en respectant le nombre de mots.",
+            "Maîtriser l'analyse (2022) : production plus élaborée (180 mots) pouvant inclure une légère structuration."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.la-discussion-1ere-a",
+      "ordreChapitre": 12,
+      "trimestreChapitre": 3,
+      "titreChapitre": "La discussion",
+      "competenceChapitre": "Développer une réflexion argumentée et structurée à partir d'un texte.",
+      "exercicesChapitre": "Exercices d'application sur : Principes généraux de la discussion ; La méthodologie de la discussion ; Les types de sujets de discussion ; Argumenter et illustrer.",
+      "lessons": [
+        {
+          "idLesson": "francais.la-discussion-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Principes généraux de la discussion",
+          "objectifsLesson": [
+            "Comprendre ce qu'est une discussion (réflexion argumentée sur une question posée à partir du texte).",
+            "Mobiliser ses connaissances personnelles et sa culture.",
+            "Construire une argumentation rigoureuse et structurée.",
+            "Illustrer son propos par des exemples précis et pertinents."
+          ]
+        },
+        {
+          "idLesson": "francais.la-discussion-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La méthodologie de la discussion",
+          "objectifsLesson": [
+            "Étape 1 : Analyser le sujet et la question posée.",
+            "Étape 2 : Déterminer sa position (accord, désaccord, position nuancée).",
+            "Étape 3 : Construire un plan (2 ou 3 parties).",
+            "Étape 4 : Rédiger l'introduction (présentation du sujet, problématique, annonce du plan).",
+            "Étape 5 : Développer les arguments (idée + explication + exemple).",
+            "Étape 6 : Rédiger la conclusion (bilan et ouverture)."
+          ]
+        },
+        {
+          "idLesson": "francais.la-discussion-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les types de sujets de discussion",
+          "objectifsLesson": [
+            "Traiter les sujets sur l'éducation et l'école (2021, 2023, 2025).",
+            "Traiter les sujets sur la santé et les politiques publiques (2024).",
+            "Traiter les sujets sur le développement et la condition féminine (2022)."
+          ]
+        },
+        {
+          "idLesson": "francais.la-discussion-1ere-a.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Argumenter et illustrer",
+          "objectifsLesson": [
+            "Utiliser des arguments logiques (raisonnements).",
+            "Utiliser des arguments d'expérience (observations personnelles).",
+            "Utiliser des arguments d'autorité (références).",
+            "Illustrer par des exemples concrets tirés de la vie quotidienne.",
+            "Illustrer par des exemples observés dans son environnement scolaire.",
+            "Illustrer par des exemples tirés de l'actualité.",
+            "Illustrer par des exemples historiques ou culturels."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.la-dissertation-litteraire-1ere-a",
+      "ordreChapitre": 13,
+      "trimestreChapitre": 3,
+      "titreChapitre": "La dissertation littéraire",
+      "competenceChapitre": "Maîtriser la technique de la dissertation littéraire pour le sujet de type II.",
+      "exercicesChapitre": "Exercices d'application sur : Principes généraux de la dissertation ; La méthodologie de la dissertation ; Les sujets de dissertation proposés.",
+      "lessons": [
+        {
+          "idLesson": "francais.la-dissertation-litteraire-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Principes généraux de la dissertation",
+          "objectifsLesson": [
+            "Définir la dissertation littéraire (réflexion argumentée sur un sujet littéraire).",
+            "Mobiliser ses connaissances des œuvres lues ou étudiées.",
+            "Construire une argumentation structurée et cohérente.",
+            "Développer une réflexion personnelle et critique."
+          ]
+        },
+        {
+          "idLesson": "francais.la-dissertation-litteraire-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La méthodologie de la dissertation",
+          "objectifsLesson": [
+            "Étape 1 : Analyser le sujet et la citation proposée.",
+            "Étape 2 : Définir les termes clés.",
+            "Étape 3 : Formuler une problématique.",
+            "Étape 4 : Construire un plan détaillé (2 ou 3 parties).",
+            "Étape 5 : Rédiger l'introduction (entrée en matière, citation, définition, problématique, annonce du plan).",
+            "Étape 6 : Rédiger le développement (arguments + exemples littéraires).",
+            "Étape 7 : Rédiger la conclusion (bilan, réponse à la problématique, ouverture)."
+          ]
+        },
+        {
+          "idLesson": "francais.la-dissertation-litteraire-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les sujets de dissertation proposés",
+          "objectifsLesson": [
+            "Analyser et traiter le sujet 2021 : Pierre Corneille - 'Si les grandes œuvres arrivent à vaincre le temps, alors elles sont vraies.'",
+            "Analyser et traiter le sujet 2022 : François Mauriac - 'Le roman a la prétention de nous peindre la vie sociale.'",
+            "Analyser et traiter le sujet 2023 : Albert Camus - 'Si le monde était clair, l'art ne serait pas.'",
+            "Analyser et traiter le sujet 2024 : Jean-Paul Sartre - 'Le devoir d'un écrivain est de prendre parti contre toutes les injustices.'",
+            "Analyser et traiter le sujet 2025 : Alexandre Soljenitsyne - 'Une littérature qui n'ose communiquer aux hommes ses propres souffrances ne mérite pas le nom de littérature.'"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.themes-et-concepts-litteraires-1ere-a",
+      "ordreChapitre": 14,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Thèmes et concepts littéraires",
+      "competenceChapitre": "Approfondir la réflexion sur le rôle et la mission de la littérature.",
+      "exercicesChapitre": "Exercices d'application sur : Le rôle et la mission de l'écrivain ; La littérature et la société ; La littérature et le temps ; La littérature et la connaissance du monde.",
+      "lessons": [
+        {
+          "idLesson": "francais.themes-et-concepts-litteraires-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Le rôle et la mission de l'écrivain",
+          "objectifsLesson": [
+            "Définir le rôle de l'écrivain dans la société.",
+            "Analyser la conception de l'écrivain engagé (Sartre) : prendre parti contre les injustices.",
+            "Analyser la conception de l'écrivain témoin (Soljenitsyne) : communiquer les souffrances, alerter sur les dangers.",
+            "Analyser la conception de l'écrivain créateur (Mauriac) : peindre la vie sociale.",
+            "Analyser la conception de l'écrivain interprète du monde (Camus) : l'art face à l'obscurité du monde."
+          ]
+        },
+        {
+          "idLesson": "francais.themes-et-concepts-litteraires-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La littérature et la société",
+          "objectifsLesson": [
+            "Comprendre le rapport entre littérature et réalité sociale.",
+            "Analyser comment le roman peint la vie sociale (mœurs, classes sociales, conflits).",
+            "Étudier la fonction critique de la littérature.",
+            "Réfléchir à la dimension politique de l'écriture."
+          ]
+        },
+        {
+          "idLesson": "francais.themes-et-concepts-litteraires-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La littérature et le temps",
+          "objectifsLesson": [
+            "Comprendre la notion d'œuvre intemporelle.",
+            "Analyser ce qui fait la pérennité d'une œuvre littéraire.",
+            "Réfléchir au concept de 'vérité' en littérature.",
+            "Étudier le rapport entre œuvre et postérité."
+          ]
+        },
+        {
+          "idLesson": "francais.themes-et-concepts-litteraires-1ere-a.l004",
+          "ordreLesson": 4,
+          "titreLesson": "La littérature et la connaissance du monde",
+          "objectifsLesson": [
+            "Analyser la fonction cognitive de la littérature.",
+            "Comprendre la citation de Camus : 'Si le monde était clair, l'art ne serait pas'.",
+            "Réfléchir au rôle de l'art dans l'explication et l'interprétation du monde.",
+            "Distinguer explication scientifique et compréhension littéraire."
+          ]
+        }
+      ]
+    }
+  ]
+}

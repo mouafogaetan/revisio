@@ -1,0 +1,198 @@
+{
+  "idClasse": "1re-a",
+  "labelClasse": "Première A",
+  "idMatiere": "ecm",
+  "labelMatiere": "Éducation Civique et Morale",
+  "iconMatiere": "public",
+  "chapitres": [
+    {
+      "idChapitre": "ecm.les-droits-humains-1ere-a",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Les droits humains",
+      "competenceChapitre": "Identifier et promouvoir les droits fondamentaux de l'homme et connaître les institutions de protection",
+      "exercicesChapitre": "Exercices d'application sur : Les droits fondamentaux de l'homme ; Les institutions de protection des droits de l'homme.",
+      "lessons": [
+        {
+          "idLesson": "ecm.les-droits-humains-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les droits fondamentaux de l'homme",
+          "objectifsLesson": [
+            "Définir les droits de l'homme (ensemble de prérogatives reconnues à tout individu)",
+            "Connaître la Déclaration Universelle des Droits de l'Homme (1948)",
+            "Distinguer les différentes catégories de droits: droits civils et politiques (droit à la vie, à la liberté, à la sûreté)",
+            "Distinguer les différentes catégories de droits: droits économiques, sociaux et culturels (droit à l'éducation, à la santé, au travail)",
+            "Distinguer les différentes catégories de droits: droits de solidarité (droit à la paix, à l'environnement sain)",
+            "Identifier les violations des droits humains au quotidien"
+          ]
+        },
+        {
+          "idLesson": "ecm.les-droits-humains-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les institutions de protection des droits de l'homme",
+          "objectifsLesson": [
+            "Présenter la Croix Rouge (mission: secours aux victimes, droit international humanitaire)",
+            "Présenter la Commission Nationale des Droits de l'Homme et des Libertés (CNDHL) au Cameroun",
+            "Connaître d'autres institutions étatiques de protection: le Ministère de la Justice, le Médiateur de la République, les tribunaux",
+            "Connaître les organisations internationales: ONU (Conseil des Droits de l'Homme), Amnesty International, Human Rights Watch"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "ecm.l-integrite-morale-1ere-a",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "L'intégrité morale",
+      "competenceChapitre": "Comprendre et promouvoir l'intégrité morale ainsi que les institutions qui la protègent au Cameroun",
+      "exercicesChapitre": "Exercices d'application sur : Le concept d'intégrité morale ; Les institutions de promotion et de protection de l'intégrité morale au Cameroun.",
+      "lessons": [
+        {
+          "idLesson": "ecm.l-integrite-morale-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Le concept d'intégrité morale",
+          "objectifsLesson": [
+            "Définir l'intégrité morale (qualité d'une personne honnête, droite, incorruptible)",
+            "Identifier les valeurs fondamentales de l'intégrité: l'honnêteté, la probité, la transparence, le respect de la dignité humaine",
+            "Comprendre l'importance de l'intégrité morale dans la vie sociale et professionnelle"
+          ]
+        },
+        {
+          "idLesson": "ecm.l-integrite-morale-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les institutions de promotion et de protection de l'intégrité morale au Cameroun",
+          "objectifsLesson": [
+            "Présenter la CONAC (Commission Nationale Anti-Corruption)",
+            "Présenter le CONSUPE (Consortium pour la lutte contre la corruption)",
+            "Connaître le rôle des tribunaux dans la sanction des manquements à l'intégrité",
+            "Identifier les mécanismes de dénonciation des atteintes à l'intégrité morale"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "ecm.les-medias-et-leur-impact-sur-l-opinion-publique-1ere-a",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Les médias et leur impact sur l'opinion publique",
+      "competenceChapitre": "Analyser le rôle et l'influence des médias sur l'opinion publique et développer un esprit critique",
+      "exercicesChapitre": "Exercices d'application sur : Les médias et leur impact sur l'opinion publique ; Le recoupement de l'information ; La protection de l'opinion publique au Cameroun ; La publicité dans les médias.",
+      "lessons": [
+        {
+          "idLesson": "ecm.les-medias-et-leur-impact-sur-l-opinion-publique-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les médias et leur impact sur l'opinion publique",
+          "objectifsLesson": [
+            "Définir les médias (moyens de diffusion massive de l'information)",
+            "Présenter les différents types de médias au Cameroun: médias écrits (presse: Cameroon Tribune, Mutations, etc.); médias audiovisuels (télévision: CRTV, Canal 2, etc.; radio); médias numériques (internet, réseaux sociaux)",
+            "Analyser l'impact des médias sur la société: capacité à fixer les modes de pensée, influence sur les habitudes et coutumes, pouvoir de 'façonner les modes de pensée', capacité à détruire la réputation d'une personne ou d'une organisation",
+            "Comprendre que les médias sont devenus 'les juges de la vérité'"
+          ]
+        },
+        {
+          "idLesson": "ecm.les-medias-et-leur-impact-sur-l-opinion-publique-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Le recoupement de l'information",
+          "objectifsLesson": [
+            "Définir le recoupement de l'information (vérification auprès de plusieurs sources)",
+            "Comprendre l'importance de la vérification des sources",
+            "Distinguer information vérifiée et rumeur",
+            "Développer l'esprit critique face aux informations médiatiques"
+          ]
+        },
+        {
+          "idLesson": "ecm.les-medias-et-leur-impact-sur-l-opinion-publique-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La protection de l'opinion publique au Cameroun",
+          "objectifsLesson": [
+            "Connaître le rôle du Ministère de la Communication",
+            "Identifier les dangers des médias: fausses informations et désinformation, manipulation de l'opinion, appels à la haine et au tribalisme, atteintes aux valeurs de la Nation",
+            "Comprendre la mission essentielle de la presse: informer, éduquer, divertir",
+            "Promouvoir une presse crédible et responsable"
+          ]
+        },
+        {
+          "idLesson": "ecm.les-medias-et-leur-impact-sur-l-opinion-publique-1ere-a.l004",
+          "ordreLesson": 4,
+          "titreLesson": "La publicité dans les médias",
+          "objectifsLesson": [
+            "Analyser l'influence de la publicité sur les comportements",
+            "Distinguer information commerciale et information journalistique",
+            "Développer un regard critique face aux messages publicitaires"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "ecm.les-formes-de-violence-1ere-a",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Les formes de violence",
+      "competenceChapitre": "Reconnaître les différentes formes de violence et comprendre l'extrémisme violent",
+      "exercicesChapitre": "Exercices d'application sur : Les atteintes à l'intégrité physique, morale et patrimoniale ; L'extrémisme violent (Partie 1) ; L'extrémisme violent (Partie 2).",
+      "lessons": [
+        {
+          "idLesson": "ecm.les-formes-de-violence-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les atteintes à l'intégrité physique, morale et patrimoniale",
+          "objectifsLesson": [
+            "Définir les atteintes à l'intégrité physique: violences corporelles (coups et blessures), violences sexuelles (harcèlement, viol), homicides",
+            "Définir les atteintes à l'intégrité morale: humiliations, discriminations, mépris, dénigrement, harcèlement moral",
+            "Définir les atteintes à l'intégrité patrimoniale: vols, destructions de biens, incendies criminels, spoliations"
+          ]
+        },
+        {
+          "idLesson": "ecm.les-formes-de-violence-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "L'extrémisme violent (Partie 1)",
+          "objectifsLesson": [
+            "Définir l'extrémisme violent (recours à la violence pour imposer ses idées)",
+            "Identifier les causes de l'extrémisme: pauvreté et exclusion, ignorance et endoctrinement, sentiment d'injustice, manipulation identitaire",
+            "Connaître les manifestations de l'extrémisme au Cameroun"
+          ]
+        },
+        {
+          "idLesson": "ecm.les-formes-de-violence-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "L'extrémisme violent (Partie 2)",
+          "objectifsLesson": [
+            "Analyser les conséquences de l'extrémisme violent: pertes en vies humaines, déplacements de populations, destruction des biens, traumatismes psychologiques",
+            "Identifier les acteurs de la lutte contre l'extrémisme",
+            "Comprendre les stratégies de prévention"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "ecm.la-notion-de-paix-1ere-a",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 3,
+      "titreChapitre": "La notion de paix",
+      "competenceChapitre": "Connaître les stratégies de promotion de la paix et les méthodes de règlement pacifique des conflits",
+      "exercicesChapitre": "Exercices d'application sur : Les stratégies de promotion de la paix ; Le règlement pacifique des différents.",
+      "lessons": [
+        {
+          "idLesson": "ecm.la-notion-de-paix-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les stratégies de promotion de la paix",
+          "objectifsLesson": [
+            "Définir la paix (état d'harmonie sociale, absence de violence)",
+            "Distinguer paix négative (absence de guerre) et paix positive (justice sociale)",
+            "Présenter les stratégies de promotion de la paix: le dialogue social, la tolérance et le vivre-ensemble, l'éducation à la paix, la médiation",
+            "Connaître les acteurs de la paix (État, société civile, organisations internationales)"
+          ]
+        },
+        {
+          "idLesson": "ecm.la-notion-de-paix-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Le règlement pacifique des différents",
+          "objectifsLesson": [
+            "Identifier les méthodes de règlement pacifique: la négociation (dialogue direct entre parties), la médiation (intervention d'un tiers neutre), la conciliation (proposition de solutions), l'arbitrage (décision rendue par un arbitre), le recours à la justice",
+            "Analyser des exemples de résolution pacifique de conflits au Cameroun",
+            "Développer des compétences de gestion non-violente des conflits"
+          ]
+        }
+      ]
+    }
+  ]
+}

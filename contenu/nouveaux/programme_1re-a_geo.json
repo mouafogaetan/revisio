@@ -1,0 +1,185 @@
+{
+  "idClasse": "1re-a",
+  "labelClasse": "Première A",
+  "idMatiere": "geo",
+  "labelMatiere": "Géographie",
+  "iconMatiere": "public",
+  "chapitres": [
+    {
+      "idChapitre": "geo.la-population-mondiale-1ere-a",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "La population mondiale",
+      "competenceChapitre": "Comprendre les dynamiques démographiques mondiales, leurs causes et leurs conséquences.",
+      "exercicesChapitre": "Exercices d'application sur : La croissance démographique ; Les problèmes démographiques dans le monde.",
+      "lessons": [
+        {
+          "idLesson": "geo.la-population-mondiale-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La croissance démographique",
+          "objectifsLesson": [
+            "Décrire l'évolution de la population mondiale (taux de natalité, mortalité, accroissement naturel).",
+            "Expliquer les facteurs de la croissance démographique (progrès médical, hygiène, politiques natalistes).",
+            "Analyser les inégalités de répartition de la population à travers le monde.",
+            "TP1 : Réaliser une carte des inégalités de répartition de la population mondiale."
+          ]
+        },
+        {
+          "idLesson": "geo.la-population-mondiale-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les problèmes démographiques dans le monde",
+          "objectifsLesson": [
+            "Identifier les problèmes liés à la surpopulation (pression sur les ressources, dégradation de l'environnement, chômage) et à la sous-population (vieillissement, manque de main-d'œuvre).",
+            "Analyser les politiques démographiques mises en place (natalistes, malthusiennes).",
+            "Dossier 1 : Les politiques démographiques."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "geo.les-mouvements-migratoires-1ere-a",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Les mouvements migratoires",
+      "competenceChapitre": "Analyser les causes, les types et les conséquences des migrations internationales et internes.",
+      "exercicesChapitre": "Exercices d'application sur : Les migrations ; Problèmes et incidences socio-économiques des migrations ; Les tentatives de règlements des problèmes migratoires.",
+      "lessons": [
+        {
+          "idLesson": "geo.les-mouvements-migratoires-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les migrations",
+          "objectifsLesson": [
+            "Définir les concepts de migration, émigration, immigration, solde migratoire.",
+            "Distinguer les différents types de migrations (internes/internationales, volontaires/contraintes, économiques/politiques/climatiques).",
+            "TP2 : Réaliser une carte des grands courants migratoires dans le monde."
+          ]
+        },
+        {
+          "idLesson": "geo.les-mouvements-migratoires-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Problèmes et incidences socio-économiques des migrations",
+          "objectifsLesson": [
+            "Analyser les causes des migrations (pauvreté, conflits, catastrophes naturelles, inégalités de développement).",
+            "Présenter les effets positifs et négatifs des migrations pour les pays de départ (transferts de fonds, fuite des cerveaux, pression démographique) et pour les pays d'accueil (apport de main-d'œuvre, croissance économique, tensions sociales)."
+          ]
+        },
+        {
+          "idLesson": "geo.les-mouvements-migratoires-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les tentatives de règlements des problèmes migratoires",
+          "objectifsLesson": [
+            "Décrire les politiques migratoires restrictives (quotas, durcissement des conditions d'entrée) et les politiques d'intégration.",
+            "Proposer des solutions pour limiter l'émigration clandestine (création d'emplois, développement local, coopération internationale)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "geo.les-villes-et-l-expansion-urbaine-1ere-a",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Les villes et l'expansion urbaine",
+      "competenceChapitre": "Comprendre les dynamiques urbaines et leurs problèmes associés.",
+      "exercicesChapitre": "Exercices d'application sur : La ville et l'expansion urbaine ; Les problèmes urbains.",
+      "lessons": [
+        {
+          "idLesson": "geo.les-villes-et-l-expansion-urbaine-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La ville et l'expansion urbaine",
+          "objectifsLesson": [
+            "Définir la ville et mesurer le taux d'urbanisation.",
+            "Décrire le phénomène de la croissance urbaine (exode rural, croissance naturelle) et ses manifestations (étalement urbain, bidonvilles)."
+          ]
+        },
+        {
+          "idLesson": "geo.les-villes-et-l-expansion-urbaine-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les problèmes urbains",
+          "objectifsLesson": [
+            "Identifier et analyser les problèmes sociaux (chômage, insécurité, logements insalubres) et environnementaux (pollution, déchets, problèmes de circulation) dans les villes des pays en développement.",
+            "Dossier 2 : Les relations ville-campagne – rapports réciproques (complémentarités économiques, flux de personnes et de produits, tensions)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "geo.les-activites-agro-pastorale-et-piscicole-1ere-a",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Les activités agro-pastorale et piscicole",
+      "competenceChapitre": "Analyser les différents secteurs d'activité primaire et leurs enjeux pour le développement.",
+      "exercicesChapitre": "Exercices d'application sur : L'agriculture ; L'élevage ; La pêche ; Problèmes du secteur de production agro-pastorale et piscicole (TD).",
+      "lessons": [
+        {
+          "idLesson": "geo.les-activites-agro-pastorale-et-piscicole-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "L'agriculture",
+          "objectifsLesson": [
+            "Distinguer l'agriculture traditionnelle (vivrière, extensive) de l'agriculture moderne (commerciale, intensive).",
+            "Analyser les problèmes du secteur agricole (difficultés naturelles, manque de financement, faiblesse des infrastructures, exode rural des jeunes)."
+          ]
+        },
+        {
+          "idLesson": "geo.les-activites-agro-pastorale-et-piscicole-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "L'élevage",
+          "objectifsLesson": [
+            "Distinguer les types d'élevage (traditionnel, moderne, extensif, intensif).",
+            "Présenter les enjeux de l'élevage pour l'alimentation et l'économie."
+          ]
+        },
+        {
+          "idLesson": "geo.les-activites-agro-pastorale-et-piscicole-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La pêche",
+          "objectifsLesson": [
+            "Distinguer la pêche traditionnelle de la pêche industrielle.",
+            "Analyser les problèmes du secteur (surpêche, manque d'infrastructures, piraterie)."
+          ]
+        },
+        {
+          "idLesson": "geo.les-activites-agro-pastorale-et-piscicole-1ere-a.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Problèmes du secteur de production agro-pastorale et piscicole (TD)",
+          "objectifsLesson": [
+            "Identifier les problèmes de financement, d'équipement, de commercialisation.",
+            "Analyser les conséquences de l'utilisation excessive des engrais et pesticides (pollution, érosion, problèmes de santé).",
+            "Dossier 3 : La question foncière dans la pratique des activités agro-pastorales.",
+            "Dossier 4 : La commercialisation des produits agricoles tropicaux (filières, marchés internationaux, inégalités)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "geo.les-activites-artisanales-et-industrielles-1ere-a",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Les activités artisanales et industrielles",
+      "competenceChapitre": "Analyser les atouts et les difficultés des secteurs secondaires et proposer des solutions.",
+      "exercicesChapitre": "Exercices d'application sur : L'artisanat ; L'industrie.",
+      "lessons": [
+        {
+          "idLesson": "geo.les-activites-artisanales-et-industrielles-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "L'artisanat",
+          "objectifsLesson": [
+            "Définir l'artisanat et ses caractéristiques (petite échelle, travail manuel).",
+            "Présenter les atouts et les difficultés du secteur (manque de formation, faible accès au crédit, concurrence industrielle).",
+            "TD2 : Les solutions aux problèmes de l'artisanat (formation, accès au financement, organisation en coopératives)."
+          ]
+        },
+        {
+          "idLesson": "geo.les-activites-artisanales-et-industrielles-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "L'industrie",
+          "objectifsLesson": [
+            "Distinguer les différents types d'industries (lourde, légère, agroalimentaire).",
+            "Analyser les facteurs de localisation des industries (matières premières, énergie, main-d'œuvre, marché, transports).",
+            "TP3 : Réaliser une carte des principaux foyers industriels dans le monde.",
+            "TD3 : Les solutions aux problèmes de l'industrie (modernisation, diversification, accès aux marchés)."
+          ]
+        }
+      ]
+    }
+  ]
+}

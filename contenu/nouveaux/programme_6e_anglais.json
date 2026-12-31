@@ -1,0 +1,779 @@
+{
+  "idClasse": "6e",
+  "labelClasse": "Sixième",
+  "idMatiere": "anglais",
+  "labelMatiere": "Anglais",
+  "iconMatiere": "translate",
+  "chapitres": [
+    {
+      "idChapitre": "anglais.family-and-social-life-6e",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Family and social life",
+      "competenceChapitre": "The learner can introduce themselves and others, describe nuclear and extended families, and talk about classes and school subjects.",
+      "exercicesChapitre": "Exercices d'application sur : Speaking: Introduce oneself and others and give personal information. ; Vocabulary: Words and expressions related to making new acquaintances. ; Grammar: Personal and possessive pronouns. ; Reading: Read family trees, dialogues etc. to identify names and relationships in the nuclear family.….",
+      "lessons": [
+        {
+          "idLesson": "anglais.family-and-social-life-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Speaking: Introduce oneself and others and give personal information.",
+          "objectifsLesson": [
+            "Introduce oneself and others and give personal information."
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Vocabulary: Words and expressions related to making new acquaintances.",
+          "objectifsLesson": [
+            "Learn words and expressions related to making new acquaintances."
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Grammar: Personal and possessive pronouns.",
+          "objectifsLesson": [
+            "Identify and use personal and possessive pronouns."
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life-6e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Reading: Read family trees, dialogues etc. to identify names and relationships in the nuclear family.",
+          "objectifsLesson": [
+            "Read family trees and dialogues to identify names and relationships in the nuclear family."
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life-6e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Grammar: The simple present tense of 'to be, to have, and to do' (Affirmative, negative, interrogative and contracted forms).",
+          "objectifsLesson": [
+            "Identify and use the simple present tense of 'to be, to have, and to do' in affirmative, negative, interrogative and contracted forms."
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life-6e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Vocabulary: Words and expressions related to the nuclear family members.",
+          "objectifsLesson": [
+            "Learn words and expressions related to nuclear family members."
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life-6e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Writing: Fills out simple forms, writes out schedules, and completes charts with information on planning daily household chores, activities.",
+          "objectifsLesson": [
+            "Fill out simple forms, write schedules, and complete charts with information on planning daily household chores and activities."
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life-6e.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Listening: Text about the extended family members.",
+          "objectifsLesson": [
+            "Listen to a text about extended family members."
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life-6e.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Grammar: Possessive adjectives/Identify and use numerals (cardinals and ordinals).",
+          "objectifsLesson": [
+            "Identify and use possessive adjectives and numerals (cardinals and ordinals)."
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life-6e.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Vocabulary: Words and expressions related to extended family members/numbers 1-50.",
+          "objectifsLesson": [
+            "Learn words and expressions related to extended family members and numbers 1-50."
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life-6e.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Grammar: Use of definite and indefinite articles (a/an/the).",
+          "objectifsLesson": [
+            "Identify and use definite and indefinite articles (a/an/the)."
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life-6e.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Vocabulary: Words and expressions related to classes and school subjects.",
+          "objectifsLesson": [
+            "Learn words and expressions related to classes and school subjects."
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life-6e.l013",
+          "ordreLesson": 13,
+          "titreLesson": "Writing: Complete/rearrange simple sentences about classes and school subjects.",
+          "objectifsLesson": [
+            "Complete and rearrange simple sentences about classes and school subjects."
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life-6e.l014",
+          "ordreLesson": 14,
+          "titreLesson": "Speaking: Introduces oneself and others and give personal information.",
+          "objectifsLesson": [
+            "Introduce oneself and others and give personal information."
+          ]
+        },
+        {
+          "idLesson": "anglais.family-and-social-life-6e.l015",
+          "ordreLesson": 15,
+          "titreLesson": "Grammar: Personal pronouns and possessive pronouns.",
+          "objectifsLesson": [
+            "Identify and use personal pronouns and possessive pronouns."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.economic-life-and-occupations-6e",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Economic life and occupations",
+      "competenceChapitre": "The learner can identify money, ask for locations in a market, buy and sell goods, and describe jobs and professions.",
+      "exercicesChapitre": "Exercices d'application sur : Vocabulary: Words and expressions related to types of jobs and professions. ; Writing: Write short/simple sentences to describe jobs and professions. ; Reading: Read pictures about identifying locations inside a market/supermarket. ; Listening: Texts related to coins, notes, bills and amounts.….",
+      "lessons": [
+        {
+          "idLesson": "anglais.economic-life-and-occupations-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Vocabulary: Words and expressions related to types of jobs and professions.",
+          "objectifsLesson": [
+            "Learn words and expressions related to types of jobs and professions."
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Writing: Write short/simple sentences to describe jobs and professions.",
+          "objectifsLesson": [
+            "Write short and simple sentences to describe jobs and professions."
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Reading: Read pictures about identifying locations inside a market/supermarket.",
+          "objectifsLesson": [
+            "Read pictures to identify locations inside a market or supermarket."
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations-6e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Listening: Texts related to coins, notes, bills and amounts.",
+          "objectifsLesson": [
+            "Listen to texts related to coins, notes, bills and amounts."
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations-6e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Grammar: Demonstrative pronouns (these, that, this, and those).",
+          "objectifsLesson": [
+            "Identify and use demonstrative pronouns (these, that, this, and those)."
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations-6e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Vocabulary: Words and expressions related to coins, notes, bills,and amounts.",
+          "objectifsLesson": [
+            "Learn words and expressions related to coins, notes, bills, and amounts."
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations-6e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Reading: Reads pictures and identify locations inside a market/supermarket.",
+          "objectifsLesson": [
+            "Read pictures and identify locations inside a market or supermarket."
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations-6e.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Grammar: Identifies and use modals(can/may).",
+          "objectifsLesson": [
+            "Identify and use modals (can/may)."
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations-6e.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Vocabulary: Words and expressions related to locations inside a market/supermarket.",
+          "objectifsLesson": [
+            "Learn words and expressions related to locations inside a market or supermarket."
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations-6e.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Reading: Texts about buying and selling goods and services.",
+          "objectifsLesson": [
+            "Read texts about buying and selling goods and services."
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations-6e.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Grammar: Identifies and use countable and uncountable nouns(singular/plural/partitives).",
+          "objectifsLesson": [
+            "Identify and use countable and uncountable nouns (singular/plural/partitives)."
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations-6e.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Vocabulary: Words and expressions related to buying and selling of goods and services.",
+          "objectifsLesson": [
+            "Learn words and expressions related to buying and selling of goods and services."
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations-6e.l013",
+          "ordreLesson": 13,
+          "titreLesson": "Grammar: Identifies and use 'have got' (affirmative, negative, interrogative) / Expressing likes and dislikes.",
+          "objectifsLesson": [
+            "Identify and use 'have got' (affirmative, negative, interrogative) and express likes and dislikes."
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations-6e.l014",
+          "ordreLesson": 14,
+          "titreLesson": "Vocabulary: Words and expressions related to types of jobs and professions.",
+          "objectifsLesson": [
+            "Learn words and expressions related to types of jobs and professions."
+          ]
+        },
+        {
+          "idLesson": "anglais.economic-life-and-occupations-6e.l015",
+          "ordreLesson": 15,
+          "titreLesson": "Writing: Writes short/simple sentences to describe jobs and professions.",
+          "objectifsLesson": [
+            "Write short and simple sentences to describe jobs and professions."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.environment-wellbeing-and-health-6e",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Environment, wellbeing and health",
+      "competenceChapitre": "The learner can describe times, seasons, weather, common diseases, safety needs, and balanced diets.",
+      "exercicesChapitre": "Exercices d'application sur : Listening: Listen to text to identify routines, times and seasons. ; Grammar: Identify and use interrogative words correctly (how/what/which/when/why). ; Vocabulary: Words and Expressions related to periods of the day, time, and seasons. ; Speaking: Exchange information on health and treating illnesses.….",
+      "lessons": [
+        {
+          "idLesson": "anglais.environment-wellbeing-and-health-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Listening: Listen to text to identify routines, times and seasons.",
+          "objectifsLesson": [
+            "Listen to texts to identify routines, times, and seasons."
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-wellbeing-and-health-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Grammar: Identify and use interrogative words correctly (how/what/which/when/why).",
+          "objectifsLesson": [
+            "Identify and use interrogative words correctly (how/what/which/when/why)."
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-wellbeing-and-health-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Vocabulary: Words and Expressions related to periods of the day, time, and seasons.",
+          "objectifsLesson": [
+            "Learn words and expressions related to periods of the day, time, and seasons."
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-wellbeing-and-health-6e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Speaking: Exchange information on health and treating illnesses.",
+          "objectifsLesson": [
+            "Exchange information on health and treating illnesses."
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-wellbeing-and-health-6e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Grammar: Identify and use simple imperatives/ Action verbs related to basic parts of the body.",
+          "objectifsLesson": [
+            "Identify and use simple imperatives and action verbs related to basic parts of the body."
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-wellbeing-and-health-6e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Vocabulary: Words and expression related to common diseases and treatment.",
+          "objectifsLesson": [
+            "Learn words and expressions related to common diseases and treatment."
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-wellbeing-and-health-6e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Grammar: Identify and use 'Simple Past' (to be, to have, and to do).",
+          "objectifsLesson": [
+            "Identify and use the simple past of 'to be, to have, and to do'."
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-wellbeing-and-health-6e.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Vocabulary: Words and expressions related to basic safety needs.",
+          "objectifsLesson": [
+            "Learn words and expressions related to basic safety needs."
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-wellbeing-and-health-6e.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Writing: Complete simple sentences with words and expressions related to health/environment.",
+          "objectifsLesson": [
+            "Complete simple sentences with words and expressions related to health and the environment."
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-wellbeing-and-health-6e.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Reading: Reads short simple text about planning and preparing a balanced diet.",
+          "objectifsLesson": [
+            "Read short simple texts about planning and preparing a balanced diet."
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-wellbeing-and-health-6e.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Grammar: Identify and use sequence markers/simple link words to show processes.",
+          "objectifsLesson": [
+            "Identify and use sequence markers and simple link words to show processes."
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-wellbeing-and-health-6e.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Vocabulary: Words and expressions related to types of meals/food nutrients.",
+          "objectifsLesson": [
+            "Learn words and expressions related to types of meals and food nutrients."
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-wellbeing-and-health-6e.l013",
+          "ordreLesson": 13,
+          "titreLesson": "Listening: Listens to basic texts to identify routines, times, and seasons.",
+          "objectifsLesson": [
+            "Listen to basic texts to identify routines, times, and seasons."
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-wellbeing-and-health-6e.l014",
+          "ordreLesson": 14,
+          "titreLesson": "Grammar: Identify and use interrogative words correctly (how/what/which/when/why).",
+          "objectifsLesson": [
+            "Identify and use interrogative words correctly (how/what/which/when/why)."
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-wellbeing-and-health-6e.l015",
+          "ordreLesson": 15,
+          "titreLesson": "Vocabulary: Words and expressions related to periods of the day, time and seasons.",
+          "objectifsLesson": [
+            "Learn words and expressions related to periods of the day, time, and seasons."
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-wellbeing-and-health-6e.l016",
+          "ordreLesson": 16,
+          "titreLesson": "Speaking: Exchanges information on health and treating illnesses.",
+          "objectifsLesson": [
+            "Exchange information on health and treating illnesses."
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-wellbeing-and-health-6e.l017",
+          "ordreLesson": 17,
+          "titreLesson": "Grammar: Identify and use simple imperatives/action verbs related to basic parts of the body.",
+          "objectifsLesson": [
+            "Identify and use simple imperatives and action verbs related to basic parts of the body."
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-wellbeing-and-health-6e.l018",
+          "ordreLesson": 18,
+          "titreLesson": "Vocabulary: Words and expressions related to common diseases and their treatment.",
+          "objectifsLesson": [
+            "Learn words and expressions related to common diseases and their treatment."
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-wellbeing-and-health-6e.l019",
+          "ordreLesson": 19,
+          "titreLesson": "Grammar: Identifies and uses the simple past (to be, to have, and to do).",
+          "objectifsLesson": [
+            "Identify and use the simple past of 'to be, to have, and to do'."
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-wellbeing-and-health-6e.l020",
+          "ordreLesson": 20,
+          "titreLesson": "Vocabulary: Words and expressions related to basic safety needs.",
+          "objectifsLesson": [
+            "Learn words and expressions related to basic safety needs."
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-wellbeing-and-health-6e.l021",
+          "ordreLesson": 21,
+          "titreLesson": "Reading: Reads short simple texts about planning and preparing a balanced diet.",
+          "objectifsLesson": [
+            "Read short simple texts about planning and preparing a balanced diet."
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-wellbeing-and-health-6e.l022",
+          "ordreLesson": 22,
+          "titreLesson": "Grammar: Identifies and uses sequence markers/simple link words to show processes.",
+          "objectifsLesson": [
+            "Identify and use sequence markers and simple link words to show processes."
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-wellbeing-and-health-6e.l023",
+          "ordreLesson": 23,
+          "titreLesson": "Vocabulary: Words and expressions related to types of meals/food nutrients.",
+          "objectifsLesson": [
+            "Learn words and expressions related to types of meals and food nutrients."
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-wellbeing-and-health-6e.l024",
+          "ordreLesson": 24,
+          "titreLesson": "Writing: Completes simple sentences with words and expressions related to health/environment.",
+          "objectifsLesson": [
+            "Complete simple sentences with words and expressions related to health and the environment."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.citizenship-and-human-rights-6e",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Citizenship and human rights",
+      "competenceChapitre": "The learner can identify rights and duties of a child, understand birth/nationality/marriage, describe national emblems, and talk about national holidays and customs.",
+      "exercicesChapitre": "Exercices d'application sur : Speaking: Exchanges information about the rights and duties of a child. ; Grammar: Short descriptive adjectives. ; Vocabulary: Words and expressions related to the rights and duties of a child. ; Listening: Text about birth/nationality/marriages.….",
+      "lessons": [
+        {
+          "idLesson": "anglais.citizenship-and-human-rights-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Speaking: Exchanges information about the rights and duties of a child.",
+          "objectifsLesson": [
+            "Exchange information about the rights and duties of a child."
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Grammar: Short descriptive adjectives.",
+          "objectifsLesson": [
+            "Identify and use short descriptive adjectives."
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Vocabulary: Words and expressions related to the rights and duties of a child.",
+          "objectifsLesson": [
+            "Learn words and expressions related to the rights and duties of a child."
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights-6e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Listening: Text about birth/nationality/marriages.",
+          "objectifsLesson": [
+            "Listen to texts about birth, nationality, and marriages."
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights-6e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Speaking: Exchanges information on national emblems/holidays/customs.",
+          "objectifsLesson": [
+            "Exchange information on national emblems, holidays, and customs."
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights-6e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Grammar: Recycles possessive adjectives.",
+          "objectifsLesson": [
+            "Recycle possessive adjectives."
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights-6e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Vocabulary: Words and expressions related to national emblems.",
+          "objectifsLesson": [
+            "Learn words and expressions related to national emblems."
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights-6e.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Reading: Read pictures and symbols of national emblems.",
+          "objectifsLesson": [
+            "Read pictures and symbols of national emblems."
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights-6e.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Grammar: Review and use the simple present.",
+          "objectifsLesson": [
+            "Review and use the simple present tense."
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights-6e.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Vocabulary: Words and expressions related to national holidays/customs.",
+          "objectifsLesson": [
+            "Learn words and expressions related to national holidays and customs."
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights-6e.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Writing: Write short simple sentences about emblems/holidays.",
+          "objectifsLesson": [
+            "Write short simple sentences about emblems and holidays."
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights-6e.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Listening: Listen to song/poem/announcement about a national holiday.",
+          "objectifsLesson": [
+            "Listen to a song, poem, or announcement about a national holiday."
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights-6e.l013",
+          "ordreLesson": 13,
+          "titreLesson": "Grammar: Review present forms of regular verbs.",
+          "objectifsLesson": [
+            "Review present forms of regular verbs."
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights-6e.l014",
+          "ordreLesson": 14,
+          "titreLesson": "Vocabulary: Words and expressions related to national emblems and holidays.",
+          "objectifsLesson": [
+            "Learn words and expressions related to national emblems and holidays."
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights-6e.l015",
+          "ordreLesson": 15,
+          "titreLesson": "Reading: Read short stories about customs and cultural practices.",
+          "objectifsLesson": [
+            "Read short stories about customs and cultural practices."
+          ]
+        },
+        {
+          "idLesson": "anglais.citizenship-and-human-rights-6e.l016",
+          "ordreLesson": 16,
+          "titreLesson": "Writing: Write a short postcard/invitation about a holiday.",
+          "objectifsLesson": [
+            "Write a short postcard or invitation about a holiday."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.media-and-communication-6e",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Media and communication",
+      "competenceChapitre": "The learner can understand news, entertainment media, make phone calls, send SMS/emails, and use a computer.",
+      "exercicesChapitre": "Exercices d'application sur : Vocabulary: Words and expressions related to audiovisual and print media. ; Speaking: Expresses likes and dislikes about entertainment through audiovisual and print media. ; Grammar: Recycles simple adjectives. ; Vocabulary: Words and expressions related to entertainment through audiovisual and print media.….",
+      "lessons": [
+        {
+          "idLesson": "anglais.media-and-communication-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Vocabulary: Words and expressions related to audiovisual and print media.",
+          "objectifsLesson": [
+            "Learn words and expressions related to audiovisual and print media."
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Speaking: Expresses likes and dislikes about entertainment through audiovisual and print media.",
+          "objectifsLesson": [
+            "Express likes and dislikes about entertainment through audiovisual and print media."
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Grammar: Recycles simple adjectives.",
+          "objectifsLesson": [
+            "Recycle simple adjectives."
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication-6e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Vocabulary: Words and expressions related to entertainment through audiovisual and print media.",
+          "objectifsLesson": [
+            "Learn words and expressions related to entertainment through audiovisual and print media."
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication-6e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Listening: Listens to short texts on making and receiving phone calls/Sms/emails.",
+          "objectifsLesson": [
+            "Listen to short texts on making and receiving phone calls, SMS, and emails."
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication-6e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Grammar: Revise the present and the past tenses of regular verbs.",
+          "objectifsLesson": [
+            "Revise the present and the past tenses of regular verbs."
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication-6e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Vocabulary: Words and expressions related to making and receiving phone calls/SMS/emails.",
+          "objectifsLesson": [
+            "Learn words and expressions related to making and receiving phone calls, SMS, and emails."
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication-6e.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Reading: Reads simple texts on using a computer.",
+          "objectifsLesson": [
+            "Read simple texts on using a computer."
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication-6e.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Vocabulary: Using words and expressions related to parts of a computer.",
+          "objectifsLesson": [
+            "Learn and use words and expressions related to parts of a computer."
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication-6e.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Writing: Rearrange sentences on how to use a computer.",
+          "objectifsLesson": [
+            "Rearrange sentences on how to use a computer."
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication-6e.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Reading: Reads simple text about (newspaper, captions, etc) local/community news/breaking news and current issues through audio visual and print media.",
+          "objectifsLesson": [
+            "Read simple texts about local/community news, breaking news, and current issues through audiovisual and print media."
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication-6e.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Grammar: Review past forms of regular verbs.",
+          "objectifsLesson": [
+            "Review past forms of regular verbs."
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication-6e.l013",
+          "ordreLesson": 13,
+          "titreLesson": "Vocabulary: Words and expressions related to audio-visual and print media.",
+          "objectifsLesson": [
+            "Learn words and expressions related to audio-visual and print media."
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication-6e.l014",
+          "ordreLesson": 14,
+          "titreLesson": "Speaking: Express likes and dislikes about entertainment through audio-visual and print media.",
+          "objectifsLesson": [
+            "Express likes and dislikes about entertainment through audio-visual and print media."
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication-6e.l015",
+          "ordreLesson": 15,
+          "titreLesson": "Grammar: Recycle simple adjectives.",
+          "objectifsLesson": [
+            "Recycle simple adjectives."
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication-6e.l016",
+          "ordreLesson": 16,
+          "titreLesson": "Vocabulary: Words and expressions related to entertainment through audio-visual and print media.",
+          "objectifsLesson": [
+            "Learn words and expressions related to entertainment through audio-visual and print media."
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication-6e.l017",
+          "ordreLesson": 17,
+          "titreLesson": "Listening: Listens to short text on making and receiving phone calls/SMS/E-mails.",
+          "objectifsLesson": [
+            "Listen to short texts on making and receiving phone calls, SMS, and emails."
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication-6e.l018",
+          "ordreLesson": 18,
+          "titreLesson": "Vocabulary: Words and expressions related to making and receiving phone call/SMS/E-mails.",
+          "objectifsLesson": [
+            "Learn words and expressions related to making and receiving phone calls, SMS, and emails."
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication-6e.l019",
+          "ordreLesson": 19,
+          "titreLesson": "Reading: Reads simple text on using a computer.",
+          "objectifsLesson": [
+            "Read simple texts on using a computer."
+          ]
+        },
+        {
+          "idLesson": "anglais.media-and-communication-6e.l020",
+          "ordreLesson": 20,
+          "titreLesson": "Vocabulary: Words and expressions related to parts of a computer.",
+          "objectifsLesson": [
+            "Learn words and expressions related to parts of a computer."
+          ]
+        }
+      ]
+    }
+  ]
+}

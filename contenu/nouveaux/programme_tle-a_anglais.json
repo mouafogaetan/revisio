@@ -1,0 +1,263 @@
+{
+  "idClasse": "tle-a",
+  "labelClasse": "Terminale A",
+  "idMatiere": "anglais",
+  "labelMatiere": "Anglais",
+  "iconMatiere": "translate",
+  "chapitres": [
+    {
+      "idChapitre": "anglais.civic-responsibilities-social-issues-tle-a",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Civic Responsibilities & Social Issues",
+      "competenceChapitre": "Explorer le rôle de l'individu dans la société, en se concentrant sur les devoirs civiques, les problèmes sociaux et l'identité culturelle.",
+      "exercicesChapitre": "Exercices d'application sur : Understanding Social Ills ; Understanding Official Procedures ; Discussing the Educational System.",
+      "lessons": [
+        {
+          "idLesson": "anglais.civic-responsibilities-social-issues-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Understanding Social Ills",
+          "objectifsLesson": [
+            "Read a text about a social issue (e.g., female mutilation) and be able to identify the perpetrators and the reasons behind the act.",
+            "Vocabulary: Social issues (e.g., female mutilation, perpetrators, abuse of rights).",
+            "Grammar: Using relative pronouns (who, which, that) to define and describe."
+          ]
+        },
+        {
+          "idLesson": "anglais.civic-responsibilities-social-issues-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Understanding Official Procedures",
+          "objectifsLesson": [
+            "Listen to instructions for obtaining an official document (e.g., a passport) and correctly fill out a sample application form.",
+            "Vocabulary: Administrative terms (e.g., application form, fee, birth certificate, submit).",
+            "Grammar: Forming questions with modals (can, could, may) to ask for information politely."
+          ]
+        },
+        {
+          "idLesson": "anglais.civic-responsibilities-social-issues-tle-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Discussing the Educational System",
+          "objectifsLesson": [
+            "Read a text about the challenges of the educational system and discuss its relevance to students' lives and future.",
+            "Vocabulary: Education (e.g., certificate, qualification, relevant, curriculum).",
+            "Grammar: Using the passive voice to focus on the action rather than the doer (e.g., 'The educational system was questioned.')"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.the-world-of-work-tle-a",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "The World of Work",
+      "competenceChapitre": "Comprendre le monde du travail, postuler à un emploi et valoriser le volontariat.",
+      "exercicesChapitre": "Exercices d'application sur : Acing a Job Interview ; Applying for a Job ; The Value of Volunteering.",
+      "lessons": [
+        {
+          "idLesson": "anglais.the-world-of-work-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Acing a Job Interview",
+          "objectifsLesson": [
+            "Simulate a job interview, learning to introduce oneself, discuss qualifications, and answer common interview questions.",
+            "Vocabulary: Job application (e.g., interview, CV, qualifications, experience, skills).",
+            "Grammar: Using the present perfect tense to talk about experiences ('I have applied for several jobs.')"
+          ]
+        },
+        {
+          "idLesson": "anglais.the-world-of-work-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Applying for a Job",
+          "objectifsLesson": [
+            "Analyze a job advertisement and write a simple but structured cover letter in response.",
+            "Vocabulary: Job advertisement (e.g., position, requirements, salary, apply).",
+            "Grammar: Using modals of advice (should) and obligation (have to)."
+          ]
+        },
+        {
+          "idLesson": "anglais.the-world-of-work-tle-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "The Value of Volunteering",
+          "objectifsLesson": [
+            "Read about the benefits of volunteering and discuss its importance for personal growth and community development.",
+            "Vocabulary: Community service (e.g., volunteer, community, benefits, skills, experience).",
+            "Grammar: Expressing purpose with to + infinitive and in order to."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.health-and-prevention-tle-a",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Health and Prevention",
+      "competenceChapitre": "Examiner la relation entre les individus, leur santé et leur environnement, en mettant l'accent sur la prévention.",
+      "exercicesChapitre": "Exercices d'application sur : Giving and Receiving Health Advice ; Understanding Health Campaigns.",
+      "lessons": [
+        {
+          "idLesson": "anglais.health-and-prevention-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Giving and Receiving Health Advice",
+          "objectifsLesson": [
+            "Simulate a doctor-patient conversation to give and receive advice on health issues, using appropriate vocabulary.",
+            "Vocabulary: Health and illness (e.g., symptoms, temperature, prescription, auto-medication).",
+            "Grammar: Using modals for advice (should, shouldn't, must, have to)."
+          ]
+        },
+        {
+          "idLesson": "anglais.health-and-prevention-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Understanding Health Campaigns",
+          "objectifsLesson": [
+            "Read a medical brochure or a text on disease prevention (e.g., COVID-19) and write a list of health tips for a school magazine.",
+            "Vocabulary: Prevention (e.g., vaccine, protection, hygiene, symptoms, treatment).",
+            "Grammar: Using conditional sentences (Type 1) to talk about real possibilities ('If you take the vaccine, you are better protected.')"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.environmental-awareness-tle-a",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Environmental Awareness",
+      "competenceChapitre": "Prendre conscience des problèmes environnementaux et proposer des solutions écologiques.",
+      "exercicesChapitre": "Exercices d'application sur : The Problem of Waste ; Promoting Recycling ; Soil Erosion and Conservation.",
+      "lessons": [
+        {
+          "idLesson": "anglais.environmental-awareness-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "The Problem of Waste",
+          "objectifsLesson": [
+            "Read a text about waste management problems in urban areas and discuss the causes and effects.",
+            "Vocabulary: Environment (e.g., rubbish disposal, waste, toxic, recycle, contaminate).",
+            "Grammar: Using the causative have (get) to talk about services ('We should have our garbage collected regularly.')"
+          ]
+        },
+        {
+          "idLesson": "anglais.environmental-awareness-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Promoting Recycling",
+          "objectifsLesson": [
+            "Listen to a report on an ecological initiative (e.g., recycling) and write a list of simple eco-friendly tips for the community.",
+            "Vocabulary: Recycling (e.g., recycle, reduce, reuse, waste, environment).",
+            "Grammar: Using the gerund as a subject ('Recycling helps preserve the environment.')"
+          ]
+        },
+        {
+          "idLesson": "anglais.environmental-awareness-tle-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Soil Erosion and Conservation",
+          "objectifsLesson": [
+            "Read a text explaining the process of erosion and discuss the consequences and possible solutions to protect the land.",
+            "Vocabulary: Geography/Conservation (e.g., erosion, sediment, topsoil, conservation, windbreaks).",
+            "Grammar: Using the present continuous tense to describe ongoing processes ('Soil is eroding faster than it is being formed.')"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.media-technology-and-communication-tle-a",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Media, Technology, and Communication",
+      "competenceChapitre": "Explorer les dynamiques de la vie moderne : technologie, médias et communication à l'ère numérique.",
+      "exercicesChapitre": "Exercices d'application sur : Navigating the Digital World ; Following Instructions.",
+      "lessons": [
+        {
+          "idLesson": "anglais.media-technology-and-communication-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Navigating the Digital World",
+          "objectifsLesson": [
+            "Discuss the advantages and disadvantages of social media and write a formal email of complaint about a faulty online purchase.",
+            "Vocabulary: Technology (e.g., social media, applications, online, account, hacked).",
+            "Grammar: Using the past perfect to describe an action that happened before another in the past ('He hadn't known that online shopping was cheaper, so he bought from a supermarket.')"
+          ]
+        },
+        {
+          "idLesson": "anglais.media-technology-and-communication-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Following Instructions",
+          "objectifsLesson": [
+            "Read a user manual or listen to an automated telephone message to understand options and follow instructions correctly.",
+            "Vocabulary: Customer service (e.g., refund, warranty, complaint, customer service, option).",
+            "Grammar: Using reported speech to relay information ('The Mayor announced that they would be sorting out their garbage.')"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.choices-identity-and-the-future-tle-a",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Choices, Identity, and the Future",
+      "competenceChapitre": "Réfléchir aux choix personnels, à l'identité, à l'émigration et aux problèmes sociaux dans un monde globalisé.",
+      "exercicesChapitre": "Exercices d'application sur : Expressing Future Plans ; Emigration and Identity ; Addressing School Issues.",
+      "lessons": [
+        {
+          "idLesson": "anglais.choices-identity-and-the-future-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Expressing Future Plans",
+          "objectifsLesson": [
+            "Write a letter to a family member to explain a personal choice (e.g., career path) and persuade them of its merits.",
+            "Vocabulary: Career (e.g., profession, journalist, doctor, opportunities, society).",
+            "Grammar: Using future tenses (will, be going to) to express intentions and predictions."
+          ]
+        },
+        {
+          "idLesson": "anglais.choices-identity-and-the-future-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Emigration and Identity",
+          "objectifsLesson": [
+            "Read a text about the desire to travel abroad and discuss the concept of 'home' and the reasons for or against emigration.",
+            "Vocabulary: Emigration (e.g., abroad, emigrate, opportunities, home, identity).",
+            "Grammar: Using modals of speculation (may, might, could) to discuss possibilities."
+          ]
+        },
+        {
+          "idLesson": "anglais.choices-identity-and-the-future-tle-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Addressing School Issues",
+          "objectifsLesson": [
+            "Write a speech as a senior prefect to address a school issue (e.g., drug consumption, violence), giving causes, consequences, and solutions.",
+            "Vocabulary: Social issues (e.g., violence, drug consumption, consequences, prevention, awareness).",
+            "Grammar: Using linking words (because, therefore, however, although) to structure a coherent argument."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.revisions-and-final-assessments-tle-a",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Revisions and Final Assessments",
+      "competenceChapitre": "Consolider les acquis et évaluer les compétences en vue de l'examen final.",
+      "exercicesChapitre": "Exercices d'application sur : General Review ; Final Assessment ; Correction and Remediation.",
+      "lessons": [
+        {
+          "idLesson": "anglais.revisions-and-final-assessments-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "General Review",
+          "objectifsLesson": [
+            "Review the main vocabulary themes (social issues, health, environment, technology) and key grammar points (passive voice, reported speech, conditionals, modals) covered during the year."
+          ]
+        },
+        {
+          "idLesson": "anglais.revisions-and-final-assessments-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Final Assessment",
+          "objectifsLesson": [
+            "Assess acquired skills through a comprehensive test mirroring the exam format: grammar, vocabulary, reading comprehension, and composition writing."
+          ]
+        },
+        {
+          "idLesson": "anglais.revisions-and-final-assessments-tle-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Correction and Remediation",
+          "objectifsLesson": [
+            "Analyze assessment errors, provide feedback, and consolidate weak points to ensure mastery of key concepts."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1245 @@
+{
+  "idClasse": "6e",
+  "labelClasse": "Sixième",
+  "idMatiere": "francais",
+  "labelMatiere": "Français",
+  "iconMatiere": "menu_book",
+  "chapitres": [
+    {
+      "idChapitre": "francais.citoyennete-et-environnement-a-l-oral-declamer-un-texte-et-a-l-ecrit-p-6e",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "CITOYENNETÉ ET ENVIRONNEMENT : à l'oral, déclamer un texte et à l'écrit, produire une description (un portrait)",
+      "competenceChapitre": "L'élève est capable de déclamer un texte et de produire une description (portrait).",
+      "exercicesChapitre": "Exercices d'application sur : Lecture méthodique : texte 8 ; Lecture suivie d'un extrait des Bimanes ; Grammaire : L'accord sujet-verbe (cas général et cas particuliers) ; Orthographe : Utilisation des lettres majuscules et des lettres minuscules….",
+      "lessons": [
+        {
+          "idLesson": "francais.citoyennete-et-environnement-a-l-oral-declamer-un-texte-et-a-l-ecrit-p-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Lecture méthodique : texte 8",
+          "objectifsLesson": [
+            "Lire méthodiquement un texte."
+          ]
+        },
+        {
+          "idLesson": "francais.citoyennete-et-environnement-a-l-oral-declamer-un-texte-et-a-l-ecrit-p-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Lecture suivie d'un extrait des Bimanes",
+          "objectifsLesson": [
+            "Suivre la lecture d'un extrait des Bimanes."
+          ]
+        },
+        {
+          "idLesson": "francais.citoyennete-et-environnement-a-l-oral-declamer-un-texte-et-a-l-ecrit-p-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Grammaire : L'accord sujet-verbe (cas général et cas particuliers)",
+          "objectifsLesson": [
+            "Identifier et appliquer les règles d'accord sujet-verbe."
+          ]
+        },
+        {
+          "idLesson": "francais.citoyennete-et-environnement-a-l-oral-declamer-un-texte-et-a-l-ecrit-p-6e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Orthographe : Utilisation des lettres majuscules et des lettres minuscules",
+          "objectifsLesson": [
+            "Utiliser correctement les majuscules et les minuscules."
+          ]
+        },
+        {
+          "idLesson": "francais.citoyennete-et-environnement-a-l-oral-declamer-un-texte-et-a-l-ecrit-p-6e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Expression orale : La récitation (utilisation de la gestuelle appropriée, technique de diction)",
+          "objectifsLesson": [
+            "Réciter un texte en utilisant une gestuelle appropriée et une bonne technique de diction."
+          ]
+        },
+        {
+          "idLesson": "francais.citoyennete-et-environnement-a-l-oral-declamer-un-texte-et-a-l-ecrit-p-6e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Expression écrite : Portrait moral d'une personne",
+          "objectifsLesson": [
+            "Produire un portrait moral d'une personne."
+          ]
+        },
+        {
+          "idLesson": "francais.citoyennete-et-environnement-a-l-oral-declamer-un-texte-et-a-l-ecrit-p-6e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Lecture méthodique : texte 7",
+          "objectifsLesson": [
+            "Lire méthodiquement un texte."
+          ]
+        },
+        {
+          "idLesson": "francais.citoyennete-et-environnement-a-l-oral-declamer-un-texte-et-a-l-ecrit-p-6e.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Lecture suivie : Les Bimanes : activités augurales",
+          "objectifsLesson": [
+            "Suivre la lecture des activités augurales des Bimanes."
+          ]
+        },
+        {
+          "idLesson": "francais.citoyennete-et-environnement-a-l-oral-declamer-un-texte-et-a-l-ecrit-p-6e.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Grammaire : Les verbes d'état et les verbes d'action",
+          "objectifsLesson": [
+            "Distinguer les verbes d'état des verbes d'action."
+          ]
+        },
+        {
+          "idLesson": "francais.citoyennete-et-environnement-a-l-oral-declamer-un-texte-et-a-l-ecrit-p-6e.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Conjugaison : Les auxiliaires « Etre » et « Avoir »",
+          "objectifsLesson": [
+            "Conjuguer les auxiliaires être et avoir."
+          ]
+        },
+        {
+          "idLesson": "francais.citoyennete-et-environnement-a-l-oral-declamer-un-texte-et-a-l-ecrit-p-6e.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Expression orale : La récitation (les techniques de mémorisation)",
+          "objectifsLesson": [
+            "Utiliser des techniques de mémorisation pour la récitation."
+          ]
+        },
+        {
+          "idLesson": "francais.citoyennete-et-environnement-a-l-oral-declamer-un-texte-et-a-l-ecrit-p-6e.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Expression écrite : Le portrait physique d'une personne ou d'un animal",
+          "objectifsLesson": [
+            "Produire un portrait physique d'une personne ou d'un animal."
+          ]
+        },
+        {
+          "idLesson": "francais.citoyennete-et-environnement-a-l-oral-declamer-un-texte-et-a-l-ecrit-p-6e.l013",
+          "ordreLesson": 13,
+          "titreLesson": "Lecture méthodique : texte 9",
+          "objectifsLesson": [
+            "Lire méthodiquement un texte."
+          ]
+        },
+        {
+          "idLesson": "francais.citoyennete-et-environnement-a-l-oral-declamer-un-texte-et-a-l-ecrit-p-6e.l014",
+          "ordreLesson": 14,
+          "titreLesson": "Lecture suivie d'un extrait des Bimanes",
+          "objectifsLesson": [
+            "Suivre la lecture d'un extrait des Bimanes."
+          ]
+        },
+        {
+          "idLesson": "francais.citoyennete-et-environnement-a-l-oral-declamer-un-texte-et-a-l-ecrit-p-6e.l015",
+          "ordreLesson": 15,
+          "titreLesson": "Grammaire : Les expansions du nom (adjectif qualificatif, complément du nom)",
+          "objectifsLesson": [
+            "Identifier et utiliser les expansions du nom."
+          ]
+        },
+        {
+          "idLesson": "francais.citoyennete-et-environnement-a-l-oral-declamer-un-texte-et-a-l-ecrit-p-6e.l016",
+          "ordreLesson": 16,
+          "titreLesson": "Vocabulaire : Les homonymes",
+          "objectifsLesson": [
+            "Distinguer et utiliser correctement les homonymes."
+          ]
+        },
+        {
+          "idLesson": "francais.citoyennete-et-environnement-a-l-oral-declamer-un-texte-et-a-l-ecrit-p-6e.l017",
+          "ordreLesson": 17,
+          "titreLesson": "Expression orale : La récitation : Déclamation d'un poème",
+          "objectifsLesson": [
+            "Déclamer un poème."
+          ]
+        },
+        {
+          "idLesson": "francais.citoyennete-et-environnement-a-l-oral-declamer-un-texte-et-a-l-ecrit-p-6e.l018",
+          "ordreLesson": 18,
+          "titreLesson": "Expression écrite : Production d'un portrait",
+          "objectifsLesson": [
+            "Produire un portrait complet."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "LA VIE QUOTIDIENNE : produire à l'oral comme à l'écrit, un dialogue",
+      "competenceChapitre": "L'élève est capable de produire un dialogue à l'oral et à l'écrit.",
+      "exercicesChapitre": "Exercices d'application sur : Expression orale : Mobilisation des ressources et production ; Expression orale : Mobilisation des ressources et production ; Expression écrite : Analyse de la tâche ; Expression écrite : Mobilisation des ressources et production….",
+      "lessons": [
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Expression orale : Mobilisation des ressources et production",
+          "objectifsLesson": [
+            "Mobiliser les ressources nécessaires pour produire un dialogue oral."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Expression orale : Mobilisation des ressources et production",
+          "objectifsLesson": [
+            "Mobiliser les ressources nécessaires pour produire un dialogue oral."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Expression écrite : Analyse de la tâche",
+          "objectifsLesson": [
+            "Analyser la tâche d'écriture d'un dialogue."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Expression écrite : Mobilisation des ressources et production",
+          "objectifsLesson": [
+            "Mobiliser les ressources nécessaires pour produire un dialogue écrit."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Expression écrite : Confrontation des productions",
+          "objectifsLesson": [
+            "Confronter les productions écrites de dialogue."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Compte rendu et remédiation : compte-rendu",
+          "objectifsLesson": [
+            "Faire le compte rendu des activités."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Compte rendu et remédiation : remédiation",
+          "objectifsLesson": [
+            "Proposer des activités de remédiation."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Lecture Méthodique : texte 1",
+          "objectifsLesson": [
+            "Lire méthodiquement un texte."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Lecture suivie : Les activités augurales des Contes de Korotoumou",
+          "objectifsLesson": [
+            "Suivre la lecture des activités augurales des Contes de Korotoumou."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Grammaire : Les types de phrase obligatoires (interrogative, impérative, exclamative)",
+          "objectifsLesson": [
+            "Identifier et utiliser les types de phrases."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Orthographe : La ponctuation dans le dialogue",
+          "objectifsLesson": [
+            "Ponctuer correctement un dialogue."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Expression orale : Le code oral (les moyens de communication non-verbale)",
+          "objectifsLesson": [
+            "Utiliser les moyens de communication non-verbale."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l013",
+          "ordreLesson": 13,
+          "titreLesson": "Expression écrite : Le dialogue (ponctuer un dialogue)",
+          "objectifsLesson": [
+            "Ponctuer un dialogue écrit."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l014",
+          "ordreLesson": 14,
+          "titreLesson": "Lecture méthodique : texte 2",
+          "objectifsLesson": [
+            "Lire méthodiquement un texte."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l015",
+          "ordreLesson": 15,
+          "titreLesson": "Lecture suivie d'un extrait des Contes de Korotoumou",
+          "objectifsLesson": [
+            "Suivre la lecture d'un extrait des Contes de Korotoumou."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l016",
+          "ordreLesson": 16,
+          "titreLesson": "Grammaire : Le registre familier",
+          "objectifsLesson": [
+            "Reconnaître et utiliser le registre familier."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l017",
+          "ordreLesson": 17,
+          "titreLesson": "Conjugaison : Le présent et le futur simple de l'indicatif",
+          "objectifsLesson": [
+            "Conjuguer les verbes au présent et au futur simple de l'indicatif."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l018",
+          "ordreLesson": 18,
+          "titreLesson": "Expression orale : L'alternance des prises de parole",
+          "objectifsLesson": [
+            "Gérer l'alternance des prises de parole dans un dialogue."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l019",
+          "ordreLesson": 19,
+          "titreLesson": "Expression écrite : Le dialogue (faire parler des personnages)",
+          "objectifsLesson": [
+            "Faire parler des personnages dans un dialogue écrit."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l020",
+          "ordreLesson": 20,
+          "titreLesson": "Lecture méthodique : texte 3",
+          "objectifsLesson": [
+            "Lire méthodiquement un texte."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l021",
+          "ordreLesson": 21,
+          "titreLesson": "Lecture suivie d'un extrait des Contes de Korotoumou",
+          "objectifsLesson": [
+            "Suivre la lecture d'un extrait des Contes de Korotoumou."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l022",
+          "ordreLesson": 22,
+          "titreLesson": "Grammaire : Les pronoms personnels et les pronoms possessifs",
+          "objectifsLesson": [
+            "Identifier et utiliser les pronoms personnels et possessifs."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l023",
+          "ordreLesson": 23,
+          "titreLesson": "Vocabulaire : La formation des mots (la dérivation)",
+          "objectifsLesson": [
+            "Former des mots par dérivation."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l024",
+          "ordreLesson": 24,
+          "titreLesson": "Expression orale : Le code oral (formules de politesse, utilisation des verbes introducteurs, temps verbaux, adverbes appropriés au discours oral)",
+          "objectifsLesson": [
+            "Utiliser les éléments du code oral dans un dialogue."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l025",
+          "ordreLesson": 25,
+          "titreLesson": "Expression écrite : Production d'un dialogue (introduction, corps du devoir, conclusion)",
+          "objectifsLesson": [
+            "Produire un dialogue écrit structuré."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l026",
+          "ordreLesson": 26,
+          "titreLesson": "Expression orale : Analyse de la tâche",
+          "objectifsLesson": [
+            "Analyser la tâche de production orale."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l027",
+          "ordreLesson": 27,
+          "titreLesson": "Lecture méthodique : texte 4",
+          "objectifsLesson": [
+            "Lire méthodiquement un texte."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l028",
+          "ordreLesson": 28,
+          "titreLesson": "Lecture suivie d'un extrait des Contes de Korotoumou",
+          "objectifsLesson": [
+            "Suivre la lecture d'un extrait des Contes de Korotoumou."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l029",
+          "ordreLesson": 29,
+          "titreLesson": "Grammaire : La phrase minimale",
+          "objectifsLesson": [
+            "Identifier la phrase minimale."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l030",
+          "ordreLesson": 30,
+          "titreLesson": "Conjugaison : Le passé composé et le futur antérieur de l'indicatif",
+          "objectifsLesson": [
+            "Conjuguer les verbes au passé composé et au futur antérieur."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l031",
+          "ordreLesson": 31,
+          "titreLesson": "Expression orale : Le compte rendu oral (préparer le compte rendu oral d'un texte lu)",
+          "objectifsLesson": [
+            "Préparer un compte rendu oral d'un texte lu."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l032",
+          "ordreLesson": 32,
+          "titreLesson": "Expression écrite : La lettre privée (l'entête et la formule finale)",
+          "objectifsLesson": [
+            "Rédiger l'entête et la formule finale d'une lettre privée."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l033",
+          "ordreLesson": 33,
+          "titreLesson": "Lecture méthodique : texte 5",
+          "objectifsLesson": [
+            "Lire méthodiquement un texte."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l034",
+          "ordreLesson": 34,
+          "titreLesson": "Lecture suivie d'un extrait des Contes de Korotoumou",
+          "objectifsLesson": [
+            "Suivre la lecture d'un extrait des Contes de Korotoumou."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l035",
+          "ordreLesson": 35,
+          "titreLesson": "Grammaire : Le registre courant",
+          "objectifsLesson": [
+            "Reconnaître et utiliser le registre courant."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l036",
+          "ordreLesson": 36,
+          "titreLesson": "Orthographe : Les homophones lexicaux (père, pair, paire, mère, maire, mer)",
+          "objectifsLesson": [
+            "Distinguer et utiliser correctement les homophones lexicaux."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l037",
+          "ordreLesson": 37,
+          "titreLesson": "Expression orale : Le compte rendu oral (rédiger le compte rendu oral d'un texte lu)",
+          "objectifsLesson": [
+            "Rédiger un compte rendu oral d'un texte lu."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l038",
+          "ordreLesson": 38,
+          "titreLesson": "Expression écrite : La lettre privée (le corps de la lettre)",
+          "objectifsLesson": [
+            "Rédiger le corps d'une lettre privée."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l039",
+          "ordreLesson": 39,
+          "titreLesson": "Lecture méthodique : texte 6",
+          "objectifsLesson": [
+            "Lire méthodiquement un texte."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l040",
+          "ordreLesson": 40,
+          "titreLesson": "Lecture suivie: Bilan de l'étude des Contes de Korotoumou",
+          "objectifsLesson": [
+            "Faire le bilan de l'étude des Contes de Korotoumou."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l041",
+          "ordreLesson": 41,
+          "titreLesson": "Grammaire : Les formes de phrase (négative, affirmative)",
+          "objectifsLesson": [
+            "Identifier et utiliser les formes de phrase négative et affirmative."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l042",
+          "ordreLesson": 42,
+          "titreLesson": "Vocabulaire : Le lexique des sentiments et des sensations (synonymes, antonymes)",
+          "objectifsLesson": [
+            "Utiliser le lexique des sentiments et des sensations."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l043",
+          "ordreLesson": 43,
+          "titreLesson": "Expression orale : Le compte rendu oral (présenter le compte rendu d'un texte lu)",
+          "objectifsLesson": [
+            "Présenter un compte rendu oral d'un texte lu."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-produire-a-l-oral-comme-a-l-ecrit-un-dialogue-6e.l044",
+          "ordreLesson": 44,
+          "titreLesson": "Expression écrite : Produire une lettre privée",
+          "objectifsLesson": [
+            "Produire une lettre privée complète."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.la-vie-socioculturelle-produire-a-l-oral-un-compte-rendu-et-a-l-ecrit-6e",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 2,
+      "titreChapitre": "LA VIE SOCIOCULTURELLE : produire à l'oral un compte-rendu et à l'écrit, la lettre privée",
+      "competenceChapitre": "L'élève est capable de produire un compte-rendu oral et une lettre privée écrite.",
+      "exercicesChapitre": "Exercices d'application sur : Expression orale : Analyse d'une tâche ; Expression orale : Mobilisation des ressources et production ; Expression orale : Confrontation des productions ; Expression écrite : Analyse d'une tâche….",
+      "lessons": [
+        {
+          "idLesson": "francais.la-vie-socioculturelle-produire-a-l-oral-un-compte-rendu-et-a-l-ecrit-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Expression orale : Analyse d'une tâche",
+          "objectifsLesson": [
+            "Analyser la tâche de production orale."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-socioculturelle-produire-a-l-oral-un-compte-rendu-et-a-l-ecrit-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Expression orale : Mobilisation des ressources et production",
+          "objectifsLesson": [
+            "Mobiliser les ressources nécessaires pour produire un compte-rendu oral."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-socioculturelle-produire-a-l-oral-un-compte-rendu-et-a-l-ecrit-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Expression orale : Confrontation des productions",
+          "objectifsLesson": [
+            "Confronter les productions orales."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-socioculturelle-produire-a-l-oral-un-compte-rendu-et-a-l-ecrit-6e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Expression écrite : Analyse d'une tâche",
+          "objectifsLesson": [
+            "Analyser la tâche d'écriture d'une lettre privée."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-socioculturelle-produire-a-l-oral-un-compte-rendu-et-a-l-ecrit-6e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Expression écrite : Mobilisation des ressources et production",
+          "objectifsLesson": [
+            "Mobiliser les ressources nécessaires pour produire une lettre privée."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-socioculturelle-produire-a-l-oral-un-compte-rendu-et-a-l-ecrit-6e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Expression écrite : Confrontation des productions",
+          "objectifsLesson": [
+            "Confronter les productions écrites de lettres privées."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-socioculturelle-produire-a-l-oral-un-compte-rendu-et-a-l-ecrit-6e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Compte rendu et remédiation : compte-rendu",
+          "objectifsLesson": [
+            "Faire le compte rendu des activités."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-socioculturelle-produire-a-l-oral-un-compte-rendu-et-a-l-ecrit-6e.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Compte rendu et remédiation : remédiation",
+          "objectifsLesson": [
+            "Proposer des activités de remédiation."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.la-vie-economique-produire-un-texte-descriptif-6e",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 2,
+      "titreChapitre": "LA VIE ÉCONOMIQUE : produire un texte descriptif",
+      "competenceChapitre": "L'élève est capable de produire un texte descriptif.",
+      "exercicesChapitre": "Exercices d'application sur : Lecture méthodique : texte 10 ; Lecture suivie d'un extrait des Bimanes ; Grammaire : Le groupe nominal (déterminant, nom ; adjectif qualificatif, adverbe) ; Conjugaison : les groupes des verbes….",
+      "lessons": [
+        {
+          "idLesson": "francais.la-vie-economique-produire-un-texte-descriptif-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Lecture méthodique : texte 10",
+          "objectifsLesson": [
+            "Lire méthodiquement un texte."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-produire-un-texte-descriptif-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Lecture suivie d'un extrait des Bimanes",
+          "objectifsLesson": [
+            "Suivre la lecture d'un extrait des Bimanes."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-produire-un-texte-descriptif-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Grammaire : Le groupe nominal (déterminant, nom ; adjectif qualificatif, adverbe)",
+          "objectifsLesson": [
+            "Identifier et utiliser les éléments du groupe nominal."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-produire-un-texte-descriptif-6e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Conjugaison : les groupes des verbes",
+          "objectifsLesson": [
+            "Identifier les groupes des verbes."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-produire-un-texte-descriptif-6e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Expression orale : Le commentaire de l'image (identifier la nature de l'image, décrire ses composantes)",
+          "objectifsLesson": [
+            "Identifier la nature d'une image et décrire ses composantes."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-produire-un-texte-descriptif-6e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Expression écrite : La description (nommer et qualifier l'objet /le lieu et en déterminer les composantes)",
+          "objectifsLesson": [
+            "Nommer et qualifier un objet ou un lieu et en déterminer les composantes."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-produire-un-texte-descriptif-6e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Lecture méthodique : texte 11",
+          "objectifsLesson": [
+            "Lire méthodiquement un texte."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-produire-un-texte-descriptif-6e.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Lecture suivie d'un extrait des Bimanes",
+          "objectifsLesson": [
+            "Suivre la lecture d'un extrait des Bimanes."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-produire-un-texte-descriptif-6e.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Grammaire : La phrase négative",
+          "objectifsLesson": [
+            "Construire et utiliser la phrase négative."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-produire-un-texte-descriptif-6e.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Orthographe : Les homophones grammaticaux (a, à, son, sont, ce, se)",
+          "objectifsLesson": [
+            "Distinguer et utiliser correctement les homophones grammaticaux."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-produire-un-texte-descriptif-6e.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Expression orale : Le commentaire de l'image (analyse et interprétation)",
+          "objectifsLesson": [
+            "Analyser et interpréter une image."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-produire-un-texte-descriptif-6e.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Expression écrite : la description (organiser une description)",
+          "objectifsLesson": [
+            "Organiser une description de manière cohérente."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-produire-un-texte-descriptif-6e.l013",
+          "ordreLesson": 13,
+          "titreLesson": "Lecture méthodique : texte 12",
+          "objectifsLesson": [
+            "Lire méthodiquement un texte."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-produire-un-texte-descriptif-6e.l014",
+          "ordreLesson": 14,
+          "titreLesson": "Lecture suivie d'un extrait des Bimanes",
+          "objectifsLesson": [
+            "Suivre la lecture d'un extrait des Bimanes."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-produire-un-texte-descriptif-6e.l015",
+          "ordreLesson": 15,
+          "titreLesson": "Grammaire : Les pronoms relatifs sujets",
+          "objectifsLesson": [
+            "Identifier et utiliser les pronoms relatifs sujets."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-produire-un-texte-descriptif-6e.l016",
+          "ordreLesson": 16,
+          "titreLesson": "Vocabulaire : Les paronymes",
+          "objectifsLesson": [
+            "Distinguer et utiliser correctement les paronymes."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-produire-un-texte-descriptif-6e.l017",
+          "ordreLesson": 17,
+          "titreLesson": "Expression orale : Le commentaire d'une image liée à la vie économique",
+          "objectifsLesson": [
+            "Commenter une image liée à la vie économique."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-produire-un-texte-descriptif-6e.l018",
+          "ordreLesson": 18,
+          "titreLesson": "Expression écrite : La description (enrichir une description)",
+          "objectifsLesson": [
+            "Enrichir une description par l'ajout d'éléments."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-produire-un-texte-descriptif-6e.l019",
+          "ordreLesson": 19,
+          "titreLesson": "Expression orale : Analyse de la tâche",
+          "objectifsLesson": [
+            "Analyser la tâche de production orale."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-produire-un-texte-descriptif-6e.l020",
+          "ordreLesson": 20,
+          "titreLesson": "Expression orale : Mobilisation des ressources et production",
+          "objectifsLesson": [
+            "Mobiliser les ressources nécessaires pour produire une description orale."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-produire-un-texte-descriptif-6e.l021",
+          "ordreLesson": 21,
+          "titreLesson": "Expression orale : Confrontation des productions",
+          "objectifsLesson": [
+            "Confronter les productions orales."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-produire-un-texte-descriptif-6e.l022",
+          "ordreLesson": 22,
+          "titreLesson": "Expression écrite : Analyse de la tâche",
+          "objectifsLesson": [
+            "Analyser la tâche d'écriture d'une description."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-produire-un-texte-descriptif-6e.l023",
+          "ordreLesson": 23,
+          "titreLesson": "Expression écrite : Mobilisation des ressources et production",
+          "objectifsLesson": [
+            "Mobiliser les ressources nécessaires pour produire une description écrite."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-produire-un-texte-descriptif-6e.l024",
+          "ordreLesson": 24,
+          "titreLesson": "Expression écrite : Confrontation des productions",
+          "objectifsLesson": [
+            "Confronter les productions écrites de description."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-produire-un-texte-descriptif-6e.l025",
+          "ordreLesson": 25,
+          "titreLesson": "Compte rendu et remédiation",
+          "objectifsLesson": [
+            "Faire le compte rendu des activités."
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-produire-un-texte-descriptif-6e.l026",
+          "ordreLesson": 26,
+          "titreLesson": "Remédiation",
+          "objectifsLesson": [
+            "Proposer des activités de remédiation."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 3,
+      "titreChapitre": "BIEN-ÊTRE ET SANTÉ : produire un récit à visée éducative",
+      "competenceChapitre": "L'élève est capable de produire un récit à visée éducative.",
+      "exercicesChapitre": "Exercices d'application sur : Lecture méthodique : texte 13 ; Lecture suivie : Les activités augurales des Chants de la forêt ; Grammaire : Les temps du récit (présent, imparfait et passé simple de l'indicatif) ; Conjugaison : Les verbes des 2ème et 3ème groupes au passé simple de l'indicatif….",
+      "lessons": [
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Lecture méthodique : texte 13",
+          "objectifsLesson": [
+            "Lire méthodiquement un texte."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Lecture suivie : Les activités augurales des Chants de la forêt",
+          "objectifsLesson": [
+            "Suivre la lecture des activités augurales des Chants de la forêt."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Grammaire : Les temps du récit (présent, imparfait et passé simple de l'indicatif)",
+          "objectifsLesson": [
+            "Identifier et utiliser les temps du récit."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Conjugaison : Les verbes des 2ème et 3ème groupes au passé simple de l'indicatif",
+          "objectifsLesson": [
+            "Conjuguer les verbes des 2ème et 3ème groupes au passé simple."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Expression orale : Le compte rendu oral (lire un texte en prenant des notes)",
+          "objectifsLesson": [
+            "Prendre des notes lors de la lecture d'un texte pour un compte rendu oral."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Expression écrite : La narration (présenter le cadre spatio-temporel et les personnages d'un récit)",
+          "objectifsLesson": [
+            "Présenter le cadre spatio-temporel et les personnages d'un récit."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Lecture méthodique : texte 14",
+          "objectifsLesson": [
+            "Lire méthodiquement un texte."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Lecture suivie d'un extrait de Chants de la forêt",
+          "objectifsLesson": [
+            "Suivre la lecture d'un extrait de Chants de la forêt."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Grammaire : Les adverbes",
+          "objectifsLesson": [
+            "Identifier et utiliser les adverbes."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Orthographe : Le pluriel des noms (règle générale, cas particuliers des noms en « au », « eu »)",
+          "objectifsLesson": [
+            "Former le pluriel des noms en respectant les règles."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Expression orale : Le compte rendu oral (organiser un compte rendu)",
+          "objectifsLesson": [
+            "Organiser un compte rendu oral."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Expression écrite : La narration (Construire un schéma narratif)",
+          "objectifsLesson": [
+            "Construire un schéma narratif."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l013",
+          "ordreLesson": 13,
+          "titreLesson": "Lecture méthodique : texte 15",
+          "objectifsLesson": [
+            "Lire méthodiquement un texte."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l014",
+          "ordreLesson": 14,
+          "titreLesson": "Lecture suivie d'un extrait de Chants de la forêt",
+          "objectifsLesson": [
+            "Suivre la lecture d'un extrait de Chants de la forêt."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l015",
+          "ordreLesson": 15,
+          "titreLesson": "Grammaire : La voix active et la voix passive",
+          "objectifsLesson": [
+            "Distinguer et utiliser la voix active et la voix passive."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l016",
+          "ordreLesson": 16,
+          "titreLesson": "Vocabulaire : La formation des mots (la composition)",
+          "objectifsLesson": [
+            "Former des mots par composition."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l017",
+          "ordreLesson": 17,
+          "titreLesson": "Expression orale : Présenter un compte rendu",
+          "objectifsLesson": [
+            "Présenter un compte rendu oral."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l018",
+          "ordreLesson": 18,
+          "titreLesson": "Expression écrite : Produire un texte narratif",
+          "objectifsLesson": [
+            "Produire un texte narratif complet."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l019",
+          "ordreLesson": 19,
+          "titreLesson": "Expression orale : Analyse d'une tâche",
+          "objectifsLesson": [
+            "Analyser la tâche de production orale."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l020",
+          "ordreLesson": 20,
+          "titreLesson": "Expression orale : Mobilisation des ressources et production",
+          "objectifsLesson": [
+            "Mobiliser les ressources nécessaires pour produire un récit oral."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l021",
+          "ordreLesson": 21,
+          "titreLesson": "Expression orale : Confrontation des productions",
+          "objectifsLesson": [
+            "Confronter les productions orales."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l022",
+          "ordreLesson": 22,
+          "titreLesson": "Expression écrite /orale: Analyse d'une tâche",
+          "objectifsLesson": [
+            "Analyser la tâche d'écriture d'un récit."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l023",
+          "ordreLesson": 23,
+          "titreLesson": "Expression écrite /orale: Mobilisation des ressources et production",
+          "objectifsLesson": [
+            "Mobiliser les ressources nécessaires pour produire un récit écrit."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l024",
+          "ordreLesson": 24,
+          "titreLesson": "Expression écrite /orale: Confrontation des productions",
+          "objectifsLesson": [
+            "Confronter les productions écrites de récit."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l025",
+          "ordreLesson": 25,
+          "titreLesson": "Compte rendu et remédiation: Compte rendu",
+          "objectifsLesson": [
+            "Faire le compte rendu des activités."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l026",
+          "ordreLesson": 26,
+          "titreLesson": "Compte rendu et remédiation: remédiation",
+          "objectifsLesson": [
+            "Proposer des activités de remédiation."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l027",
+          "ordreLesson": 27,
+          "titreLesson": "Lecture méthodique: texte 16",
+          "objectifsLesson": [
+            "Lire méthodiquement un texte."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l028",
+          "ordreLesson": 28,
+          "titreLesson": "Lecture suivie d'un extrait de Chants de la forêt",
+          "objectifsLesson": [
+            "Suivre la lecture d'un extrait de Chants de la forêt."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l029",
+          "ordreLesson": 29,
+          "titreLesson": "Grammaire: Le groupe verbal (verbe, compléments, adjectifs)",
+          "objectifsLesson": [
+            "Identifier et utiliser les éléments du groupe verbal."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l030",
+          "ordreLesson": 30,
+          "titreLesson": "Conjugaison: Les verbes pronominaux aux temps composés de l'indicatif (règle générale)",
+          "objectifsLesson": [
+            "Conjuguer les verbes pronominaux aux temps composés."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l031",
+          "ordreLesson": 31,
+          "titreLesson": "Expression orale: La dramatisation (préparation, lecture et distribution des rôles)",
+          "objectifsLesson": [
+            "Préparer une dramatisation, lire et distribuer les rôles."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l032",
+          "ordreLesson": 32,
+          "titreLesson": "Expression écrite: La narration (raconter le début d'une histoire)",
+          "objectifsLesson": [
+            "Raconter le début d'une histoire."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l033",
+          "ordreLesson": 33,
+          "titreLesson": "Lecture méthodique: texte 17",
+          "objectifsLesson": [
+            "Lire méthodiquement un texte."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l034",
+          "ordreLesson": 34,
+          "titreLesson": "Lecture suivie d'un extrait de Chants de la forêt",
+          "objectifsLesson": [
+            "Suivre la lecture d'un extrait de Chants de la forêt."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l035",
+          "ordreLesson": 35,
+          "titreLesson": "Grammaire: Les fonctions dans la phrase (épithète, attribut du sujet)",
+          "objectifsLesson": [
+            "Identifier les fonctions de l'épithète et de l'attribut du sujet."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l036",
+          "ordreLesson": 36,
+          "titreLesson": "Orthographe: Le pluriel des noms composés",
+          "objectifsLesson": [
+            "Former le pluriel des noms composés."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l037",
+          "ordreLesson": 37,
+          "titreLesson": "Expression orale: La dramatisation (la mémorisation et la mise en scène)",
+          "objectifsLesson": [
+            "Mémoriser et mettre en scène une dramatisation."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l038",
+          "ordreLesson": 38,
+          "titreLesson": "Expression écrite: La narration (raconter la suite d'une histoire)",
+          "objectifsLesson": [
+            "Raconter la suite d'une histoire."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l039",
+          "ordreLesson": 39,
+          "titreLesson": "Lecture méthodique: texte 18",
+          "objectifsLesson": [
+            "Lire méthodiquement un texte."
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-produire-un-recit-a-visee-educative-6e.l040",
+          "ordreLesson": 40,
+          "titreLesson": "Lecture suivie: Bilan de l'étude de Chants de la forêt",
+          "objectifsLesson": [
+            "Faire le bilan de l'étude de Chants de la forêt."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.medias-et-communication-produire-un-texte-narratif-6e",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 3,
+      "titreChapitre": "MÉDIAS ET COMMUNICATION: produire un texte narratif",
+      "competenceChapitre": "L'élève est capable de produire un texte narratif en lien avec les médias et la communication.",
+      "exercicesChapitre": "Exercices d'application sur : Vocabulaire: Le vocabulaire des médias et de la communication ; Expression orale: La dramatisation (restitution d'un texte) ; Expression écrite: La narration (raconter un événement du début jusqu'à la fin) ; Expression orale: Analyse de la tâche….",
+      "lessons": [
+        {
+          "idLesson": "francais.medias-et-communication-produire-un-texte-narratif-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Vocabulaire: Le vocabulaire des médias et de la communication",
+          "objectifsLesson": [
+            "Utiliser le vocabulaire des médias et de la communication."
+          ]
+        },
+        {
+          "idLesson": "francais.medias-et-communication-produire-un-texte-narratif-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Expression orale: La dramatisation (restitution d'un texte)",
+          "objectifsLesson": [
+            "Restituer un texte par la dramatisation."
+          ]
+        },
+        {
+          "idLesson": "francais.medias-et-communication-produire-un-texte-narratif-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Expression écrite: La narration (raconter un événement du début jusqu'à la fin)",
+          "objectifsLesson": [
+            "Raconter un événement du début jusqu'à la fin."
+          ]
+        },
+        {
+          "idLesson": "francais.medias-et-communication-produire-un-texte-narratif-6e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Expression orale: Analyse de la tâche",
+          "objectifsLesson": [
+            "Analyser la tâche de production orale."
+          ]
+        },
+        {
+          "idLesson": "francais.medias-et-communication-produire-un-texte-narratif-6e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Expression orale : Mobilisation des ressources et production",
+          "objectifsLesson": [
+            "Mobiliser les ressources nécessaires pour produire un récit oral sur les médias."
+          ]
+        },
+        {
+          "idLesson": "francais.medias-et-communication-produire-un-texte-narratif-6e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Expression orale : Confrontation des productions",
+          "objectifsLesson": [
+            "Confronter les productions orales."
+          ]
+        },
+        {
+          "idLesson": "francais.medias-et-communication-produire-un-texte-narratif-6e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Expression écrite : Analyse de la tâche",
+          "objectifsLesson": [
+            "Analyser la tâche d'écriture d'un récit sur les médias."
+          ]
+        },
+        {
+          "idLesson": "francais.medias-et-communication-produire-un-texte-narratif-6e.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Expression écrite : Mobilisation des ressources et production",
+          "objectifsLesson": [
+            "Mobiliser les ressources nécessaires pour produire un récit écrit sur les médias."
+          ]
+        },
+        {
+          "idLesson": "francais.medias-et-communication-produire-un-texte-narratif-6e.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Expression écrite : Confrontation des productions",
+          "objectifsLesson": [
+            "Confronter les productions écrites."
+          ]
+        },
+        {
+          "idLesson": "francais.medias-et-communication-produire-un-texte-narratif-6e.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Compte rendu et remédiation : Compte rendu",
+          "objectifsLesson": [
+            "Faire le compte rendu des activités."
+          ]
+        },
+        {
+          "idLesson": "francais.medias-et-communication-produire-un-texte-narratif-6e.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Compte rendu et remédiation : remédiation",
+          "objectifsLesson": [
+            "Proposer des activités de remédiation."
+          ]
+        }
+      ]
+    }
+  ]
+}

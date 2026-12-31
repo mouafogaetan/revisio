@@ -1,0 +1,259 @@
+{
+  "idClasse": "4e",
+  "labelClasse": "Quatrième",
+  "idMatiere": "allemand",
+  "labelMatiere": "Allemand",
+  "iconMatiere": "translate",
+  "chapitres": [
+    {
+      "idChapitre": "allemand.sich-vorstellen-und-begrussen-4e",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Sich vorstellen und begrüssen",
+      "competenceChapitre": "L'apprenant peut se présenter, saluer et échanger de courtes informations personnelles en allemand.",
+      "exercicesChapitre": "Exercices d'application sur : Begrüßung und Vorstellung ; Jemanden vorstellen ; Im Klassenzimmer.",
+      "lessons": [
+        {
+          "idLesson": "allemand.sich-vorstellen-und-begrussen-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Begrüßung und Vorstellung",
+          "objectifsLesson": [
+            "Utiliser les formules de salutation et de politesse.",
+            "Dire son nom, son âge, sa classe et son lieu de résidence.",
+            "Participer à une courte interaction orale."
+          ]
+        },
+        {
+          "idLesson": "allemand.sich-vorstellen-und-begrussen-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Jemanden vorstellen",
+          "objectifsLesson": [
+            "Présenter une autre personne.",
+            "Poser et répondre à des questions simples.",
+            "Employer le vocabulaire de l'identité et de la famille."
+          ]
+        },
+        {
+          "idLesson": "allemand.sich-vorstellen-und-begrussen-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Im Klassenzimmer",
+          "objectifsLesson": [
+            "Comprendre les consignes de classe.",
+            "Nommer les objets scolaires.",
+            "Réagir à des instructions simples."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "allemand.das-schulleben-und-der-alltag-4e",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Das schulleben und der alltag",
+      "competenceChapitre": "L'apprenant peut parler de sa vie scolaire et de ses activités quotidiennes en utilisant des structures simples et correctes.",
+      "exercicesChapitre": "Exercices d'application sur : Mein Stundenplan ; Mein Tagesablauf ; Freizeit und Hobbys.",
+      "lessons": [
+        {
+          "idLesson": "allemand.das-schulleben-und-der-alltag-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Mein Stundenplan",
+          "objectifsLesson": [
+            "Lire et présenter un emploi du temps.",
+            "Nommer les matières scolaires.",
+            "Parler des activités à l'école."
+          ]
+        },
+        {
+          "idLesson": "allemand.das-schulleben-und-der-alltag-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Mein Tagesablauf",
+          "objectifsLesson": [
+            "Décrire une journée ordinaire.",
+            "Employer les verbes fréquents au présent.",
+            "Raconter des activités quotidiennes simples."
+          ]
+        },
+        {
+          "idLesson": "allemand.das-schulleben-und-der-alltag-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Freizeit und Hobbys",
+          "objectifsLesson": [
+            "Parler des loisirs et des passe-temps.",
+            "Exprimer ses goûts et ses préférences.",
+            "Poser des questions sur les loisirs."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "allemand.familie-freunde-und-umgebung-4e",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Familie, freunde und umgebung",
+      "competenceChapitre": "L'apprenant peut décrire sa famille, ses amis et son environnement proche.",
+      "exercicesChapitre": "Exercices d'application sur : Meine Familie ; Meine Freunde ; Mein Wohnort.",
+      "lessons": [
+        {
+          "idLesson": "allemand.familie-freunde-und-umgebung-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Meine Familie",
+          "objectifsLesson": [
+            "Présenter les membres de la famille.",
+            "Employer le vocabulaire de la parenté.",
+            "Décrire une famille de manière simple."
+          ]
+        },
+        {
+          "idLesson": "allemand.familie-freunde-und-umgebung-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Meine Freunde",
+          "objectifsLesson": [
+            "Parler de ses amis.",
+            "Décrire une personne physiquement et moralement.",
+            "Utiliser des adjectifs simples."
+          ]
+        },
+        {
+          "idLesson": "allemand.familie-freunde-und-umgebung-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Mein Wohnort",
+          "objectifsLesson": [
+            "Décrire son quartier ou son village.",
+            "Nommer les lieux importants de l'environnement.",
+            "Donner des indications simples de direction."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "allemand.einkaufen-essen-und-gesundheit-4e",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Einkaufen, essen und gesundheit",
+      "competenceChapitre": "L'apprenant peut communiquer dans des situations de la vie courante liées aux achats, à l'alimentation et à la santé.",
+      "exercicesChapitre": "Exercices d'application sur : Einkaufen gehen ; Essen und Trinken ; Gesund bleiben.",
+      "lessons": [
+        {
+          "idLesson": "allemand.einkaufen-essen-und-gesundheit-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Einkaufen gehen",
+          "objectifsLesson": [
+            "Demander et dire le prix d'un article.",
+            "Nommer des objets et des produits courants.",
+            "Faire de petits dialogues dans un magasin."
+          ]
+        },
+        {
+          "idLesson": "allemand.einkaufen-essen-und-gesundheit-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Essen und Trinken",
+          "objectifsLesson": [
+            "Parler des repas et des aliments.",
+            "Exprimer ses goûts alimentaires.",
+            "Comprendre de courts textes sur l'alimentation."
+          ]
+        },
+        {
+          "idLesson": "allemand.einkaufen-essen-und-gesundheit-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Gesund bleiben",
+          "objectifsLesson": [
+            "Parler de la santé et de l'hygiène.",
+            "Donner des conseils simples.",
+            "Comprendre et rédiger de courts messages de prévention."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "allemand.kultur-feste-und-reisen-4e",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Kultur, feste und reisen",
+      "competenceChapitre": "L'apprenant peut échanger sur des fêtes, des traditions et des déplacements simples dans un contexte germanophone.",
+      "exercicesChapitre": "Exercices d'application sur : Feste und Traditionen ; Reisen und Verkehrsmittel ; Deutschland und Kamerun.",
+      "lessons": [
+        {
+          "idLesson": "allemand.kultur-feste-und-reisen-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Feste und Traditionen",
+          "objectifsLesson": [
+            "Parler des fêtes et traditions.",
+            "Comparer certaines pratiques culturelles.",
+            "Lire de courts textes culturels en allemand."
+          ]
+        },
+        {
+          "idLesson": "allemand.kultur-feste-und-reisen-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Reisen und Verkehrsmittel",
+          "objectifsLesson": [
+            "Nommer les moyens de transport.",
+            "Demander et donner un itinéraire simple.",
+            "Utiliser des expressions utiles pour voyager."
+          ]
+        },
+        {
+          "idLesson": "allemand.kultur-feste-und-reisen-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Deutschland und Kamerun",
+          "objectifsLesson": [
+            "Découvrir quelques éléments de la culture allemande.",
+            "Comparer le Cameroun et l'Allemagne sur des points simples.",
+            "Développer l'ouverture interculturelle."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "allemand.grammatik-wortschatz-und-schreiben-4e",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Grammatik, wortschatz und schreiben",
+      "competenceChapitre": "L'apprenant peut consolider les bases grammaticales, lexicales et rédactionnelles nécessaires à la communication en allemand.",
+      "exercicesChapitre": "Exercices d'application sur : Verben im Präsens ; Artikel, Nomen und Pronomen ; Fragen und Antworten ; Kurze Texte schreiben.",
+      "lessons": [
+        {
+          "idLesson": "allemand.grammatik-wortschatz-und-schreiben-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Verben im Präsens",
+          "objectifsLesson": [
+            "Conjuguer les verbes courants au présent.",
+            "Utiliser correctement les verbes dans de courtes phrases.",
+            "Reconnaître les verbes fréquents."
+          ]
+        },
+        {
+          "idLesson": "allemand.grammatik-wortschatz-und-schreiben-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Artikel, Nomen und Pronomen",
+          "objectifsLesson": [
+            "Employer les articles et les noms correctement.",
+            "Utiliser les pronoms personnels de base.",
+            "Construire des phrases simples correctes."
+          ]
+        },
+        {
+          "idLesson": "allemand.grammatik-wortschatz-und-schreiben-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Fragen und Antworten",
+          "objectifsLesson": [
+            "Former des questions simples.",
+            "Répondre avec des phrases complètes.",
+            "Utiliser les mots interrogatifs fréquents."
+          ]
+        },
+        {
+          "idLesson": "allemand.grammatik-wortschatz-und-schreiben-4e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Kurze Texte schreiben",
+          "objectifsLesson": [
+            "Rédiger de courts messages, dialogues et paragraphes.",
+            "Respecter l'ordre des mots dans la phrase simple.",
+            "Réinvestir le vocabulaire appris."
+          ]
+        }
+      ]
+    }
+  ]
+}

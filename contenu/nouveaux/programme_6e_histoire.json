@@ -1,0 +1,289 @@
+{
+  "idClasse": "6e",
+  "labelClasse": "Sixième",
+  "idMatiere": "histoire",
+  "labelMatiere": "Histoire",
+  "iconMatiere": "history_edu",
+  "chapitres": [
+    {
+      "idChapitre": "histoire.la-notion-d-histoire-6e",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "La notion d'Histoire",
+      "competenceChapitre": "Comprendre ce qu'est l'histoire, ses sources et son utilité.",
+      "exercicesChapitre": "Exercices d'application sur : Introduction à l'étude de l'Histoire.",
+      "lessons": [
+        {
+          "idLesson": "histoire.la-notion-d-histoire-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Introduction à l'étude de l'Histoire",
+          "objectifsLesson": [
+            "Définir l'histoire et distinguer le passé du présent.",
+            "Identifier les sources de l'histoire (documents écrits, vestiges, traditions orales).",
+            "Expliquer pourquoi il est important d'étudier l'histoire."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "histoire.l-afrique-berceau-de-l-humanite-6e",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "L'Afrique, berceau de l'humanité",
+      "competenceChapitre": "Comprendre l'origine de l'humanité en Afrique, le mode de vie des premiers hommes et les civilisations du Néolithique.",
+      "exercicesChapitre": "Exercices d'application sur : Les vestiges historiques ; Le comptage du temps dans votre localité d'origine ; Les premiers hommes et leur mode de vie ; Les mythes de la création….",
+      "lessons": [
+        {
+          "idLesson": "histoire.l-afrique-berceau-de-l-humanite-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les vestiges historiques",
+          "objectifsLesson": [
+            "Définir un vestige historique.",
+            "Classifier les vestiges (matériels : outils, poteries ; immatériels : chants, danses).",
+            "Lire et interpréter des images de fouilles archéologiques."
+          ]
+        },
+        {
+          "idLesson": "histoire.l-afrique-berceau-de-l-humanite-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Le comptage du temps dans votre localité d'origine",
+          "objectifsLesson": [
+            "Recueillir des informations sur les méthodes traditionnelles de comptage du temps.",
+            "Utiliser un questionnaire simple pour mener une enquête.",
+            "Restituer les résultats de l'enquête à l'oral."
+          ]
+        },
+        {
+          "idLesson": "histoire.l-afrique-berceau-de-l-humanite-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les premiers hommes et leur mode de vie",
+          "objectifsLesson": [
+            "Identifier les premiers hominidés (Australopithèque, Homo Habilis, Homo Erectus).",
+            "Décrire le mode de vie des chasseurs-cueilleurs.",
+            "Comparer la maîtrise du feu et les premiers outils."
+          ]
+        },
+        {
+          "idLesson": "histoire.l-afrique-berceau-de-l-humanite-6e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Les mythes de la création",
+          "objectifsLesson": [
+            "Lire et comprendre un mythe de création (exemple : mythe égyptien ou dogon).",
+            "Identifier la fonction explicative du mythe dans les sociétés anciennes.",
+            "Raconter un mythe de création avec ses propres mots."
+          ]
+        },
+        {
+          "idLesson": "histoire.l-afrique-berceau-de-l-humanite-6e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "La civilisation du Néolithique",
+          "objectifsLesson": [
+            "Définir la révolution néolithique (sédentarisation, agriculture, élevage).",
+            "Identifier les changements dans l'habitat et l'organisation sociale.",
+            "Comparer le mode de vie au Paléolithique et au Néolithique."
+          ]
+        },
+        {
+          "idLesson": "histoire.l-afrique-berceau-de-l-humanite-6e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Les civilisations du Néolithique au Cameroun",
+          "objectifsLesson": [
+            "Identifier les sites néolithiques connus au Cameroun.",
+            "Décrire les activités des premières communautés agro-pastorales au Cameroun.",
+            "Exposer les réalisations des civilisations néolithiques au Cameroun."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "histoire.l-egypte-ancienne-6e",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "L'Égypte ancienne",
+      "competenceChapitre": "Comprendre l'organisation sociale, les avancées scientifiques et la religion de l'Égypte ancienne.",
+      "exercicesChapitre": "Exercices d'application sur : L'Égypte : une société structurée ; Les symboles du pouvoir traditionnel dans votre région ; Les avancées scientifiques et techniques dans l'Égypte ancienne ; La religion de l'Égypte ancienne.",
+      "lessons": [
+        {
+          "idLesson": "histoire.l-egypte-ancienne-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "L'Égypte : une société structurée",
+          "objectifsLesson": [
+            "Identifier les principales périodes de l'histoire égyptienne (Ancien, Moyen, Nouvel Empire).",
+            "Décrire l'organisation hiérarchique de la société égyptienne (Pharaon, prêtres, scribes, paysans).",
+            "Expliquer le rôle du Nil dans l'organisation sociale et économique."
+          ]
+        },
+        {
+          "idLesson": "histoire.l-egypte-ancienne-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les symboles du pouvoir traditionnel dans votre région",
+          "objectifsLesson": [
+            "Identifier les principaux symboles du Pharaon (Némès, Uraeus, sceptre, double couronne).",
+            "Comparer ces symboles avec ceux des chefferies traditionnelles africaines actuelles.",
+            "Dessiner ou reconnaître des insignes de pouvoir."
+          ]
+        },
+        {
+          "idLesson": "histoire.l-egypte-ancienne-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les avancées scientifiques et techniques dans l'Égypte ancienne",
+          "objectifsLesson": [
+            "Citer les réalisations égyptiennes en médecine, mathématiques et astronomie.",
+            "Expliquer les techniques de construction des pyramides et de la barque solaire.",
+            "Présenter l'héritage égyptien (calendrier, écriture, nombres)."
+          ]
+        },
+        {
+          "idLesson": "histoire.l-egypte-ancienne-6e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "La religion de l'Égypte ancienne",
+          "objectifsLesson": [
+            "Identifier les principaux dieux du panthéon égyptien (Râ, Osiris, Isis, Anubis).",
+            "Expliquer la croyance en l'au-delà et le processus de momification.",
+            "Décrire l'importance des temples et des rituels."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "histoire.l-heritage-des-royaumes-du-haut-nil-6e",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 2,
+      "titreChapitre": "L'héritage des royaumes du haut Nil",
+      "competenceChapitre": "Comprendre les civilisations de Méroé, Kouch, Axoum et l'importance du travail des métaux.",
+      "exercicesChapitre": "Exercices d'application sur : Méroé, Kouch, Axoum ; Le travail des métaux.",
+      "lessons": [
+        {
+          "idLesson": "histoire.l-heritage-des-royaumes-du-haut-nil-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Méroé, Kouch, Axoum",
+          "objectifsLesson": [
+            "Situer les royaumes de Koush et d'Axoum sur une carte de l'Afrique.",
+            "Décrire l'organisation politique et commerciale de ces deux civilisations.",
+            "Identifier les relations entre l'Égypte, Koush et Axoum."
+          ]
+        },
+        {
+          "idLesson": "histoire.l-heritage-des-royaumes-du-haut-nil-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Le travail des métaux",
+          "objectifsLesson": [
+            "Décrire les étapes de la métallurgie (recherche du minerai, fonte, forge).",
+            "Identifier les objets fabriqués en fer, bronze et or.",
+            "Expliquer l'impact du travail des métaux sur l'agriculture et les guerres."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "histoire.les-civilisations-d-europe-6e",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Les civilisations d'Europe",
+      "competenceChapitre": "Comprendre l'apport de la Grèce antique et de Rome.",
+      "exercicesChapitre": "Exercices d'application sur : La Grèce antique ; L'apport de Rome.",
+      "lessons": [
+        {
+          "idLesson": "histoire.les-civilisations-d-europe-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La Grèce antique",
+          "objectifsLesson": [
+            "Situer la Grèce antique dans l'espace et le temps.",
+            "Identifier l'organisation de la cité grecque (Agora, Acropole) et la naissance de la démocratie à Athènes.",
+            "Citer les héritages grecs (théâtre, jeux olympiques, philosophie)."
+          ]
+        },
+        {
+          "idLesson": "histoire.les-civilisations-d-europe-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "L'apport de Rome",
+          "objectifsLesson": [
+            "Décrire l'extension et l'organisation de l'Empire romain.",
+            "Identifier les réalisations romaines (droit latin, aqueducs, latrines publiques).",
+            "Expliquer l'héritage latin dans les langues et les institutions actuelles."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "histoire.les-civilisations-anciennes-d-asie-6e",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Les civilisations anciennes d'Asie",
+      "competenceChapitre": "Comprendre l'apport de la Chine ancienne.",
+      "exercicesChapitre": "Exercices d'application sur : La Chine.",
+      "lessons": [
+        {
+          "idLesson": "histoire.les-civilisations-anciennes-d-asie-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La Chine",
+          "objectifsLesson": [
+            "Citer les dynasties marquantes de la Chine ancienne.",
+            "Présenter les quatre grandes inventions chinoises (papier, imprimerie, poudre, boussole).",
+            "Décrire la construction et l'utilité de la Grande Muraille."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "histoire.la-civilisation-judeo-chretienne-6e",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 3,
+      "titreChapitre": "La civilisation judéo-chrétienne",
+      "competenceChapitre": "Comprendre le judaïsme, le christianisme, l'islam et leur expansion en Afrique.",
+      "exercicesChapitre": "Exercices d'application sur : Le judaïsme et le christianisme ; L'expansion du christianisme en Afrique ; L'islam ; L'expansion de l'islam en Afrique….",
+      "lessons": [
+        {
+          "idLesson": "histoire.la-civilisation-judeo-chretienne-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Le judaïsme et le christianisme",
+          "objectifsLesson": [
+            "Identifier Abraham comme figure commune du monothéisme.",
+            "Connaître les grandes étapes de l'histoire juive (Exode, Terre promise) et de la vie de Jésus.",
+            "Lire des extraits simplifiés de la Bible (Torah et Nouveau Testament)."
+          ]
+        },
+        {
+          "idLesson": "histoire.la-civilisation-judeo-chretienne-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "L'expansion du christianisme en Afrique",
+          "objectifsLesson": [
+            "Situer les premiers foyers du christianisme en Afrique (Égypte : Église copte, Éthiopie).",
+            "Identifier les missionnaires et les routes de pénétration du christianisme.",
+            "Discuter de l'influence du christianisme sur les arts et les langues en Afrique."
+          ]
+        },
+        {
+          "idLesson": "histoire.la-civilisation-judeo-chretienne-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "L'islam",
+          "objectifsLesson": [
+            "Présenter la vie du prophète Mahomet et les débuts de l'Islam (Hégire).",
+            "Citer les cinq piliers de l'Islam.",
+            "Lire et réciter des versets courts du Coran avec explication."
+          ]
+        },
+        {
+          "idLesson": "histoire.la-civilisation-judeo-chretienne-6e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "L'expansion de l'islam en Afrique",
+          "objectifsLesson": [
+            "Identifier les grandes voies commerciales ayant favorisé l'islamisation de l'Afrique.",
+            "Situer les empires musulmans en Afrique de l'Ouest (Ghana, Mali, Songhaï).",
+            "Décrire l'influence de l'Islam sur l'architecture (mosquées de Tombouctou) et l'éducation (universités)."
+          ]
+        },
+        {
+          "idLesson": "histoire.la-civilisation-judeo-chretienne-6e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Les pèlerinages dans les religions chrétiennes et musulmanes",
+          "objectifsLesson": [
+            "Décrire le déroulement du pèlerinage à La Mecque (Hajj).",
+            "Situer les grands lieux de pèlerinage chrétien (Jérusalem, Rome, Lourdes).",
+            "Comparer la signification spirituelle et sociale des pèlerinages."
+          ]
+        }
+      ]
+    }
+  ]
+}

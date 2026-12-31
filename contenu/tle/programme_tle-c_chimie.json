@@ -1,0 +1,354 @@
+{
+  "idClasse": "tle-c",
+  "labelClasse": "Terminale C",
+  "idMatiere": "chimie",
+  "labelMatiere": "Chimie",
+  "iconMatiere": "science",
+  "chapitres": [
+    {
+      "idChapitre": "chimie.proprietes-chimiques-des-alcools",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Propriétés chimiques des alcools",
+      "competenceChapitre": "Prévoir et écrire les réactions caractéristiques des alcools et décrire leur préparation.",
+      "exercicesChapitre": "Écriture d'équations (sodium, déshydratation, oxydation, estérification, préparation) ; identification de la classe d'un alcool ; tests caractéristiques des produits d'oxydation ; calculs de quantités de matière et de rendements.",
+      "lessons": [
+        {
+          "idLesson": "chimie.proprietes-chimiques-des-alcools.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Réaction avec le sodium",
+          "objectifsLesson": [
+            "Écrire l'équation de la réaction d'un alcool avec le sodium",
+            "Nommer l'alcoolate formé",
+            "Calculer les quantités de produits obtenus"
+          ]
+        },
+        {
+          "idLesson": "chimie.proprietes-chimiques-des-alcools.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Déshydratation intermoléculaire et intramoléculaire",
+          "objectifsLesson": [
+            "Distinguer les deux types de déshydratation",
+            "Écrire les équations",
+            "Préciser les conditions de formation d'un alcène ou d'un éther-oxyde"
+          ]
+        },
+        {
+          "idLesson": "chimie.proprietes-chimiques-des-alcools.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Oxydation : combustion et oxydation ménagée",
+          "objectifsLesson": [
+            "Distinguer combustion et oxydation ménagée",
+            "Identifier les produits selon la classe de l'alcool",
+            "Équilibrer les équations d'oxydoréduction",
+            "Utiliser les tests caractéristiques"
+          ]
+        },
+        {
+          "idLesson": "chimie.proprietes-chimiques-des-alcools.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Estérification : définition, caractéristiques et propriétés",
+          "objectifsLesson": [
+            "Définir l'estérification",
+            "Énoncer ses caractéristiques (lente, limitée, athermique)",
+            "Nommer l'ester formé",
+            "Calculer un rendement"
+          ]
+        },
+        {
+          "idLesson": "chimie.proprietes-chimiques-des-alcools.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Préparation des alcools",
+          "objectifsLesson": [
+            "Écrire l'hydratation d'un alcène",
+            "Décrire la fermentation alcoolique",
+            "Comparer les deux voies de préparation"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "chimie.acides-carboxyliques",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Les acides carboxyliques",
+      "competenceChapitre": "Nommer les acides carboxyliques et exploiter leurs propriétés pour obtenir leurs dérivés.",
+      "exercicesChapitre": "Nomenclature et formules ; interprétation des propriétés physiques ; équations de formation des dérivés ; saponification et polycondensation ; calculs stœchiométriques.",
+      "lessons": [
+        {
+          "idLesson": "chimie.acides-carboxyliques.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Définitions, structure, nomenclature et propriétés physiques",
+          "objectifsLesson": [
+            "Identifier le groupe carboxyle",
+            "Nommer les acides carboxyliques",
+            "Interpréter les propriétés physiques par les liaisons hydrogène"
+          ]
+        },
+        {
+          "idLesson": "chimie.acides-carboxyliques.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Propriétés acides, chlorures d'acyle, anhydrides, estérification et saponification",
+          "objectifsLesson": [
+            "Écrire la réaction avec l'eau et les bases",
+            "Écrire la formation des chlorures d'acyle et des anhydrides d'acide",
+            "Comparer les voies de synthèse d'un ester",
+            "Écrire la saponification"
+          ]
+        },
+        {
+          "idLesson": "chimie.acides-carboxyliques.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Formation des amides, polycondensation et saponification",
+          "objectifsLesson": [
+            "Écrire la formation d'un amide",
+            "Décrire une réaction de polycondensation (polyamides, polyesters)",
+            "Appliquer la saponification à la fabrication du savon"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "chimie.amines",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Les amines",
+      "competenceChapitre": "Nommer les amines et interpréter leurs propriétés basiques et nucléophiles.",
+      "exercicesChapitre": "Nomenclature et classes ; comparaison de températures d'ébullition ; équations avec l'eau, les acides, les halogénoalcanes et les dérivés d'acide ; détermination de formules.",
+      "lessons": [
+        {
+          "idLesson": "chimie.amines.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Généralités et propriétés physiques des amines",
+          "objectifsLesson": [
+            "Définir une amine et déterminer sa classe",
+            "Nommer les amines",
+            "Interpréter leurs propriétés physiques"
+          ]
+        },
+        {
+          "idLesson": "chimie.amines.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Propriétés chimiques des amines",
+          "objectifsLesson": [
+            "Expliquer le caractère basique",
+            "Expliquer le caractère nucléophile",
+            "Écrire les réactions d'alkylation et d'acylation"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "chimie.acides-alpha-amines",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Les acides α-aminés",
+      "competenceChapitre": "Étudier la structure et les propriétés des acides α-aminés et la synthèse des polypeptides.",
+      "exercicesChapitre": "Nomenclature ; représentation de Fischer ; formes ioniques et domaines de prédominance ; écriture de liaisons peptidiques ; stratégie de synthèse d'un dipeptide.",
+      "lessons": [
+        {
+          "idLesson": "chimie.acides-alpha-amines.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Généralités et propriétés chimiques",
+          "objectifsLesson": [
+            "Définir et nommer un acide α-aminé",
+            "Représenter ses configurations",
+            "Expliquer la formation du zwitterion et ses propriétés acido-basiques"
+          ]
+        },
+        {
+          "idLesson": "chimie.acides-alpha-amines.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Synthèse des polypeptides",
+          "objectifsLesson": [
+            "Définir la liaison peptidique",
+            "Écrire la formation d'un dipeptide",
+            "Expliquer la protection et l'activation des fonctions"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "chimie.stereochimie",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Stéréochimie",
+      "competenceChapitre": "Reconnaître et représenter les différents types d'isomères.",
+      "exercicesChapitre": "Recherche d'isomères d'une formule brute ; identification de carbones asymétriques ; représentations spatiales ; classement en énantiomères, diastéréoisomères et isomères de conformation.",
+      "lessons": [
+        {
+          "idLesson": "chimie.stereochimie.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Isomérie de constitution",
+          "objectifsLesson": [
+            "Distinguer les isoméries de chaîne, de position et de fonction",
+            "Écrire les isomères d'une formule brute donnée"
+          ]
+        },
+        {
+          "idLesson": "chimie.stereochimie.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Stéréoisomérie",
+          "objectifsLesson": [
+            "Distinguer conformation et configuration",
+            "Identifier un carbone asymétrique et la chiralité",
+            "Reconnaître les isoméries Z/E, l'énantiomérie et la diastéréoisomérie"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "chimie.cinetique-chimique",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Cinétique chimique",
+      "competenceChapitre": "Suivre l'évolution d'un système chimique et agir sur la vitesse d'une réaction.",
+      "exercicesChapitre": "Tableaux d'avancement ; exploitation de courbes concentration-temps ; calculs de vitesses moyennes et instantanées ; temps de demi-réaction ; analyse de l'effet des facteurs cinétiques.",
+      "lessons": [
+        {
+          "idLesson": "chimie.cinetique-chimique.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Évolution des systèmes chimiques et étude des vitesses de réaction",
+          "objectifsLesson": [
+            "Définir les vitesses de formation, de disparition et de réaction",
+            "Les déterminer graphiquement",
+            "Définir et déterminer le temps de demi-réaction"
+          ]
+        },
+        {
+          "idLesson": "chimie.cinetique-chimique.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Facteurs cinétiques",
+          "objectifsLesson": [
+            "Identifier l'influence de la concentration et de la température",
+            "Expliquer le rôle d'un catalyseur",
+            "Expliquer le blocage d'une réaction par trempe ou dilution"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "chimie.generalites-acides-et-bases",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Généralités sur les acides et les bases",
+      "competenceChapitre": "Exploiter l'autoprotolyse de l'eau et la notion de pH.",
+      "exercicesChapitre": "Calculs de concentrations ioniques ; produit ionique de l'eau ; calculs et mesures de pH ; électroneutralité et conservation de la matière.",
+      "lessons": [
+        {
+          "idLesson": "chimie.generalites-acides-et-bases.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La molécule d'eau, autoprotolyse et pH des solutions",
+          "objectifsLesson": [
+            "Décrire la molécule d'eau et son rôle de solvant",
+            "Utiliser le produit ionique Ke",
+            "Définir et calculer le pH",
+            "Déterminer le caractère acide, neutre ou basique"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "chimie.force-d-un-acide-et-d-une-base",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Force d'un acide et d'une base",
+      "competenceChapitre": "Distinguer les acides et les bases forts ou faibles et comparer leur force.",
+      "exercicesChapitre": "Calculs de pH ; recensement et concentrations des espèces ; calculs de Ka et pKa ; classement de couples ; diagrammes de prédominance ; dilutions et mélanges.",
+      "lessons": [
+        {
+          "idLesson": "chimie.force-d-un-acide-et-d-une-base.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Acide fort",
+          "objectifsLesson": [
+            "Définir un acide fort",
+            "Faire le bilan des espèces en solution",
+            "Calculer le pH, y compris après dilution ou mélange"
+          ]
+        },
+        {
+          "idLesson": "chimie.force-d-un-acide-et-d-une-base.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Base forte",
+          "objectifsLesson": [
+            "Définir une base forte",
+            "Faire le bilan des espèces en solution",
+            "Calculer le pH, y compris après dilution ou mélange"
+          ]
+        },
+        {
+          "idLesson": "chimie.force-d-un-acide-et-d-une-base.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Étude d'un acide faible et d'une base faible",
+          "objectifsLesson": [
+            "Distinguer acide ou base faible et fort",
+            "Écrire l'équation avec l'eau",
+            "Déterminer les concentrations des espèces"
+          ]
+        },
+        {
+          "idLesson": "chimie.force-d-un-acide-et-d-une-base.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Couple acide-base, constante d'équilibre et domaine de prédominance",
+          "objectifsLesson": [
+            "Identifier un couple acide-base",
+            "Exprimer Ka et pKa",
+            "Classer des couples",
+            "Déterminer l'espèce prédominante à un pH donné"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "chimie.dosages-acido-basiques",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Dosages acido-basiques",
+      "competenceChapitre": "Réaliser et exploiter un dosage acido-basique et préparer une solution tampon.",
+      "exercicesChapitre": "Protocoles de dosage ; tracé et exploitation de courbes pH = f(V) ; détermination de l'équivalence et de la demi-équivalence ; calculs de concentrations et de pKa ; choix d'indicateurs ; préparation de solutions tampons.",
+      "lessons": [
+        {
+          "idLesson": "chimie.dosages-acido-basiques.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Dosage d'un acide fort par une base forte",
+          "objectifsLesson": [
+            "Tracer et interpréter la courbe",
+            "Déterminer le point d'équivalence",
+            "Calculer la concentration inconnue",
+            "Choisir un indicateur coloré"
+          ]
+        },
+        {
+          "idLesson": "chimie.dosages-acido-basiques.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Dosage d'un acide faible par une base forte",
+          "objectifsLesson": [
+            "Interpréter la courbe",
+            "Déterminer l'équivalence et la demi-équivalence",
+            "En déduire le pKa"
+          ]
+        },
+        {
+          "idLesson": "chimie.dosages-acido-basiques.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Dosage d'une base faible par un acide fort",
+          "objectifsLesson": [
+            "Interpréter la courbe",
+            "Déterminer l'équivalence et la demi-équivalence",
+            "En déduire le pKa"
+          ]
+        },
+        {
+          "idLesson": "chimie.dosages-acido-basiques.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Les solutions tampons",
+          "objectifsLesson": [
+            "Définir une solution tampon et ses propriétés",
+            "La préparer par différentes méthodes",
+            "Citer ses applications"
+          ]
+        }
+      ]
+    }
+  ]
+}

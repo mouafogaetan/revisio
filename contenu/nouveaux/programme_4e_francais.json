@@ -1,0 +1,281 @@
+{
+  "idClasse": "4e",
+  "labelClasse": "Quatrième",
+  "idMatiere": "francais",
+  "labelMatiere": "Français",
+  "iconMatiere": "menu_book",
+  "chapitres": [
+    {
+      "idChapitre": "francais.module-i-maitrise-de-la-langue-grammaire-4e",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Module i : maîtrise de la langue – grammaire",
+      "competenceChapitre": "L'élève est capable d'analyser le fonctionnement de la langue française en situation de communication.",
+      "exercicesChapitre": "Exercices d'application sur : La ponctuation et son rôle dans l'expression ; La classe et la fonction grammaticales ; Les expansions du nom ; La proposition subordonnée….",
+      "lessons": [
+        {
+          "idLesson": "francais.module-i-maitrise-de-la-langue-grammaire-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La ponctuation et son rôle dans l'expression",
+          "objectifsLesson": [
+            "Identifier et utiliser correctement les signes de ponctuation (virgule, point-virgule, deux-points, points de suspension).",
+            "Expliquer l'impact de la ponctuation sur le sens et le rythme d'une phrase.",
+            "Analyser des textes en fonction de leur ponctuation."
+          ]
+        },
+        {
+          "idLesson": "francais.module-i-maitrise-de-la-langue-grammaire-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La classe et la fonction grammaticales",
+          "objectifsLesson": [
+            "Distinguer la classe grammaticale (nature) de la fonction grammaticale d'un mot.",
+            "Identifier les classes grammaticales variables et invariables.",
+            "Reconnaître les fonctions essentielles (sujet, COD, COI, attribut) et secondaires (compléments circonstanciels)."
+          ]
+        },
+        {
+          "idLesson": "francais.module-i-maitrise-de-la-langue-grammaire-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les expansions du nom",
+          "objectifsLesson": [
+            "Identifier les expansions du nom (adjectif, proposition relative, complément du nom, apposition).",
+            "Employer correctement les expansions pour enrichir un texte.",
+            "Transformer des phrases en utilisant différents types d'expansions."
+          ]
+        },
+        {
+          "idLesson": "francais.module-i-maitrise-de-la-langue-grammaire-4e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "La proposition subordonnée",
+          "objectifsLesson": [
+            "Distinguer la proposition principale de la proposition subordonnée.",
+            "Identifier la subordonnée relative et son rôle (déterminatif ou explicatif).",
+            "Reconnaître les subordonnées circonstancielles de but, de conséquence et de temps.",
+            "Transformer des phrases simples en phrases complexes avec subordonnées."
+          ]
+        },
+        {
+          "idLesson": "francais.module-i-maitrise-de-la-langue-grammaire-4e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Le discours direct et le discours indirect",
+          "objectifsLesson": [
+            "Distinguer le discours direct du discours indirect.",
+            "Maîtriser les règles de transformation (changements de temps, de pronoms, d'indicateurs de temps/lieu).",
+            "Transposer un dialogue en récit et inversement."
+          ]
+        },
+        {
+          "idLesson": "francais.module-i-maitrise-de-la-langue-grammaire-4e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "La voix active et la voix passive",
+          "objectifsLesson": [
+            "Identifier la voix active et la voix passive.",
+            "Transformer une phrase active en phrase passive et inversement.",
+            "Expliquer l'effet produit par l'emploi de la voix passive dans un texte."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.module-ii-maitrise-de-la-langue-conjugaison-4e",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Module ii : maîtrise de la langue – conjugaison",
+      "competenceChapitre": "L'élève est capable d'employer correctement les modes et les temps verbaux pour exprimer des nuances temporelles.",
+      "exercicesChapitre": "Exercices d'application sur : Les valeurs des temps simples de l'indicatif ; Les valeurs des temps composés de l'indicatif ; Le conditionnel présent et passé ; Le subjonctif présent….",
+      "lessons": [
+        {
+          "idLesson": "francais.module-ii-maitrise-de-la-langue-conjugaison-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les valeurs des temps simples de l'indicatif",
+          "objectifsLesson": [
+            "Revoir la conjugaison et l'emploi des temps simples (présent, imparfait, passé simple, futur simple).",
+            "Expliquer la valeur des temps : présent d'énonciation, passé simple/ imparfait (premier plan/arrière-plan).",
+            "Analyser l'emploi des temps dans un récit."
+          ]
+        },
+        {
+          "idLesson": "francais.module-ii-maitrise-de-la-langue-conjugaison-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les valeurs des temps composés de l'indicatif",
+          "objectifsLesson": [
+            "Maîtriser la formation et l'emploi du passé composé, plus-que-parfait, passé antérieur, futur antérieur.",
+            "Distinguer l'antériorité par rapport au temps principal.",
+            "Employer correctement les temps composés dans un récit ou une argumentation."
+          ]
+        },
+        {
+          "idLesson": "francais.module-ii-maitrise-de-la-langue-conjugaison-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Le conditionnel présent et passé",
+          "objectifsLesson": [
+            "Maîtriser la conjugaison du conditionnel présent et passé.",
+            "Employer le conditionnel pour exprimer un souhait, une hypothèse, ou un fait incertain.",
+            "Distinguer le futur dans le passé de l'emploi hypothétique du conditionnel."
+          ]
+        },
+        {
+          "idLesson": "francais.module-ii-maitrise-de-la-langue-conjugaison-4e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Le subjonctif présent",
+          "objectifsLesson": [
+            "Maîtriser la formation et la conjugaison du subjonctif présent.",
+            "Identifier les emplois du subjonctif après les verbes exprimant le souhait, l'obligation, l'émotion.",
+            "Employer le subjonctif dans des phrases complexes après 'que'."
+          ]
+        },
+        {
+          "idLesson": "francais.module-ii-maitrise-de-la-langue-conjugaison-4e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "L'impératif présent",
+          "objectifsLesson": [
+            "Revoir la formation et l'emploi de l'impératif présent.",
+            "Utiliser l'impératif pour exprimer un ordre, un conseil, une défense.",
+            "Transformer des phrases déclaratives en phrases impératives."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.module-iii-orthographe-et-vocabulaire-4e",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Module iii : orthographe et vocabulaire",
+      "competenceChapitre": "L'élève est capable d'enrichir son expression écrite et orale par une maîtrise des règles orthographiques et lexicales.",
+      "exercicesChapitre": "Exercices d'application sur : Les accords dans le groupe nominal ; L'accord du participe passé ; La formation et le sens des mots ; Les synonymes, les antonymes et les homonymes….",
+      "lessons": [
+        {
+          "idLesson": "francais.module-iii-orthographe-et-vocabulaire-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les accords dans le groupe nominal",
+          "objectifsLesson": [
+            "Appliquer les règles d'accord de l'adjectif qualificatif et du participe passé employé comme adjectif.",
+            "Résoudre les accords difficiles (pluriel des noms composés, mots de couleurs).",
+            "Accorder le verbe avec le sujet, y compris dans les cas complexes (collectifs, distances, fractions)."
+          ]
+        },
+        {
+          "idLesson": "francais.module-iii-orthographe-et-vocabulaire-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "L'accord du participe passé",
+          "objectifsLesson": [
+            "Maîtriser l'accord du participe passé employé seul ou avec l'auxiliaire être.",
+            "Appliquer les règles d'accord du participe passé avec l'auxiliaire avoir (notion d'antériorité du COD).",
+            "Accorder le participe passé des verbes pronominaux."
+          ]
+        },
+        {
+          "idLesson": "francais.module-iii-orthographe-et-vocabulaire-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La formation et le sens des mots",
+          "objectifsLesson": [
+            "Comprendre le système de formation des mots (radical, préfixe, suffixe).",
+            "Créer des mots par dérivation et composition.",
+            "Utiliser un dictionnaire pour vérifier l'orthographe et le sens des mots."
+          ]
+        },
+        {
+          "idLesson": "francais.module-iii-orthographe-et-vocabulaire-4e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Les synonymes, les antonymes et les homonymes",
+          "objectifsLesson": [
+            "Enrichir son vocabulaire en utilisant des synonymes et des antonymes.",
+            "Distinguer les homonymes grammaticaux (a/à, on/ont, se/ce) et lexicaux (verre/vert/vers).",
+            "Employer à bon escient les mots polysémiques dans différents contextes."
+          ]
+        },
+        {
+          "idLesson": "francais.module-iii-orthographe-et-vocabulaire-4e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Les niveaux de langage et le champ lexical",
+          "objectifsLesson": [
+            "Distinguer les niveaux de langage (familier, courant, soutenu).",
+            "Reconnaître le champ lexical d'un texte (ensemble de mots liés à un thème).",
+            "Identifier les figures de style simples (comparaison, métaphore, personnification).",
+            "Adapter son langage à la situation de communication."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.module-iv-culture-litteraire-4e",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Module iv : culture littéraire",
+      "competenceChapitre": "L'élève est capable de mobiliser ses connaissances littéraires pour analyser les enjeux d'une œuvre ou d'un texte.",
+      "exercicesChapitre": "Exercices d'application sur : Les genres et les registres littéraires ; La fiction pour interroger le réel ; La poésie : dire l'amour et la révolte ; Informer, déformer, s'informer.",
+      "lessons": [
+        {
+          "idLesson": "francais.module-iv-culture-litteraire-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les genres et les registres littéraires",
+          "objectifsLesson": [
+            "Distinguer les principaux genres littéraires (roman, poésie, théâtre, autobiographie).",
+            "Identifier les registres littéraires (comique, tragique, pathétique, lyrique, fantastique).",
+            "Analyser le registre dominant d'un texte."
+          ]
+        },
+        {
+          "idLesson": "francais.module-iv-culture-litteraire-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La fiction pour interroger le réel",
+          "objectifsLesson": [
+            "Comprendre comment la fiction (conte, nouvelle, roman) permet de critiquer la réalité.",
+            "Analyser le rôle du personnage et du narrateur dans la construction du sens.",
+            "Étudier des extraits d'œuvres de la littérature africaine (ex : Les Soleils des indépendances, Une si longue lettre)."
+          ]
+        },
+        {
+          "idLesson": "francais.module-iv-culture-litteraire-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La poésie : dire l'amour et la révolte",
+          "objectifsLesson": [
+            "Reconnaître les formes poétiques (sonnet, calligramme, poème en prose).",
+            "Analyser les figures de style et les sonorités dans un poème.",
+            "Identifier les thèmes lyriques (amour, nature, fuite du temps) et engagés."
+          ]
+        },
+        {
+          "idLesson": "francais.module-iv-culture-litteraire-4e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Informer, déformer, s'informer",
+          "objectifsLesson": [
+            "Distinguer les différents types d'écrits (presse, essai, discours).",
+            "Analyser les stratégies argumentatives d'un texte (thèse, exemples, connecteurs logiques).",
+            "Repérer les marques de l'objectivité et de la subjectivité dans l'information."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.module-v-production-ecrite-et-expression-orale-4e",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Module v : production écrite et expression orale",
+      "competenceChapitre": "L'élève est capable de produire un texte cohérent et de s'exprimer de manière claire et organisée.",
+      "exercicesChapitre": "Exercices d'application sur : L'écriture d'invention ; Le résumé et l'analyse de texte.",
+      "lessons": [
+        {
+          "idLesson": "francais.module-v-production-ecrite-et-expression-orale-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "L'écriture d'invention",
+          "objectifsLesson": [
+            "Rédiger un récit court (nouvelle) en respectant les codes du genre.",
+            "Produire un texte argumentatif (lettre ouverte, plaidoyer) structuré avec introduction, développement et conclusion.",
+            "Écrire un dialogue théâtral en respectant les didascalies et les répliques."
+          ]
+        },
+        {
+          "idLesson": "francais.module-v-production-ecrite-et-expression-orale-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Le résumé et l'analyse de texte",
+          "objectifsLesson": [
+            "Rédiger un résumé fidèle et concis d'un texte informatif ou littéraire.",
+            "Identifier le thème et la thèse d'un texte argumentatif.",
+            "Formuler oralement à l'oral comme à l'écrit une analyse structurée d'un court extrait."
+          ]
+        }
+      ]
+    }
+  ]
+}

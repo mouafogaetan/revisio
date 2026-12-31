@@ -1,0 +1,345 @@
+{
+  "idClasse": "tle-a",
+  "labelClasse": "Terminale A",
+  "idMatiere": "maths",
+  "labelMatiere": "Mathématiques",
+  "iconMatiere": "calculate",
+  "chapitres": [
+    {
+      "idChapitre": "maths.equations-inequations-et-systemes-lineaires-tle-a",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Équations, inéquations et systèmes linéaires",
+      "competenceChapitre": "Résoudre des équations et des systèmes du premier et du second degré pour traiter des problèmes économiques et de gestion.",
+      "exercicesChapitre": "Exercices d'application sur : Équations du Second Degré ; Signe du Trinôme du Second Degré ; Inéquations du Second Degré ; Équations de Degré 3 Factorisables….",
+      "lessons": [
+        {
+          "idLesson": "maths.equations-inequations-et-systemes-lineaires-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Équations du Second Degré",
+          "objectifsLesson": [
+            "Résoudre dans ℝ une équation du type ax² + bx + c = 0 en calculant le discriminant Δ = b² - 4ac.",
+            "Déterminer les racines éventuelles (Δ > 0, Δ = 0, Δ < 0) de l'équation.",
+            "Notions : Discriminant Δ, racine double, racines distinctes, ensemble solution.",
+            "Lien avec les TD : Exercices de fixation sur les équations du second degré."
+          ]
+        },
+        {
+          "idLesson": "maths.equations-inequations-et-systemes-lineaires-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Signe du Trinôme du Second Degré",
+          "objectifsLesson": [
+            "Déterminer le signe d'un trinôme ax² + bx + c en fonction de Δ et du coefficient a.",
+            "Construire le tableau de signes d'un trinôme.",
+            "Notions : Tableau de signes, règle du signe du trinôme (signe de a à l'extérieur des racines).",
+            "Lien avec les TD : Exercices sur le signe d'un trinôme."
+          ]
+        },
+        {
+          "idLesson": "maths.equations-inequations-et-systemes-lineaires-tle-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Inéquations du Second Degré",
+          "objectifsLesson": [
+            "Résoudre dans ℝ une inéquation du type ax² + bx + c ≥ 0 (ou ≤ 0, < 0, > 0) en utilisant le tableau de signes du trinôme.",
+            "Déterminer l'ensemble solution sous forme d'intervalle ou de réunion d'intervalles.",
+            "Notions : Inéquation, ensemble solution, intervalle.",
+            "Lien avec les TD : Exercices de fixation sur les inéquations du second degré."
+          ]
+        },
+        {
+          "idLesson": "maths.equations-inequations-et-systemes-lineaires-tle-a.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Équations de Degré 3 Factorisables",
+          "objectifsLesson": [
+            "Factoriser un polynôme de degré 3 en utilisant une racine évidente (méthode par identification ou division euclidienne).",
+            "Résoudre une équation polynomiale de degré 3 en la ramenant à une équation produit de facteurs (x - a)(ax² + bx + c) = 0.",
+            "Notions : Factorisation, racine évidente, identification.",
+            "Lien avec les TD : Exercices de consolidation sur les équations de degré 3."
+          ]
+        },
+        {
+          "idLesson": "maths.equations-inequations-et-systemes-lineaires-tle-a.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Systèmes Linéaires de deux et trois équations",
+          "objectifsLesson": [
+            "Résoudre un système linéaire de deux équations à deux inconnues par les méthodes de substitution, combinaison ou déterminant.",
+            "Résoudre un système linéaire de trois équations à trois inconnues par la méthode du pivot de Gauss.",
+            "Traduire un problème concret (partage, achats, pèse) en un système d'équations linéaires.",
+            "Notions : Système linéaire, méthode du pivot de Gauss, triplet solution, mise en équation.",
+            "Lien avec les TD : Exercices sur les systèmes à 2 et 3 inconnues ; Activités d'intégration."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.limites-et-continuite-tle-a",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Limites et continuité",
+      "competenceChapitre": "Étudier le comportement des fonctions aux bornes de leur domaine de définition.",
+      "exercicesChapitre": "Exercices d'application sur : Limites aux Bornes d'un Domaine ; Continuité d'une Fonction.",
+      "lessons": [
+        {
+          "idLesson": "maths.limites-et-continuite-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Limites aux Bornes d'un Domaine",
+          "objectifsLesson": [
+            "Calculer la limite d'une fonction en un point (à droite, à gauche) et en l'infini pour des fonctions usuelles.",
+            "Utiliser les propriétés des limites (somme, produit, quotient) et les formes indéterminées.",
+            "Déterminer les asymptotes verticales et horizontales à partir des limites.",
+            "Notions : Limite, forme indéterminée, asymptote verticale, asymptote horizontale.",
+            "Lien avec les TD : Exercices de fixation sur le calcul des limites."
+          ]
+        },
+        {
+          "idLesson": "maths.limites-et-continuite-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Continuité d'une Fonction",
+          "objectifsLesson": [
+            "Définir la continuité d'une fonction en un point (limite égale à la valeur en ce point).",
+            "Étudier la continuité d'une fonction définie par morceaux.",
+            "Notions : Continuité, fonction continue par morceaux.",
+            "Lien avec les TD : Exercices sur la continuité."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.derivee-d-une-fonction-tle-a",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Dérivée d'une fonction",
+      "competenceChapitre": "Utiliser la dérivation pour étudier les variations d'une fonction et résoudre des problèmes d'optimisation.",
+      "exercicesChapitre": "Exercices d'application sur : Calcul de Dérivée ; Signe de la Dérivée et Variations.",
+      "lessons": [
+        {
+          "idLesson": "maths.derivee-d-une-fonction-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Calcul de Dérivée",
+          "objectifsLesson": [
+            "Calculer la dérivée des fonctions usuelles (constante, puissance, inverse, logarithme, exponentielle).",
+            "Utiliser les règles de dérivation (somme, produit, quotient, fonction composée).",
+            "Déterminer l'équation de la tangente à la courbe en un point.",
+            "Notions : Dérivée, fonction dérivée, tangente.",
+            "Lien avec les TD : Exercices de fixation sur le calcul de dérivée."
+          ]
+        },
+        {
+          "idLesson": "maths.derivee-d-une-fonction-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Signe de la Dérivée et Variations",
+          "objectifsLesson": [
+            "Étudier le signe de la dérivée f'(x) sur son domaine de définition.",
+            "Dresser le tableau de variations d'une fonction (croissance, décroissance, extremums).",
+            "Résoudre des problèmes d'optimisation en utilisant le maximum ou le minimum d'une fonction.",
+            "Notions : Sens de variation, extremum, tableau de variations.",
+            "Lien avec les TD : Exercices de consolidation sur l'étude de fonction."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.primitives-d-une-fonction-tle-a",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Primitives d'une fonction",
+      "competenceChapitre": "Déterminer les primitives de fonctions usuelles pour résoudre des problèmes d'intégration.",
+      "exercicesChapitre": "Exercices d'application sur : Définition et Primitives Usuelles ; Primitives des Fonctions Composées.",
+      "lessons": [
+        {
+          "idLesson": "maths.primitives-d-une-fonction-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Définition et Primitives Usuelles",
+          "objectifsLesson": [
+            "Définir une primitive d'une fonction continue sur un intervalle.",
+            "Déterminer les primitives des fonctions usuelles (constante, puissance, inverse, logarithme, exponentielle).",
+            "Déterminer la primitive vérifiant une condition initiale.",
+            "Notions : Primitive, constante d'intégration, condition initiale.",
+            "Lien avec les TD : Exercices de fixation sur les primitives."
+          ]
+        },
+        {
+          "idLesson": "maths.primitives-d-une-fonction-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Primitives des Fonctions Composées",
+          "objectifsLesson": [
+            "Déterminer une primitive d'une fonction du type u'/u (logarithme) ou u' e^u.",
+            "Utiliser la linéarité de l'opération de primitivation.",
+            "Notions : Primitive d'une fonction composée, logarithme.",
+            "Lien avec les TD : Exercices sur les primitives des fonctions composées."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.fonctions-logarithmes-et-exponentielles-tle-a",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Fonctions logarithmes et exponentielles",
+      "competenceChapitre": "Maîtriser les fonctions logarithme et exponentielle pour résoudre des équations et modéliser des phénomènes.",
+      "exercicesChapitre": "Exercices d'application sur : Fonction Logarithme Népérien ; Fonction Exponentielle Népérienne.",
+      "lessons": [
+        {
+          "idLesson": "maths.fonctions-logarithmes-et-exponentielles-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Fonction Logarithme Népérien",
+          "objectifsLesson": [
+            "Définir la fonction logarithme népérien et ses propriétés algébriques (ln(ab), ln(a/b), ln(a^n)).",
+            "Déterminer le domaine de définition d'une fonction avec ln.",
+            "Calculer la dérivée des fonctions contenant ln.",
+            "Résoudre des équations et inéquations avec ln.",
+            "Notions : Logarithme népérien, propriétés, dérivée, domaine de définition.",
+            "Lien avec les TD : Exercices sur les propriétés et les équations avec ln."
+          ]
+        },
+        {
+          "idLesson": "maths.fonctions-logarithmes-et-exponentielles-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Fonction Exponentielle Népérienne",
+          "objectifsLesson": [
+            "Définir la fonction exponentielle comme réciproque de ln.",
+            "Utiliser les propriétés algébriques de exp (exp(a+b), exp(a-b), exp(na)).",
+            "Calculer la dérivée des fonctions contenant exp.",
+            "Résoudre des équations et inéquations avec exp (en posant X = eˣ si nécessaire).",
+            "Notions : Exponentielle népérienne, propriétés, dérivée, changement de variable.",
+            "Lien avec les TD : Exercices sur les propriétés et les équations avec exp."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.statistiques-tle-a",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Statistiques",
+      "competenceChapitre": "Analyser des séries statistiques doubles et utiliser l'ajustement linéaire.",
+      "exercicesChapitre": "Exercices d'application sur : Séries Statistiques à un Caractère ; Nuage de Points et Point Moyen ; Ajustement Linéaire par la Méthode de Mayer.",
+      "lessons": [
+        {
+          "idLesson": "maths.statistiques-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Séries Statistiques à un Caractère",
+          "objectifsLesson": [
+            "Calculer les paramètres de position (moyenne, médiane, mode) et de dispersion (variance, écart-type).",
+            "Déterminer les quartiles et déciles d'une série statistique.",
+            "Représenter une série par un histogramme, un diagramme en bâtons ou circulaire.",
+            "Notions : Moyenne, variance, écart-type, médiane, quartiles, histogramme.",
+            "Lien avec les TD : Exercices de fixation sur les séries à un caractère."
+          ]
+        },
+        {
+          "idLesson": "maths.statistiques-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Nuage de Points et Point Moyen",
+          "objectifsLesson": [
+            "Construire le nuage de points d'une série statistique double.",
+            "Calculer les coordonnées du point moyen G(x̄, ȳ).",
+            "Notions : Nuage de points, point moyen.",
+            "Lien avec les TD : Exercices sur la construction du nuage et le point moyen."
+          ]
+        },
+        {
+          "idLesson": "maths.statistiques-tle-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Ajustement Linéaire par la Méthode de Mayer",
+          "objectifsLesson": [
+            "Partager la série en deux sous-séries pour déterminer les points moyens G₁ et G₂.",
+            "Déterminer l'équation de la droite de Mayer passant par G₁ et G₂.",
+            "Utiliser la droite d'ajustement pour faire des prévisions (interpolation ou extrapolation).",
+            "Notions : Droite de Mayer, sous-séries, prévision.",
+            "Lien avec les TD : Exercices de consolidation sur la méthode de Mayer."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.probabilites-tle-a",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Probabilités",
+      "competenceChapitre": "Maîtriser les techniques de dénombrement et calculer des probabilités.",
+      "exercicesChapitre": "Exercices d'application sur : Généralités sur les Ensembles Finis ; Arrangements et Combinaisons ; Calcul de Probabilités.",
+      "lessons": [
+        {
+          "idLesson": "maths.probabilites-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Généralités sur les Ensembles Finis",
+          "objectifsLesson": [
+            "Définir le cardinal d'un ensemble fini.",
+            "Calculer le cardinal de l'union et de l'intersection de deux ensembles (Card(A∪B) = Card(A) + Card(B) - Card(A∩B)).",
+            "Notions : Cardinal, réunion, intersection, ensemble fini."
+          ]
+        },
+        {
+          "idLesson": "maths.probabilites-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Arrangements et Combinaisons",
+          "objectifsLesson": [
+            "Utiliser le principe multiplicatif pour dénombrer les p-listes.",
+            "Compter le nombre d'arrangements de p éléments parmi n (Aₙᵖ) dans une situation de tirage successif sans remise.",
+            "Compter le nombre de combinaisons de p éléments parmi n (Cₙᵖ) dans une situation de tirage simultané.",
+            "Notions : p-liste, arrangement, combinaison, coefficient binomial.",
+            "Lien avec les TD : Exercices sur les p-listes, arrangements et combinaisons."
+          ]
+        },
+        {
+          "idLesson": "maths.probabilites-tle-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Calcul de Probabilités",
+          "objectifsLesson": [
+            "Maîtriser le vocabulaire des probabilités (univers, événement, événement élémentaire).",
+            "Calculer la probabilité d'un événement en situation d'équiprobabilité (P(A) = Card(A)/Card(Ω)).",
+            "Utiliser les propriétés des probabilités (P(A∪B), P(\bar{A}), événements incompatibles).",
+            "Notions : Probabilité, équiprobabilité, propriétés.",
+            "Lien avec les TD : Exercices sur le calcul de probabilités."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.etude-complete-de-fonctions-tle-a",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Étude complète de fonctions",
+      "competenceChapitre": "Réaliser l'étude complète d'une fonction (domaine, limites, dérivée, variations) et construire sa courbe.",
+      "exercicesChapitre": "Exercices d'application sur : Domaine de Définition et Asymptotes ; Dérivée et Sens de Variation ; Tangente et Construction de la Courbe.",
+      "lessons": [
+        {
+          "idLesson": "maths.etude-complete-de-fonctions-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Domaine de Définition et Asymptotes",
+          "objectifsLesson": [
+            "Déterminer le domaine de définition d'une fonction rationnelle ou avec logarithme.",
+            "Calculer les limites aux bornes du domaine et identifier les asymptotes verticales et horizontales.",
+            "Déterminer les asymptotes obliques en identifiant la forme f(x) = ax + b + c/(x-d).",
+            "Notions : Domaine, asymptote verticale, asymptote horizontale, asymptote oblique.",
+            "Lien avec les TD : Exercices sur les asymptotes."
+          ]
+        },
+        {
+          "idLesson": "maths.etude-complete-de-fonctions-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Dérivée et Sens de Variation",
+          "objectifsLesson": [
+            "Calculer la dérivée d'une fonction (rationnelle, logarithme).",
+            "Étudier le signe de la dérivée et dresser le tableau de variations.",
+            "Déterminer les extremums (maximum et minimum) de la fonction.",
+            "Notions : Dérivée, signe, variations, extremum.",
+            "Lien avec les TD : Exercices de consolidation sur l'étude de fonction."
+          ]
+        },
+        {
+          "idLesson": "maths.etude-complete-de-fonctions-tle-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Tangente et Construction de la Courbe",
+          "objectifsLesson": [
+            "Déterminer l'équation de la tangente à la courbe en un point.",
+            "Construire la courbe représentative de la fonction en utilisant le tableau de variations, les asymptotes et les points particuliers.",
+            "Notions : Équation de la tangente, courbe représentative.",
+            "Lien avec les TD : Activités d'intégration sur la représentation graphique."
+          ]
+        }
+      ]
+    }
+  ]
+}

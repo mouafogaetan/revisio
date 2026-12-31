@@ -1,0 +1,155 @@
+{
+  "idClasse": "1re-a",
+  "labelClasse": "Première A",
+  "idMatiere": "philo",
+  "labelMatiere": "Philosophie",
+  "iconMatiere": "psychology",
+  "chapitres": [
+    {
+      "idChapitre": "philo.methode-du-commentaire-de-texte-philosophique-1ere-a",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Méthode du commentaire de texte philosophique",
+      "competenceChapitre": "Maîtriser la méthode du commentaire de texte philosophique.",
+      "exercicesChapitre": "Exercices d'application sur : La méthode de lecture de texte ; La rédaction de l'introduction du commentaire ; La rédaction du développement du commentaire ; La rédaction de la conclusion du commentaire.",
+      "lessons": [
+        {
+          "idLesson": "philo.methode-du-commentaire-de-texte-philosophique-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La méthode de lecture de texte",
+          "objectifsLesson": [
+            "Lire activement un texte philosophique.",
+            "Identifier le thème, la thèse, la structure argumentative.",
+            "Dégager le problème philosophique posé par l'auteur."
+          ]
+        },
+        {
+          "idLesson": "philo.methode-du-commentaire-de-texte-philosophique-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La rédaction de l'introduction du commentaire",
+          "objectifsLesson": [
+            "Situer le texte (auteur, œuvre, contexte).",
+            "Présenter le thème, le problème et la thèse de l'auteur.",
+            "Formuler une problématique (question qui oriente l'analyse)."
+          ]
+        },
+        {
+          "idLesson": "philo.methode-du-commentaire-de-texte-philosophique-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La rédaction du développement du commentaire",
+          "objectifsLesson": [
+            "Explication analytique : Suivre la logique de l'auteur, expliquer les concepts, les distinctions, les arguments.",
+            "Réfutation : Confronter la thèse de l'auteur à d'autres positions philosophiques (auteurs, courants).",
+            "Réinterprétation : Proposer une lecture personnelle, nuancer la thèse, montrer sa pertinence ou ses limites."
+          ]
+        },
+        {
+          "idLesson": "philo.methode-du-commentaire-de-texte-philosophique-1ere-a.l004",
+          "ordreLesson": 4,
+          "titreLesson": "La rédaction de la conclusion du commentaire",
+          "objectifsLesson": [
+            "Rappeler le problème et la thèse de l'auteur.",
+            "Faire le bilan de l'analyse (réfutation, réinterprétation).",
+            "Dégager l'intérêt philosophique du texte (portée, actualité, limites)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.methode-de-la-dissertation-philosophique-essai-de-problematisation-1ere-a",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Méthode de la dissertation philosophique (Essai de problématisation)",
+      "competenceChapitre": "Maîtriser la méthode de la dissertation philosophique (essai de problématisation).",
+      "exercicesChapitre": "Exercices d'application sur : L'essai de problématisation ; La rédaction de l'introduction de la dissertation ; La rédaction du développement de la dissertation ; La rédaction de la conclusion de la dissertation.",
+      "lessons": [
+        {
+          "idLesson": "philo.methode-de-la-dissertation-philosophique-essai-de-problematisation-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "L'essai de problématisation",
+          "objectifsLesson": [
+            "Analyser le sujet (question, affirmation) pour en dégager le problème philosophique.",
+            "Identifier les termes clés et leurs enjeux.",
+            "Formuler une problématique (question directrice de la réflexion)."
+          ]
+        },
+        {
+          "idLesson": "philo.methode-de-la-dissertation-philosophique-essai-de-problematisation-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La rédaction de l'introduction de la dissertation",
+          "objectifsLesson": [
+            "Amener le sujet (actualité, citation, constat).",
+            "Poser le problème philosophique.",
+            "Formuler la problématique.",
+            "Annoncer le plan dialectique (thèse, antithèse, synthèse ou autre)."
+          ]
+        },
+        {
+          "idLesson": "philo.methode-de-la-dissertation-philosophique-essai-de-problematisation-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La rédaction du développement de la dissertation",
+          "objectifsLesson": [
+            "Analyse dialectique : Défendre une première thèse (arguments, exemples, auteurs), puis la confronter à une thèse opposée (contre-arguments, autres auteurs), et enfin proposer un dépassement (synthèse, nuances).",
+            "Respecter les règles de la logique et de l'argumentation.",
+            "Mobiliser les références philosophiques (auteurs, courants, concepts)."
+          ]
+        },
+        {
+          "idLesson": "philo.methode-de-la-dissertation-philosophique-essai-de-problematisation-1ere-a.l004",
+          "ordreLesson": 4,
+          "titreLesson": "La rédaction de la conclusion de la dissertation",
+          "objectifsLesson": [
+            "Rappeler le problème et le cheminement de la réflexion.",
+            "Dresser le bilan de l'analyse.",
+            "Proposer une solution personnelle et contextualisée (ouverture)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.histoire-de-la-philosophie-par-la-connaissance-des-auteurs-et-de-leurs-1ere-a",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Histoire de la philosophie par la connaissance des auteurs et de leurs pensées",
+      "competenceChapitre": "Acquérir une culture philosophique de base à travers l'étude des grandes périodes et des auteurs majeurs, en particulier dans le contexte de la philosophie africaine.",
+      "exercicesChapitre": "Exercices d'application sur : La période antique ; Le Moyen-Âge et la Renaissance ; La période moderne ; La période contemporaine.",
+      "lessons": [
+        {
+          "idLesson": "philo.histoire-de-la-philosophie-par-la-connaissance-des-auteurs-et-de-leurs-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La période antique",
+          "objectifsLesson": [
+            "Connaître les principaux auteurs (Socrate, Platon, Aristote) et leurs idées (justice, politique, morale).",
+            "Maîtriser les concepts fondamentaux (l'être, la raison, la vertu)."
+          ]
+        },
+        {
+          "idLesson": "philo.histoire-de-la-philosophie-par-la-connaissance-des-auteurs-et-de-leurs-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Le Moyen-Âge et la Renaissance",
+          "objectifsLesson": [
+            "Comprendre le lien entre foi et raison (Augustin, Thomas d'Aquin).",
+            "Connaître l'humanisme de la Renaissance et la pensée de Montaigne."
+          ]
+        },
+        {
+          "idLesson": "philo.histoire-de-la-philosophie-par-la-connaissance-des-auteurs-et-de-leurs-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La période moderne",
+          "objectifsLesson": [
+            "Connaître les auteurs majeurs (Descartes, Spinoza, Kant) et leurs contributions (rationalisme, morale, politique)."
+          ]
+        },
+        {
+          "idLesson": "philo.histoire-de-la-philosophie-par-la-connaissance-des-auteurs-et-de-leurs-1ere-a.l004",
+          "ordreLesson": 4,
+          "titreLesson": "La période contemporaine",
+          "objectifsLesson": [
+            "Connaître les auteurs majeurs (Sartre, Nietzsche, etc.) et leurs idées (liberté, engagement, critique de la morale).",
+            "Connaître les grands courants de la philosophie africaine : négritude (Senghor, Césaire), ethnophilosophie (Tempels), consciencisme (Nkrumah), critique de l'ethnophilosophie (Hountondji, Towa), afro-optimisme et afro-pessimisme."
+          ]
+        }
+      ]
+    }
+  ]
+}

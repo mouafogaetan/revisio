@@ -1,0 +1,935 @@
+{
+  "idClasse": "tle-d",
+  "labelClasse": "Terminale D",
+  "idMatiere": "svt",
+  "labelMatiere": "SVTEEHB",
+  "iconMatiere": "eco",
+  "chapitres": [
+    {
+      "idChapitre": "svt.echanges-cellulaires",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Les échanges cellulaires",
+      "competenceChapitre": "Interpréter les échanges d'eau, de substances dissoutes et de particules entre la cellule et son milieu.",
+      "exercicesChapitre": "Observation et schématisation de cellules ; interprétation d'expériences d'osmose et de dialyse ; analyse de graphes de transport ; calculs de pression osmotique ; exercices d'intégration (CA 1).",
+      "lessons": [
+        {
+          "idLesson": "svt.echanges-cellulaires.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Échanges d'eau : observation et comportement des cellules (TP 1 et 2)",
+          "objectifsLesson": [
+            "Préparer et observer des cellules animales et végétales au microscope",
+            "Comparer leur comportement dans des solutions de concentrations différentes",
+            "Identifier turgescence, plasmolyse et hémolyse"
+          ]
+        },
+        {
+          "idLesson": "svt.echanges-cellulaires.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Interprétation des échanges d'eau (TP 3)",
+          "objectifsLesson": [
+            "Mettre en évidence l'osmose et la dialyse",
+            "Interpréter les mouvements d'eau selon la pression osmotique"
+          ]
+        },
+        {
+          "idLesson": "svt.echanges-cellulaires.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Échanges des substances dissoutes et des particules : importance et applications",
+          "objectifsLesson": [
+            "Distinguer diffusion simple, diffusion facilitée et transport actif",
+            "Décrire l'endocytose et l'exocytose",
+            "Citer l'importance et les applications des échanges chez les végétaux et les animaux"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.metabolisme-energetique-chez-l-homme",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Quelques aspects du métabolisme énergétique chez l'Homme",
+      "competenceChapitre": "Expliquer la contraction musculaire et le renouvellement de l'ATP lors de l'effort.",
+      "exercicesChapitre": "Annotation de schémas de la fibre musculaire ; analyse de documents et de myogrammes ; ordonnancement des étapes de la contraction ; comparaison des voies de régénération de l'ATP ; exercices d'intégration (CA 2).",
+      "lessons": [
+        {
+          "idLesson": "svt.metabolisme-energetique-chez-l-homme.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Structure et composition chimique de la fibre musculaire squelettique striée",
+          "objectifsLesson": [
+            "Décrire l'ultrastructure d'une fibre musculaire",
+            "Schématiser un sarcomère",
+            "Citer les principaux constituants chimiques"
+          ]
+        },
+        {
+          "idLesson": "svt.metabolisme-energetique-chez-l-homme.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Mécanisme de la contraction musculaire",
+          "objectifsLesson": [
+            "Expliquer le glissement des filaments",
+            "Préciser le rôle du calcium et de l'ATP",
+            "Ordonner les étapes du cycle actine-myosine"
+          ]
+        },
+        {
+          "idLesson": "svt.metabolisme-energetique-chez-l-homme.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Voies de restauration de l'ATP et adaptation aux exercices sportifs",
+          "objectifsLesson": [
+            "Comparer les voies anaérobies et aérobie",
+            "Relier le type d'effort à la voie utilisée",
+            "Expliquer les adaptations de l'organisme à l'exercice"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.reproduction-sexuee",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Les mécanismes fondamentaux de la reproduction sexuée chez les mammifères et les spermaphytes",
+      "competenceChapitre": "Expliquer la formation des gamètes et la fécondation chez les mammifères et les spermaphytes.",
+      "exercicesChapitre": "Dissections et observations ; annotation de coupes de gonades et de fleurs ; reconnaissance des phases de la méiose ; schémas de gamétogenèse et de fécondation ; analyse d'expériences ; exercices d'intégration (CA 3).",
+      "lessons": [
+        {
+          "idLesson": "svt.reproduction-sexuee.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Structures et rôles des gonades chez les mammifères (TP 4)",
+          "objectifsLesson": [
+            "Disséquer un mammifère et identifier les organes reproducteurs",
+            "Décrire testicule et ovaire",
+            "Préciser leurs rôles"
+          ]
+        },
+        {
+          "idLesson": "svt.reproduction-sexuee.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Structures et rôles des gonades chez les spermaphytes (TP 5)",
+          "objectifsLesson": [
+            "Disséquer une fleur d'angiosperme",
+            "Décrire l'étamine et le pistil",
+            "Préciser leurs rôles"
+          ]
+        },
+        {
+          "idLesson": "svt.reproduction-sexuee.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La méiose (TP 6)",
+          "objectifsLesson": [
+            "Observer des préparations microscopiques",
+            "Décrire les phases de la méiose",
+            "Expliquer le passage de la diploïdie à l'haploïdie"
+          ]
+        },
+        {
+          "idLesson": "svt.reproduction-sexuee.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Gamétogenèse chez les mammifères",
+          "objectifsLesson": [
+            "Décrire la spermatogenèse et l'ovogenèse",
+            "Comparer les deux processus"
+          ]
+        },
+        {
+          "idLesson": "svt.reproduction-sexuee.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Gamétogenèse chez les spermaphytes",
+          "objectifsLesson": [
+            "Décrire la formation du grain de pollen",
+            "Décrire la formation du sac embryonnaire"
+          ]
+        },
+        {
+          "idLesson": "svt.reproduction-sexuee.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Fécondation chez les mammifères",
+          "objectifsLesson": [
+            "Décrire les étapes de la fécondation",
+            "Schématiser la pénétration du spermatozoïde, l'activation de l'ovocyte et la fusion des pronoyaux"
+          ]
+        },
+        {
+          "idLesson": "svt.reproduction-sexuee.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Fécondation chez les spermaphytes",
+          "objectifsLesson": [
+            "Décrire la pollinisation et la germination du pollen",
+            "Expliquer la double fécondation et ses produits"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.brassage-genetique-et-unicite-des-individus",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Brassage génétique au cours de la reproduction sexuée et unicité génétique des individus",
+      "competenceChapitre": "Interpréter des croisements et expliquer l'origine de la diversité génétique des individus.",
+      "exercicesChapitre": "Analyse de résultats de croisements ; échiquiers et interprétations chromosomiques ; calculs de proportions ; cartes factorielles ; étude de mutations et de caryotypes ; exercices d'intégration (CA 4 et 5).",
+      "lessons": [
+        {
+          "idLesson": "svt.brassage-genetique-et-unicite-des-individus.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Monohybridisme avec dominance",
+          "objectifsLesson": [
+            "Interpréter un croisement avec dominance complète",
+            "Définir gène, allèle, homozygote et hétérozygote",
+            "Réaliser un test-cross"
+          ]
+        },
+        {
+          "idLesson": "svt.brassage-genetique-et-unicite-des-individus.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Monohybridisme avec dominance intermédiaire",
+          "objectifsLesson": [
+            "Reconnaître une dominance intermédiaire ou une codominance",
+            "Établir les génotypes et les proportions"
+          ]
+        },
+        {
+          "idLesson": "svt.brassage-genetique-et-unicite-des-individus.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Monohybridisme gonosomal",
+          "objectifsLesson": [
+            "Reconnaître une hérédité liée au sexe",
+            "Interpréter des croisements réciproques"
+          ]
+        },
+        {
+          "idLesson": "svt.brassage-genetique-et-unicite-des-individus.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Dihybridisme",
+          "objectifsLesson": [
+            "Étudier la transmission de deux couples d'allèles",
+            "Reconnaître des gènes indépendants",
+            "Expliquer le brassage interchromosomique"
+          ]
+        },
+        {
+          "idLesson": "svt.brassage-genetique-et-unicite-des-individus.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Trihybridisme",
+          "objectifsLesson": [
+            "Étudier la transmission de trois couples d'allèles",
+            "Déterminer les gamètes et les proportions attendues"
+          ]
+        },
+        {
+          "idLesson": "svt.brassage-genetique-et-unicite-des-individus.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Brassage intrachromosomique",
+          "objectifsLesson": [
+            "Reconnaître des gènes liés",
+            "Expliquer le crossing-over",
+            "Calculer un taux de recombinaison et établir une carte factorielle"
+          ]
+        },
+        {
+          "idLesson": "svt.brassage-genetique-et-unicite-des-individus.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Quelques exceptions à la monogénie",
+          "objectifsLesson": [
+            "Reconnaître des interactions géniques",
+            "Interpréter des proportions modifiées",
+            "Distinguer polygénie et pléiotropie"
+          ]
+        },
+        {
+          "idLesson": "svt.brassage-genetique-et-unicite-des-individus.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Origine des nouveaux allèles : mutations et importance du brassage des allèles (TP 7)",
+          "objectifsLesson": [
+            "Distinguer mutations géniques et chromosomiques",
+            "Réaliser des maquettes de l'ADN, de sa réplication, de caryotypes et d'une anomalie",
+            "Expliquer l'importance du brassage allélique"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.prevision-en-genetique-humaine",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Prévision en génétique humaine",
+      "competenceChapitre": "Analyser des arbres généalogiques et évaluer un risque génétique.",
+      "exercicesChapitre": "Construction et lecture d'arbres généalogiques ; détermination du mode de transmission ; recherche de génotypes ; calculs de risques ; analyse de caryotypes et d'électrophorèses ; exercices d'intégration (CA 6).",
+      "lessons": [
+        {
+          "idLesson": "svt.prevision-en-genetique-humaine.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Notion d'arbre généalogique",
+          "objectifsLesson": [
+            "Utiliser la symbolique conventionnelle",
+            "Construire et lire un arbre généalogique"
+          ]
+        },
+        {
+          "idLesson": "svt.prevision-en-genetique-humaine.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Transmissions autosomiques récessive et dominante",
+          "objectifsLesson": [
+            "Identifier le mode de transmission",
+            "Justifier les génotypes des individus"
+          ]
+        },
+        {
+          "idLesson": "svt.prevision-en-genetique-humaine.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Transmissions gonosomiques récessive et dominante",
+          "objectifsLesson": [
+            "Identifier une transmission liée au sexe",
+            "Justifier les génotypes des individus"
+          ]
+        },
+        {
+          "idLesson": "svt.prevision-en-genetique-humaine.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Évaluation d'un risque génétique",
+          "objectifsLesson": [
+            "Calculer la probabilité d'apparition d'une anomalie",
+            "Donner un conseil génétique argumenté"
+          ]
+        },
+        {
+          "idLesson": "svt.prevision-en-genetique-humaine.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Applications et implications des connaissances en génétique humaine",
+          "objectifsLesson": [
+            "Citer des méthodes de diagnostic",
+            "Discuter les applications et les questions éthiques"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.activites-reflexes",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Activités réflexes",
+      "competenceChapitre": "Expliquer le fonctionnement des réflexes innés et acquis.",
+      "exercicesChapitre": "Annotation de schémas du tissu nerveux et de la moelle épinière ; interprétation d'expériences de section et de stimulation ; schéma d'un arc réflexe ; analyse d'expériences de conditionnement ; exercices d'intégration (CA 7).",
+      "lessons": [
+        {
+          "idLesson": "svt.activites-reflexes.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Structure du tissu nerveux (TP 8)",
+          "objectifsLesson": [
+            "Décrire le neurone et le tissu nerveux",
+            "Disséquer et observer l'encéphale d'un petit mammifère"
+          ]
+        },
+        {
+          "idLesson": "svt.activites-reflexes.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Réflexes innés : éléments d'un réflexe médullaire (TP 9)",
+          "objectifsLesson": [
+            "Identifier les organes intervenant dans un réflexe médullaire",
+            "Schématiser l'arc réflexe"
+          ]
+        },
+        {
+          "idLesson": "svt.activites-reflexes.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Réflexe myotatique et son importance",
+          "objectifsLesson": [
+            "Expliquer le mécanisme du réflexe myotatique",
+            "Préciser son rôle dans le maintien de la posture"
+          ]
+        },
+        {
+          "idLesson": "svt.activites-reflexes.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Réflexes acquis ou conditionnels",
+          "objectifsLesson": [
+            "Décrire les conditions d'acquisition d'un réflexe",
+            "Distinguer réflexe inné et réflexe conditionnel"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.fonctionnement-des-neurones",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Fonctionnement des neurones",
+      "competenceChapitre": "Expliquer la naissance, la propagation et la transmission du message nerveux.",
+      "exercicesChapitre": "Analyse d'enregistrements électriques ; schémas ioniques ; calculs de vitesse de propagation ; interprétation d'expériences sur la synapse et la sommation ; étude de l'effet de substances ; exercices d'intégration (CA 8 et 9).",
+      "lessons": [
+        {
+          "idLesson": "svt.fonctionnement-des-neurones.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Le potentiel de repos (TP 10)",
+          "objectifsLesson": [
+            "Mettre en évidence le potentiel de repos",
+            "Expliquer son origine ionique"
+          ]
+        },
+        {
+          "idLesson": "svt.fonctionnement-des-neurones.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Le potentiel d'action (TP 11)",
+          "objectifsLesson": [
+            "Mettre en évidence le potentiel d'action",
+            "Décrire ses phases et ses propriétés",
+            "Les relier aux mouvements ioniques"
+          ]
+        },
+        {
+          "idLesson": "svt.fonctionnement-des-neurones.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Naissance du potentiel d'action au niveau des récepteurs sensoriels et du neurone",
+          "objectifsLesson": [
+            "Expliquer la naissance du message nerveux",
+            "Distinguer potentiel de récepteur et potentiel d'action"
+          ]
+        },
+        {
+          "idLesson": "svt.fonctionnement-des-neurones.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Propagation du potentiel d'action le long de la fibre nerveuse",
+          "objectifsLesson": [
+            "Décrire la propagation",
+            "Calculer une vitesse de conduction",
+            "Identifier les facteurs qui l'influencent"
+          ]
+        },
+        {
+          "idLesson": "svt.fonctionnement-des-neurones.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Synapse : structure",
+          "objectifsLesson": [
+            "Décrire et schématiser une synapse chimique",
+            "Distinguer les types de synapses"
+          ]
+        },
+        {
+          "idLesson": "svt.fonctionnement-des-neurones.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Synapse : fonctionnement",
+          "objectifsLesson": [
+            "Ordonner les étapes de la transmission synaptique",
+            "Distinguer synapses excitatrices et inhibitrices"
+          ]
+        },
+        {
+          "idLesson": "svt.fonctionnement-des-neurones.l007",
+          "ordreLesson": 7,
+          "titreLesson": "L'intégration neuronale",
+          "objectifsLesson": [
+            "Expliquer les sommations spatiale et temporelle",
+            "Déterminer la réponse d'un neurone postsynaptique"
+          ]
+        },
+        {
+          "idLesson": "svt.fonctionnement-des-neurones.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Effets de certaines substances sur la transmission synaptique",
+          "objectifsLesson": [
+            "Expliquer le mode d'action de drogues, de médicaments et de toxines",
+            "Sensibiliser aux dangers des drogues"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.activites-cerebrales-et-motricite-volontaire",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Activités cérébrales et motricité volontaire",
+      "competenceChapitre": "Relier les aires de l'encéphale à la commande de la motricité.",
+      "exercicesChapitre": "Localisation d'aires sur des schémas ; interprétation d'observations cliniques et d'expériences ; schéma des voies motrices ; exercices d'intégration (CA 10).",
+      "lessons": [
+        {
+          "idLesson": "svt.activites-cerebrales-et-motricite-volontaire.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les différentes aires de l'encéphale",
+          "objectifsLesson": [
+            "Localiser les aires sensorielles, motrices et d'association",
+            "Préciser leurs rôles"
+          ]
+        },
+        {
+          "idLesson": "svt.activites-cerebrales-et-motricite-volontaire.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Quelques aspects de la motricité dirigée",
+          "objectifsLesson": [
+            "Expliquer la commande du mouvement volontaire",
+            "Décrire les voies motrices",
+            "Préciser le rôle d'autres centres nerveux"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.mecanismes-de-l-immunite",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Les mécanismes de l'immunité",
+      "competenceChapitre": "Expliquer les mécanismes de défense de l'organisme contre le non-soi.",
+      "exercicesChapitre": "Observation de frottis sanguins ; maquette d'anticorps ; analyse d'expériences d'immunologie ; schémas bilans des réponses ; interprétation de tests et de courbes de réponses primaire et secondaire.",
+      "lessons": [
+        {
+          "idLesson": "svt.mecanismes-de-l-immunite.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Origine des cellules immunitaires (TP 12)",
+          "objectifsLesson": [
+            "Préciser le lieu de formation et de maturation des cellules immunitaires",
+            "Réaliser et observer un frottis sanguin"
+          ]
+        },
+        {
+          "idLesson": "svt.mecanismes-de-l-immunite.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Structures de reconnaissance du non-soi (TP 13)",
+          "objectifsLesson": [
+            "Distinguer le soi du non-soi",
+            "Décrire les récepteurs et la structure d'un anticorps",
+            "Réaliser la maquette d'un anticorps"
+          ]
+        },
+        {
+          "idLesson": "svt.mecanismes-de-l-immunite.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Mécanisme de la réponse immunitaire non spécifique",
+          "objectifsLesson": [
+            "Décrire la réaction inflammatoire",
+            "Ordonner les étapes de la phagocytose"
+          ]
+        },
+        {
+          "idLesson": "svt.mecanismes-de-l-immunite.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Mécanisme de la réponse immunitaire spécifique",
+          "objectifsLesson": [
+            "Distinguer les réponses humorale et cellulaire",
+            "Décrire la coopération cellulaire"
+          ]
+        },
+        {
+          "idLesson": "svt.mecanismes-de-l-immunite.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Mémoire immunitaire",
+          "objectifsLesson": [
+            "Comparer les réponses primaire et secondaire",
+            "Expliquer les principes de la vaccination et de la sérothérapie"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.dysfonctionnement-du-systeme-immunitaire",
+      "ordreChapitre": 10,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Dysfonctionnement du système immunitaire",
+      "competenceChapitre": "Expliquer des dysfonctionnements immunitaires et adopter des comportements responsables.",
+      "exercicesChapitre": "Analyse de cas cliniques ; courbes d'évolution de l'infection à VIH ; simulation de sérologie ; propositions de mesures de prévention ; exercices d'intégration (CA 11).",
+      "lessons": [
+        {
+          "idLesson": "svt.dysfonctionnement-du-systeme-immunitaire.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Maladies auto-immunes",
+          "objectifsLesson": [
+            "Définir une maladie auto-immune",
+            "Expliquer son mécanisme à partir d'exemples"
+          ]
+        },
+        {
+          "idLesson": "svt.dysfonctionnement-du-systeme-immunitaire.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Pandémies et leurs conséquences socioculturelles (TP 14)",
+          "objectifsLesson": [
+            "Expliquer le mode d'action et de transmission du VIH",
+            "Simuler une sérologie VIH",
+            "Analyser les conséquences socioculturelles et proposer des moyens de prévention"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.sante-reproductive",
+      "ordreChapitre": 11,
+      "trimestreChapitre": 2,
+      "titreChapitre": "La santé reproductive",
+      "competenceChapitre": "Expliquer la régulation des hormones sexuelles et ses applications à la maîtrise de la reproduction.",
+      "exercicesChapitre": "Analyse d'expériences d'ablation, de greffe et d'injection ; courbes de variations hormonales ; schémas de régulation et rétrocontrôles ; étude des méthodes contraceptives et des causes de stérilité ; exercices d'intégration (CA 12).",
+      "lessons": [
+        {
+          "idLesson": "svt.sante-reproductive.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Chez l'homme : sécrétion, rôle de la testostérone et régulation de sa sécrétion",
+          "objectifsLesson": [
+            "Préciser le lieu de sécrétion et les rôles de la testostérone",
+            "Expliquer le contrôle hypothalamo-hypophysaire"
+          ]
+        },
+        {
+          "idLesson": "svt.sante-reproductive.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Chez l'homme : action de la testostérone sur le complexe hypothalamo-hypophysaire",
+          "objectifsLesson": [
+            "Mettre en évidence le rétrocontrôle négatif",
+            "Établir le schéma de régulation"
+          ]
+        },
+        {
+          "idLesson": "svt.sante-reproductive.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Chez la femme : les cycles sexuels",
+          "objectifsLesson": [
+            "Décrire les cycles ovarien et utérin",
+            "Établir leurs relations chronologiques"
+          ]
+        },
+        {
+          "idLesson": "svt.sante-reproductive.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Chez la femme : hormones ovariennes et rôle du complexe hypothalamo-hypophysaire",
+          "objectifsLesson": [
+            "Préciser la sécrétion et les rôles des œstrogènes et de la progestérone",
+            "Expliquer le rôle de la GnRH, de la FSH et de la LH"
+          ]
+        },
+        {
+          "idLesson": "svt.sante-reproductive.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Chez la femme : action des hormones ovariennes sur le complexe hypothalamo-hypophysaire et schéma bilan",
+          "objectifsLesson": [
+            "Distinguer rétrocontrôles positif et négatif",
+            "Établir le schéma bilan"
+          ]
+        },
+        {
+          "idLesson": "svt.sante-reproductive.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Maîtrise de la reproduction par la régulation des hormones sexuelles",
+          "objectifsLesson": [
+            "Expliquer le principe de la contraception hormonale",
+            "Présenter l'aide hormonale à la procréation"
+          ]
+        },
+        {
+          "idLesson": "svt.sante-reproductive.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Dérèglements des hormones sexuelles",
+          "objectifsLesson": [
+            "Identifier des dérèglements hormonaux et leurs conséquences",
+            "Proposer des solutions"
+          ]
+        },
+        {
+          "idLesson": "svt.sante-reproductive.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Stérilité",
+          "objectifsLesson": [
+            "Identifier les causes de stérilité chez l'homme et la femme",
+            "Présenter les techniques de procréation médicalement assistée"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.sante-nutritionnelle",
+      "ordreChapitre": 12,
+      "trimestreChapitre": 2,
+      "titreChapitre": "La santé nutritionnelle",
+      "competenceChapitre": "Expliquer la régulation de la glycémie et de la pression artérielle et prévenir les maladies associées.",
+      "exercicesChapitre": "Exploitation de courbes et de résultats d'expériences ; schémas de régulation ; mesures de glycémie et de pression artérielle ; analyse de cas de diabète et d'hypertension ; conseils d'hygiène de vie ; exercices d'intégration (CA 13).",
+      "lessons": [
+        {
+          "idLesson": "svt.sante-nutritionnelle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Glycémie : mesure et causes de sa variation",
+          "objectifsLesson": [
+            "Définir et mesurer la glycémie",
+            "Identifier les causes de ses variations"
+          ]
+        },
+        {
+          "idLesson": "svt.sante-nutritionnelle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Glycémie : régulation (TP 15 et 16)",
+          "objectifsLesson": [
+            "Réaliser l'expérience du foie lavé et un test de contrôle de la glycémie",
+            "Expliquer les rôles du foie, de l'insuline et du glucagon"
+          ]
+        },
+        {
+          "idLesson": "svt.sante-nutritionnelle.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Conséquences d'une élévation permanente de la glycémie : le diabète",
+          "objectifsLesson": [
+            "Définir le diabète",
+            "Distinguer les types 1 et 2",
+            "Proposer des moyens de prévention"
+          ]
+        },
+        {
+          "idLesson": "svt.sante-nutritionnelle.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Pression artérielle : définition, mesure et facteurs de variation (TP 17)",
+          "objectifsLesson": [
+            "Définir et mesurer la pression artérielle",
+            "Identifier les facteurs de sa variation"
+          ]
+        },
+        {
+          "idLesson": "svt.sante-nutritionnelle.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Pression artérielle : régulation nerveuse",
+          "objectifsLesson": [
+            "Expliquer les réflexes cardio-modérateur et cardio-accélérateur",
+            "Schématiser la boucle de régulation"
+          ]
+        },
+        {
+          "idLesson": "svt.sante-nutritionnelle.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Pression artérielle : régulation hormonale",
+          "objectifsLesson": [
+            "Préciser les hormones impliquées",
+            "Expliquer leur action"
+          ]
+        },
+        {
+          "idLesson": "svt.sante-nutritionnelle.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Conséquences d'une élévation ou d'une baisse permanente de la pression artérielle",
+          "objectifsLesson": [
+            "Identifier les risques de l'hypertension et de l'hypotension",
+            "Proposer des moyens de prévention"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.secourisme",
+      "ordreChapitre": 13,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Le secourisme",
+      "competenceChapitre": "Réaliser les gestes de premiers secours adaptés à une situation d'urgence.",
+      "exercicesChapitre": "Mises en situation ; ordonnancement des étapes d'intervention ; pratique des gestes qui sauvent ; questions sur la conduite à tenir ; exercices d'intégration (CA 14).",
+      "lessons": [
+        {
+          "idLesson": "svt.secourisme.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Arrêt cardiaque (TP 18)",
+          "objectifsLesson": [
+            "Reconnaître un arrêt cardiaque",
+            "Alerter les secours",
+            "Pratiquer la réanimation cardio-pulmonaire"
+          ]
+        },
+        {
+          "idLesson": "svt.secourisme.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Étouffement total : nourrisson, adulte et femme enceinte (TP 19)",
+          "objectifsLesson": [
+            "Reconnaître un étouffement total",
+            "Appliquer le geste adapté à chaque cas"
+          ]
+        },
+        {
+          "idLesson": "svt.secourisme.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Perte de connaissance (TP 20)",
+          "objectifsLesson": [
+            "Reconnaître une perte de connaissance",
+            "Libérer les voies aériennes et mettre en position latérale de sécurité"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.mouvements-de-la-lithosphere",
+      "ordreChapitre": 14,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Les mouvements de la lithosphère et leurs conséquences sur l'environnement",
+      "competenceChapitre": "Expliquer la dynamique de la lithosphère et les catastrophes naturelles associées.",
+      "exercicesChapitre": "Exploitation de cartes et de coupes ; identification de roches et de minéraux ; maquette des limites de plaques ; analyse de données sismiques et volcaniques ; mesures de prévention ; exercices d'intégration (CA 15).",
+      "lessons": [
+        {
+          "idLesson": "svt.mouvements-de-la-lithosphere.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Plancher océanique : morphologie des fonds océaniques",
+          "objectifsLesson": [
+            "Identifier les reliefs des fonds océaniques",
+            "Réaliser un profil topographique"
+          ]
+        },
+        {
+          "idLesson": "svt.mouvements-de-la-lithosphere.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Plancher océanique : fonctionnement d'un rift (TP 21)",
+          "objectifsLesson": [
+            "Expliquer l'expansion océanique",
+            "Identifier les roches et les minéraux du plancher océanique"
+          ]
+        },
+        {
+          "idLesson": "svt.mouvements-de-la-lithosphere.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Mouvements de convergence : la subduction (TP 22)",
+          "objectifsLesson": [
+            "Expliquer la subduction et le magmatisme associé",
+            "Identifier les roches magmatiques sur échantillons et en lames minces"
+          ]
+        },
+        {
+          "idLesson": "svt.mouvements-de-la-lithosphere.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Mouvements de convergence : la collision",
+          "objectifsLesson": [
+            "Expliquer la collision et la formation des chaînes de montagnes",
+            "Reconnaître les structures de déformation"
+          ]
+        },
+        {
+          "idLesson": "svt.mouvements-de-la-lithosphere.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Mouvements de coulissage (TP 23 et 24)",
+          "objectifsLesson": [
+            "Expliquer le coulissage des plaques",
+            "Identifier les roches métamorphiques liées aux mouvements",
+            "Réaliser une maquette des limites de plaques"
+          ]
+        },
+        {
+          "idLesson": "svt.mouvements-de-la-lithosphere.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Catastrophes naturelles associées aux mouvements des plaques",
+          "objectifsLesson": [
+            "Relier séismes, volcans et tsunamis à la tectonique",
+            "Proposer des mesures de prévention"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.evolution-de-l-homme",
+      "ordreChapitre": 15,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Évolution de l'Homme",
+      "competenceChapitre": "Retracer l'évolution de la lignée humaine et ses capacités d'adaptation.",
+      "exercicesChapitre": "Comparaison de fossiles et de squelettes ; classement chronologique ; analyse d'arbres de parenté ; identification des critères d'hominisation ; exercices d'intégration (CA 16).",
+      "lessons": [
+        {
+          "idLesson": "svt.evolution-de-l-homme.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les preuves de l'évolution de l'Homme",
+          "objectifsLesson": [
+            "Présenter les preuves paléontologiques, anatomiques et moléculaires",
+            "Établir des liens de parenté"
+          ]
+        },
+        {
+          "idLesson": "svt.evolution-de-l-homme.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les critères de l'hominisation",
+          "objectifsLesson": [
+            "Identifier les critères anatomiques et culturels",
+            "Comparer l'Homme aux autres primates"
+          ]
+        },
+        {
+          "idLesson": "svt.evolution-de-l-homme.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Capacité d'adaptation de l'Homme à l'évolution de son environnement",
+          "objectifsLesson": [
+            "Relier des caractères humains aux conditions du milieu",
+            "Expliquer des exemples d'adaptation"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.transformation-et-conservation-des-fruits",
+      "ordreChapitre": 16,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Transformation et conservation des fruits de saison",
+      "competenceChapitre": "Transformer et conserver des produits de saison pour limiter les pertes.",
+      "exercicesChapitre": "Description et ordonnancement de procédés ; justification des principes de conservation ; protocoles de transformation ; exercices d'intégration (CA 17).",
+      "lessons": [
+        {
+          "idLesson": "svt.transformation-et-conservation-des-fruits.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Transformation et conservation des fruits : cas de la mangue et de la tomate (TP 25)",
+          "objectifsLesson": [
+            "Décrire les techniques de transformation",
+            "Expliquer les principes de conservation",
+            "Transformer et conserver des produits de consommation"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.entomophagie",
+      "ordreChapitre": 17,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Entomophagie",
+      "competenceChapitre": "Valoriser les insectes utiles et les utiliser dans la lutte biologique.",
+      "exercicesChapitre": "Identification d'insectes comestibles et thérapeutiques ; analyse de valeurs nutritionnelles ; étude de cas de lutte biologique ; exercices d'intégration (CA 18).",
+      "lessons": [
+        {
+          "idLesson": "svt.entomophagie.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Insectes comestibles et thérapeutiques, et lutte biologique contre les ravageurs de cultures",
+          "objectifsLesson": [
+            "Citer des insectes comestibles et thérapeutiques et leurs produits",
+            "Préciser leur importance",
+            "Expliquer la lutte biologique par les insectes"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.production-de-biocarburants",
+      "ordreChapitre": 18,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Énergies renouvelables : production des biocarburants",
+      "competenceChapitre": "Expliquer et mettre en œuvre la production de biocarburants à partir de la biomasse.",
+      "exercicesChapitre": "Schémas de procédés ; analyse de résultats de fermentation ; protocoles de production ; discussion des avantages et des limites ; exercices d'intégration (CA 19).",
+      "lessons": [
+        {
+          "idLesson": "svt.production-de-biocarburants.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Production des biocarburants (TP 26)",
+          "objectifsLesson": [
+            "Identifier les matières premières",
+            "Expliquer et appliquer une technique de production",
+            "Discuter des avantages et des limites"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.valorisation-des-dechets",
+      "ordreChapitre": 19,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Valorisation des déchets de l'environnement de l'Homme",
+      "competenceChapitre": "Proposer et mettre en œuvre des techniques de valorisation des déchets.",
+      "exercicesChapitre": "Tri et classement de déchets ; description de procédés de recyclage ; réalisations pratiques ; analyse des avantages environnementaux et économiques ; exercices d'intégration (CA 20).",
+      "lessons": [
+        {
+          "idLesson": "svt.valorisation-des-dechets.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Valorisation des déchets papiers (TP 27)",
+          "objectifsLesson": [
+            "Décrire le recyclage en serviettes jetables, papier hygiénique et papier cadeau",
+            "Présenter la valorisation énergétique",
+            "Réaliser un recyclage du papier"
+          ]
+        },
+        {
+          "idLesson": "svt.valorisation-des-dechets.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Valorisation des déchets plastiques et avantages de la valorisation des déchets (TP 28)",
+          "objectifsLesson": [
+            "Décrire le recyclage en bouteilles et la transformation en pavés",
+            "Discuter les avantages de la valorisation"
+          ]
+        }
+      ]
+    }
+  ]
+}

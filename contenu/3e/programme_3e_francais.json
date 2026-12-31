@@ -1,0 +1,900 @@
+{
+  "idClasse": "3eme",
+  "labelClasse": "Troisième",
+  "idMatiere": "francais",
+  "labelMatiere": "Français",
+  "iconMatiere": "menu_book",
+  "chapitres": [
+    {
+      "idChapitre": "francais.la-vie-quotidienne-3e",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "La vie quotidienne",
+      "competenceChapitre": "Produire, à l'écrit comme à l'oral, un texte narratif enrichi de séquences descriptives et de dialogues.",
+      "exercicesChapitre": "Lectures ; exercices de grammaire, de conjugaison, d'orthographe et de vocabulaire ; expression orale et écrite.",
+      "lessons": [
+        {
+          "idLesson": "francais.la-vie-quotidienne-3e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Lecture méthodique : texte 1",
+          "objectifsLesson": [
+            "Formuler et vérifier des hypothèses de lecture",
+            "Analyser les outils de la langue pour construire le sens"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-3e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Grammaire : Les types de phrases obligatoires",
+          "objectifsLesson": [
+            "Identifier et employer les types de phrases"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-3e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Orthographe : Les accords complexes dans la phrase",
+          "objectifsLesson": [
+            "Accorder avec un sujet inversé ou éloigné, un nom collectif ou un pronom relatif"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-3e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Expression écrite : Le texte narratif enrichi de séquences descriptives",
+          "objectifsLesson": [
+            "Insérer des descriptions dans un récit"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-3e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Lecture suivie : Ville cruelle",
+          "objectifsLesson": [
+            "Lire l'œuvre de Eza Boto",
+            "Analyser les personnages, les thèmes et l'action"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-3e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Conjugaison : Le présent et le futur simple de l'indicatif",
+          "objectifsLesson": [
+            "Conjuguer et employer ces temps"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-3e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Expression orale : Le compte rendu oral",
+          "objectifsLesson": [
+            "Prendre des notes",
+            "Organiser et présenter un compte rendu"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-3e.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Expression écrite : Le texte narratif enrichi de dialogues",
+          "objectifsLesson": [
+            "Insérer un dialogue",
+            "Ponctuer le dialogue"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-3e.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Lecture méthodique : texte 2",
+          "objectifsLesson": [
+            "Formuler et vérifier des hypothèses de lecture",
+            "Analyser les outils de la langue pour construire le sens"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-3e.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Grammaire : Le style direct et le style indirect",
+          "objectifsLesson": [
+            "Transposer d'un style à l'autre"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-3e.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Vocabulaire : Les sentiments dans la vie quotidienne",
+          "objectifsLesson": [
+            "Employer le lexique des sentiments"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-3e.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Expression écrite : Produire un texte narratif enrichi de descriptions et de dialogues",
+          "objectifsLesson": [
+            "Rédiger un récit complet"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-3e.l013",
+          "ordreLesson": 13,
+          "titreLesson": "Expression orale : Analyse de la tâche, mobilisation des ressources et production",
+          "objectifsLesson": [
+            "Analyser la consigne",
+            "Mobiliser les ressources",
+            "Produire à l'oral"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-3e.l014",
+          "ordreLesson": 14,
+          "titreLesson": "Expression orale : Confrontation des productions",
+          "objectifsLesson": [
+            "Comparer les productions",
+            "Les améliorer"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-3e.l015",
+          "ordreLesson": 15,
+          "titreLesson": "Expression écrite : Analyse de la tâche, mobilisation des ressources et production",
+          "objectifsLesson": [
+            "Analyser la consigne",
+            "Mobiliser les ressources",
+            "Rédiger"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-quotidienne-3e.l016",
+          "ordreLesson": 16,
+          "titreLesson": "Expression écrite et orale : Confrontation des productions",
+          "objectifsLesson": [
+            "Comparer les productions",
+            "Les améliorer"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.la-vie-socioculturelle-3e",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "La vie socioculturelle",
+      "competenceChapitre": "Produire à l'oral un exposé et à l'écrit un texte explicatif.",
+      "exercicesChapitre": "Lectures ; exercices de grammaire, de conjugaison, d'orthographe et de vocabulaire ; expression orale et écrite.",
+      "lessons": [
+        {
+          "idLesson": "francais.la-vie-socioculturelle-3e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Lecture méthodique : texte 3",
+          "objectifsLesson": [
+            "Formuler et vérifier des hypothèses de lecture",
+            "Analyser les outils de la langue pour construire le sens"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-socioculturelle-3e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Grammaire : La ponctuation : le point-virgule, les deux-points, les parenthèses",
+          "objectifsLesson": [
+            "Employer ces signes"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-socioculturelle-3e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Orthographe : Les homophones lexicaux",
+          "objectifsLesson": [
+            "Distinguer et orthographier les homophones"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-socioculturelle-3e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Expression écrite : Les éléments constitutifs du texte explicatif",
+          "objectifsLesson": [
+            "Identifier la structure et les procédés explicatifs"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-socioculturelle-3e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Lecture suivie : Ville cruelle",
+          "objectifsLesson": [
+            "Lire l'œuvre de Eza Boto",
+            "Analyser les personnages, les thèmes et l'action"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-socioculturelle-3e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Conjugaison : Les valeurs du présent de l'indicatif",
+          "objectifsLesson": [
+            "Identifier et employer ces valeurs"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-socioculturelle-3e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Expression orale : L'exposé oral",
+          "objectifsLesson": [
+            "Analyser le thème",
+            "Élaborer un plan et rédiger",
+            "Présenter l'exposé"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-socioculturelle-3e.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Expression écrite : Organiser un texte explicatif",
+          "objectifsLesson": [
+            "Organiser les informations"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-socioculturelle-3e.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Lecture méthodique : texte 4",
+          "objectifsLesson": [
+            "Formuler et vérifier des hypothèses de lecture",
+            "Analyser les outils de la langue pour construire le sens"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-socioculturelle-3e.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Grammaire : Les niveaux de langue",
+          "objectifsLesson": [
+            "Distinguer les niveaux de langue et les adapter"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-socioculturelle-3e.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Vocabulaire : La vie socioculturelle : synonymes et antonymes",
+          "objectifsLesson": [
+            "Employer synonymes et antonymes"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-socioculturelle-3e.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Expression écrite : Produire un texte explicatif",
+          "objectifsLesson": [
+            "Rédiger un texte explicatif complet"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-socioculturelle-3e.l013",
+          "ordreLesson": 13,
+          "titreLesson": "Expression orale : Analyse de la tâche, mobilisation des ressources et production",
+          "objectifsLesson": [
+            "Analyser la consigne",
+            "Mobiliser les ressources",
+            "Produire à l'oral"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-socioculturelle-3e.l014",
+          "ordreLesson": 14,
+          "titreLesson": "Expression orale : Confrontation des productions",
+          "objectifsLesson": [
+            "Comparer les productions",
+            "Les améliorer"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-socioculturelle-3e.l015",
+          "ordreLesson": 15,
+          "titreLesson": "Expression écrite : Analyse de la tâche, mobilisation des ressources et production",
+          "objectifsLesson": [
+            "Analyser la consigne",
+            "Mobiliser les ressources",
+            "Rédiger"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-socioculturelle-3e.l016",
+          "ordreLesson": 16,
+          "titreLesson": "Expression écrite : Confrontation des productions",
+          "objectifsLesson": [
+            "Comparer les productions",
+            "Les améliorer"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.citoyennete-et-environnement-3e",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Citoyenneté et environnement",
+      "competenceChapitre": "Produire, à l'oral comme à l'écrit, un texte argumentatif.",
+      "exercicesChapitre": "Lectures ; exercices de grammaire, de conjugaison, d'orthographe et de vocabulaire ; expression orale et écrite.",
+      "lessons": [
+        {
+          "idLesson": "francais.citoyennete-et-environnement-3e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Lecture méthodique : texte 5",
+          "objectifsLesson": [
+            "Formuler et vérifier des hypothèses de lecture",
+            "Analyser les outils de la langue pour construire le sens"
+          ]
+        },
+        {
+          "idLesson": "francais.citoyennete-et-environnement-3e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Grammaire : La subordonnée relative",
+          "objectifsLesson": [
+            "Identifier et construire la relative"
+          ]
+        },
+        {
+          "idLesson": "francais.citoyennete-et-environnement-3e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Orthographe : L'accord du participe passé employé seul, avec être ou avoir",
+          "objectifsLesson": [
+            "Appliquer les règles d'accord"
+          ]
+        },
+        {
+          "idLesson": "francais.citoyennete-et-environnement-3e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Expression écrite : Analyser la structure d'un texte argumentatif",
+          "objectifsLesson": [
+            "Dégager la thèse, les arguments et les exemples"
+          ]
+        },
+        {
+          "idLesson": "francais.citoyennete-et-environnement-3e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Lecture suivie : La marmite de Koka-Mbala",
+          "objectifsLesson": [
+            "Lire l'œuvre de Guy Menga",
+            "Analyser les personnages, les thèmes et l'action"
+          ]
+        },
+        {
+          "idLesson": "francais.citoyennete-et-environnement-3e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Conjugaison : Le mode subjonctif : formation et valeurs",
+          "objectifsLesson": [
+            "Former et employer le subjonctif"
+          ]
+        },
+        {
+          "idLesson": "francais.citoyennete-et-environnement-3e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Expression orale : Le débat : réfuter un point de vue",
+          "objectifsLesson": [
+            "Convaincre ou persuader",
+            "Réfuter un argument"
+          ]
+        },
+        {
+          "idLesson": "francais.citoyennete-et-environnement-3e.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Expression écrite : Organiser un texte argumentatif",
+          "objectifsLesson": [
+            "Établir un plan argumentatif"
+          ]
+        },
+        {
+          "idLesson": "francais.citoyennete-et-environnement-3e.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Lecture méthodique : texte 6",
+          "objectifsLesson": [
+            "Formuler et vérifier des hypothèses de lecture",
+            "Analyser les outils de la langue pour construire le sens"
+          ]
+        },
+        {
+          "idLesson": "francais.citoyennete-et-environnement-3e.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Grammaire : La subordonnée complétive",
+          "objectifsLesson": [
+            "Identifier et construire la complétive"
+          ]
+        },
+        {
+          "idLesson": "francais.citoyennete-et-environnement-3e.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Vocabulaire : Citoyenneté et environnement : la dérivation",
+          "objectifsLesson": [
+            "Former des mots par dérivation"
+          ]
+        },
+        {
+          "idLesson": "francais.citoyennete-et-environnement-3e.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Expression écrite : Produire un texte argumentatif",
+          "objectifsLesson": [
+            "Rédiger un texte argumentatif"
+          ]
+        },
+        {
+          "idLesson": "francais.citoyennete-et-environnement-3e.l013",
+          "ordreLesson": 13,
+          "titreLesson": "Expression orale : Analyse de la tâche, mobilisation des ressources et production",
+          "objectifsLesson": [
+            "Analyser la consigne",
+            "Mobiliser les ressources",
+            "Produire à l'oral"
+          ]
+        },
+        {
+          "idLesson": "francais.citoyennete-et-environnement-3e.l014",
+          "ordreLesson": 14,
+          "titreLesson": "Expression orale : Confrontation des productions",
+          "objectifsLesson": [
+            "Comparer les productions",
+            "Les améliorer"
+          ]
+        },
+        {
+          "idLesson": "francais.citoyennete-et-environnement-3e.l015",
+          "ordreLesson": 15,
+          "titreLesson": "Expression écrite : Analyse de la tâche, mobilisation des ressources et production",
+          "objectifsLesson": [
+            "Analyser la consigne",
+            "Mobiliser les ressources",
+            "Rédiger"
+          ]
+        },
+        {
+          "idLesson": "francais.citoyennete-et-environnement-3e.l016",
+          "ordreLesson": 16,
+          "titreLesson": "Expression écrite : Confrontation des productions",
+          "objectifsLesson": [
+            "Comparer les productions",
+            "Les améliorer"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.la-vie-economique-3e",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 2,
+      "titreChapitre": "La vie économique",
+      "competenceChapitre": "Produire, à l'écrit comme à l'oral, un texte argumentatif dans une langue correcte et usuelle.",
+      "exercicesChapitre": "Lectures ; exercices de grammaire, de conjugaison, d'orthographe et de vocabulaire ; expression orale et écrite.",
+      "lessons": [
+        {
+          "idLesson": "francais.la-vie-economique-3e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Lecture suivie : La marmite de Koka-Mbala",
+          "objectifsLesson": [
+            "Lire l'œuvre de Guy Menga",
+            "Analyser les personnages, les thèmes et l'action"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-3e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Grammaire : La structure de la phrase",
+          "objectifsLesson": [
+            "Analyser la structure de la phrase"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-3e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Orthographe : L'accord du participe passé des verbes pronominaux",
+          "objectifsLesson": [
+            "Appliquer les règles d'accord"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-3e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Expression écrite : Le texte argumentatif : produire une introduction",
+          "objectifsLesson": [
+            "Rédiger une introduction"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-3e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Lecture méthodique : texte 7",
+          "objectifsLesson": [
+            "Formuler et vérifier des hypothèses de lecture",
+            "Analyser les outils de la langue pour construire le sens"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-3e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Conjugaison : Le mode conditionnel : formation et valeurs d'emploi",
+          "objectifsLesson": [
+            "Former et employer le conditionnel"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-3e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Expression orale : L'entretien d'embauche",
+          "objectifsLesson": [
+            "Écouter l'interlocuteur",
+            "Répondre aux questions",
+            "Utiliser une gestuelle appropriée"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-3e.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Expression écrite : Rédiger un paragraphe du corps du devoir",
+          "objectifsLesson": [
+            "Développer un argument illustré"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-3e.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Lecture méthodique : texte 8",
+          "objectifsLesson": [
+            "Formuler et vérifier des hypothèses de lecture",
+            "Analyser les outils de la langue pour construire le sens"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-3e.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Grammaire : Les subordonnées circonstancielles de cause et de conséquence",
+          "objectifsLesson": [
+            "Exprimer la cause et la conséquence"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-3e.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Vocabulaire : La vie économique : dénotation et connotation",
+          "objectifsLesson": [
+            "Distinguer dénotation et connotation"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-3e.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Expression écrite : Le texte argumentatif : rédiger une conclusion",
+          "objectifsLesson": [
+            "Rédiger une conclusion"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-3e.l013",
+          "ordreLesson": 13,
+          "titreLesson": "Expression orale : Analyse de la tâche, mobilisation des ressources et production",
+          "objectifsLesson": [
+            "Analyser la consigne",
+            "Mobiliser les ressources",
+            "Produire à l'oral"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-3e.l014",
+          "ordreLesson": 14,
+          "titreLesson": "Expression orale : Confrontation des productions",
+          "objectifsLesson": [
+            "Comparer les productions",
+            "Les améliorer"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-3e.l015",
+          "ordreLesson": 15,
+          "titreLesson": "Expression écrite : Analyse de la tâche, mobilisation des ressources et production",
+          "objectifsLesson": [
+            "Analyser la consigne",
+            "Mobiliser les ressources",
+            "Rédiger"
+          ]
+        },
+        {
+          "idLesson": "francais.la-vie-economique-3e.l016",
+          "ordreLesson": 16,
+          "titreLesson": "Expression écrite : Confrontation des productions",
+          "objectifsLesson": [
+            "Comparer les productions",
+            "Les améliorer"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.bien-etre-et-sante-3e",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Bien-être et santé",
+      "competenceChapitre": "Produire à l'oral le commentaire d'une image et à l'écrit un texte injonctif.",
+      "exercicesChapitre": "Lectures ; exercices de grammaire, de conjugaison, d'orthographe et de vocabulaire ; expression orale et écrite.",
+      "lessons": [
+        {
+          "idLesson": "francais.bien-etre-et-sante-3e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Lecture méthodique : texte 9",
+          "objectifsLesson": [
+            "Formuler et vérifier des hypothèses de lecture",
+            "Analyser les outils de la langue pour construire le sens"
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-3e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Grammaire : La subordonnée de condition et de but",
+          "objectifsLesson": [
+            "Exprimer la condition et le but"
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-3e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Orthographe : L'accord du participe passé suivi d'un infinitif",
+          "objectifsLesson": [
+            "Appliquer la règle d'accord"
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-3e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Expression écrite : Analyser la structure du texte injonctif",
+          "objectifsLesson": [
+            "Identifier les marques de l'injonction"
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-3e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Lecture suivie : Petites gouttes de chant pour créer l'homme",
+          "objectifsLesson": [
+            "Lire l'œuvre de René Philombe",
+            "Analyser les personnages, les thèmes et l'action"
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-3e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Conjugaison : Le mode impératif : formation et valeurs",
+          "objectifsLesson": [
+            "Former et employer l'impératif"
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-3e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Expression orale : Le commentaire de l'image",
+          "objectifsLesson": [
+            "Décrire, analyser et interpréter une image"
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-3e.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Expression écrite : Organiser un texte injonctif",
+          "objectifsLesson": [
+            "Organiser des consignes ou des conseils"
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-3e.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Lecture méthodique : texte 10",
+          "objectifsLesson": [
+            "Formuler et vérifier des hypothèses de lecture",
+            "Analyser les outils de la langue pour construire le sens"
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-3e.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Grammaire : La comparaison, la métaphore et l'hyperbole",
+          "objectifsLesson": [
+            "Identifier et employer ces figures"
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-3e.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Vocabulaire : Bien-être et santé : les adverbes de manière",
+          "objectifsLesson": [
+            "Former des adverbes de manière"
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-3e.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Expression écrite : Produire un texte injonctif",
+          "objectifsLesson": [
+            "Rédiger un texte injonctif"
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-3e.l013",
+          "ordreLesson": 13,
+          "titreLesson": "Expression orale : Analyse de la tâche, mobilisation des ressources et production",
+          "objectifsLesson": [
+            "Analyser la consigne",
+            "Mobiliser les ressources",
+            "Produire à l'oral"
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-3e.l014",
+          "ordreLesson": 14,
+          "titreLesson": "Expression orale : Confrontation des productions",
+          "objectifsLesson": [
+            "Comparer les productions",
+            "Les améliorer"
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-3e.l015",
+          "ordreLesson": 15,
+          "titreLesson": "Expression écrite : Analyse de la tâche, mobilisation des ressources et production",
+          "objectifsLesson": [
+            "Analyser la consigne",
+            "Mobiliser les ressources",
+            "Rédiger"
+          ]
+        },
+        {
+          "idLesson": "francais.bien-etre-et-sante-3e.l016",
+          "ordreLesson": 16,
+          "titreLesson": "Expression écrite : Confrontation des productions",
+          "objectifsLesson": [
+            "Comparer les productions",
+            "Les améliorer"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.medias-et-communication-3e",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Médias et communication",
+      "competenceChapitre": "Produire, à l'oral comme à l'écrit, divers textes informatifs.",
+      "exercicesChapitre": "Lectures ; exercices de grammaire, de conjugaison, d'orthographe et de vocabulaire ; expression orale et écrite.",
+      "lessons": [
+        {
+          "idLesson": "francais.medias-et-communication-3e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Lecture méthodique : texte 11",
+          "objectifsLesson": [
+            "Formuler et vérifier des hypothèses de lecture",
+            "Analyser les outils de la langue pour construire le sens"
+          ]
+        },
+        {
+          "idLesson": "francais.medias-et-communication-3e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Grammaire : Les subordonnées infinitives et participiales",
+          "objectifsLesson": [
+            "Identifier et construire ces subordonnées"
+          ]
+        },
+        {
+          "idLesson": "francais.medias-et-communication-3e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Orthographe : Le pluriel des adjectifs de couleur",
+          "objectifsLesson": [
+            "Appliquer les règles d'accord"
+          ]
+        },
+        {
+          "idLesson": "francais.medias-et-communication-3e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Expression écrite : Les éléments constitutifs d'un article de journal",
+          "objectifsLesson": [
+            "Identifier titre, chapeau, corps et signature"
+          ]
+        },
+        {
+          "idLesson": "francais.medias-et-communication-3e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Lecture suivie : Petites gouttes de chant pour créer l'homme",
+          "objectifsLesson": [
+            "Lire l'œuvre de René Philombe",
+            "Analyser les personnages, les thèmes et l'action"
+          ]
+        },
+        {
+          "idLesson": "francais.medias-et-communication-3e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Conjugaison : L'infinitif et le participe : formation et valeurs",
+          "objectifsLesson": [
+            "Employer les modes impersonnels"
+          ]
+        },
+        {
+          "idLesson": "francais.medias-et-communication-3e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Expression orale : Faire un reportage",
+          "objectifsLesson": [
+            "Préciser les circonstances",
+            "Commenter ce que l'on voit",
+            "Adopter un style approprié"
+          ]
+        },
+        {
+          "idLesson": "francais.medias-et-communication-3e.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Expression écrite : Organiser l'article de journal",
+          "objectifsLesson": [
+            "Organiser les informations"
+          ]
+        },
+        {
+          "idLesson": "francais.medias-et-communication-3e.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Lecture méthodique : texte 12",
+          "objectifsLesson": [
+            "Formuler et vérifier des hypothèses de lecture",
+            "Analyser les outils de la langue pour construire le sens"
+          ]
+        },
+        {
+          "idLesson": "francais.medias-et-communication-3e.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Grammaire : La gradation et l'énumération",
+          "objectifsLesson": [
+            "Identifier et employer ces figures"
+          ]
+        },
+        {
+          "idLesson": "francais.medias-et-communication-3e.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Vocabulaire : Médias et communication : sigles et acronymes",
+          "objectifsLesson": [
+            "Distinguer sigles et acronymes"
+          ]
+        },
+        {
+          "idLesson": "francais.medias-et-communication-3e.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Expression écrite : Rédiger l'article de journal",
+          "objectifsLesson": [
+            "Rédiger un article complet"
+          ]
+        },
+        {
+          "idLesson": "francais.medias-et-communication-3e.l013",
+          "ordreLesson": 13,
+          "titreLesson": "Expression orale : Analyse de la tâche, mobilisation des ressources et production",
+          "objectifsLesson": [
+            "Analyser la consigne",
+            "Mobiliser les ressources",
+            "Produire à l'oral"
+          ]
+        },
+        {
+          "idLesson": "francais.medias-et-communication-3e.l014",
+          "ordreLesson": 14,
+          "titreLesson": "Expression orale : Confrontation des productions",
+          "objectifsLesson": [
+            "Comparer les productions",
+            "Les améliorer"
+          ]
+        },
+        {
+          "idLesson": "francais.medias-et-communication-3e.l015",
+          "ordreLesson": 15,
+          "titreLesson": "Expression écrite : Analyse de la tâche, mobilisation des ressources et production",
+          "objectifsLesson": [
+            "Analyser la consigne",
+            "Mobiliser les ressources",
+            "Rédiger"
+          ]
+        },
+        {
+          "idLesson": "francais.medias-et-communication-3e.l016",
+          "ordreLesson": 16,
+          "titreLesson": "Expression écrite : Confrontation des productions",
+          "objectifsLesson": [
+            "Comparer les productions",
+            "Les améliorer"
+          ]
+        }
+      ]
+    }
+  ]
+}

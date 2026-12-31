@@ -1,0 +1,274 @@
+{
+  "idClasse": "3eme",
+  "labelClasse": "Troisième",
+  "idMatiere": "geo",
+  "labelMatiere": "Géographie",
+  "iconMatiere": "public",
+  "chapitres": [
+    {
+      "idChapitre": "geo.preserver-un-environnement-sain-au-cameroun-3e",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Préserver un environnement sain au Cameroun",
+      "competenceChapitre": "Décrire les milieux et la population du Cameroun et proposer des actions de protection.",
+      "exercicesChapitre": "Cartes à compléter ; analyse de paysages ; construction de graphiques ; questions de cours.",
+      "lessons": [
+        {
+          "idLesson": "geo.preserver-un-environnement-sain-au-cameroun-3e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Présentation générale du Cameroun",
+          "objectifsLesson": [
+            "Localiser le Cameroun",
+            "Présenter sa diversité physique et humaine"
+          ]
+        },
+        {
+          "idLesson": "geo.preserver-un-environnement-sain-au-cameroun-3e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Le plateau sud-camerounais",
+          "objectifsLesson": [
+            "Décrire le relief, le climat, la végétation et l'hydrographie",
+            "Proposer des solutions à la dégradation du milieu"
+          ]
+        },
+        {
+          "idLesson": "geo.preserver-un-environnement-sain-au-cameroun-3e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les hautes terres de l'Ouest",
+          "objectifsLesson": [
+            "Décrire le milieu",
+            "Identifier les problèmes environnementaux et les solutions"
+          ]
+        },
+        {
+          "idLesson": "geo.preserver-un-environnement-sain-au-cameroun-3e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Le plateau de l'Adamaoua",
+          "objectifsLesson": [
+            "Décrire le milieu",
+            "Montrer les effets de sa dégradation et les remèdes"
+          ]
+        },
+        {
+          "idLesson": "geo.preserver-un-environnement-sain-au-cameroun-3e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Les basses terres du nord et les monts Mandara",
+          "objectifsLesson": [
+            "Localiser et décrire ces milieux",
+            "Expliquer les moyens de protection"
+          ]
+        },
+        {
+          "idLesson": "geo.preserver-un-environnement-sain-au-cameroun-3e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "La plaine côtière",
+          "objectifsLesson": [
+            "Décrire le milieu côtier",
+            "Identifier ses agressions et les solutions"
+          ]
+        },
+        {
+          "idLesson": "geo.preserver-un-environnement-sain-au-cameroun-3e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Dossier : La mangrove",
+          "objectifsLesson": [
+            "Décrire et localiser la mangrove",
+            "Expliquer son importance et les moyens de la préserver"
+          ]
+        },
+        {
+          "idLesson": "geo.preserver-un-environnement-sain-au-cameroun-3e.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Le peuplement du Cameroun",
+          "objectifsLesson": [
+            "Identifier les principaux groupes humains",
+            "Lire une carte du peuplement"
+          ]
+        },
+        {
+          "idLesson": "geo.preserver-un-environnement-sain-au-cameroun-3e.l009",
+          "ordreLesson": 9,
+          "titreLesson": "La population du Cameroun",
+          "objectifsLesson": [
+            "Décrire la structure et la répartition",
+            "Analyser la croissance et ses conséquences"
+          ]
+        },
+        {
+          "idLesson": "geo.preserver-un-environnement-sain-au-cameroun-3e.l010",
+          "ordreLesson": 10,
+          "titreLesson": "TP : La pyramide des âges du Cameroun",
+          "objectifsLesson": [
+            "Construire une pyramide des âges",
+            "L'interpréter"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "geo.maitriser-la-gestion-des-ressources-3e",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Maîtriser la gestion des ressources",
+      "competenceChapitre": "Décrire les activités économiques du Cameroun et leurs enjeux de gestion durable.",
+      "exercicesChapitre": "Cartes économiques ; analyse de statistiques ; études de cas ; questions de cours.",
+      "lessons": [
+        {
+          "idLesson": "geo.maitriser-la-gestion-des-ressources-3e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "L'agriculture camerounaise",
+          "objectifsLesson": [
+            "Identifier les zones et les cultures",
+            "Présenter les problèmes et les solutions"
+          ]
+        },
+        {
+          "idLesson": "geo.maitriser-la-gestion-des-ressources-3e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "L'élevage",
+          "objectifsLesson": [
+            "Décrire les formes d'élevage",
+            "Localiser les zones et identifier les contraintes"
+          ]
+        },
+        {
+          "idLesson": "geo.maitriser-la-gestion-des-ressources-3e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Dossier : Les conflits agriculteurs-éleveurs",
+          "objectifsLesson": [
+            "Expliquer les causes des conflits",
+            "Proposer des solutions"
+          ]
+        },
+        {
+          "idLesson": "geo.maitriser-la-gestion-des-ressources-3e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "La pêche",
+          "objectifsLesson": [
+            "Présenter les types et les zones de pêche",
+            "Expliquer les difficultés du secteur"
+          ]
+        },
+        {
+          "idLesson": "geo.maitriser-la-gestion-des-ressources-3e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "L'artisanat au Cameroun",
+          "objectifsLesson": [
+            "Identifier les filières artisanales",
+            "Montrer son importance économique"
+          ]
+        },
+        {
+          "idLesson": "geo.maitriser-la-gestion-des-ressources-3e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "L'industrie au Cameroun",
+          "objectifsLesson": [
+            "Identifier les types d'industries",
+            "Localiser les foyers industriels et leurs difficultés"
+          ]
+        },
+        {
+          "idLesson": "geo.maitriser-la-gestion-des-ressources-3e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Les transports au Cameroun",
+          "objectifsLesson": [
+            "Présenter les modes de transport",
+            "Montrer leur rôle et leurs problèmes"
+          ]
+        },
+        {
+          "idLesson": "geo.maitriser-la-gestion-des-ressources-3e.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Les échanges",
+          "objectifsLesson": [
+            "Décrire les échanges intérieurs et extérieurs",
+            "Identifier les produits et les partenaires"
+          ]
+        },
+        {
+          "idLesson": "geo.maitriser-la-gestion-des-ressources-3e.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Le tourisme au Cameroun",
+          "objectifsLesson": [
+            "Identifier et localiser les atouts",
+            "Présenter les problèmes et les perspectives"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "geo.lutter-contre-la-pauvrete-3e",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Lutter contre la pauvreté",
+      "competenceChapitre": "Expliquer le sous-développement et proposer des stratégies de lutte.",
+      "exercicesChapitre": "Analyse de documents ; enquêtes ; débats ; questions de cours.",
+      "lessons": [
+        {
+          "idLesson": "geo.lutter-contre-la-pauvrete-3e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les facteurs du sous-développement",
+          "objectifsLesson": [
+            "Définir le sous-développement",
+            "Expliquer ses facteurs internes et externes"
+          ]
+        },
+        {
+          "idLesson": "geo.lutter-contre-la-pauvrete-3e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les manifestations du sous-développement",
+          "objectifsLesson": [
+            "Reconnaître ses signes",
+            "Analyser ses effets"
+          ]
+        },
+        {
+          "idLesson": "geo.lutter-contre-la-pauvrete-3e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Dossier : Les migrations clandestines et l'exode des cerveaux",
+          "objectifsLesson": [
+            "Expliquer leurs causes",
+            "Analyser leurs conséquences"
+          ]
+        },
+        {
+          "idLesson": "geo.lutter-contre-la-pauvrete-3e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Les stratégies de lutte contre le sous-développement",
+          "objectifsLesson": [
+            "Présenter les actions de l'État et des populations",
+            "Proposer des solutions locales"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "geo.participer-a-la-mondialisation-3e",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Participer à la mondialisation",
+      "competenceChapitre": "Comprendre les échanges mondiaux et la place de l'Afrique.",
+      "exercicesChapitre": "Analyse de cartes et de textes ; débats ; questions de cours.",
+      "lessons": [
+        {
+          "idLesson": "geo.participer-a-la-mondialisation-3e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La libéralisation des échanges mondiaux",
+          "objectifsLesson": [
+            "Définir la libéralisation",
+            "Identifier ses avantages et ses limites"
+          ]
+        },
+        {
+          "idLesson": "geo.participer-a-la-mondialisation-3e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "L'Afrique dans la mondialisation",
+          "objectifsLesson": [
+            "Situer la place de l'Afrique dans les échanges",
+            "Analyser les atouts et les défis"
+          ]
+        }
+      ]
+    }
+  ]
+}

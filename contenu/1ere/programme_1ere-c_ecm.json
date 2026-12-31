@@ -1,0 +1,230 @@
+{
+  "idClasse": "1re-c",
+  "labelClasse": "Première C",
+  "idMatiere": "ecm",
+  "labelMatiere": "Éducation Civique et Morale",
+  "iconMatiere": "public",
+  "chapitres": [
+    {
+      "idChapitre": "ecm.les-droits-humains-1ere",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Les droits humains",
+      "competenceChapitre": "Identifier et promouvoir les droits de l'homme.",
+      "exercicesChapitre": "Étude de cas ; analyse de textes ; enquêtes ; débats.",
+      "lessons": [
+        {
+          "idLesson": "ecm.les-droits-humains-1ere.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les droits de l'homme",
+          "objectifsLesson": [
+            "Définir les droits de l'homme",
+            "Connaître la Déclaration universelle des droits de l'homme (1948)",
+            "Distinguer les catégories de droits",
+            "Identifier les violations"
+          ]
+        },
+        {
+          "idLesson": "ecm.les-droits-humains-1ere.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les institutions de protection des droits de l'homme",
+          "objectifsLesson": [
+            "Présenter la Commission des droits de l'homme du Cameroun",
+            "Présenter le rôle des tribunaux et du ministère de la Justice",
+            "Connaître la Croix-Rouge, l'ONU et les ONG de défense des droits"
+          ]
+        },
+        {
+          "idLesson": "ecm.les-droits-humains-1ere.l003",
+          "ordreLesson": 3,
+          "titreLesson": "TD : Étude d'une structure locale de promotion des droits de l'homme",
+          "objectifsLesson": [
+            "Identifier une structure locale",
+            "Décrire ses missions et ses actions"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "ecm.l-integrite-morale-1ere",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "L'intégrité morale",
+      "competenceChapitre": "Promouvoir l'intégrité morale et connaître les institutions qui la préservent.",
+      "exercicesChapitre": "Études de cas ; jeux de rôle ; enquêtes en milieu scolaire.",
+      "lessons": [
+        {
+          "idLesson": "ecm.l-integrite-morale-1ere.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Le concept d'intégrité morale",
+          "objectifsLesson": [
+            "Définir l'intégrité morale",
+            "Identifier ses valeurs : honnêteté, probité, transparence",
+            "Expliquer son importance"
+          ]
+        },
+        {
+          "idLesson": "ecm.l-integrite-morale-1ere.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les institutions de promotion et de préservation de l'intégrité morale au Cameroun",
+          "objectifsLesson": [
+            "Présenter la CONAC",
+            "Présenter les services du Contrôle supérieur de l'État (CONSUPE)",
+            "Expliquer le rôle des tribunaux et les mécanismes de dénonciation"
+          ]
+        },
+        {
+          "idLesson": "ecm.l-integrite-morale-1ere.l003",
+          "ordreLesson": 3,
+          "titreLesson": "TD : L'intégrité morale en milieu scolaire",
+          "objectifsLesson": [
+            "Identifier les atteintes à l'intégrité à l'école (fraude, corruption)",
+            "Proposer des actions de prévention"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "ecm.les-medias-et-leur-impact-sur-l-opinion-publique-1ere",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Les médias et leur impact sur l'opinion publique",
+      "competenceChapitre": "Exercer son esprit critique face aux médias.",
+      "exercicesChapitre": "Analyse d'articles et de publicités ; vérification d'informations ; débats.",
+      "lessons": [
+        {
+          "idLesson": "ecm.les-medias-et-leur-impact-sur-l-opinion-publique-1ere.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les médias et leur impact sur l'opinion publique",
+          "objectifsLesson": [
+            "Définir les médias et l'opinion publique",
+            "Présenter les types de médias au Cameroun",
+            "Analyser leur influence"
+          ]
+        },
+        {
+          "idLesson": "ecm.les-medias-et-leur-impact-sur-l-opinion-publique-1ere.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La protection de l'opinion publique au Cameroun",
+          "objectifsLesson": [
+            "Identifier les dangers : désinformation, manipulation, discours de haine",
+            "Connaître le rôle des autorités et des organes de régulation",
+            "Vérifier l'information par le recoupement des sources"
+          ]
+        },
+        {
+          "idLesson": "ecm.les-medias-et-leur-impact-sur-l-opinion-publique-1ere.l003",
+          "ordreLesson": 3,
+          "titreLesson": "TD : La publicité dans les médias",
+          "objectifsLesson": [
+            "Analyser l'influence de la publicité",
+            "Distinguer publicité et information journalistique"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "ecm.les-formes-de-violences-1ere",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Les formes de violences",
+      "competenceChapitre": "Reconnaître et prévenir les formes de violence.",
+      "exercicesChapitre": "Études de cas ; analyse de documents ; débats.",
+      "lessons": [
+        {
+          "idLesson": "ecm.les-formes-de-violences-1ere.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les atteintes à l'intégrité physique, morale et au patrimoine",
+          "objectifsLesson": [
+            "Définir et illustrer les atteintes physiques",
+            "Définir et illustrer les atteintes morales",
+            "Définir et illustrer les atteintes au patrimoine"
+          ]
+        },
+        {
+          "idLesson": "ecm.les-formes-de-violences-1ere.l002",
+          "ordreLesson": 2,
+          "titreLesson": "L'extrémisme violent",
+          "objectifsLesson": [
+            "Définir l'extrémisme violent",
+            "Identifier ses causes et ses manifestations",
+            "Analyser ses conséquences"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "ecm.la-notion-de-paix-1ere",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 2,
+      "titreChapitre": "La notion de paix",
+      "competenceChapitre": "Contribuer à la paix et au vivre-ensemble.",
+      "exercicesChapitre": "Enquêtes ; exposés ; simulations de médiation ; débats.",
+      "lessons": [
+        {
+          "idLesson": "ecm.la-notion-de-paix-1ere.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La notion de paix",
+          "objectifsLesson": [
+            "Définir la paix",
+            "Distinguer paix négative et paix positive"
+          ]
+        },
+        {
+          "idLesson": "ecm.la-notion-de-paix-1ere.l002",
+          "ordreLesson": 2,
+          "titreLesson": "TD : Les symboles de la paix au Cameroun (enquêtes)",
+          "objectifsLesson": [
+            "Recenser les symboles de la paix",
+            "Expliquer leur signification"
+          ]
+        },
+        {
+          "idLesson": "ecm.la-notion-de-paix-1ere.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les stratégies de promotion de la paix",
+          "objectifsLesson": [
+            "Présenter le dialogue, la tolérance et l'éducation à la paix",
+            "Identifier les acteurs de la paix"
+          ]
+        },
+        {
+          "idLesson": "ecm.la-notion-de-paix-1ere.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Le règlement pacifique des différends",
+          "objectifsLesson": [
+            "Distinguer négociation, médiation, conciliation, arbitrage et recours à la justice",
+            "Appliquer une démarche non violente"
+          ]
+        },
+        {
+          "idLesson": "ecm.la-notion-de-paix-1ere.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Dossier : La lutte contre l'extrémisme violent et l'extrémisme au Cameroun",
+          "objectifsLesson": [
+            "Identifier les acteurs de la lutte",
+            "Analyser les stratégies de prévention"
+          ]
+        },
+        {
+          "idLesson": "ecm.la-notion-de-paix-1ere.l006",
+          "ordreLesson": 6,
+          "titreLesson": "L'importance du vivre-ensemble au Cameroun",
+          "objectifsLesson": [
+            "Définir le vivre-ensemble",
+            "Montrer son importance pour l'unité nationale et la paix"
+          ]
+        },
+        {
+          "idLesson": "ecm.la-notion-de-paix-1ere.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Dossier : La Commission nationale pour la promotion du bilinguisme et du multiculturalisme",
+          "objectifsLesson": [
+            "Présenter la création et les missions de la Commission",
+            "Évaluer sa contribution au vivre-ensemble"
+          ]
+        }
+      ]
+    }
+  ]
+}

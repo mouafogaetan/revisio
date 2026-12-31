@@ -1,0 +1,254 @@
+{
+	"idClasse": "1re-c",
+	"labelClasse": "Première C",
+	"idMatiere": "chimie",
+	"labelMatiere": "Chimie",
+	"iconMatiere": "science",
+	"chapitres": [
+		{
+			"idChapitre": "chimie.les-alcanes",
+			"ordreChapitre": 1,
+			"trimestreChapitre": 1,
+			"titreChapitre": "Les Alcanes",
+			"competenceChapitre": "L'élève doit être capable de représenter géométriquement les alcanes, d'écrire leurs formules développées et semi-développées, de les nommer selon les règles de la nomenclature U.I.C.P.A., de réaliser et d'écrire les équations des réactions de combustion et de substitution, et de décrire le dispositif expérimental de préparation du méthane au laboratoire.",
+			"exercicesChapitre": "Exercices de représentation des modèles moléculaires des alcanes (n ≤ 5) ; écriture des formules semi-développées et développées ; nomenclature des alcanes linéaires, ramifiés et cyclanes ; équations de combustion complète et de chloration ; exercice expérimental sur la réaction du dichlore avec un alcane (détermination de formules brutes et développées) ; schéma du dispositif de préparation du méthane.",
+			"lessons": [
+				{
+					"idLesson": "chimie.les-alcanes.l001",
+					"ordreLesson": 1,
+					"titreLesson": "Structure des alcanes et nomenclature",
+					"objectifsLesson": [
+						"Représenter géométriquement les alcanes en utilisant des modèles moléculaires",
+						"Réaliser les modèles moléculaires possibles des alcanes de formule brute CnH2n+2 avec n ≤ 5",
+						"Écrire les formules semi-développées et développées des alcanes et les nommer",
+						"Maîtriser la formule générale, l'isomérie et les règles de nomenclature des alcanes (chaînes linéaires, ramifiées et cyclanes)"
+					]
+				},
+				{
+					"idLesson": "chimie.les-alcanes.l002",
+					"ordreLesson": 2,
+					"titreLesson": "Propriétés des alcanes - Préparation du méthane",
+					"objectifsLesson": [
+						"Réaliser la combustion d'un alcane dans le dioxygène et dans le dichlore",
+						"Écrire les équations des réactions de substitution d'un alcane par un halogène (dichlore ou dibrome)",
+						"Décrire et schématiser le dispositif expérimental pour obtenir le méthane à partir du carbure d'aluminium",
+						"Identifier l'importance de quelques dérivés halogénés des alcanes"
+					]
+				}
+			]
+		},
+		{
+			"idChapitre": "chimie.les-alcenes-et-les-alcynes",
+			"ordreChapitre": 2,
+			"trimestreChapitre": 1,
+			"titreChapitre": "Les Alcènes et les Alcynes",
+			"competenceChapitre": "L'élève doit être capable de représenter géométriquement les alcènes et les alcynes, d'écrire leurs formules développées et semi-développées, de les nommer, d'écrire les équations des réactions d'addition et de polymérisation, et de décrire le dispositif expérimental d'obtention de l'acétylène au laboratoire.",
+			"exercicesChapitre": "Exercices de représentation des modèles moléculaires des alcènes et alcynes ; écriture des formules semi-développées et nomenclature ; équations de réactions d'addition (hydrogénation, halogénation, hydratation) et de polymérisation ; schéma du dispositif de préparation de l'acétylène ; exercices sur la comparaison éthylène/acétylène.",
+			"lessons": [
+				{
+					"idLesson": "chimie.les-alcenes-et-les-alcynes.l003",
+					"ordreLesson": 3,
+					"titreLesson": "Structure des alcènes et des alcynes et nomenclature",
+					"objectifsLesson": [
+						"Représenter géométriquement les alcènes et les alcynes en utilisant des modèles moléculaires",
+						"Écrire les formules développées et semi-développées des alcènes et des alcynes tout en les nommant",
+						"Distinguer les liaisons sigma et pi dans les doubles et triples liaisons",
+						"Maîtriser la géométrie (plane, digonale) et les angles de valence des alcènes et alcynes"
+					]
+				},
+				{
+					"idLesson": "chimie.les-alcenes-et-les-alcynes.l004",
+					"ordreLesson": 4,
+					"titreLesson": "Propriétés des alcènes et alcynes - Préparation de l'acétylène au laboratoire",
+					"objectifsLesson": [
+						"Écrire les différentes équations des réactions d'addition et de polymérisation",
+						"Décrire et schématiser le dispositif expérimental pour obtenir l'acétylène au laboratoire",
+						"Comparer la réactivité des alcènes et des alcynes",
+						"Expliquer l'utilisation industrielle de l'acétylène et de l'éthylène"
+					]
+				}
+			]
+		},
+		{
+			"idChapitre": "chimie.les-composes-oxygenes",
+			"ordreChapitre": 3,
+			"trimestreChapitre": 1,
+			"titreChapitre": "Les Composés Oxygénés",
+			"competenceChapitre": "L'élève doit être capable de distinguer les alcools, aldéhydes et cétones, de maîtriser leurs propriétés physiques et chimiques, et de réaliser les tests d'identification des aldéhydes et des cétones.",
+			"exercicesChapitre": "Exercices de classification des composés oxygénés ; nomenclature des alcools, aldéhydes et cétones ; propriétés physiques (solubilité, ébullition) ; tests d'identification (réactif de Schiff, liqueur de Fehling, réactif de Tollens, DNPH) ; équations d'oxydation des alcools.",
+			"lessons": [
+				{
+					"idLesson": "chimie.les-composes-oxygenes.l005",
+					"ordreLesson": 5,
+					"titreLesson": "Généralités",
+					"objectifsLesson": [
+						"Identifier et classer les composés oxygénés (alcools, aldéhydes, cétones)",
+						"Maîtriser la nomenclature des alcools, aldéhydes et cétones",
+						"Distinguer les alcools primaires, secondaires et tertiaires",
+						"Écrire les formules semi-développées des composés oxygénés"
+					]
+				},
+				{
+					"idLesson": "chimie.les-composes-oxygenes.l006",
+					"ordreLesson": 6,
+					"titreLesson": "Propriétés physiques et Test d'identification des aldéhydes et cétones",
+					"objectifsLesson": [
+						"Étudier les propriétés physiques des aldéhydes et cétones (solubilité, point d'ébullition)",
+						"Réaliser les tests d'identification des aldéhydes et des cétones",
+						"Interpréter les résultats des tests (liqueur de Fehling, réactif de Tollens, DNPH)",
+						"Écrire les équations des réactions d'oxydation des aldéhydes"
+					]
+				}
+			]
+		},
+		{
+			"idChapitre": "chimie.les-composes-aromatiques",
+			"ordreChapitre": 4,
+			"trimestreChapitre": 1,
+			"titreChapitre": "Les Composés Aromatiques",
+			"competenceChapitre": "L'élève doit être capable de reconnaître la structure des composés aromatiques, de maîtriser leurs propriétés chimiques et de comprendre leurs réactions caractéristiques (substitution électrophile).",
+			"exercicesChapitre": "Exercices de reconnaissance du noyau benzénique ; nomenclature des composés aromatiques ; propriétés chimiques (substitution électrophile, hydrogénation) ; équations de réactions (nitration, sulfonation, halogénation) ; exercices sur l'aromaticité et la structure du benzène.",
+			"lessons": [
+				{
+					"idLesson": "chimie.les-composes-aromatiques.l007",
+					"ordreLesson": 7,
+					"titreLesson": "Généralités",
+					"objectifsLesson": [
+						"Reconnaître la structure du noyau benzénique et l'aromaticité",
+						"Maîtriser la nomenclature des composés aromatiques",
+						"Écrire les formules des principaux composés aromatiques",
+						"Comprendre la stabilité du noyau benzénique"
+					]
+				},
+				{
+					"idLesson": "chimie.les-composes-aromatiques.l008",
+					"ordreLesson": 8,
+					"titreLesson": "Propriétés chimiques",
+					"objectifsLesson": [
+						"Maîtriser les réactions de substitution électrophile du noyau benzénique",
+						"Écrire les équations des réactions de nitration, sulfonation et halogénation",
+						"Comprendre la réaction d'hydrogénation du benzène",
+						"Distinguer les réactions caractéristiques des composés aromatiques"
+					]
+				}
+			]
+		},
+		{
+			"idChapitre": "chimie.generalites-sur-loxydoreduction-en-solution-aqueuse",
+			"ordreChapitre": 5,
+			"trimestreChapitre": 2,
+			"titreChapitre": "Généralités sur l'oxydoréduction en solution aqueuse",
+			"competenceChapitre": "L'élève doit être capable d'identifier les réactions d'oxydoréduction, de définir les concepts clés (oxydant, réducteur, oxydation, réduction) et d'écrire les équations des réactions entre un acide et un métal ainsi qu'entre un métal et un ion métallique.",
+			"exercicesChapitre": "Exercices sur les concepts clés de l'oxydoréduction ; équations de réactions acide-métal et métal-ion métallique ; identification des oxydants et réducteurs ; calculs de nombres d'oxydation ; exercices expérimentaux sur l'action d'un acide sur un métal.",
+			"lessons": [
+				{
+					"idLesson": "chimie.generalites-sur-loxydoreduction-en-solution-aqueuse.l009",
+					"ordreLesson": 9,
+					"titreLesson": "Action d'un acide sur un métal, Réaction métal - ion métallique et Concepts clés de l'oxydoréduction",
+					"objectifsLesson": [
+						"Définir les concepts clés de l'oxydoréduction (oxydant, réducteur, oxydation, réduction, nombre d'oxydation)",
+						"Écrire les équations des réactions entre un acide et un métal",
+						"Écrire les équations des réactions entre un métal et un ion métallique",
+						"Identifier les espèces oxydantes et réductrices dans une réaction"
+					]
+				}
+			]
+		},
+		{
+			"idChapitre": "chimie.notion-de-couple-oxydant-reducteur-et-classification-electrochimique",
+			"ordreChapitre": 6,
+			"trimestreChapitre": 2,
+			"titreChapitre": "Notion de couple oxydant - réducteur et classification électrochimique",
+			"competenceChapitre": "L'élève doit être capable de définir un couple oxydant-réducteur, d'écrire une demi-équation redox et d'utiliser la classification électrochimique pour prévoir le sens des réactions d'oxydoréduction.",
+			"exercicesChapitre": "Exercices sur la notion de couple oxydant-réducteur ; écriture des demi-équations redox ; établissement de la classification électrochimique ; prévision des réactions à partir de la classification ; calculs de potentiels standards.",
+			"lessons": [
+				{
+					"idLesson": "chimie.notion-de-couple-oxydant-reducteur-et-classification-electrochimique.l010",
+					"ordreLesson": 10,
+					"titreLesson": "Notion de couple oxydant - réducteur",
+					"objectifsLesson": [
+						"Définir un couple oxydant-réducteur",
+						"Écrire une demi-équation redox",
+						"Identifier le pouvoir oxydant et le pouvoir réducteur d'une espèce",
+						"Comprendre la notion de potentiel standard d'électrode"
+					]
+				},
+				{
+					"idLesson": "chimie.notion-de-couple-oxydant-reducteur-et-classification-electrochimique.l011",
+					"ordreLesson": 11,
+					"titreLesson": "Classification électrochimique",
+					"objectifsLesson": [
+						"Établir la classification électrochimique des couples oxydant-réducteur",
+						"Utiliser la classification pour prévoir le sens des réactions d'oxydoréduction",
+						"Classer les oxydants et les réducteurs selon leur force",
+						"Appliquer la règle du gamma pour prévoir les réactions"
+					]
+				}
+			]
+		},
+		{
+			"idChapitre": "chimie.piles",
+			"ordreChapitre": 7,
+			"trimestreChapitre": 2,
+			"titreChapitre": "Piles",
+			"competenceChapitre": "L'élève doit être capable de décrire le fonctionnement d'une pile, en particulier la pile Daniell, d'écrire sa notation conventionnelle, de réaliser son schéma et de déterminer sa force électromotrice.",
+			"exercicesChapitre": "Exercices sur le fonctionnement de la pile Daniell ; schéma de la pile ; notation conventionnelle ; calcul de la force électromotrice (f.é.m.) ; identification des pôles (anode, cathode) ; exercices sur les réactions aux électrodes.",
+			"lessons": [
+				{
+					"idLesson": "chimie.piles.l012",
+					"ordreLesson": 12,
+					"titreLesson": "La pile Daniell (Caractéristiques, notation conventionnelle et schéma)",
+					"objectifsLesson": [
+						"Décrire le fonctionnement de la pile Daniell",
+						"Écrire la notation conventionnelle d'une pile",
+						"Réaliser le schéma d'une pile",
+						"Identifier l'anode et la cathode ainsi que les réactions aux électrodes"
+					]
+				},
+				{
+					"idLesson": "chimie.piles.l013",
+					"ordreLesson": 13,
+					"titreLesson": "La pile Daniell (classifications et potentiels)",
+					"objectifsLesson": [
+						"Calculer la force électromotrice d'une pile",
+						"Utiliser les potentiels standards pour prévoir le fonctionnement d'une pile",
+						"Classer les piles selon leur force électromotrice",
+						"Comprendre l'évolution des concentrations et la fin du fonctionnement de la pile"
+					]
+				}
+			]
+		},
+		{
+			"idChapitre": "chimie.generalisation-de-la-notion-doxydoreduction",
+			"ordreChapitre": 8,
+			"trimestreChapitre": 2,
+			"titreChapitre": "Généralisation de la notion d'oxydoréduction",
+			"competenceChapitre": "L'élève doit être capable d'étudier des couples redox autres que les couples ion métallique/métal, de réaliser des dosages d'oxydoréduction et de maîtriser les calculs associés.",
+			"exercicesChapitre": "Exercices sur les couples redox autres que ion métallique/métal (couples de l'eau, des halogènes, du permanganate, du dichromate) ; dosages d'oxydoréduction (permanganométrie, iodométrie) ; calculs de concentrations et de volumes équivalents ; exercices sur l'oxydoréduction par voie sèche.",
+			"lessons": [
+				{
+					"idLesson": "chimie.generalisation-de-la-notion-doxydoreduction.l014",
+					"ordreLesson": 14,
+					"titreLesson": "Étude des couples autres que les couples ion métallique/métal",
+					"objectifsLesson": [
+						"Étudier les couples redox de l'eau, des halogènes, du permanganate et du dichromate",
+						"Écrire les demi-équations redox correspondantes",
+						"Comprendre la notion de disproportionnement",
+						"Appliquer la classification électrochimique à ces nouveaux couples"
+					]
+				},
+				{
+					"idLesson": "chimie.generalisation-de-la-notion-doxydoreduction.l015",
+					"ordreLesson": 15,
+					"titreLesson": "Dosages d'oxydoréduction",
+					"objectifsLesson": [
+						"Réaliser un dosage d'oxydoréduction (permanganométrie, iodométrie)",
+						"Écrire l'équation bilan d'un dosage redox",
+						"Calculer la concentration d'une solution inconnue",
+						"Déterminer le volume équivalent et exploiter les résultats"
+					]
+				}
+			]
+		}
+	]
+}

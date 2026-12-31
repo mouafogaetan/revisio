@@ -1,0 +1,529 @@
+{
+  "idClasse": "3eme",
+  "labelClasse": "Troisième",
+  "idMatiere": "allemand",
+  "labelMatiere": "Allemand",
+  "iconMatiere": "translate",
+  "chapitres": [
+    {
+      "idChapitre": "allemand.vie-quotidienne-3e",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Vie quotidienne",
+      "competenceChapitre": "Communiquer sur l'école, la famille, les loisirs et la ville.",
+      "exercicesChapitre": "Lecture de textes ; questions de compréhension ; exercices de grammaire et de vocabulaire ; production écrite et orale.",
+      "lessons": [
+        {
+          "idLesson": "allemand.vie-quotidienne-3e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Lire un texte/dialogue sur le départ pour l'école et répondre aux questions",
+          "objectifsLesson": [
+            "Lire et comprendre le texte",
+            "Répondre aux questions"
+          ]
+        },
+        {
+          "idLesson": "allemand.vie-quotidienne-3e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Donner les degrés de gradation d'un objet ou d'une personne",
+          "objectifsLesson": [
+            "Former le comparatif et le superlatif"
+          ]
+        },
+        {
+          "idLesson": "allemand.vie-quotidienne-3e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Conjuguer les verbes faibles/réguliers",
+          "objectifsLesson": [
+            "Conjuguer les verbes faibles au présent"
+          ]
+        },
+        {
+          "idLesson": "allemand.vie-quotidienne-3e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Répondre aux questions d'un texte relatif à la vie dans une famille et à l'amitié",
+          "objectifsLesson": [
+            "Lire et comprendre le texte",
+            "Répondre aux questions"
+          ]
+        },
+        {
+          "idLesson": "allemand.vie-quotidienne-3e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Nommer les fonctions d'un adjectif qualificatif",
+          "objectifsLesson": [
+            "Distinguer l'épithète et l'attribut"
+          ]
+        },
+        {
+          "idLesson": "allemand.vie-quotidienne-3e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Découvrir des phrases avec des pronoms relatifs",
+          "objectifsLesson": [
+            "Identifier les pronoms relatifs et la place du verbe"
+          ]
+        },
+        {
+          "idLesson": "allemand.vie-quotidienne-3e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Lire et répondre aux questions d'un texte/dialogue relatif aux loisirs et rencontres",
+          "objectifsLesson": [
+            "Lire et comprendre le texte",
+            "Répondre aux questions"
+          ]
+        },
+        {
+          "idLesson": "allemand.vie-quotidienne-3e.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Reconnaître les prépositions exprimant la direction et la position",
+          "objectifsLesson": [
+            "Choisir entre l'accusatif et le datif"
+          ]
+        },
+        {
+          "idLesson": "allemand.vie-quotidienne-3e.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Lire un texte/dialogue sur la ville et ses problèmes et répondre aux questions",
+          "objectifsLesson": [
+            "Lire et comprendre le texte",
+            "Répondre aux questions"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "allemand.vie-familiale-et-sociale-3e",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Vie familiale et sociale",
+      "competenceChapitre": "Communiquer sur les métiers, les transports, le logement et la ville.",
+      "exercicesChapitre": "Lecture de textes ; questions de compréhension ; exercices de grammaire et de vocabulaire ; production écrite et orale.",
+      "lessons": [
+        {
+          "idLesson": "allemand.vie-familiale-et-sociale-3e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Lire un texte/dialogue sur les métiers, les transports et répondre aux questions",
+          "objectifsLesson": [
+            "Lire et comprendre le texte",
+            "Répondre aux questions"
+          ]
+        },
+        {
+          "idLesson": "allemand.vie-familiale-et-sociale-3e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Poser des questions sur la provenance, le lieu de résidence et la direction",
+          "objectifsLesson": [
+            "Employer woher, wo et wohin"
+          ]
+        },
+        {
+          "idLesson": "allemand.vie-familiale-et-sociale-3e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Conjuguer les verbes au futur",
+          "objectifsLesson": [
+            "Former le futur avec werden"
+          ]
+        },
+        {
+          "idLesson": "allemand.vie-familiale-et-sociale-3e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Répondre aux questions d'un texte relatif à la maison d'habitation",
+          "objectifsLesson": [
+            "Lire et comprendre le texte",
+            "Répondre aux questions"
+          ]
+        },
+        {
+          "idLesson": "allemand.vie-familiale-et-sociale-3e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Nommer les fonctions d'un adjectif qualificatif",
+          "objectifsLesson": [
+            "Réinvestir les fonctions épithète et attribut"
+          ]
+        },
+        {
+          "idLesson": "allemand.vie-familiale-et-sociale-3e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Découvrir des phrases avec des pronoms relatifs",
+          "objectifsLesson": [
+            "Construire des subordonnées relatives"
+          ]
+        },
+        {
+          "idLesson": "allemand.vie-familiale-et-sociale-3e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Lire et répondre aux questions d'un texte/dialogue relatif aux loisirs et rencontres",
+          "objectifsLesson": [
+            "Lire et comprendre le texte",
+            "Répondre aux questions"
+          ]
+        },
+        {
+          "idLesson": "allemand.vie-familiale-et-sociale-3e.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Reconnaître les prépositions exprimant la direction et la position",
+          "objectifsLesson": [
+            "Employer les prépositions avec le cas correct"
+          ]
+        },
+        {
+          "idLesson": "allemand.vie-familiale-et-sociale-3e.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Lire un texte/dialogue sur la ville et ses problèmes et répondre aux questions",
+          "objectifsLesson": [
+            "Lire et comprendre le texte",
+            "Répondre aux questions"
+          ]
+        },
+        {
+          "idLesson": "allemand.vie-familiale-et-sociale-3e.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Lire un texte/dialogue sur la ville et ses problèmes et répondre aux questions",
+          "objectifsLesson": [
+            "Approfondir la compréhension",
+            "Proposer des solutions aux problèmes de la ville"
+          ]
+        },
+        {
+          "idLesson": "allemand.vie-familiale-et-sociale-3e.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Produire un texte descriptif",
+          "objectifsLesson": [
+            "Décrire un lieu, un objet ou une personne"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "allemand.environnement-sante-et-bien-etre-3e",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Environnement, santé et bien-être",
+      "competenceChapitre": "Communiquer sur l'alimentation, la santé et l'environnement.",
+      "exercicesChapitre": "Lecture de textes ; questions de compréhension ; exercices de grammaire et de vocabulaire ; production écrite et orale.",
+      "lessons": [
+        {
+          "idLesson": "allemand.environnement-sante-et-bien-etre-3e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Lire et répondre aux questions d'un texte sur les aliments, les poids et les mesures",
+          "objectifsLesson": [
+            "Lire et comprendre le texte",
+            "Répondre aux questions"
+          ]
+        },
+        {
+          "idLesson": "allemand.environnement-sante-et-bien-etre-3e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Décliner les masculins faibles et les adjectifs substantivés",
+          "objectifsLesson": [
+            "Appliquer les déclinaisons"
+          ]
+        },
+        {
+          "idLesson": "allemand.environnement-sante-et-bien-etre-3e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Nommer les aliments, répondre aux questions après lecture d'un texte/dialogue sur la santé",
+          "objectifsLesson": [
+            "Nommer les aliments",
+            "Lire et comprendre le texte",
+            "Répondre aux questions"
+          ]
+        },
+        {
+          "idLesson": "allemand.environnement-sante-et-bien-etre-3e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Reconnaître une subordonnée relative, mettre des phrases à la forme impérative",
+          "objectifsLesson": [
+            "Identifier la relative",
+            "Former l'impératif"
+          ]
+        },
+        {
+          "idLesson": "allemand.environnement-sante-et-bien-etre-3e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Lire un texte/dialogue relatif à l'environnement et traiter des questions",
+          "objectifsLesson": [
+            "Lire et comprendre le texte",
+            "Répondre aux questions"
+          ]
+        },
+        {
+          "idLesson": "allemand.environnement-sante-et-bien-etre-3e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Désigner deux compléments (COD et COI) dans une phrase",
+          "objectifsLesson": [
+            "Distinguer l'accusatif et le datif"
+          ]
+        },
+        {
+          "idLesson": "allemand.environnement-sante-et-bien-etre-3e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Revenir à la conjugaison des verbes pronominaux",
+          "objectifsLesson": [
+            "Conjuguer les verbes pronominaux"
+          ]
+        },
+        {
+          "idLesson": "allemand.environnement-sante-et-bien-etre-3e.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Lire et répondre aux questions sur les saisons et les semailles",
+          "objectifsLesson": [
+            "Lire et comprendre le texte",
+            "Répondre aux questions"
+          ]
+        },
+        {
+          "idLesson": "allemand.environnement-sante-et-bien-etre-3e.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Former des phrases à double complément, former les mots",
+          "objectifsLesson": [
+            "Construire des phrases à deux compléments",
+            "Former des mots"
+          ]
+        },
+        {
+          "idLesson": "allemand.environnement-sante-et-bien-etre-3e.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Produire un dialogue ou une narration",
+          "objectifsLesson": [
+            "Produire un dialogue ou une narration",
+            "Réinvestir les acquis du module"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "allemand.vie-economique-3e",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Vie économique",
+      "competenceChapitre": "Communiquer sur les transports, le budget, l'agriculture et l'élevage.",
+      "exercicesChapitre": "Lecture de textes ; questions de compréhension ; exercices de grammaire et de vocabulaire ; production écrite et orale.",
+      "lessons": [
+        {
+          "idLesson": "allemand.vie-economique-3e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Lire et répondre aux questions d'un texte sur les moyens de transport",
+          "objectifsLesson": [
+            "Lire et comprendre le texte",
+            "Répondre aux questions"
+          ]
+        },
+        {
+          "idLesson": "allemand.vie-economique-3e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Exprimer l'appartenance, former des phrases avec des locutions infinitives",
+          "objectifsLesson": [
+            "Exprimer la possession",
+            "Employer um... zu, ohne... zu et anstatt... zu"
+          ]
+        },
+        {
+          "idLesson": "allemand.vie-economique-3e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Lire un texte/dialogue relatif à la gestion d'un budget et traiter des questions",
+          "objectifsLesson": [
+            "Lire et comprendre le texte",
+            "Répondre aux questions"
+          ]
+        },
+        {
+          "idLesson": "allemand.vie-economique-3e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Transformer des adjectifs en substantifs, conjuguer des verbes à l'impératif",
+          "objectifsLesson": [
+            "Substantiver des adjectifs",
+            "Conjuguer à l'impératif"
+          ]
+        },
+        {
+          "idLesson": "allemand.vie-economique-3e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Lire et répondre aux questions sur les activités liées à l'agriculture et l'élevage",
+          "objectifsLesson": [
+            "Lire et comprendre le texte",
+            "Répondre aux questions"
+          ]
+        },
+        {
+          "idLesson": "allemand.vie-economique-3e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Désigner l'appartenance, former les mots",
+          "objectifsLesson": [
+            "Exprimer la possession",
+            "Former des mots"
+          ]
+        },
+        {
+          "idLesson": "allemand.vie-economique-3e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Produire un dialogue ou une narration",
+          "objectifsLesson": [
+            "Produire un dialogue ou une narration",
+            "Réinvestir les acquis du module"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "allemand.citoyennete-3e",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Citoyenneté",
+      "competenceChapitre": "Communiquer sur les règles de vie, l'histoire et l'administration.",
+      "exercicesChapitre": "Lecture de textes ; questions de compréhension ; exercices de grammaire et de vocabulaire ; production écrite et orale.",
+      "lessons": [
+        {
+          "idLesson": "allemand.citoyennete-3e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Lire et répondre aux questions d'un texte sur le règlement intérieur",
+          "objectifsLesson": [
+            "Lire et comprendre le texte",
+            "Répondre aux questions"
+          ]
+        },
+        {
+          "idLesson": "allemand.citoyennete-3e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Poser des questions indirectes, utiliser les verbes de modalité",
+          "objectifsLesson": [
+            "Former l'interrogative indirecte",
+            "Employer les verbes de modalité"
+          ]
+        },
+        {
+          "idLesson": "allemand.citoyennete-3e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Répondre aux questions après lecture d'un texte sur le code de la route et les transports clandestins",
+          "objectifsLesson": [
+            "Lire et comprendre le texte",
+            "Répondre aux questions"
+          ]
+        },
+        {
+          "idLesson": "allemand.citoyennete-3e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Mettre les verbes de modalité au prétérit, reconnaître les compléments du nom",
+          "objectifsLesson": [
+            "Conjuguer au prétérit",
+            "Identifier le génitif"
+          ]
+        },
+        {
+          "idLesson": "allemand.citoyennete-3e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Lire un texte/dialogue relatif à l'histoire germano-camerounaise",
+          "objectifsLesson": [
+            "Lire et comprendre le texte",
+            "Répondre aux questions"
+          ]
+        },
+        {
+          "idLesson": "allemand.citoyennete-3e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Relier les phrases avec le pronom relatif, conjuguer des verbes au prétérit",
+          "objectifsLesson": [
+            "Construire des relatives",
+            "Conjuguer au prétérit"
+          ]
+        },
+        {
+          "idLesson": "allemand.citoyennete-3e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Lire et répondre aux questions sur les divisions administratives, mettre des phrases au passif, construire un champ lexical",
+          "objectifsLesson": [
+            "Lire et comprendre le texte",
+            "Répondre aux questions",
+            "Former le passif",
+            "Construire un champ lexical"
+          ]
+        },
+        {
+          "idLesson": "allemand.citoyennete-3e.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Produire un dialogue ou une narration",
+          "objectifsLesson": [
+            "Produire un dialogue ou une narration",
+            "Réinvestir les acquis du module"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "allemand.media-et-communication-3e",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Média et communication",
+      "competenceChapitre": "Communiquer sur les technologies de l'information et les médias.",
+      "exercicesChapitre": "Lecture de textes ; questions de compréhension ; exercices de grammaire et de vocabulaire ; production écrite et orale.",
+      "lessons": [
+        {
+          "idLesson": "allemand.media-et-communication-3e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Lire et répondre aux questions d'un texte sur l'utilisation des NTIC",
+          "objectifsLesson": [
+            "Lire et comprendre le texte",
+            "Répondre aux questions"
+          ]
+        },
+        {
+          "idLesson": "allemand.media-et-communication-3e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Former des subordonnées relatives précédées de prépositions, conjuguer les verbes mixtes au passé",
+          "objectifsLesson": [
+            "Construire la relative avec préposition",
+            "Conjuguer les verbes mixtes"
+          ]
+        },
+        {
+          "idLesson": "allemand.media-et-communication-3e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Répondre aux questions après lecture d'un texte sur les textes électroniques",
+          "objectifsLesson": [
+            "Lire et comprendre le texte",
+            "Répondre aux questions"
+          ]
+        },
+        {
+          "idLesson": "allemand.media-et-communication-3e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Conjuguer les verbes au futur, accorder les verbes suivis d'une préposition",
+          "objectifsLesson": [
+            "Conjuguer au futur",
+            "Employer les verbes à préposition"
+          ]
+        },
+        {
+          "idLesson": "allemand.media-et-communication-3e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Lire un texte/dialogue relatif à l'internet et aux réseaux sociaux, mettre les phrases au passif, conjuguer des verbes au prétérit",
+          "objectifsLesson": [
+            "Lire et comprendre le texte",
+            "Répondre aux questions",
+            "Former le passif et le prétérit"
+          ]
+        },
+        {
+          "idLesson": "allemand.media-et-communication-3e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Lire un texte et répondre aux questions sur les métiers de l'information, conjuguer au prétérit, élaborer une famille de mots",
+          "objectifsLesson": [
+            "Lire et comprendre le texte",
+            "Répondre aux questions",
+            "Conjuguer au prétérit",
+            "Élaborer une famille de mots"
+          ]
+        },
+        {
+          "idLesson": "allemand.media-et-communication-3e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Produire un dialogue ou une narration",
+          "objectifsLesson": [
+            "Produire un dialogue ou une narration",
+            "Réinvestir les acquis du module"
+          ]
+        }
+      ]
+    }
+  ]
+}

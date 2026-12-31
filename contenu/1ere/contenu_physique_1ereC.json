@@ -1,0 +1,585 @@
+{
+  "idClasse": "1re-c",
+  "labelClasse": "Première C",
+  "idMatiere": "physique",
+  "labelMatiere": "Physique",
+  "iconMatiere": "science",
+  "chapitres": [
+    {
+      "idChapitre": "physique.mesure-grandeurs-incertitudes",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Mesure des grandeurs physiques et chimiques",
+      "competenceChapitre": "Mesurer des grandeurs physiques et chimiques avec rigueur, exprimer un résultat avec son incertitude et évaluer la précision d'une mesure.",
+      "exercicesChapitre": "QCM sur le vocabulaire (mesurande, valeur vraie, erreur) ; exercices de calcul d'incertitude type A (moyenne, écart-type, u_A = σ/√n) et type B (échelle graduée, appareil analogique, appareil numérique) ; calcul d'incertitude composée ; propagation des incertitudes (somme, différence, produit, quotient, puissance) ; incertitude élargie avec k=1,2,3 ; écriture et arrondi du résultat (x ± ΔX) ; évaluation de la précision relative en %.",
+      "lessons": [
+        {
+          "idLesson": "physique.mesure-grandeurs-incertitudes.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Mesures des grandeurs physiques et chimiques du programme d'étude - Notion d'incertitude sur la mesure",
+          "objectifsLesson": [
+            "Distinguer mesurage, mesurande, valeur vraie, valeur mesurée et erreur de mesure",
+            "Identifier les qualités d'un appareil de mesure (étendue, justesse, fidélité, exactitude, sensibilité, résolution)",
+            "Calculer une incertitude de type A à partir de n mesures répétées",
+            "Calculer une incertitude de type B selon le type d'appareil (échelle graduée, analogique, numérique)",
+            "Déterminer l'incertitude composée et l'incertitude élargie à un niveau de confiance donné",
+            "Propager les incertitudes dans un calcul (somme, produit, quotient, puissance)",
+            "Écrire et arrondir correctement un résultat de mesure avec son incertitude"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.modelisation-phenomene",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Modélisation d'un phénomène",
+      "competenceChapitre": "Construire et utiliser un modèle scientifique (verbal, graphique, symbolique) pour décrire et prévoir un phénomène, en connaissant son domaine de validité.",
+      "exercicesChapitre": "Questions de cours sur modèle, loi, registres de modélisation, validité et évolution des modèles ; exploitation de graphiques U=f(I) pour identifier un modèle proportionnel (loi d'Ohm) ; vérification de contraintes de validité ; utilisation de l'équation d'état du gaz parfait P·V = n·R·T ; application des lois de Boyle-Mariotte, Charles et Gay-Lussac ; tracé et interprétation de P=f(1/V) et V=f(T) ; exercices de recherche de relation mathématique à partir de mesures.",
+      "lessons": [
+        {
+          "idLesson": "physique.modelisation-phenomene.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Notion de modèle - Exemples de modèles utilisés en sciences physiques",
+          "objectifsLesson": [
+            "Définir un modèle scientifique et distinguer modèle et loi",
+            "Identifier les registres de modélisation (verbal, graphique, symbolique)",
+            "Reconnaître les caractéristiques d'un modèle : validité, évolution, domaine d'application, pluralité",
+            "Construire un modèle mathématique à partir de mesures expérimentales (proportionnalité, hyperbole)",
+            "Énoncer et appliquer la loi d'Ohm U = R·I avec sa contrainte de température constante",
+            "Énoncer et appliquer l'équation d'état du gaz parfait P·V = n·R·T",
+            "Utiliser les lois de Boyle-Mariotte, Charles et Gay-Lussac"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.travail-force",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Travail d'une force",
+      "competenceChapitre": "Calculer le travail d'une force constante, de la tension d'un ressort et d'un couple de forces, et interpréter le signe du travail.",
+      "exercicesChapitre": "Calcul de W = F·AB·cos(α) pour une force constante ; détermination du signe du travail (moteur, résistant, nul) ; travail du poids W = m·g·(h_A − h_B) ; travail de la tension d'un ressort W = ½K(x_i² − x_f²) ; travail d'un couple de moment constant W = M_Δ(F)·α ; exercices avec bilan de forces et schéma ; calcul de travail lors d'une rotation ; QCM sur les angles et les signes.",
+      "lessons": [
+        {
+          "idLesson": "physique.travail-force.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Travail d'une force constante - Travail de la tension d'un ressort à réponse linéaire - Travail d'un couple de force à moment constant",
+          "objectifsLesson": [
+            "Définir le travail d'une force et l'exprimer par le produit scalaire W = F·AB·cos(α)",
+            "Déterminer le signe du travail (moteur, résistant, nul) selon l'angle α",
+            "Calculer le travail du poids et montrer qu'il ne dépend pas du chemin suivi",
+            "Calculer le travail de la tension d'un ressort à réponse linéaire",
+            "Calculer le travail d'un couple de forces à moment constant",
+            "Utiliser le principe d'inertie pour déterminer une force inconnue avant de calculer son travail"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.puissance-force",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Puissance d'une force",
+      "competenceChapitre": "Calculer la puissance moyenne et instantanée d'une force en translation et en rotation, et convertir les unités usuelles.",
+      "exercicesChapitre": "Calcul de puissance moyenne P = W/Δt ; calcul de puissance instantanée en translation P = F·v·cos(α) ; calcul de puissance instantanée en rotation P = M_Δ(F)·ω avec ω = 2πn ; conversions km/h ↔ m/s, kW ↔ W, ch ↔ W, kJ ↔ J ; exercices combinant travail et puissance ; problèmes de force motrice et de vitesse.",
+      "lessons": [
+        {
+          "idLesson": "physique.puissance-force.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Puissance d'une force constante - Puissance d'un couple de force de moment constant",
+          "objectifsLesson": [
+            "Définir la puissance moyenne et la calculer par P = W/Δt",
+            "Calculer la puissance instantanée d'une force en translation P = F·v·cos(α)",
+            "Calculer la puissance instantanée d'un couple de moment constant P = M_Δ(F)·ω",
+            "Relier vitesse angulaire et fréquence de rotation (ω = 2πn)",
+            "Effectuer les conversions d'unités usuelles (km/h, m/s, kW, W, ch, kJ, J)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.energie-cinetique",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Énergie cinétique",
+      "competenceChapitre": "Calculer l'énergie cinétique d'un solide en translation et en rotation, et appliquer le théorème de l'énergie cinétique pour déterminer une vitesse, une force ou une distance.",
+      "exercicesChapitre": "Calcul de E_c = ½MV² en translation ; calcul de E_c = ½J_Δω² en rotation avec les moments d'inertie (tige, disque, sphère, cerceau) ; cas du roulement sans glissement E_c = ½MV_G² + ½J_Δω² avec V = R·ω ; application du TEC ΔE_c = ΣW_AB(F_ext) pour trouver une vitesse, une force de frottement, une distance de freinage ou un moment ; exercices avec bilan des forces et schéma ; utilisation du principe de conservation de l'énergie cinétique pour un système pseudo-isolé ; exercices sur les chocs mous et élastiques (conservation de la quantité de mouvement).",
+      "lessons": [
+        {
+          "idLesson": "physique.energie-cinetique.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Notion d'énergie cinétique - Théorème de l'énergie cinétique",
+          "objectifsLesson": [
+            "Définir l'énergie cinétique et l'exprimer en Joules",
+            "Calculer l'énergie cinétique d'un solide en translation E_c = ½MV²",
+            "Calculer l'énergie cinétique d'un solide en rotation E_c = ½J_Δω²",
+            "Utiliser les formules de moments d'inertie (tige, disque/cylindre, sphère, cerceau)",
+            "Calculer l'énergie cinétique d'un solide en roulement sans glissement",
+            "Énoncer et appliquer le théorème de l'énergie cinétique ΔE_c = ΣW_AB(F_ext)",
+            "Appliquer le principe de conservation de l'énergie cinétique pour un système isolé ou pseudo-isolé",
+            "Distinguer choc mou et choc élastique et utiliser la conservation de la quantité de mouvement"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.energie-potentielle",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Notion d'énergie potentielle",
+      "competenceChapitre": "Calculer l'énergie potentielle de pesanteur et l'énergie potentielle élastique d'un système, et relier la variation d'énergie potentielle au travail du poids.",
+      "exercicesChapitre": "Calcul de E_pp = m·g·Z avec choix d'un plan de référence ; détermination d'altitudes positives ou négatives ; calcul de ΔE_pp = m·g·(Z_B − Z_A) et vérification de son indépendance vis-à-vis du référentiel ; relation W(P) = −ΔE_pp ; calcul de E_pe = ½Kx² pour un ressort étiré ou comprimé ; calcul de l'énergie potentielle de torsion E_pt = ½Cθ² ; exercices avec schéma et axe vertical orienté.",
+      "lessons": [
+        {
+          "idLesson": "physique.energie-potentielle.l007",
+          "ordreLesson": 6,
+          "titreLesson": "Notion d'énergie potentielle",
+          "objectifsLesson": [
+            "Définir l'énergie potentielle et l'exprimer en Joules",
+            "Calculer l'énergie potentielle de pesanteur E_pp = m·g·Z + E_p0",
+            "Choisir un plan de référence et repérer les altitudes avec leurs signes",
+            "Calculer la variation d'énergie potentielle ΔE_pp = m·g·(Z_B − Z_A)",
+            "Relier le travail du poids à la variation d'énergie potentielle W(P) = −ΔE_pp",
+            "Calculer l'énergie potentielle élastique d'un ressort E_pe = ½Kx²",
+            "Calculer l'énergie potentielle de torsion E_pt = ½Cθ²"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.energie-mecanique",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Principe de conservation de l'énergie mécanique",
+      "competenceChapitre": "Définir l'énergie mécanique, appliquer sa conservation pour un système conservatif et le théorème de l'énergie mécanique pour un système non conservatif, et interpréter les courbes d'énergie potentielle.",
+      "exercicesChapitre": "Calcul de E_m = E_c + E_p ; application de la conservation E_m(A) = E_m(B) pour un système conservatif (chute libre, pendule, ressort) ; calcul de vitesse ou de hauteur sans passer par les travaux intermédiaires ; application du théorème ΔE_m = ΣW(F_non conservatives) avec frottements ; détermination de l'énergie dissipée sous forme thermique ; lecture de courbes E_p(x) : positions d'équilibre stable et instable, puits et barrières de potentiel ; relation F(x) = −dE_p/dx ; exercices avec choix de l'état de référence.",
+      "lessons": [
+        {
+          "idLesson": "physique.energie-mecanique.l008",
+          "ordreLesson": 7,
+          "titreLesson": "Notion d'énergie mécanique - Conservation de l'énergie mécanique",
+          "objectifsLesson": [
+            "Définir l'énergie mécanique E_m = E_c + E_p et l'exprimer en Joules",
+            "Reconnaître un système conservatif et énoncer le principe de conservation de l'énergie mécanique",
+            "Appliquer ΔE_m = 0 pour trouver une vitesse ou une hauteur",
+            "Énoncer et appliquer le théorème de l'énergie mécanique ΔE_m = ΣW(F_non conservatives)",
+            "Interpréter la diminution d'énergie mécanique par les frottements et le transfert thermique",
+            "Exploiter une courbe d'énergie potentielle E_p(x) pour identifier équilibre stable, équilibre instable, puits et barrière de potentiel",
+            "Utiliser la relation F(x) = −dE_p/dx"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.mode-transfert-chaleur",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Mode de transfert de chaleur",
+      "competenceChapitre": "Distinguer les notions de chaleur et de température, identifier les trois modes de transfert thermique et expliquer le sens des échanges jusqu'à l'équilibre thermique.",
+      "exercicesChapitre": "QCM sur chaleur, température, énergie interne et équilibre thermique ; conversion Celsius ↔ Kelvin ; identification du mode de transfert (conduction, convection, rayonnement) dans des situations concrètes ; exercices de comparaison des trois modes ; questions de cours sur le sens du transfert (chaud vers froid) et l'arrêt à l'équilibre thermique ; expériences de mise en évidence de la conduction et de la convection.",
+      "lessons": [
+        {
+          "idLesson": "physique.mode-transfert-chaleur.l009",
+          "ordreLesson": 8,
+          "titreLesson": "Notion de chaleur - Mode de propagation de la chaleur",
+          "objectifsLesson": [
+            "Distinguer chaleur et température",
+            "Définir la chaleur comme un transfert d'énergie interne et connaître sa convention de signe",
+            "Énoncer que le transfert se fait du corps chaud vers le corps froid jusqu'à l'équilibre thermique",
+            "Convertir une température Celsius en Kelvin (T = θ + 273)",
+            "Décrire et identifier la conduction (proche en proche, sans déplacement de matière)",
+            "Décrire et identifier la convection (déplacement de matière dans les fluides)",
+            "Décrire et identifier le rayonnement (ondes électromagnétiques, propagation dans le vide)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.principe-echanges-chaleur",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Principe des échanges de chaleur",
+      "competenceChapitre": "Calculer une quantité de chaleur avec ou sans changement d'état et appliquer le principe des échanges de chaleur dans un calorimètre pour prévoir l'état final d'un système.",
+      "exercicesChapitre": "Calcul de Q = m·c·Δθ avec convention de signe (Q > 0 reçue, Q < 0 cédée) ; calcul de Q = K·Δθ pour un calorimètre ; calcul de Q = m·L lors d'un changement d'état (fusion, solidification, vaporisation, liquéfaction) ; exercices complets de calorimétrie : inventaire des corps, identification des phases, écriture des expressions, application de ΣQ_i = 0, résolution pour trouver θ_eq, une masse ou une chaleur latente L ; exercices avec calorimètre et corps chaud/froid.",
+      "lessons": [
+        {
+          "idLesson": "physique.principe-echanges-chaleur.l010",
+          "ordreLesson": 9,
+          "titreLesson": "Calorimètre - Mesure de la quantité de chaleur",
+          "objectifsLesson": [
+            "Définir la calorimétrie et le rôle d'un calorimètre (enceinte adiabatique)",
+            "Calculer une quantité de chaleur sans changement d'état Q = m·c·Δθ",
+            "Utiliser la capacité thermique K d'un calorimètre (Q = K·Δθ)",
+            "Appliquer la convention de signe de Q (reçue ou cédée)",
+            "Calculer une quantité de chaleur avec changement d'état Q = m·L",
+            "Énoncer et appliquer le principe des échanges de chaleur ΣQ_i = 0 dans un calorimètre",
+            "Déterminer la température d'équilibre, une masse ou une chaleur latente dans un exercice de calorimétrie"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.lentilles-minces",
+      "ordreChapitre": 10,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Les lentilles",
+      "competenceChapitre": "Caractériser une lentille mince, construire l'image d'un objet et utiliser la relation de conjugaison et le grandissement pour déterminer les caractéristiques de l'image.",
+      "exercicesChapitre": "QCM sur les types de lentilles, centre optique, foyers, distance focale et vergence ; calcul de vergence C = 1/OF' ; construction graphique de l'image avec les trois rayons particuliers (centre optique, parallèle à l'axe, passant par le foyer) ; application de la relation de conjugaison 1/OF' = 1/OA' − 1/OA ; calcul du grandissement γ = A'B'/AB = OA'/OA ; détermination des caractéristiques de l'image (réelle/virtuelle, droite/renversée, agrandie/réduite) ; association de lentilles accolées C_totale = C_1 + C_2 ; méthodes de focométrie (objet à l'infini, Bessel, Silbermann).",
+      "lessons": [
+        {
+          "idLesson": "physique.lentilles-minces.l011",
+          "ordreLesson": 10,
+          "titreLesson": "Notion de lentille mince - Caractéristiques d'une lentille mince - Distance focale et vergence des lentilles minces",
+          "objectifsLesson": [
+            "Distinguer une lentille convergente et une lentille divergente",
+            "Identifier le centre optique, l'axe optique, les foyers objet et image",
+            "Définir la distance focale et calculer la vergence C = 1/OF'",
+            "Énoncer les conditions de Gauss pour une image nette",
+            "Distinguer objet réel/virtuel et image réelle/virtuelle",
+            "Construire l'image d'un objet à l'aide des trois rayons particuliers",
+            "Appliquer la relation de conjugaison et calculer le grandissement",
+            "Déterminer les caractéristiques de l'image (nature, sens, grandeur)",
+            "Utiliser le théorème des vergences pour des lentilles accolées",
+            "Mettre en œuvre une méthode de focométrie (objet à l'infini, Bessel, Silbermann)"
+          ]
+        },
+        {
+          "idLesson": "physique.lentilles-minces.l012",
+          "ordreLesson": 11,
+          "titreLesson": "Construction de l'image de l'objet à travers les lentilles minces - Relation de conjugaison",
+          "objectifsLesson": [
+            "Tracer un schéma à l'échelle sur un banc d'optique",
+            "Placer les points O, F, F', A et B",
+            "Tracer deux rayons particuliers pour trouver B'",
+            "Appliquer la relation de conjugaison pour vérifier la position de l'image",
+            "Calculer le grandissement et en déduire le sens et la taille de l'image",
+            "Conclure sur les caractéristiques complètes de l'image"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.oeil-reduit",
+      "ordreChapitre": 11,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Fonctionnement optique de l'œil",
+      "competenceChapitre": "Modéliser l'œil réduit, expliquer l'accommodation et les défauts de vision, et calculer la correction adaptée avec une lentille.",
+      "exercicesChapitre": "QCM sur les éléments de l'œil réduit (cristallin, rétine, iris) et leurs rôles ; questions sur l'accommodation et les positions du PR et du PP ; identification du défaut de vision à partir d'un schéma (myopie, hypermétropie, presbytie) ; calcul de la vergence du verre correcteur par la formule de conjugaison C = 1/OA' − 1/OA en plaçant l'image au PR ; exercices avec œil myope et objet à l'infini ; détermination du type de lentille correctrice (divergente ou convergente) ; schémas de correction.",
+      "lessons": [
+        {
+          "idLesson": "physique.oeil-reduit.l013",
+          "ordreLesson": 12,
+          "titreLesson": "L'œil humain - L'œil réduit - Défauts d'accommodation de l'œil",
+          "objectifsLesson": [
+            "Décrire le modèle de l'œil réduit (cristallin, rétine, iris) et le rôle de chaque élément",
+            "Expliquer l'accommodation et distinguer vision de loin et vision de près",
+            "Définir le Punctum Remotum, le Punctum Proximum et l'intervalle de vision distincte",
+            "Caractériser l'œil emmétrope (PR à l'infini, PP à 25 cm)",
+            "Identifier et expliquer la myopie, l'hypermétropie et la presbytie",
+            "Déterminer le type de lentille correctrice adapté à chaque défaut",
+            "Calculer la vergence du verre correcteur par la formule de conjugaison"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.microscope-loupe",
+      "ordreChapitre": 12,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Le microscope",
+      "competenceChapitre": "Décrire le principe de fonctionnement de la loupe et du microscope, et calculer leur puissance et leur grossissement.",
+      "exercicesChapitre": "QCM sur la loupe (lentille convergente, objet entre F et O, image virtuelle droite agrandie) et sur le microscope (objectif, oculaire, intervalle optique) ; calcul de la puissance intrinsèque d'une loupe P_i = C = 1/f ; calcul de la puissance intrinsèque du microscope P_i = Δ/(f_1·f_2) ; calcul du grossissement commercial G_c = P_i/4 ; relation G = P × d_m avec d_m = 0,25 m ; construction graphique de l'image intermédiaire puis de l'image finale ; exercices numériques avec distances focales données.",
+      "lessons": [
+        {
+          "idLesson": "physique.microscope-loupe.l014",
+          "ordreLesson": 13,
+          "titreLesson": "La loupe - Description - Principe de fonctionnement",
+          "objectifsLesson": [
+            "Décrire la loupe comme une lentille convergente et préciser la position de l'objet (entre F et O)",
+            "Caractériser l'image donnée par une loupe (virtuelle, droite, agrandie)",
+            "Calculer la puissance intrinsèque d'une loupe P_i = C = 1/f",
+            "Décrire la constitution du microscope (objectif, oculaire, intervalle optique)",
+            "Expliquer le rôle de l'objectif et de l'oculaire dans le microscope",
+            "Calculer la puissance intrinsèque du microscope P_i = Δ/(f_1·f_2)",
+            "Calculer le grossissement commercial G_c = P_i/4",
+            "Construire graphiquement l'image intermédiaire puis l'image finale"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.lunette-telescope",
+      "ordreChapitre": 13,
+      "trimestreChapitre": 2,
+      "titreChapitre": "La lunette astronomique et le télescope de Newton",
+      "competenceChapitre": "Décrire le principe de fonctionnement de la lunette astronomique et du télescope de Newton, et calculer leur grossissement.",
+      "exercicesChapitre": "QCM sur la constitution de la lunette (objectif, oculaire) et du télescope (miroir principal, miroir secondaire plan, oculaire) ; conditions de la lunette afocale (F'_1 confondu avec F_2, O_1O_2 = f_1 + f_2) ; calcul du grossissement G = f_1/f_2 ; construction graphique de l'image intermédiaire et de l'image finale ; comparaison lunette/télescope ; exercices numériques avec distances focales ; questions sur la collimation du télescope.",
+      "lessons": [
+        {
+          "idLesson": "physique.lunette-telescope.l015",
+          "ordreLesson": 14,
+          "titreLesson": "Description - Principe de fonctionnement",
+          "objectifsLesson": [
+            "Décrire la constitution de la lunette astronomique (objectif à grande focale, oculaire à courte focale)",
+            "Expliquer le rôle de l'objectif et de l'oculaire",
+            "Définir une lunette afocale et sa condition de réglage (O_1O_2 = f_1 + f_2)",
+            "Calculer le grossissement d'une lunette afocale G = f_1/f_2",
+            "Décrire la constitution du télescope de Newton (miroir principal concave, miroir secondaire plan à 45°, oculaire)",
+            "Expliquer le rôle de chaque élément du télescope",
+            "Calculer le grossissement du télescope G = f_1/f_2",
+            "Expliquer la collimation du télescope"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.instruments-optiques-caracteristiques",
+      "ordreChapitre": 14,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Caractéristiques d'un instrument optique",
+      "competenceChapitre": "Définir et calculer la puissance et le grossissement d'un instrument optique, et expliquer la mise au point et le diamètre apparent.",
+      "exercicesChapitre": "QCM sur mise au point, diamètre apparent, puissance et grossissement ; calcul de la puissance P = α'/AB en dioptries ; calcul du grossissement G = α'/α (sans unité) ; relation G = P × d_m avec d_m = 0,25 m ; exercices de comparaison d'instruments ; calcul du diamètre apparent ; questions sur l'intervalle de vision distincte et la mise au point.",
+      "lessons": [
+        {
+          "idLesson": "physique.instruments-optiques-caracteristiques.l016",
+          "ordreLesson": 15,
+          "titreLesson": "Puissance - Grossissement",
+          "objectifsLesson": [
+            "Définir la mise au point et l'intervalle de vision distincte",
+            "Définir le diamètre apparent et l'exprimer en radians",
+            "Calculer la puissance d'un instrument P = α'/AB en dioptries",
+            "Calculer le grossissement G = α'/α (nombre sans unité)",
+            "Utiliser la relation G = P × d_m avec d_m = 0,25 m",
+            "Comparer les performances de différents instruments optiques"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.spectre-lumineux",
+      "ordreChapitre": 15,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Spectre lumineux",
+      "competenceChapitre": "Distinguer les spectres d'émission et d'absorption, identifier les sources de lumière et appliquer la loi de Wien pour déterminer la couleur d'un corps chaud.",
+      "exercicesChapitre": "QCM sur sources naturelles/artificielles, lumière chaude/froide, sources polychromatiques/monochromatiques ; identification de spectres (continu, raies d'émission, raies d'absorption) ; utilisation de la loi fondamentale (un gaz absorbe les radiations qu'il émet) ; analyse du spectre solaire et de ses raies noires ; calcul de λ_max par la loi de Wien λ_max·T = 2,89×10⁻³ m·K ; conversion °C ↔ K ; détermination de la couleur dominante à partir de λ_max ; exercices sur le domaine visible (400-800 nm) et les UV/IR.",
+      "lessons": [
+        {
+          "idLesson": "physique.spectre-lumineux.l017",
+          "ordreLesson": 16,
+          "titreLesson": "Spectre d'absorption et émission - Spectre de la lumière blanche - Domaine des ondes électromagnétiques - Couleur des corps chauds (loi de Wien)",
+          "objectifsLesson": [
+            "Classer les sources de lumière (naturelles/artificielles, chaudes/froides, polychromatiques/monochromatiques)",
+            "Distinguer spectre continu et spectre de raies",
+            "Énoncer la loi fondamentale : un gaz absorbe les radiations qu'il peut émettre",
+            "Analyser le spectre solaire et expliquer ses raies noires",
+            "Situer le domaine visible (400-800 nm) parmi les ondes électromagnétiques",
+            "Énoncer et appliquer la loi de Wien λ_max·T = 2,89×10⁻³ m·K",
+            "Convertir une température en Kelvin et déterminer la couleur dominante d'un corps chaud"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.interaction-lumiere-matiere",
+      "ordreChapitre": 16,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Interaction lumière-matière",
+      "competenceChapitre": "Expliquer l'émission et l'absorption de lumière par les atomes à l'aide du modèle des niveaux d'énergie et du photon, et calculer l'énergie ou la longueur d'onde d'une transition.",
+      "exercicesChapitre": "QCM sur le photon, la constante de Planck et l'électronvolt ; calcul de l'énergie d'un photon E = hν = hc/λ ; conversion eV ↔ J ; lecture d'un diagramme de niveaux d'énergie ; calcul de ΔE = |E_final − E_initial| ; détermination de λ par ΔE = hc/λ ; identification du phénomène (absorption, émission, ionisation) selon la transition ; calcul de l'énergie d'ionisation E_i = −E_fondamental ; comparaison au spectre visible pour trouver la couleur.",
+      "lessons": [
+        {
+          "idLesson": "physique.interaction-lumiere-matiere.l018",
+          "ordreLesson": 17,
+          "titreLesson": "Émission, absorption, diffusion - Énergie d'un photon",
+          "objectifsLesson": [
+            "Décrire les phénomènes d'émission, d'absorption et de diffusion de la lumière",
+            "Calculer l'énergie d'un photon E = hν = hc/λ",
+            "Utiliser la constante de Planck et convertir les énergies en électronvolts",
+            "Décrire la quantification des niveaux d'énergie de l'atome (état fondamental, états excités)",
+            "Calculer la variation d'énergie ΔE = |E_final − E_initial| d'une transition",
+            "Relier ΔE à la longueur d'onde du photon émis ou absorbé",
+            "Distinguer absorption, émission et ionisation",
+            "Calculer l'énergie d'ionisation d'un atome"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.generateur-electrique",
+      "ordreChapitre": 17,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Générateur électrique",
+      "competenceChapitre": "Modéliser un générateur réel (f.é.m., résistance interne), exploiter sa caractéristique U = E − rI et déterminer les caractéristiques d'une association de générateurs.",
+      "exercicesChapitre": "QCM sur le symbole, la f.é.m., la résistance interne et le courant de court-circuit ; exploitation de la caractéristique U = f(I) (ordonnée à l'origine E, pente −r) ; calcul de I_cc = E/r ; exercices sur le modèle de Thévenin ; association de générateurs en série (E_tot = ΣE_i, r_tot = Σr_i) et en parallèle (E_tot = E, r_tot = r/n) ; détermination graphique de E et r à partir d'une droite ; exercices numériques.",
+      "lessons": [
+        {
+          "idLesson": "physique.generateur-electrique.l019",
+          "ordreLesson": 18,
+          "titreLesson": "Définition et schéma normalisé d'un générateur - Caractéristiques des dipôles générateur - Association des générateurs",
+          "objectifsLesson": [
+            "Définir un générateur et son rôle dans un circuit",
+            "Représenter le symbole normalisé d'un générateur",
+            "Écrire et exploiter la caractéristique U = E − rI",
+            "Déterminer la f.é.m. E et la résistance interne r à partir d'une caractéristique",
+            "Calculer le courant de court-circuit I_cc = E/r",
+            "Décrire le modèle de Thévenin d'un générateur réel",
+            "Déterminer les caractéristiques d'une association de générateurs en série et en parallèle"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.recepteur-electrique",
+      "ordreChapitre": 18,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Récepteur",
+      "competenceChapitre": "Distinguer récepteurs passifs et actifs, exploiter la caractéristique d'un récepteur et modéliser son fonctionnement (f.c.é.m., résistance interne).",
+      "exercicesChapitre": "QCM sur les symboles normalisés des récepteurs (résistor, lampe, moteur, électrolyseur) ; identification de récepteurs passifs/actifs ; exploitation de la caractéristique U = RI pour un récepteur passif ; exploitation de la caractéristique U = E' + r'I pour un récepteur actif ; détermination graphique de E' et r' ; exercices numériques sur des moteurs et électrolyseurs ; questions de cours sur la conversion d'énergie.",
+      "lessons": [
+        {
+          "idLesson": "physique.recepteur-electrique.l020",
+          "ordreLesson": 19,
+          "titreLesson": "Schéma normalisé d'un récepteur - Caractéristiques des dipôles récepteur",
+          "objectifsLesson": [
+            "Distinguer un récepteur passif (résistor, lampe) d'un récepteur actif (moteur, électrolyseur)",
+            "Représenter les symboles normalisés des différents récepteurs",
+            "Écrire et exploiter la loi d'Ohm U = RI pour un récepteur passif",
+            "Écrire et exploiter la caractéristique U = E' + r'I pour un récepteur actif",
+            "Déterminer la f.c.é.m. E' et la résistance interne r' à partir d'une caractéristique",
+            "Expliquer la conversion d'énergie dans un récepteur actif"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.point-fonctionnement",
+      "ordreChapitre": 19,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Point de fonctionnement",
+      "competenceChapitre": "Déterminer le point de fonctionnement d'un circuit (couple I_p, U_p) par méthode graphique et analytique, et l'exploiter pour un résistor, une diode ou un transistor.",
+      "exercicesChapitre": "Détermination graphique du point de fonctionnement par intersection des caractéristiques U = f(I) du générateur et du récepteur ; résolution analytique du système U = E − rI et U = E' + r'I (loi de Pouillet) ; exercices avec résistor (U = RI), diode et transistor ; lecture de coordonnées sur un graphique ; détermination de la puissance dissipée au point de fonctionnement ; problèmes de choix de générateur pour un récepteur donné.",
+      "lessons": [
+        {
+          "idLesson": "physique.point-fonctionnement.l021",
+          "ordreLesson": 20,
+          "titreLesson": "Exploitation de la caractéristique d'un résistor - Exploitation de la caractéristique d'une diode - Exploitation de la caractéristique d'un transistor",
+          "objectifsLesson": [
+            "Définir le point de fonctionnement et l'identifier comme l'intersection des caractéristiques",
+            "Déterminer graphiquement le point de fonctionnement (I_p, U_p)",
+            "Déterminer analytiquement le point de fonctionnement en résolvant le système d'équations",
+            "Appliquer la loi de Pouillet pour un circuit série",
+            "Exploiter la caractéristique d'un résistor, d'une diode et d'un transistor",
+            "Calculer la puissance dissipée au point de fonctionnement"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.flux-magnetique",
+      "ordreChapitre": 20,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Le flux magnétique",
+      "competenceChapitre": "Décrire le champ magnétique, le représenter et calculer le flux magnétique à travers une surface.",
+      "exercicesChapitre": "QCM sur les grandeurs vectorielles, le tesla et les lignes de champ ; détermination du sens du champ magnétique (règle de la main droite, tire-bouchon d'Ampère) ; calcul du flux Φ = B·S·cos(θ) et Φ = N·B·S·cos(θ) ; conversion et utilisation du Weber ; exercices sur l'orientation de la normale et l'angle θ ; calcul de variation de flux ΔΦ ; schémas de lignes de champ pour un aimant droit et un conducteur.",
+      "lessons": [
+        {
+          "idLesson": "physique.flux-magnetique.l022",
+          "ordreLesson": 21,
+          "titreLesson": "Le champ magnétique - Le flux magnétique",
+          "objectifsLesson": [
+            "Définir le champ magnétique comme grandeur vectorielle et donner son unité (Tesla)",
+            "Représenter les lignes de champ d'un aimant droit et d'un conducteur parcouru par un courant",
+            "Déterminer le sens du champ magnétique par la règle de la main droite ou du tire-bouchon d'Ampère",
+            "Définir le flux magnétique et donner son unité (Weber)",
+            "Calculer le flux Φ = N·B·S·cos(θ)",
+            "Calculer une variation de flux ΔΦ"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.induction-electromagnetique",
+      "ordreChapitre": 21,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Phénomènes d'induction",
+      "competenceChapitre": "Expliquer le phénomène d'induction électromagnétique, appliquer la loi de Faraday et la loi de Lenz, et décrire l'auto-induction d'une bobine.",
+      "exercicesChapitre": "QCM sur l'inducteur, l'induit, la f.é.m. induite ; calcul de la f.é.m. induite moyenne |e| = |ΔΦ|/Δt ; application de la loi de Lenz pour déterminer le sens du courant induit ; exercices avec approche/éloignement d'un aimant d'une bobine ; calcul de l'inductance L et de la f.é.m. d'auto-induction e = −L·Δi/Δt ; expression de la tension aux bornes d'une bobine U = r·i + L·di/dt ; exercices numériques.",
+      "lessons": [
+        {
+          "idLesson": "physique.induction-electromagnetique.l023",
+          "ordreLesson": 22,
+          "titreLesson": "Induction électromagnétique - Phénomène d'auto-induction",
+          "objectifsLesson": [
+            "Décrire le phénomène d'induction électromagnétique (variation de flux → f.é.m. induite → courant induit)",
+            "Distinguer l'inducteur et l'induit",
+            "Énoncer et appliquer la loi de Faraday e = −ΔΦ/Δt",
+            "Énoncer et appliquer la loi de Lenz pour déterminer le sens du courant induit",
+            "Définir l'inductance L d'une bobine et son unité (Henry)",
+            "Calculer la f.é.m. d'auto-induction e = −L·Δi/Δt",
+            "Écrire la tension aux bornes d'une bobine U = r·i + L·di/dt"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.generateurs-electromagnetiques",
+      "ordreChapitre": 22,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Fonctionnement des générateurs électromagnétiques",
+      "competenceChapitre": "Décrire le principe de fonctionnement d'un alternateur et expliquer comment il produit un courant alternatif à partir d'énergie mécanique.",
+      "exercicesChapitre": "QCM sur la constitution de l'alternateur (rotor inducteur, stator induit) ; explication du principe (rotation → variation de flux → f.é.m. alternative) ; identification de dispositifs produisant un courant alternatif (alternateur, dynamo) ; exercices sur les applications (automobile, vélo, centrales hydroélectriques) ; questions de cours sur la conversion d'énergie mécanique en énergie électrique.",
+      "lessons": [
+        {
+          "idLesson": "physique.generateurs-electromagnetiques.l024",
+          "ordreLesson": 23,
+          "titreLesson": "Dispositif pouvant produire un courant alternatif - Principe de fonctionnement d'un alternateur - Exemples d'un alternateur",
+          "objectifsLesson": [
+            "Identifier les dispositifs produisant un courant alternatif (alternateur, dynamo)",
+            "Décrire la constitution d'un alternateur (rotor, stator)",
+            "Expliquer le rôle de l'inducteur et de l'induit dans l'alternateur",
+            "Expliquer le principe de fonctionnement : rotation → variation de flux → f.é.m. induite alternative",
+            "Citer des exemples d'applications d'alternateurs (automobile, vélo, centrales hydroélectriques)",
+            "Relier le fonctionnement de l'alternateur à la conversion d'énergie mécanique en énergie électrique"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.energie-puissance-electrique",
+      "ordreChapitre": 23,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Énergie et puissance électrique",
+      "competenceChapitre": "Calculer la puissance et l'énergie électrique, quantifier les pertes par effet Joule et évaluer le rendement d'un générateur, d'un récepteur ou d'une chaîne énergétique.",
+      "exercicesChapitre": "Calcul de P = U·I en continu et P = U·I·cos(φ) en alternatif ; calcul de W = P·t = U·I·t et conversion en kWh ; calcul de l'effet Joule W_J = R·I²·t et P_J = R·I² ; bilans énergétiques de générateurs (P_totale = E·I, P_utile = U·I, P_J = r·I², η = U/E) et de récepteurs actifs (P_reçue = U·I, P_u = E'·I, P_J = r'·I², η = E'/U) ; calcul du rendement d'une chaîne énergétique η = P_utile/P_reçue ; vérification de l'équation P_engendrée = P_utile + P_pertes ; exercices complets avec schéma de circuit et loi de Pouillet.",
+      "lessons": [
+        {
+          "idLesson": "physique.energie-puissance-electrique.l025",
+          "ordreLesson": 24,
+          "titreLesson": "Bilan énergétique et rendement d'un générateur - Bilan énergétique et rendement d'un récepteur - Rendement d'une chaîne énergétique",
+          "objectifsLesson": [
+            "Calculer la puissance électrique en courant continu et alternatif",
+            "Calculer l'énergie électrique consommée et convertir en kilowattheures",
+            "Calculer l'énergie et la puissance dissipées par effet Joule",
+            "Établir le bilan énergétique d'un générateur et calculer son rendement η = U/E",
+            "Établir le bilan énergétique d'un récepteur actif et calculer son rendement η = E'/U",
+            "Calculer le rendement d'une chaîne énergétique",
+            "Vérifier la conservation de l'énergie P_engendrée = P_utile + P_pertes"
+          ]
+        },
+        {
+          "idLesson": "physique.energie-puissance-electrique.l026",
+          "ordreLesson": 25,
+          "titreLesson": "Bilan énergétique et rendement d'un générateur - Bilan énergétique et rendement d'un récepteur - Rendement d'une chaîne énergétique",
+          "objectifsLesson": [
+            "Consolider la méthode de résolution d'un problème de bilan énergétique",
+            "Calculer l'intensité par la loi de Pouillet I = (ΣE − ΣE')/ΣR",
+            "Calculer la puissance engendrée, la puissance utile et les pertes",
+            "Calculer le rendement d'un générateur, d'un récepteur et d'une chaîne énergétique",
+            "Vérifier l'équation de conservation de l'énergie à l'échelle d'un circuit"
+          ]
+        }
+      ]
+    }
+  ]
+}

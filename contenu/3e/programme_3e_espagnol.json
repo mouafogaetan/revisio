@@ -1,0 +1,224 @@
+{
+  "idClasse": "3eme",
+  "labelClasse": "Troisième",
+  "idMatiere": "espagnol",
+  "labelMatiere": "Espagnol",
+  "iconMatiere": "translate",
+  "chapitres": [
+    {
+      "idChapitre": "espagnol.vie-familiale-et-integration-sociale-3e",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Vie familiale et intégration sociale",
+      "competenceChapitre": "Communiquer en famille, à l'école et dans la société.",
+      "exercicesChapitre": "Compréhension de textes ; exercices de grammaire et de conjugaison ; dialogues ; expression écrite.",
+      "lessons": [
+        {
+          "idLesson": "espagnol.vie-familiale-et-integration-sociale-3e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Arbre généalogique : présentation de la famille à un proche ou à une tierce personne",
+          "objectifsLesson": [
+            "Présenter sa famille",
+            "Réviser l'alphabet, les voyelles, les consonnes, les syllabes et les diphtongues",
+            "Placer l'accent tonique"
+          ]
+        },
+        {
+          "idLesson": "espagnol.vie-familiale-et-integration-sociale-3e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Types de phrases, présentatifs, tutoiement et vouvoiement",
+          "objectifsLesson": [
+            "Explication d'un texte au choix de l'enseignant",
+            "Utiliser les types de phrases et les présentatifs",
+            "Distinguer tutoiement et vouvoiement",
+            "Conjuguer ser, estar, gustar, tener, querer et trabajar au présent"
+          ]
+        },
+        {
+          "idLesson": "espagnol.vie-familiale-et-integration-sociale-3e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Célébration d'une fête en famille et entre amis",
+          "objectifsLesson": [
+            "Explication d'un texte au choix de l'enseignant",
+            "Employer les connecteurs et les prépositions a, de, en, por, para",
+            "Conjuguer les verbes liés à la fête au présent et au passé simple"
+          ]
+        },
+        {
+          "idLesson": "espagnol.vie-familiale-et-integration-sociale-3e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Contacts dans la rue, participation à la vie en milieu scolaire",
+          "objectifsLesson": [
+            "Explication d'un texte au choix de l'enseignant",
+            "Employer les adverbes de lieu, le genre et le nombre",
+            "Conjuguer estar, tener et hablar au présent"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "espagnol.environnement-sante-et-bien-etre-3e",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Environnement, santé et bien-être",
+      "competenceChapitre": "Communiquer sur la santé, l'hygiène de vie et l'environnement.",
+      "exercicesChapitre": "Compréhension de textes ; exercices de grammaire et de conjugaison ; dialogues ; expression écrite.",
+      "lessons": [
+        {
+          "idLesson": "espagnol.environnement-sante-et-bien-etre-3e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Consultations médicales",
+          "objectifsLesson": [
+            "Explication d'un texte au choix de l'enseignant",
+            "Utiliser le superlatif absolu et les formules de courtoisie",
+            "Conjuguer doler"
+          ]
+        },
+        {
+          "idLesson": "espagnol.environnement-sante-et-bien-etre-3e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Hygiène de vie, alimentation, santé et sport",
+          "objectifsLesson": [
+            "Explication d'un texte au choix de l'enseignant",
+            "Employer bastante, muy, mucho, demasiado et poco",
+            "Utiliser le subjonctif et l'impératif"
+          ]
+        },
+        {
+          "idLesson": "espagnol.environnement-sante-et-bien-etre-3e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Préservation de l'environnement et gestion des ordures ménagères",
+          "objectifsLesson": [
+            "Explication d'un texte au choix de l'enseignant",
+            "Exprimer la durée, la progression et la continuité",
+            "Utiliser le subjonctif et le futur simple"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "espagnol.vie-citoyenne-et-ouverture-au-monde-3e",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Vie citoyenne et ouverture au monde",
+      "competenceChapitre": "Communiquer sur la citoyenneté, les relations et les cultures.",
+      "exercicesChapitre": "Compréhension de textes ; exercices de grammaire et de conjugaison ; dialogues ; expression écrite.",
+      "lessons": [
+        {
+          "idLesson": "espagnol.vie-citoyenne-et-ouverture-au-monde-3e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Respect des emblèmes et vivre ensemble (convivencia)",
+          "objectifsLesson": [
+            "Explication d'un texte au choix de l'enseignant",
+            "Employer les adjectifs appréciatifs",
+            "Utiliser le passé simple et l'imparfait"
+          ]
+        },
+        {
+          "idLesson": "espagnol.vie-citoyenne-et-ouverture-au-monde-3e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Construire et entretenir les relations (relacionarse)",
+          "objectifsLesson": [
+            "Explication d'un texte au choix de l'enseignant",
+            "Exprimer l'habitude",
+            "Conjuguer les verbes affectifs au présent"
+          ]
+        },
+        {
+          "idLesson": "espagnol.vie-citoyenne-et-ouverture-au-monde-3e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Découverte du Cameroun et de l'Espagne à travers leurs cultures",
+          "objectifsLesson": [
+            "Explication d'un texte au choix de l'enseignant",
+            "Employer les prépositions",
+            "Conjuguer le futur simple des verbes réguliers et irréguliers"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "espagnol.activites-economiques-et-monde-du-travail-3e",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Activités économiques et monde du travail",
+      "competenceChapitre": "Communiquer sur les achats, le budget et le tourisme.",
+      "exercicesChapitre": "Compréhension de textes ; exercices de grammaire et de conjugaison ; dialogues ; expression écrite.",
+      "lessons": [
+        {
+          "idLesson": "espagnol.activites-economiques-et-monde-du-travail-3e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Achat dans les magasins et les supermarchés",
+          "objectifsLesson": [
+            "Explication d'un texte au choix de l'enseignant",
+            "Utiliser la phrase exclamative et les numéraux",
+            "Former le gérondif"
+          ]
+        },
+        {
+          "idLesson": "espagnol.activites-economiques-et-monde-du-travail-3e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Gestion du budget familial",
+          "objectifsLesson": [
+            "Explication d'un texte au choix de l'enseignant",
+            "Exprimer l'aspect, la négation et la restriction",
+            "Utiliser l'impératif affirmatif et négatif",
+            "Réviser le passé composé"
+          ]
+        },
+        {
+          "idLesson": "espagnol.activites-economiques-et-monde-du-travail-3e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Tourisme",
+          "objectifsLesson": [
+            "Explication d'un texte au choix de l'enseignant",
+            "Employer les adverbes de lieu et ir a, llegar a, venir de, salir de, estar en, acabar de",
+            "Utiliser le présent du subjonctif"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "espagnol.mass-media-et-communication-3e",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Mass média et communication",
+      "competenceChapitre": "Communiquer sur les médias et donner son opinion.",
+      "exercicesChapitre": "Compréhension de textes ; exercices de grammaire et de conjugaison ; dialogues ; expression écrite.",
+      "lessons": [
+        {
+          "idLesson": "espagnol.mass-media-et-communication-3e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "L'impact des jeux vidéo et des séries sur les jeunes",
+          "objectifsLesson": [
+            "Explication d'un texte au choix de l'enseignant",
+            "Exprimer la condition réalisable",
+            "Former et employer les adverbes de manière",
+            "Utiliser le futur et le conditionnel"
+          ]
+        },
+        {
+          "idLesson": "espagnol.mass-media-et-communication-3e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Utilisation responsable des mass médias",
+          "objectifsLesson": [
+            "Explication d'un texte au choix de l'enseignant",
+            "Exprimer la prohibition",
+            "Employer por, no, tan... como et tanto... como",
+            "Conjuguer crear, subir, descargar, abrir, cerrar, consultar et compartir au présent, au futur et au passé simple"
+          ]
+        },
+        {
+          "idLesson": "espagnol.mass-media-et-communication-3e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Utilisation responsable des mass médias : donner son opinion",
+          "objectifsLesson": [
+            "Explication d'un texte au choix de l'enseignant",
+            "Donner et défendre son point de vue",
+            "Employer les connecteurs énumératifs et temporaux",
+            "Utiliser creer que, pensar, dudar et estar de acuerdo con au présent"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,472 @@
+{
+  "idClasse": "tle-c",
+  "labelClasse": "Terminale C",
+  "idMatiere": "philo",
+  "labelMatiere": "Philosophie",
+  "iconMatiere": "psychology",
+  "chapitres": [
+    {
+      "idChapitre": "philo.la-philosophie-africaine-tle",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "La philosophie africaine",
+      "competenceChapitre": "Situer les débats et les enjeux de la philosophie africaine.",
+      "exercicesChapitre": "Questions de cours ; analyse de textes d'auteurs africains ; débats ; dissertation.",
+      "lessons": [
+        {
+          "idLesson": "philo.la-philosophie-africaine-tle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Histoire et tendances de la philosophie africaine",
+          "objectifsLesson": [
+            "Retracer l'histoire de la philosophie africaine, depuis la sagesse de l'Égypte pharaonique (Maât)",
+            "Distinguer les principales tendances (ethnophilosophie, courant critique, courant politique, herméneutique)",
+            "Discuter la question de l'existence d'une philosophie africaine",
+            "Auteurs de référence : Tempels, Hountondji, Towa, Cheikh Anta Diop"
+          ]
+        },
+        {
+          "idLesson": "philo.la-philosophie-africaine-tle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Des nouvelles thématiques : le vivre-ensemble, la gouvernance",
+          "objectifsLesson": [
+            "Définir le vivre-ensemble et la gouvernance",
+            "Identifier les conditions de la coexistence pacifique dans la diversité",
+            "Analyser les exigences de la bonne gouvernance en Afrique",
+            "Auteurs de référence : Njoh-Mouelle, Mbembe, Eboussi Boulaga"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.methodologie-de-la-dissertation-philosophique-tle",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Consolidation des acquis de la méthodologie de la dissertation philosophique",
+      "competenceChapitre": "Rédiger une dissertation philosophique rigoureuse.",
+      "exercicesChapitre": "Analyse de sujets ; rédaction d'introductions, de parties et de conclusions ; choix de citations ; dissertation complète.",
+      "lessons": [
+        {
+          "idLesson": "philo.methodologie-de-la-dissertation-philosophique-tle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Rappel des principes et des exigences méthodologiques de la dissertation philosophique",
+          "objectifsLesson": [
+            "Présenter la dissertation comme un exercice de réflexion personnelle et argumentée",
+            "Analyser un sujet et le problématiser",
+            "Élaborer un plan cohérent"
+          ]
+        },
+        {
+          "idLesson": "philo.methodologie-de-la-dissertation-philosophique-tle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "TP de consolidation sur l'introduction, le développement, la conclusion et les citations",
+          "objectifsLesson": [
+            "Rédiger une introduction (amorce, problème, problématique, annonce du plan)",
+            "Construire la thèse, l'antithèse et la synthèse avec des transitions",
+            "Rédiger une conclusion (bilan, réponse au problème, ouverture)",
+            "Appliquer les règles de choix et d'utilisation des citations"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.methodologie-de-l-exercice-sur-texte-tle",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Consolidation des acquis de la méthodologie de l'exercice sur texte",
+      "competenceChapitre": "Analyser et discuter un texte philosophique.",
+      "exercicesChapitre": "Lecture de textes ; identification du thème, du problème et de la thèse ; réponses aux questions ; essai personnel.",
+      "lessons": [
+        {
+          "idLesson": "philo.methodologie-de-l-exercice-sur-texte-tle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Rappel des principes et des exigences méthodologiques de l'exercice sur texte philosophique",
+          "objectifsLesson": [
+            "Présenter les étapes de l'exercice sur texte",
+            "Identifier le thème, le problème et la thèse",
+            "Dégager la structure logique de l'argumentation"
+          ]
+        },
+        {
+          "idLesson": "philo.methodologie-de-l-exercice-sur-texte-tle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Travaux pratiques de consolidation sur les techniques de réponse aux questions",
+          "objectifsLesson": [
+            "Répondre avec précision aux questions de compréhension",
+            "Définir les concepts en contexte",
+            "Rédiger un essai personnel argumenté"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.la-conscience-et-l-inconscient-tle",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 1,
+      "titreChapitre": "La conscience et l'inconscient",
+      "competenceChapitre": "Analyser la part de la conscience et de l'inconscient dans la conduite humaine.",
+      "exercicesChapitre": "Définitions ; explication de textes ; débats ; dissertation.",
+      "lessons": [
+        {
+          "idLesson": "philo.la-conscience-et-l-inconscient-tle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Nature, valeur et limites de la conscience",
+          "objectifsLesson": [
+            "Définir la conscience et distinguer ses formes (spontanée, réfléchie, morale)",
+            "Montrer sa valeur dans la connaissance de soi et l'action",
+            "Analyser ses limites",
+            "Auteurs de référence : Descartes, Kant, Husserl, Bergson"
+          ]
+        },
+        {
+          "idLesson": "philo.la-conscience-et-l-inconscient-tle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "L'inconscient, valeur et limites de la psychanalyse",
+          "objectifsLesson": [
+            "Définir l'inconscient et ses manifestations (rêves, lapsus, actes manqués)",
+            "Expliquer l'apport de la psychanalyse",
+            "Discuter les critiques de la psychanalyse",
+            "Auteurs de référence : Freud, Alain, Sartre, Popper"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.autrui-et-la-morale-tle",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Autrui et la morale",
+      "competenceChapitre": "Réfléchir sur les fondements moraux des rapports avec autrui.",
+      "exercicesChapitre": "Définitions ; comparaison de doctrines morales ; analyse de situations ; explication de textes ; dissertation.",
+      "lessons": [
+        {
+          "idLesson": "philo.autrui-et-la-morale-tle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Le problème de la connaissance d'autrui",
+          "objectifsLesson": [
+            "Définir autrui",
+            "Analyser les obstacles à sa connaissance (solipsisme, intériorité)",
+            "Examiner les voies d'accès à autrui (analogie, sympathie, communication)",
+            "Auteurs de référence : Descartes, Husserl, Scheler, Sartre"
+          ]
+        },
+        {
+          "idLesson": "philo.autrui-et-la-morale-tle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La morale : définition et quelques conceptions morales",
+          "objectifsLesson": [
+            "Définir la morale et la distinguer de l'éthique",
+            "Comparer les morales de l'intérêt (épicurisme, eudémonisme, utilitarisme)",
+            "Expliquer la morale du sentiment",
+            "Expliquer la morale du devoir",
+            "Auteurs de référence : Épicure, Aristote, Bentham, Mill, Rousseau, Kant"
+          ]
+        },
+        {
+          "idLesson": "philo.autrui-et-la-morale-tle.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les rapports avec autrui et la finalité de la morale",
+          "objectifsLesson": [
+            "Analyser les formes de relation à autrui (conflit, amitié, amour, solidarité)",
+            "Montrer l'importance du respect de la personne",
+            "Dégager la finalité de la morale",
+            "Auteurs de référence : Hegel, Sartre, Lévinas, Kant"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.le-droit-et-la-justice-tle",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Le droit et la justice",
+      "competenceChapitre": "Examiner les rapports entre le droit et la justice.",
+      "exercicesChapitre": "Définitions ; analyse de cas ; explication de textes ; débats ; dissertation.",
+      "lessons": [
+        {
+          "idLesson": "philo.le-droit-et-la-justice-tle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Définition des concepts de droit et de justice",
+          "objectifsLesson": [
+            "Définir le droit et la justice",
+            "Distinguer le droit et le fait, le légal et le légitime",
+            "Auteurs de référence : Aristote, Rousseau"
+          ]
+        },
+        {
+          "idLesson": "philo.le-droit-et-la-justice-tle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Fondements du droit (droit positif et justice)",
+          "objectifsLesson": [
+            "Distinguer droit naturel et droit positif",
+            "Analyser les fondements du droit",
+            "Discuter la conformité du droit positif à la justice",
+            "Auteurs de référence : Hobbes, Rousseau, Kelsen"
+          ]
+        },
+        {
+          "idLesson": "philo.le-droit-et-la-justice-tle.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Des différentes formes de justice à la justice comme valeur",
+          "objectifsLesson": [
+            "Distinguer justice commutative, distributive et sociale",
+            "Distinguer égalité et équité",
+            "Montrer que la justice est une valeur et un idéal",
+            "Auteurs de référence : Platon, Aristote, Rawls"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.l-etat-et-le-pouvoir-tle",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 2,
+      "titreChapitre": "L'État et le pouvoir",
+      "competenceChapitre": "Analyser la nature, les formes et la finalité du pouvoir politique.",
+      "exercicesChapitre": "Définitions ; tableaux comparatifs ; explication de textes ; débats ; dissertation.",
+      "lessons": [
+        {
+          "idLesson": "philo.l-etat-et-le-pouvoir-tle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Définition et fondement de l'État",
+          "objectifsLesson": [
+            "Définir l'État et le distinguer de la nation et du gouvernement",
+            "Analyser les théories de son fondement, dont le contrat social",
+            "Auteurs de référence : Aristote, Hobbes, Locke, Rousseau"
+          ]
+        },
+        {
+          "idLesson": "philo.l-etat-et-le-pouvoir-tle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les formes de gouvernements",
+          "objectifsLesson": [
+            "Identifier les formes de gouvernements (monarchie, aristocratie, démocratie, dictature)",
+            "Comparer leurs avantages et leurs limites",
+            "Auteurs de référence : Platon, Aristote, Montesquieu"
+          ]
+        },
+        {
+          "idLesson": "philo.l-etat-et-le-pouvoir-tle.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Rôle et finalité de l'État",
+          "objectifsLesson": [
+            "Déterminer les fonctions de l'État",
+            "Examiner les rapports entre l'État et la liberté",
+            "Discuter les critiques de l'État",
+            "Auteurs de référence : Spinoza, Hegel, Marx, Bakounine"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.la-liberte-et-la-responsabilite-tle",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 2,
+      "titreChapitre": "La liberté et la responsabilité",
+      "competenceChapitre": "Réfléchir sur la liberté humaine et les responsabilités qu'elle implique.",
+      "exercicesChapitre": "Définitions ; analyse de situations ; explication de textes ; dissertation.",
+      "lessons": [
+        {
+          "idLesson": "philo.la-liberte-et-la-responsabilite-tle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Définition des concepts de liberté et de responsabilité",
+          "objectifsLesson": [
+            "Définir la liberté et la responsabilité",
+            "Distinguer libre arbitre et déterminisme",
+            "Distinguer responsabilité morale et juridique",
+            "Auteurs de référence : Descartes, Spinoza, Kant"
+          ]
+        },
+        {
+          "idLesson": "philo.la-liberte-et-la-responsabilite-tle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La liberté comme fondement de la responsabilité",
+          "objectifsLesson": [
+            "Montrer que la responsabilité suppose la liberté",
+            "Analyser les conditions et les limites de la responsabilité",
+            "Discuter l'idée d'une responsabilité envers les générations futures",
+            "Auteurs de référence : Sartre, Jonas"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.panafricanisme-et-developpement-de-l-afrique-tle",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Panafricanisme et développement de l'Afrique",
+      "competenceChapitre": "Évaluer le panafricanisme comme philosophie du développement de l'Afrique.",
+      "exercicesChapitre": "Définitions ; analyse de documents ; exposés ; débats ; dissertation.",
+      "lessons": [
+        {
+          "idLesson": "philo.panafricanisme-et-developpement-de-l-afrique-tle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Définition des concepts : développement et sous-développement",
+          "objectifsLesson": [
+            "Définir le développement et le sous-développement",
+            "Distinguer croissance et développement",
+            "Identifier les causes du sous-développement",
+            "Auteurs de référence : Njoh-Mouelle, Rodney, Amartya Sen"
+          ]
+        },
+        {
+          "idLesson": "philo.panafricanisme-et-developpement-de-l-afrique-tle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Historique, objectifs et difficultés du panafricanisme comme philosophie du développement de l'Afrique",
+          "objectifsLesson": [
+            "Retracer l'histoire du panafricanisme",
+            "Présenter ses objectifs",
+            "Analyser ses difficultés et ses perspectives",
+            "Auteurs de référence : Du Bois, Garvey, Nkrumah, Towa"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.la-science-tle",
+      "ordreChapitre": 10,
+      "trimestreChapitre": 2,
+      "titreChapitre": "La science",
+      "competenceChapitre": "Apprécier la nature, les conditions et la valeur de la connaissance scientifique.",
+      "exercicesChapitre": "Définitions ; classification des sciences ; explication de textes ; débats ; dissertation.",
+      "lessons": [
+        {
+          "idLesson": "philo.la-science-tle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Nature de la science et différents types de science",
+          "objectifsLesson": [
+            "Définir la science",
+            "Distinguer les mathématiques, les sciences de la matière et les sciences humaines",
+            "Comparer leurs objets et leurs méthodes",
+            "Auteurs de référence : Comte, Claude Bernard, Dilthey"
+          ]
+        },
+        {
+          "idLesson": "philo.la-science-tle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les conditions d'émergence de l'esprit scientifique et les obstacles épistémologiques",
+          "objectifsLesson": [
+            "Décrire les conditions d'émergence de l'esprit scientifique",
+            "Identifier les obstacles épistémologiques",
+            "Expliquer la rupture épistémologique",
+            "Auteurs de référence : Bachelard, Comte"
+          ]
+        },
+        {
+          "idLesson": "philo.la-science-tle.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La valeur de la science",
+          "objectifsLesson": [
+            "Montrer les apports théoriques et pratiques de la science",
+            "Analyser ses limites et ses dangers",
+            "Justifier la nécessité d'une réflexion éthique",
+            "Auteurs de référence : Descartes, Poincaré, Popper, Jonas"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.l-existence-et-la-mort-tle",
+      "ordreChapitre": 11,
+      "trimestreChapitre": 2,
+      "titreChapitre": "L'existence et la mort",
+      "competenceChapitre": "Réfléchir sur le sens de l'existence humaine face à la mort.",
+      "exercicesChapitre": "Définitions ; explication de textes ; débats ; dissertation.",
+      "lessons": [
+        {
+          "idLesson": "philo.l-existence-et-la-mort-tle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Définition des concepts d'existence et de mort",
+          "objectifsLesson": [
+            "Définir l'existence et la mort",
+            "Distinguer exister et vivre",
+            "Analyser la conscience de la mort chez l'homme",
+            "Auteurs de référence : Épicure, Heidegger"
+          ]
+        },
+        {
+          "idLesson": "philo.l-existence-et-la-mort-tle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Le sens de l'existence humaine",
+          "objectifsLesson": [
+            "Examiner si l'existence a un sens",
+            "Comparer les réponses religieuses, existentialistes et de l'absurde",
+            "Auteurs de référence : Pascal, Kierkegaard, Sartre, Camus"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.dieu-et-la-religion-tle",
+      "ordreChapitre": 12,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Dieu et la religion",
+      "competenceChapitre": "Examiner de façon critique les questions relatives à Dieu et à la religion.",
+      "exercicesChapitre": "Définitions ; analyse d'arguments ; explication de textes ; débats ; dissertation.",
+      "lessons": [
+        {
+          "idLesson": "philo.dieu-et-la-religion-tle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "L'origine du sentiment religieux et les différentes conceptions de Dieu",
+          "objectifsLesson": [
+            "Analyser les origines du sentiment religieux",
+            "Distinguer théisme, déisme, panthéisme, athéisme et agnosticisme",
+            "Auteurs de référence : Feuerbach, Durkheim, Freud, Spinoza"
+          ]
+        },
+        {
+          "idLesson": "philo.dieu-et-la-religion-tle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "L'existence de Dieu et la valeur de la religion",
+          "objectifsLesson": [
+            "Examiner les preuves de l'existence de Dieu et leurs critiques",
+            "Évaluer les apports et les dérives de la religion",
+            "Auteurs de référence : Anselme, Thomas d'Aquin, Kant, Marx, Nietzsche, Bergson"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "philo.logique-argumentation-et-demonstration-tle",
+      "ordreChapitre": 13,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Logique, argumentation et démonstration",
+      "competenceChapitre": "Construire un raisonnement valide, argumenter et démontrer.",
+      "exercicesChapitre": "Exercices sur les concepts, jugements et syllogismes ; détection de sophismes ; construction d'arguments et de démonstrations.",
+      "lessons": [
+        {
+          "idLesson": "philo.logique-argumentation-et-demonstration-tle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les opérations logiques fondamentales",
+          "objectifsLesson": [
+            "Définir le concept (compréhension et extension), le jugement et le raisonnement",
+            "Énoncer les principes logiques (identité, non-contradiction, tiers exclu)",
+            "Distinguer déduction, induction et analogie",
+            "Auteurs de référence : Aristote, Port-Royal, Bacon"
+          ]
+        },
+        {
+          "idLesson": "philo.logique-argumentation-et-demonstration-tle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "L'argumentation",
+          "objectifsLesson": [
+            "Définir l'argumentation et ses éléments",
+            "Distinguer convaincre et persuader",
+            "Reconnaître les sophismes et les paralogismes",
+            "Auteurs de référence : Aristote, Perelman"
+          ]
+        },
+        {
+          "idLesson": "philo.logique-argumentation-et-demonstration-tle.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La démonstration",
+          "objectifsLesson": [
+            "Définir la démonstration",
+            "Identifier ses éléments (axiomes, postulats, définitions)",
+            "Distinguer démonstration, argumentation et preuve expérimentale",
+            "Auteurs de référence : Aristote, Descartes, Pascal"
+          ]
+        }
+      ]
+    }
+  ]
+}

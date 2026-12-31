@@ -1,0 +1,145 @@
+{
+  "idClasse": "5e",
+  "labelClasse": "Cinquième",
+  "idMatiere": "ecm",
+  "labelMatiere": "Éducation Civique et Morale",
+  "iconMatiere": "public",
+  "chapitres": [
+    {
+      "idChapitre": "ecm.module-i-la-promotion-de-l-integration-nationale-5e",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Module i : la promotion de l'intégration nationale",
+      "competenceChapitre": "L'élève est capable de promouvoir l'intégration nationale en identifiant ses manifestations, ses entraves et les mécanismes de protection des minorités.",
+      "exercicesChapitre": "Exercices d'application sur : Les manifestations de l'intégration nationale au Cameroun ; Les entraves à l'intégration nationale ; La protection des minorités.",
+      "lessons": [
+        {
+          "idLesson": "ecm.module-i-la-promotion-de-l-integration-nationale-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les manifestations de l'intégration nationale au Cameroun",
+          "objectifsLesson": [
+            "Définir l'intégration nationale.",
+            "Identifier les manifestations de l'intégration (mariages inter-ethniques, brassage culturel, unité nationale).",
+            "Citer les différentes tribus et composantes de la population camerounaise."
+          ]
+        },
+        {
+          "idLesson": "ecm.module-i-la-promotion-de-l-integration-nationale-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les entraves à l'intégration nationale",
+          "objectifsLesson": [
+            "Définir les notions de favoritisme, de népotisme et de discrimination.",
+            "Identifier les obstacles à l'intégration (ethnocentrisme, régionalisme, analphabétisme).",
+            "Analyser les conséquences des entraves sur la cohésion sociale."
+          ]
+        },
+        {
+          "idLesson": "ecm.module-i-la-promotion-de-l-integration-nationale-5e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La protection des minorités",
+          "objectifsLesson": [
+            "Définir la notion de minorité.",
+            "Présenter les principales minorités du Cameroun (Pygmées, Bororos, Mbororos).",
+            "Expliquer les dispositifs de protection et d'intégration des minorités."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "ecm.module-ii-les-lieux-d-integration-nationale-5e",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Module ii : les lieux d'intégration nationale",
+      "competenceChapitre": "L'élève est capable de décrire l'organisation et le rôle des différents lieux d'intégration que sont le village, la commune et la région.",
+      "exercicesChapitre": "Exercices d'application sur : Le village ; La commune ; La région.",
+      "lessons": [
+        {
+          "idLesson": "ecm.module-ii-les-lieux-d-integration-nationale-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Le village",
+          "objectifsLesson": [
+            "Définir le village comme espace de vie et d'intégration.",
+            "Identifier l'organisation du village (chefferie, clans, quartiers).",
+            "Présenter le rôle du chef de village (justice traditionnelle, lien avec l'administration).",
+            "Distinguer le patrimoine culturel (langue, religion, traditions) du patrimoine matériel (terres, palais royal)."
+          ]
+        },
+        {
+          "idLesson": "ecm.module-ii-les-lieux-d-integration-nationale-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La commune",
+          "objectifsLesson": [
+            "Définir la commune comme collectivité territoriale décentralisée de base.",
+            "Présenter l'organisation de la commune (Maire, Conseil Municipal).",
+            "Expliquer les attributions du Maire (état-civil, police municipale, budget communal).",
+            "Décrire le rôle du Conseil Municipal (vote du budget, approbation des comptes)."
+          ]
+        },
+        {
+          "idLesson": "ecm.module-ii-les-lieux-d-integration-nationale-5e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La région",
+          "objectifsLesson": [
+            "Situer les 10 régions du Cameroun sur une carte.",
+            "Présenter l'organisation de la région (Gouverneur, Conseil Régional).",
+            "Décrire les attributions du Gouverneur et du Conseil Régional.",
+            "Identifier le patrimoine régional et les spécificités culturelles."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "ecm.module-iii-les-unites-administratives-5e",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Module iii : les unités administratives",
+      "competenceChapitre": "L'élève est capable d'expliquer la hiérarchie et le rôle des différentes unités administratives du Cameroun.",
+      "exercicesChapitre": "Exercices d'application sur : Les unités administratives du Cameroun.",
+      "lessons": [
+        {
+          "idLesson": "ecm.module-iii-les-unites-administratives-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les unités administratives du Cameroun",
+          "objectifsLesson": [
+            "Définir la notion d'unité administrative.",
+            "Présenter la hiérarchie administrative (Région → Département → Arrondissement).",
+            "Identifier les autorités administratives (Gouverneur, Préfet, Sous-préfet) et leurs rôles.",
+            "Expliquer l'importance des divisions administratives pour la gouvernance et la proximité des services publics."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "ecm.module-iv-les-mass-medias-5e",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Module iv : les mass médias",
+      "competenceChapitre": "L'élève est capable d'utiliser les médias de manière critique en distinguant les sources fiables et les dérives possibles.",
+      "exercicesChapitre": "Exercices d'application sur : Les sources d'information ; Les dérives des médias de masse.",
+      "lessons": [
+        {
+          "idLesson": "ecm.module-iv-les-mass-medias-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les sources d'information",
+          "objectifsLesson": [
+            "Définir la notion d'information.",
+            "Distinguer les sources traditionnelles d'information (tam-tam, crieur public, assemblée du village) des sources modernes (radio, télévision, presse écrite, TIC/internet).",
+            "Expliquer l'importance économique, culturelle et sociopolitique des médias de masse.",
+            "Citer les différents canaux d'information (radio, télévision, journaux, réseaux sociaux)."
+          ]
+        },
+        {
+          "idLesson": "ecm.module-iv-les-mass-medias-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les dérives des médias de masse",
+          "objectifsLesson": [
+            "Identifier les principales dérives médiatiques (diffamation, désinformation, incitation à la haine).",
+            "Expliquer les conséquences juridiques et sociales de la désinformation.",
+            "Adopter un comportement responsable face à l'information (vérification des sources, esprit critique).",
+            "Présenter les mécanismes de régulation des médias."
+          ]
+        }
+      ]
+    }
+  ]
+}

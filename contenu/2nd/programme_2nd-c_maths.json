@@ -1,0 +1,519 @@
+{
+  "idClasse": "2nd-c",
+  "labelClasse": "Seconde C",
+  "idMatiere": "maths",
+  "labelMatiere": "Mathématiques",
+  "iconMatiere": "calculate",
+  "chapitres": [
+    {
+      "idChapitre": "maths.calculs-dans-r",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Calculs dans ℝ",
+      "competenceChapitre": "Calculer, comparer et approcher des nombres réels et utiliser la valeur absolue et les puissances.",
+      "exercicesChapitre": "Classement de nombres dans les ensembles ; calculs avec fractions, radicaux et puissances ; équations et inéquations avec valeurs absolues ; encadrements et valeurs approchées.",
+      "lessons": [
+        {
+          "idLesson": "maths.calculs-dans-r.l001",
+          "ordreLesson": 1,
+          "titreLesson": "ℝ et ses sous-ensembles",
+          "objectifsLesson": [
+            "Distinguer les ensembles ℕ, ℤ, 𝔻, ℚ et ℝ",
+            "Déterminer le plus petit ensemble contenant un nombre",
+            "Reconnaître un nombre irrationnel"
+          ]
+        },
+        {
+          "idLesson": "maths.calculs-dans-r.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Opérations dans ℝ",
+          "objectifsLesson": [
+            "Effectuer des opérations sur les réels",
+            "Utiliser les propriétés des opérations",
+            "Transformer des écritures fractionnaires et radicales"
+          ]
+        },
+        {
+          "idLesson": "maths.calculs-dans-r.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Comparaisons dans ℝ et PGCD de deux entiers naturels",
+          "objectifsLesson": [
+            "Comparer deux réels par le signe de leur différence",
+            "Utiliser les propriétés des inégalités",
+            "Déterminer le PGCD de deux entiers naturels"
+          ]
+        },
+        {
+          "idLesson": "maths.calculs-dans-r.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Valeurs absolues",
+          "objectifsLesson": [
+            "Définir la valeur absolue",
+            "Utiliser ses propriétés",
+            "Interpréter |x − a| comme une distance et résoudre des équations et inéquations simples"
+          ]
+        },
+        {
+          "idLesson": "maths.calculs-dans-r.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Puissances",
+          "objectifsLesson": [
+            "Appliquer les règles de calcul sur les puissances",
+            "Utiliser des exposants négatifs",
+            "Écrire un nombre en notation scientifique"
+          ]
+        },
+        {
+          "idLesson": "maths.calculs-dans-r.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Calculs approchés",
+          "objectifsLesson": [
+            "Encadrer un nombre réel",
+            "Donner une valeur approchée à une précision donnée",
+            "Majorer l'incertitude d'un calcul"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.vecteurs-du-plan",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Vecteurs du plan",
+      "competenceChapitre": "Utiliser les vecteurs et les bases du plan pour construire, calculer et démontrer.",
+      "exercicesChapitre": "Constructions de sommes de vecteurs ; décomposition dans une base ; démonstrations d'alignement et de parallélisme ; activité d'intégration, évaluation et compte rendu.",
+      "lessons": [
+        {
+          "idLesson": "maths.vecteurs-du-plan.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Construction et égalité de vecteurs",
+          "objectifsLesson": [
+            "Caractériser un vecteur",
+            "Reconnaître des vecteurs égaux",
+            "Construire la somme et la différence de vecteurs"
+          ]
+        },
+        {
+          "idLesson": "maths.vecteurs-du-plan.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Combinaisons linéaires et bases",
+          "objectifsLesson": [
+            "Exprimer une combinaison linéaire",
+            "Reconnaître une base du plan",
+            "Déterminer les coordonnées d'un vecteur dans une base"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.equations-et-inequations",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Équations et inéquations",
+      "competenceChapitre": "Résoudre des équations, des inéquations et des systèmes pour traiter des problèmes.",
+      "exercicesChapitre": "Résolution d'équations et d'inéquations du premier et du second degré ou rationnelles ; tableaux de signes ; résolution algébrique et graphique de systèmes ; mise en équation de problèmes.",
+      "lessons": [
+        {
+          "idLesson": "maths.equations-et-inequations.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Équations et inéquations du 1er degré dans ℝ",
+          "objectifsLesson": [
+            "Résoudre une équation et une inéquation du premier degré",
+            "Étudier le signe d'un binôme",
+            "Résoudre un problème"
+          ]
+        },
+        {
+          "idLesson": "maths.equations-et-inequations.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Équations et inéquations du 2nd degré dans ℝ",
+          "objectifsLesson": [
+            "Mettre un trinôme sous forme canonique",
+            "Résoudre une équation du second degré",
+            "Étudier le signe d'un trinôme"
+          ]
+        },
+        {
+          "idLesson": "maths.equations-et-inequations.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Équations et inéquations rationnelles dans ℝ",
+          "objectifsLesson": [
+            "Déterminer l'ensemble de validité",
+            "Résoudre une équation rationnelle",
+            "Résoudre une inéquation à l'aide d'un tableau de signes"
+          ]
+        },
+        {
+          "idLesson": "maths.equations-et-inequations.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Systèmes d'équations et d'inéquations dans ℝ²",
+          "objectifsLesson": [
+            "Résoudre un système d'équations linéaires",
+            "Résoudre graphiquement un système d'inéquations",
+            "Mettre un problème en système"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.angles-inscrits-et-polygones-reguliers",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Angles inscrits et polygones réguliers",
+      "competenceChapitre": "Utiliser les propriétés des angles inscrits pour démontrer et construire des polygones réguliers.",
+      "exercicesChapitre": "Calculs d'angles ; démonstrations d'inscriptibilité ; constructions à la règle et au compas ; activité d'intégration, évaluation et compte rendu.",
+      "lessons": [
+        {
+          "idLesson": "maths.angles-inscrits-et-polygones-reguliers.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Mesure d'un angle inscrit dans un cercle",
+          "objectifsLesson": [
+            "Reconnaître un angle inscrit et l'arc intercepté",
+            "Relier angle inscrit et angle au centre",
+            "Calculer des mesures d'angles"
+          ]
+        },
+        {
+          "idLesson": "maths.angles-inscrits-et-polygones-reguliers.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Quadrilatère inscriptible dans un cercle",
+          "objectifsLesson": [
+            "Définir un quadrilatère inscriptible",
+            "Utiliser la condition sur les angles opposés",
+            "Démontrer que des points sont cocycliques"
+          ]
+        },
+        {
+          "idLesson": "maths.angles-inscrits-et-polygones-reguliers.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Construction des polygones réguliers",
+          "objectifsLesson": [
+            "Définir un polygone régulier",
+            "Calculer l'angle au centre",
+            "Construire des polygones réguliers"
+          ]
+        },
+        {
+          "idLesson": "maths.angles-inscrits-et-polygones-reguliers.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Angles inscrits définis par une demi-tangente",
+          "objectifsLesson": [
+            "Reconnaître un angle formé par une corde et une tangente",
+            "Utiliser la propriété correspondante",
+            "Calculer et démontrer"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.fonctions-numeriques",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Fonctions numériques d'une variable réelle",
+      "competenceChapitre": "Étudier et représenter des fonctions numériques, en particulier les fonctions usuelles.",
+      "exercicesChapitre": "Détermination d'ensembles de définition ; calculs d'images et d'antécédents ; lecture graphique ; tableaux de variation ; tracé de courbes usuelles.",
+      "lessons": [
+        {
+          "idLesson": "maths.fonctions-numeriques.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Quelques généralités",
+          "objectifsLesson": [
+            "Définir une fonction numérique",
+            "Déterminer son ensemble de définition",
+            "Calculer des images et des antécédents"
+          ]
+        },
+        {
+          "idLesson": "maths.fonctions-numeriques.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Étude graphique",
+          "objectifsLesson": [
+            "Lire une courbe représentative",
+            "Déterminer les variations et les extrema",
+            "Résoudre graphiquement des équations et des inéquations"
+          ]
+        },
+        {
+          "idLesson": "maths.fonctions-numeriques.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Fonctions usuelles",
+          "objectifsLesson": [
+            "Étudier les fonctions affine, carré, inverse, racine carrée et cube",
+            "Dresser leurs tableaux de variation",
+            "Tracer leurs courbes"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.angles-orientes-et-trigonometrie",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Angles orientés et trigonométrie",
+      "competenceChapitre": "Utiliser le cercle trigonométrique, les angles orientés et les lignes trigonométriques.",
+      "exercicesChapitre": "Placement de points sur le cercle ; recherche de la mesure principale ; calculs de cosinus, sinus et tangentes ; utilisation des angles associés ; activité d'intégration, évaluation et compte rendu.",
+      "lessons": [
+        {
+          "idLesson": "maths.angles-orientes-et-trigonometrie.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Orientation du plan et cercle trigonométrique",
+          "objectifsLesson": [
+            "Distinguer les sens direct et indirect",
+            "Définir le cercle trigonométrique",
+            "Convertir des degrés en radians"
+          ]
+        },
+        {
+          "idLesson": "maths.angles-orientes-et-trigonometrie.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Présentation d'un angle orienté à partir d'un cercle trigonométrique",
+          "objectifsLesson": [
+            "Définir un angle orienté de vecteurs",
+            "Le représenter sur le cercle",
+            "Reconnaître les différentes mesures d'un même angle"
+          ]
+        },
+        {
+          "idLesson": "maths.angles-orientes-et-trigonometrie.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Mesure d'un angle orienté trigonométrique",
+          "objectifsLesson": [
+            "Déterminer la mesure principale",
+            "Utiliser l'égalité modulo 2π",
+            "Utiliser la relation de Chasles"
+          ]
+        },
+        {
+          "idLesson": "maths.angles-orientes-et-trigonometrie.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Point image d'un réel sur le cercle trigonométrique",
+          "objectifsLesson": [
+            "Placer le point image d'un réel",
+            "Repérer les réels remarquables",
+            "Reconnaître les réels ayant le même point image"
+          ]
+        },
+        {
+          "idLesson": "maths.angles-orientes-et-trigonometrie.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Cosinus, sinus et tangente d'un angle orienté",
+          "objectifsLesson": [
+            "Définir les lignes trigonométriques",
+            "Connaître les valeurs remarquables",
+            "Utiliser les relations fondamentales"
+          ]
+        },
+        {
+          "idLesson": "maths.angles-orientes-et-trigonometrie.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Points images des angles associés à un réel donné",
+          "objectifsLesson": [
+            "Placer les points images des angles associés",
+            "Établir les formules correspondantes",
+            "Simplifier des expressions trigonométriques"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.notion-de-groupes",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Notion de groupes",
+      "competenceChapitre": "Reconnaître une loi de composition interne et une structure de groupe.",
+      "exercicesChapitre": "Construction de tables d'opération ; vérification des propriétés d'une loi ; démonstration qu'un ensemble muni d'une loi est un groupe, abélien ou non.",
+      "lessons": [
+        {
+          "idLesson": "maths.notion-de-groupes.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Loi de composition interne",
+          "objectifsLesson": [
+            "Définir une loi de composition interne",
+            "Dresser une table d'opération",
+            "Étudier la commutativité et l'associativité"
+          ]
+        },
+        {
+          "idLesson": "maths.notion-de-groupes.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Groupe (abélien)",
+          "objectifsLesson": [
+            "Déterminer l'élément neutre et les symétriques",
+            "Démontrer qu'une structure est un groupe",
+            "Reconnaître un groupe abélien"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.produit-scalaire",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Produit scalaire de deux vecteurs",
+      "competenceChapitre": "Utiliser le produit scalaire pour calculer des longueurs et des angles et démontrer l'orthogonalité.",
+      "exercicesChapitre": "Calculs de produits scalaires sous différentes formes ; démonstrations d'orthogonalité ; application des théorèmes de la médiane et d'Al-Kashi.",
+      "lessons": [
+        {
+          "idLesson": "maths.produit-scalaire.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Produit scalaire et ses expressions",
+          "objectifsLesson": [
+            "Définir le produit scalaire",
+            "Utiliser ses différentes expressions",
+            "Caractériser l'orthogonalité"
+          ]
+        },
+        {
+          "idLesson": "maths.produit-scalaire.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Relations métriques",
+          "objectifsLesson": [
+            "Appliquer le théorème de la médiane",
+            "Appliquer le théorème d'Al-Kashi",
+            "Calculer des longueurs, des angles et des aires"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.statistiques-2nd",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Statistiques",
+      "competenceChapitre": "Organiser, représenter et interpréter une série statistique à l'aide de ses caractéristiques.",
+      "exercicesChapitre": "Construction de tableaux cumulés et de diagrammes ; calculs de moyenne, médiane, mode, variance et écart type ; interprétation de données.",
+      "lessons": [
+        {
+          "idLesson": "maths.statistiques.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Tableaux des effectifs et fréquences cumulés",
+          "objectifsLesson": [
+            "Dresser un tableau statistique",
+            "Calculer les effectifs et fréquences cumulés",
+            "Interpréter les résultats"
+          ]
+        },
+        {
+          "idLesson": "maths.statistiques.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Diagrammes statistiques",
+          "objectifsLesson": [
+            "Construire des diagrammes en bâtons, circulaires et des histogrammes",
+            "Tracer les polygones cumulés",
+            "Lire un diagramme"
+          ]
+        },
+        {
+          "idLesson": "maths.statistiques.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Caractéristiques de position et de dispersion",
+          "objectifsLesson": [
+            "Calculer la moyenne, la médiane et le mode",
+            "Calculer l'étendue, la variance et l'écart type",
+            "Comparer des séries"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.droites-et-cercles",
+      "ordreChapitre": 10,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Droites et cercles dans le plan",
+      "competenceChapitre": "Déterminer et exploiter les équations de droites et de cercles.",
+      "exercicesChapitre": "Écriture d'équations cartésiennes et paramétriques ; étude de positions relatives ; reconnaissance d'équations de cercles ; activité d'intégration, évaluation et compte rendu.",
+      "lessons": [
+        {
+          "idLesson": "maths.droites-et-cercles.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Droites du plan",
+          "objectifsLesson": [
+            "Déterminer une équation cartésienne et une représentation paramétrique",
+            "Utiliser les vecteurs directeur et normal",
+            "Étudier les positions relatives"
+          ]
+        },
+        {
+          "idLesson": "maths.droites-et-cercles.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Cercles du plan",
+          "objectifsLesson": [
+            "Écrire l'équation d'un cercle",
+            "Déterminer le centre et le rayon",
+            "Étudier l'intersection d'un cercle et d'une droite"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.geometrie-dans-l-espace",
+      "ordreChapitre": 11,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Géométrie dans l'espace",
+      "competenceChapitre": "Représenter des solides et étudier les positions relatives de droites et de plans de l'espace.",
+      "exercicesChapitre": "Représentation en perspective cavalière ; étude de positions relatives ; démonstrations de parallélisme et d'orthogonalité ; constructions d'intersections.",
+      "lessons": [
+        {
+          "idLesson": "maths.geometrie-dans-l-espace.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Description et représentation de l'espace",
+          "objectifsLesson": [
+            "Appliquer les règles de la perspective cavalière",
+            "Représenter des solides usuels",
+            "Identifier les éléments d'un solide"
+          ]
+        },
+        {
+          "idLesson": "maths.geometrie-dans-l-espace.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Droites et plans de l'espace",
+          "objectifsLesson": [
+            "Étudier les positions relatives",
+            "Démontrer un parallélisme ou une orthogonalité",
+            "Déterminer des intersections"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.transformations-du-plan",
+      "ordreChapitre": 12,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Transformations du plan",
+      "competenceChapitre": "Utiliser les symétries, translations, homothéties et rotations pour construire et démontrer.",
+      "exercicesChapitre": "Construction d'images de figures ; identification de transformations ; utilisation de leurs propriétés dans des démonstrations et des lieux de points ; activité d'intégration, évaluation, remédiation et révisions.",
+      "lessons": [
+        {
+          "idLesson": "maths.transformations-du-plan.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Utilisation des symétries et des translations",
+          "objectifsLesson": [
+            "Construire des images par symétrie et translation",
+            "Utiliser leurs propriétés de conservation",
+            "Résoudre des problèmes de construction"
+          ]
+        },
+        {
+          "idLesson": "maths.transformations-du-plan.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Propriétés des homothéties",
+          "objectifsLesson": [
+            "Définir une homothétie",
+            "Construire l'image d'une figure",
+            "Utiliser les propriétés relatives à l'alignement, au parallélisme et aux longueurs"
+          ]
+        },
+        {
+          "idLesson": "maths.transformations-du-plan.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Rotations et propriétés",
+          "objectifsLesson": [
+            "Définir une rotation",
+            "Construire l'image d'une figure",
+            "Utiliser les propriétés de conservation"
+          ]
+        }
+      ]
+    }
+  ]
+}

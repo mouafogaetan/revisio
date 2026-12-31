@@ -1,0 +1,539 @@
+{
+  "idClasse": "3eme",
+  "labelClasse": "Troisième",
+  "idMatiere": "pct",
+  "labelMatiere": "PCT",
+  "iconMatiere": "science",
+  "chapitres": [
+    {
+      "idChapitre": "pct.constituants-de-la-matiere",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Les constituants de la matière",
+      "competenceChapitre": "Décrire les constituants de la matière : atomes, molécules et ions.",
+      "exercicesChapitre": "Identification des constituants de l'atome ; écriture de formules de molécules et d'ions ; distinction entre corps simples et composés ; exercices de restitution et d'application.",
+      "lessons": [
+        {
+          "idLesson": "pct.constituants-de-la-matiere.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Atome",
+          "objectifsLesson": [
+            "Décrire la structure d'un atome",
+            "Définir numéro atomique et symbole",
+            "Montrer que l'atome est électriquement neutre"
+          ]
+        },
+        {
+          "idLesson": "pct.constituants-de-la-matiere.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Molécules et ions",
+          "objectifsLesson": [
+            "Définir une molécule et un ion",
+            "Écrire les formules de molécules et d'ions usuels",
+            "Distinguer cations et anions"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.classification-des-elements",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Classification des éléments",
+      "competenceChapitre": "Utiliser le tableau de classification de Mendeleïev pour repérer et caractériser les éléments chimiques.",
+      "exercicesChapitre": "Repérage d'éléments par période et par colonne ; détermination du numéro atomique et du symbole ; identification de familles chimiques.",
+      "lessons": [
+        {
+          "idLesson": "pct.classification-des-elements.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Tableau de classification de Mendeleïev",
+          "objectifsLesson": [
+            "Énoncer le principe de la classification",
+            "Situer un élément dans le tableau",
+            "Lire les informations relatives à un élément"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.la-mole",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "La mole",
+      "competenceChapitre": "Utiliser la mole et la masse molaire pour déterminer des quantités de matière.",
+      "exercicesChapitre": "Calculs de masses molaires atomiques et moléculaires ; application des relations N = n × Nₐ, n = m/M et n = V/Vm.",
+      "lessons": [
+        {
+          "idLesson": "pct.la-mole.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La mole",
+          "objectifsLesson": [
+            "Définir la mole et la constante d'Avogadro",
+            "Calculer une masse molaire",
+            "Calculer une quantité de matière à partir d'une masse ou d'un volume"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.la-reaction-chimique",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 1,
+      "titreChapitre": "La réaction chimique",
+      "competenceChapitre": "Traduire une réaction chimique par une équation-bilan équilibrée et prévenir les dangers des combustions.",
+      "exercicesChapitre": "Identification des réactifs et des produits ; équilibrage d'équations-bilans ; calculs de masses et de volumes ; analyse de situations à risque liées aux combustions.",
+      "lessons": [
+        {
+          "idLesson": "pct.la-reaction-chimique.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Réactions chimiques",
+          "objectifsLesson": [
+            "Distinguer réactifs et produits",
+            "Appliquer la loi de conservation de la matière",
+            "Écrire et équilibrer une équation-bilan"
+          ]
+        },
+        {
+          "idLesson": "pct.la-reaction-chimique.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les dangers des combustions",
+          "objectifsLesson": [
+            "Distinguer combustion complète et incomplète",
+            "Citer les dangers, notamment ceux du monoxyde de carbone",
+            "Proposer des mesures de prévention"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.electrolyse-et-synthese-de-l-eau",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Électrolyse et synthèse de l'eau",
+      "competenceChapitre": "Interpréter l'électrolyse et la synthèse de l'eau pour justifier sa composition.",
+      "exercicesChapitre": "Schématisation et exploitation du montage d'électrolyse ; identification des gaz ; équations-bilans ; calculs de volumes gazeux.",
+      "lessons": [
+        {
+          "idLesson": "pct.electrolyse-et-synthese-de-l-eau.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Électrolyse et synthèse de l'eau",
+          "objectifsLesson": [
+            "Réaliser ou schématiser l'électrolyse de l'eau",
+            "Identifier le dihydrogène et le dioxygène",
+            "Écrire les équations de l'électrolyse et de la synthèse"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.solutions-aqueuses",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Solutions aqueuses",
+      "competenceChapitre": "Caractériser une solution aqueuse par sa concentration et son pH.",
+      "exercicesChapitre": "Vocabulaire des solutions ; calculs de concentrations molaires ; mesures et interprétation du pH ; préparation et dilution de solutions.",
+      "lessons": [
+        {
+          "idLesson": "pct.solutions-aqueuses.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Généralités sur les solutions aqueuses",
+          "objectifsLesson": [
+            "Définir soluté, solvant et solution aqueuse",
+            "Distinguer solutions conductrices et non conductrices",
+            "Préparer une solution"
+          ]
+        },
+        {
+          "idLesson": "pct.solutions-aqueuses.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Notions de concentration molaire et de pH",
+          "objectifsLesson": [
+            "Calculer une concentration molaire",
+            "Mesurer le pH d'une solution",
+            "Classer les solutions en acides, basiques ou neutres"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.coupe-simple",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Coupe simple",
+      "competenceChapitre": "Représenter la coupe simple d'un objet en respectant les conventions du dessin technique.",
+      "exercicesChapitre": "Identification du plan de coupe ; exécution de coupes et hachurage ; lecture et correction de dessins techniques.",
+      "lessons": [
+        {
+          "idLesson": "pct.coupe-simple.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Coupe simple d'un objet et étapes d'exécution",
+          "objectifsLesson": [
+            "Définir la coupe simple",
+            "Énumérer les étapes d'exécution",
+            "Réaliser et hachurer la coupe d'un objet"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.generalites-sur-la-transmission-du-mouvement-de-rotation",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Généralités sur la transmission du mouvement de rotation",
+      "competenceChapitre": "Identifier les systèmes de transmission du mouvement de rotation et leur fonctionnement.",
+      "exercicesChapitre": "Définitions ; identification des organes menant et mené ; reconnaissance de systèmes de transmission sur des objets réels ou des schémas.",
+      "lessons": [
+        {
+          "idLesson": "pct.generalites-sur-la-transmission-du-mouvement-de-rotation.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Définitions des notions",
+          "objectifsLesson": [
+            "Définir la transmission du mouvement de rotation",
+            "Distinguer organe menant et organe mené",
+            "Définir le rapport de transmission"
+          ]
+        },
+        {
+          "idLesson": "pct.generalites-sur-la-transmission-du-mouvement-de-rotation.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Quelques systèmes de transmission de mouvement",
+          "objectifsLesson": [
+            "Citer les systèmes par friction, chaîne, courroie et engrenage",
+            "Les reconnaître sur des objets techniques",
+            "Comparer leur principe de fonctionnement"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.systeme-poulies-courroie",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Système poulies-courroie",
+      "competenceChapitre": "Analyser un système poulies-courroie et calculer son rapport de transmission.",
+      "exercicesChapitre": "Schématisation du système ; calculs de vitesses et du rapport de transmission ; propositions de correction des glissements.",
+      "lessons": [
+        {
+          "idLesson": "pct.systeme-poulies-courroie.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Définitions, avantages et inconvénients du système poulies-courroie et correction des glissements",
+          "objectifsLesson": [
+            "Décrire le système et calculer son rapport de transmission",
+            "Citer ses avantages et ses inconvénients",
+            "Proposer des méthodes de correction des glissements"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.les-engrenages",
+      "ordreChapitre": 10,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Les engrenages",
+      "competenceChapitre": "Analyser une transmission par engrenages et calculer son rapport de transmission.",
+      "exercicesChapitre": "Identification des types d'engrenages ; calculs de rapports de transmission et de vitesses ; détermination des sens de rotation.",
+      "lessons": [
+        {
+          "idLesson": "pct.les-engrenages.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Définitions, avantages et inconvénients des engrenages",
+          "objectifsLesson": [
+            "Définir un engrenage",
+            "Calculer le rapport de transmission à partir des nombres de dents",
+            "Citer les avantages et les inconvénients"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.quelques-machines-simples",
+      "ordreChapitre": 11,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Quelques machines simples",
+      "competenceChapitre": "Choisir et utiliser une machine simple pour réduire l'effort à fournir.",
+      "exercicesChapitre": "Reconnaissance de machines simples ; calculs de forces avec la poulie, le treuil et le plan incliné ; comparaison des avantages.",
+      "lessons": [
+        {
+          "idLesson": "pct.quelques-machines-simples.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Définitions des notions et quelques machines simples",
+          "objectifsLesson": [
+            "Définir une machine simple",
+            "Décrire la poulie, le treuil et le plan incliné",
+            "Appliquer leurs conditions d'équilibre"
+          ]
+        },
+        {
+          "idLesson": "pct.quelques-machines-simples.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Avantages et inconvénients des machines simples",
+          "objectifsLesson": [
+            "Citer les avantages de chaque machine",
+            "Citer leurs inconvénients",
+            "Choisir la machine adaptée à une situation"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.courant-alternatif",
+      "ordreChapitre": 12,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Courant alternatif",
+      "competenceChapitre": "Expliquer la production et le transport de l'énergie électrique en courant alternatif.",
+      "exercicesChapitre": "Description d'un alternateur ; identification des types de centrales ; schématisation du réseau de transport ; exploitation de documents.",
+      "lessons": [
+        {
+          "idLesson": "pct.courant-alternatif.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Définitions, modes de production et transport de l'énergie électrique",
+          "objectifsLesson": [
+            "Définir le courant alternatif",
+            "Décrire les modes de production de l'énergie électrique",
+            "Décrire son transport et sa distribution"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.tensions-alternatives-sinusoidales",
+      "ordreChapitre": 13,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Les tensions alternatives sinusoïdales",
+      "competenceChapitre": "Déterminer les caractéristiques d'une tension alternative sinusoïdale à partir de sa visualisation.",
+      "exercicesChapitre": "Lecture d'oscillogrammes ; calculs de période, de fréquence, de tension maximale et de tension efficace.",
+      "lessons": [
+        {
+          "idLesson": "pct.tensions-alternatives-sinusoidales.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Définitions et dispositifs de visualisation",
+          "objectifsLesson": [
+            "Définir période, fréquence, tension maximale et tension efficace",
+            "Identifier les dispositifs de visualisation",
+            "Exploiter un oscillogramme"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.energie-puissance-et-adaptateur-secteur",
+      "ordreChapitre": 14,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Énergie électrique, puissance électrique et adaptateur secteur",
+      "competenceChapitre": "Évaluer la puissance et l'énergie électriques consommées et expliquer le rôle d'un adaptateur secteur.",
+      "exercicesChapitre": "Lecture de plaques signalétiques et d'instruments de mesure ; calculs de puissance et d'énergie ; exploitation d'une facture d'électricité ; description d'un adaptateur secteur.",
+      "lessons": [
+        {
+          "idLesson": "pct.energie-puissance-et-adaptateur-secteur.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Définitions, unités et instruments de mesure",
+          "objectifsLesson": [
+            "Définir la puissance et l'énergie électriques",
+            "Préciser leurs unités",
+            "Identifier les instruments de mesure"
+          ]
+        },
+        {
+          "idLesson": "pct.energie-puissance-et-adaptateur-secteur.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Expression de la puissance électrique pour un résistor",
+          "objectifsLesson": [
+            "Établir les expressions P = U × I, P = R × I² et P = U²/R",
+            "Calculer une puissance",
+            "Calculer l'énergie consommée E = P × t"
+          ]
+        },
+        {
+          "idLesson": "pct.energie-puissance-et-adaptateur-secteur.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Fonction d'un adaptateur et fonction de transformation",
+          "objectifsLesson": [
+            "Donner la fonction d'un adaptateur secteur",
+            "Expliquer la fonction de transformation",
+            "Interpréter les indications portées sur l'adaptateur"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.les-petroles",
+      "ordreChapitre": 15,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Les pétroles",
+      "competenceChapitre": "Décrire le raffinage du pétrole, ses utilisations et les moyens de lutte contre la pollution.",
+      "exercicesChapitre": "Exploitation d'un schéma de distillation ; association des produits à leurs usages ; analyse de situations de pollution.",
+      "lessons": [
+        {
+          "idLesson": "pct.les-petroles.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Définitions, composition et étapes du raffinage",
+          "objectifsLesson": [
+            "Définir le pétrole et un hydrocarbure",
+            "Donner la composition du pétrole",
+            "Décrire les étapes du raffinage"
+          ]
+        },
+        {
+          "idLesson": "pct.les-petroles.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Principales utilisations et lutte contre la pollution",
+          "objectifsLesson": [
+            "Citer les utilisations des produits pétroliers",
+            "Identifier les sources de pollution",
+            "Proposer des moyens de lutte"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.les-matieres-plastiques",
+      "ordreChapitre": 16,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Les matières plastiques",
+      "competenceChapitre": "Classer et utiliser les matières plastiques de manière responsable.",
+      "exercicesChapitre": "Classement d'objets en plastique ; lecture des codes d'identification ; propositions de gestion des déchets plastiques.",
+      "lessons": [
+        {
+          "idLesson": "pct.les-matieres-plastiques.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Définitions, classifications, utilisation et gestion",
+          "objectifsLesson": [
+            "Définir et classer les matières plastiques",
+            "Citer leurs utilisations",
+            "Proposer une gestion respectueuse de l'environnement"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.moteurs-a-combustion-interne",
+      "ordreChapitre": 17,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Généralités sur les moteurs à combustion interne et leur fonctionnement",
+      "competenceChapitre": "Décrire un moteur à combustion interne et expliquer son fonctionnement.",
+      "exercicesChapitre": "Annotation de schémas de moteurs ; association des éléments à leurs rôles ; ordonnancement des temps du cycle ; comparaison des moteurs diesel et à essence.",
+      "lessons": [
+        {
+          "idLesson": "pct.moteurs-a-combustion-interne.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Définitions et classements",
+          "objectifsLesson": [
+            "Définir un moteur à combustion interne",
+            "Classer les moteurs",
+            "Citer des domaines d'utilisation"
+          ]
+        },
+        {
+          "idLesson": "pct.moteurs-a-combustion-interne.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les éléments d'un moteur et leurs rôles",
+          "objectifsLesson": [
+            "Identifier les principaux éléments d'un moteur",
+            "Donner le rôle de chacun",
+            "Expliquer la transformation du mouvement par le système bielle-manivelle"
+          ]
+        },
+        {
+          "idLesson": "pct.moteurs-a-combustion-interne.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Définitions et différence entre un moteur diesel et un moteur à essence",
+          "objectifsLesson": [
+            "Décrire le cycle à quatre temps",
+            "Distinguer allumage commandé et allumage par compression",
+            "Comparer moteur diesel et moteur à essence"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.moteur-electrique",
+      "ordreChapitre": 18,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Moteur électrique",
+      "competenceChapitre": "Expliquer le principe de fonctionnement d'un moteur électrique et en réaliser l'étude technique.",
+      "exercicesChapitre": "Identification des parties d'un moteur ; explication du principe de fonctionnement ; schématisation et projet de réalisation.",
+      "lessons": [
+        {
+          "idLesson": "pct.moteur-electrique.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Étude théorique, étude technique et principe de fonctionnement",
+          "objectifsLesson": [
+            "Identifier les parties d'un moteur électrique",
+            "Expliquer son principe de fonctionnement",
+            "Conduire l'étude technique d'un moteur simple"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.circuits-electriques-domestiques",
+      "ordreChapitre": 19,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Généralités sur les circuits électriques domestiques",
+      "competenceChapitre": "Décrire une installation électrique domestique et en vérifier les points essentiels.",
+      "exercicesChapitre": "Reconnaissance des éléments et des parties d'une installation ; identification des bornes d'une prise ; utilisation du tournevis testeur.",
+      "lessons": [
+        {
+          "idLesson": "pct.circuits-electriques-domestiques.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Éléments essentiels et parties d'une installation",
+          "objectifsLesson": [
+            "Citer les éléments essentiels d'une installation",
+            "Distinguer la partie distributeur et la partie abonné",
+            "Donner le rôle de chaque élément"
+          ]
+        },
+        {
+          "idLesson": "pct.circuits-electriques-domestiques.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Bornes d'une prise et fonctionnement d'un tournevis testeur",
+          "objectifsLesson": [
+            "Identifier la phase, le neutre et la terre",
+            "Expliquer le fonctionnement d'un tournevis testeur",
+            "L'utiliser en respectant les consignes de sécurité"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "pct.installation-simple-allumage-va-et-vient-et-securite",
+      "ordreChapitre": 20,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Installation simple allumage et va-et-vient, dangers du courant électrique et sécurité",
+      "competenceChapitre": "Lire des schémas de montages domestiques et appliquer les règles de protection contre les dangers du courant.",
+      "exercicesChapitre": "Lecture et réalisation de schémas simple allumage et va-et-vient ; identification des dangers ; choix des dispositifs de protection ; étude de situations d'accidents.",
+      "lessons": [
+        {
+          "idLesson": "pct.installation-simple-allumage-va-et-vient-et-securite.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Fonctions et reconnaissance des schémas",
+          "objectifsLesson": [
+            "Donner la fonction des montages simple allumage et va-et-vient",
+            "Reconnaître leurs schémas",
+            "Réaliser le schéma d'un montage"
+          ]
+        },
+        {
+          "idLesson": "pct.installation-simple-allumage-va-et-vient-et-securite.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Définitions et dangers du courant électrique",
+          "objectifsLesson": [
+            "Définir électrisation, électrocution et court-circuit",
+            "Citer les dangers pour les personnes et les installations",
+            "Identifier les causes d'accidents"
+          ]
+        },
+        {
+          "idLesson": "pct.installation-simple-allumage-va-et-vient-et-securite.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Risques et dispositifs de sécurité",
+          "objectifsLesson": [
+            "Évaluer les risques électriques",
+            "Donner le rôle du fusible, du disjoncteur et de la prise de terre",
+            "Énoncer les règles de sécurité"
+          ]
+        }
+      ]
+    }
+  ]
+}

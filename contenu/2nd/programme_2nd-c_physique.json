@@ -1,0 +1,519 @@
+{
+  "idClasse": "2nd-c",
+  "labelClasse": "Seconde C",
+  "idMatiere": "physique",
+  "labelMatiere": "Physique",
+  "iconMatiere": "bolt",
+  "chapitres": [
+    {
+      "idChapitre": "physique.mesure-d-une-grandeur",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Mesure d'une grandeur",
+      "competenceChapitre": "Mesurer une grandeur physique et identifier les sources d'erreurs.",
+      "exercicesChapitre": "Utilisation d'instruments de mesure ; identification des types et des sources d'erreurs ; analyse de séries de mesures.",
+      "lessons": [
+        {
+          "idLesson": "physique.mesure-d-une-grandeur.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Techniques de mesure et erreurs de mesure",
+          "objectifsLesson": [
+            "Rappeler les techniques de mesure",
+            "Distinguer les différents types d'erreurs",
+            "Identifier les sources possibles d'erreurs"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.expression-du-resultat-de-la-mesure",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Expression du résultat de la mesure",
+      "competenceChapitre": "Exprimer correctement le résultat d'une mesure dans le Système international.",
+      "exercicesChapitre": "Conversions d'unités ; écriture en notation scientifique ; présentation de résultats avec incertitude et chiffres significatifs.",
+      "lessons": [
+        {
+          "idLesson": "physique.expression-du-resultat-de-la-mesure.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Unités, notation scientifique et expression du résultat",
+          "objectifsLesson": [
+            "Distinguer unités fondamentales et dérivées",
+            "Utiliser la notation scientifique",
+            "Exprimer le résultat d'une mesure"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.dressage-du-tableau-de-mesure",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Dressage du tableau de mesure",
+      "competenceChapitre": "Collecter et organiser les données d'une expérience dans un tableau de mesure.",
+      "exercicesChapitre": "Réalisation de mesures ; construction de tableaux ; calculs sur la propagation des erreurs.",
+      "lessons": [
+        {
+          "idLesson": "physique.dressage-du-tableau-de-mesure.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Collecte des données et propagation des erreurs",
+          "objectifsLesson": [
+            "Collecter les données d'une expérience",
+            "Dresser un tableau de mesure",
+            "Évaluer la propagation des erreurs"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.determination-d-une-grandeur-a-partir-d-un-graphique",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Détermination d'une grandeur à partir d'un graphique",
+      "competenceChapitre": "Tracer et exploiter un graphique pour estimer une grandeur physique.",
+      "exercicesChapitre": "Choix d'échelles ; tracé de courbes ; détermination de pentes et d'ordonnées à l'origine ; interprétation.",
+      "lessons": [
+        {
+          "idLesson": "physique.determination-d-une-grandeur-a-partir-d-un-graphique.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Tracé et exploitation d'une courbe",
+          "objectifsLesson": [
+            "Tracer une courbe à partir de données expérimentales",
+            "Choisir une échelle adaptée",
+            "Exploiter le graphe pour estimer une grandeur"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.relativite-du-mouvement",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 1,
+      "titreChapitre": "La relativité du mouvement",
+      "competenceChapitre": "Décrire un mouvement par rapport à un référentiel et à un repère donnés.",
+      "exercicesChapitre": "Choix de référentiels ; analyse de situations de mouvement et de repos relatifs ; repérage d'un point.",
+      "lessons": [
+        {
+          "idLesson": "physique.relativite-du-mouvement.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Référentiel et repère",
+          "objectifsLesson": [
+            "Définir un référentiel",
+            "Définir un repère",
+            "Montrer le caractère relatif du mouvement"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.parametres-cinematiques",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Les paramètres cinématiques",
+      "competenceChapitre": "Déterminer la position, la vitesse et l'accélération d'un mobile.",
+      "exercicesChapitre": "Exploitation d'enregistrements ; calculs de vitesses et d'accélérations ; représentation de vecteurs.",
+      "lessons": [
+        {
+          "idLesson": "physique.parametres-cinematiques.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Position, vitesse et accélération",
+          "objectifsLesson": [
+            "Repérer la position d'un mobile",
+            "Calculer et représenter la vitesse",
+            "Calculer et représenter l'accélération"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.types-de-mouvements",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Les types de mouvements",
+      "competenceChapitre": "Caractériser et étudier les mouvements rectilignes et circulaires.",
+      "exercicesChapitre": "Reconnaissance de la nature d'un mouvement ; établissement d'équations horaires ; exploitation de graphiques.",
+      "lessons": [
+        {
+          "idLesson": "physique.types-de-mouvements.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Mouvements rectilignes et mouvement circulaire",
+          "objectifsLesson": [
+            "Étudier le mouvement rectiligne uniforme",
+            "Étudier le mouvement rectiligne uniformément varié",
+            "Caractériser le mouvement circulaire"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.equilibre-sous-deux-forces",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Équilibre d'un solide soumis à l'action de deux forces",
+      "competenceChapitre": "Appliquer les conditions d'équilibre d'un solide soumis à deux forces.",
+      "exercicesChapitre": "Bilan et représentation des forces ; application des conditions d'équilibre et du principe des actions réciproques ; problèmes.",
+      "lessons": [
+        {
+          "idLesson": "physique.equilibre-sous-deux-forces.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Système mécanique, condition d'équilibre et actions réciproques",
+          "objectifsLesson": [
+            "Définir un système mécanique",
+            "Énoncer la condition d'équilibre",
+            "Énoncer le principe des actions réciproques"
+          ]
+        },
+        {
+          "idLesson": "physique.equilibre-sous-deux-forces.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Applications",
+          "objectifsLesson": [
+            "Faire le bilan des forces",
+            "Appliquer la condition d'équilibre",
+            "Déterminer les caractéristiques d'une force"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.equilibre-sous-trois-forces",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Équilibre d'un solide soumis à l'action de trois forces non parallèles",
+      "competenceChapitre": "Appliquer les conditions d'équilibre d'un solide soumis à trois forces non parallèles.",
+      "exercicesChapitre": "Construction du dynamique des forces ; projections sur des axes ; problèmes de plans inclinés et de suspensions.",
+      "lessons": [
+        {
+          "idLesson": "physique.equilibre-sous-trois-forces.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Condition d'équilibre",
+          "objectifsLesson": [
+            "Énoncer les conditions d'équilibre",
+            "Vérifier que les forces sont coplanaires et concourantes",
+            "Construire le dynamique des forces"
+          ]
+        },
+        {
+          "idLesson": "physique.equilibre-sous-trois-forces.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Applications",
+          "objectifsLesson": [
+            "Utiliser les méthodes graphique et analytique",
+            "Déterminer des forces inconnues",
+            "Résoudre des problèmes"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.equilibre-autour-d-un-axe-fixe",
+      "ordreChapitre": 10,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Équilibre d'un solide mobile autour d'un axe fixe",
+      "competenceChapitre": "Appliquer le théorème des moments à un solide mobile autour d'un axe fixe.",
+      "exercicesChapitre": "Calculs de moments de forces et de couples ; application du théorème des moments aux leviers et aux balances.",
+      "lessons": [
+        {
+          "idLesson": "physique.equilibre-autour-d-un-axe-fixe.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Moment d'une force, moment d'un couple et théorème des moments",
+          "objectifsLesson": [
+            "Définir et calculer le moment d'une force",
+            "Calculer le moment d'un couple",
+            "Énoncer le théorème des moments"
+          ]
+        },
+        {
+          "idLesson": "physique.equilibre-autour-d-un-axe-fixe.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Applications",
+          "objectifsLesson": [
+            "Appliquer le théorème des moments",
+            "Déterminer une force ou une distance inconnue",
+            "Étudier des leviers"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.principe-de-l-inertie",
+      "ordreChapitre": 11,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Principe de l'inertie",
+      "competenceChapitre": "Énoncer et appliquer le principe de l'inertie.",
+      "exercicesChapitre": "Analyse de situations de repos et de mouvement rectiligne uniforme ; identification de systèmes pseudo-isolés.",
+      "lessons": [
+        {
+          "idLesson": "physique.principe-de-l-inertie.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Énoncé du principe de l'inertie et applications",
+          "objectifsLesson": [
+            "Énoncer le principe de l'inertie",
+            "Reconnaître un système isolé ou pseudo-isolé",
+            "Appliquer le principe"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.quantite-de-mouvement",
+      "ordreChapitre": 12,
+      "trimestreChapitre": 2,
+      "titreChapitre": "La quantité de mouvement",
+      "competenceChapitre": "Utiliser la quantité de mouvement pour analyser des interactions entre solides.",
+      "exercicesChapitre": "Calculs de quantités de mouvement ; étude de chocs et de reculs ; calculs d'impulsions.",
+      "lessons": [
+        {
+          "idLesson": "physique.quantite-de-mouvement.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Quantité de mouvement et impulsion",
+          "objectifsLesson": [
+            "Définir la quantité de mouvement d'un point matériel",
+            "Déterminer celle d'un système",
+            "Définir l'impulsion d'un solide"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.propagation-de-la-lumiere",
+      "ordreChapitre": 13,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Le principe de propagation de la lumière",
+      "competenceChapitre": "Décrire les sources, les milieux et la propagation de la lumière.",
+      "exercicesChapitre": "Classement de sources, de récepteurs et de milieux ; représentation de rayons et de faisceaux ; calculs avec la vitesse de la lumière.",
+      "lessons": [
+        {
+          "idLesson": "physique.propagation-de-la-lumiere.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Sources, récepteurs, milieux et rayons lumineux",
+          "objectifsLesson": [
+            "Distinguer sources et récepteurs de lumière",
+            "Classer les milieux de propagation",
+            "Définir rayon et faisceau lumineux et utiliser la vitesse de la lumière"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.visibilite-d-un-objet",
+      "ordreChapitre": 14,
+      "trimestreChapitre": 2,
+      "titreChapitre": "La visibilité ou non d'un objet",
+      "competenceChapitre": "Expliquer la visibilité d'un objet par la propagation de la lumière.",
+      "exercicesChapitre": "Constructions de zones d'ombre et de pénombre ; exploitation de la chambre noire ; calculs géométriques.",
+      "lessons": [
+        {
+          "idLesson": "physique.visibilite-d-un-objet.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Diffraction, chambre noire, ombre et pénombre",
+          "objectifsLesson": [
+            "Décrire le phénomène de diffraction",
+            "Expliquer le principe de la chambre noire",
+            "Appliquer la propagation rectiligne aux ombres et aux pénombres"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.reflexion-de-la-lumiere",
+      "ordreChapitre": 15,
+      "trimestreChapitre": 2,
+      "titreChapitre": "La réflexion de la lumière",
+      "competenceChapitre": "Appliquer les lois de la réflexion à la formation des images par un miroir plan.",
+      "exercicesChapitre": "Tracé de rayons réfléchis ; construction d'images ; mesures d'angles ; problèmes de champ d'un miroir.",
+      "lessons": [
+        {
+          "idLesson": "physique.reflexion-de-la-lumiere.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Diffusion, réflexion et miroir plan",
+          "objectifsLesson": [
+            "Définir diffusion et réflexion",
+            "Énoncer les lois de la réflexion et le principe du retour inverse de la lumière",
+            "Construire l'image d'un objet à travers un miroir plan"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.refraction-de-la-lumiere",
+      "ordreChapitre": 16,
+      "trimestreChapitre": 2,
+      "titreChapitre": "La réfraction de la lumière",
+      "competenceChapitre": "Appliquer les lois de la réfraction et construire l'image donnée par un dioptre plan.",
+      "exercicesChapitre": "Calculs d'angles et d'indices ; tracé de rayons réfractés ; construction d'images à travers un dioptre.",
+      "lessons": [
+        {
+          "idLesson": "physique.refraction-de-la-lumiere.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Réfraction, lois et dioptre plan",
+          "objectifsLesson": [
+            "Définir la réfraction",
+            "Énoncer et appliquer les lois de la réfraction",
+            "Construire l'image d'un objet à travers un dioptre plan"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.application-de-la-refraction",
+      "ordreChapitre": 17,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Application du phénomène de la réfraction",
+      "competenceChapitre": "Expliquer la réflexion totale et ses applications.",
+      "exercicesChapitre": "Calculs d'angles de réfraction limite ; analyse de situations de réflexion totale ; étude de la fibre optique.",
+      "lessons": [
+        {
+          "idLesson": "physique.application-de-la-refraction.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Réfraction limite et réflexion totale",
+          "objectifsLesson": [
+            "Déterminer l'angle de réfraction limite",
+            "Donner les conditions de la réflexion totale",
+            "Citer ses applications"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.les-resistors",
+      "ordreChapitre": 18,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Les résistors",
+      "competenceChapitre": "Caractériser un résistor et appliquer la loi d'Ohm.",
+      "exercicesChapitre": "Lecture du code des couleurs ; tracé de caractéristiques ; calculs avec la loi d'Ohm.",
+      "lessons": [
+        {
+          "idLesson": "physique.les-resistors.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Description, détermination de la résistance et loi d'Ohm",
+          "objectifsLesson": [
+            "Décrire un résistor, ses types et son symbole",
+            "Déterminer sa résistance",
+            "Appliquer la loi d'Ohm à ses bornes"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.utilisation-des-resistors",
+      "ordreChapitre": 19,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Utilisation des résistors",
+      "competenceChapitre": "Utiliser des associations de résistors et des montages diviseurs.",
+      "exercicesChapitre": "Calculs de résistances équivalentes ; dimensionnement de diviseurs de courant et de tension ; montages.",
+      "lessons": [
+        {
+          "idLesson": "physique.utilisation-des-resistors.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Association de résistors et diviseurs",
+          "objectifsLesson": [
+            "Calculer une résistance équivalente",
+            "Utiliser un diviseur de courant",
+            "Utiliser un diviseur de tension"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.les-diodes",
+      "ordreChapitre": 20,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Les diodes",
+      "competenceChapitre": "Identifier, caractériser et utiliser des diodes.",
+      "exercicesChapitre": "Reconnaissance des symboles ; exploitation de caractéristiques tension-intensité ; calculs de résistances de protection.",
+      "lessons": [
+        {
+          "idLesson": "physique.les-diodes.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Description, caractéristiques et protection des diodes",
+          "objectifsLesson": [
+            "Décrire les types de diodes et leurs symboles",
+            "Exploiter la caractéristique tension-intensité",
+            "Associer et protéger des diodes"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.les-transistors",
+      "ordreChapitre": 21,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Les transistors",
+      "competenceChapitre": "Identifier les transistors et reconnaître leurs régimes de fonctionnement.",
+      "exercicesChapitre": "Identification des bornes et des types ; exploitation de caractéristiques ; calculs de courants et reconnaissance des régimes.",
+      "lessons": [
+        {
+          "idLesson": "physique.les-transistors.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Description, caractéristiques et régimes de fonctionnement",
+          "objectifsLesson": [
+            "Décrire les types de transistors et leurs symboles",
+            "Exploiter les caractéristiques du transistor",
+            "Distinguer les régimes de fonctionnement"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.montages-electroniques-simples",
+      "ordreChapitre": 22,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Montages électroniques simples",
+      "competenceChapitre": "Analyser des montages électroniques simples de redressement, de stabilisation et d'amplification.",
+      "exercicesChapitre": "Identification de la fonction de montages ; analyse de signaux ; réalisation de schémas.",
+      "lessons": [
+        {
+          "idLesson": "physique.montages-electroniques-simples.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Redressement, stabilisation et amplification",
+          "objectifsLesson": [
+            "Expliquer le redressement du courant alternatif",
+            "Expliquer la stabilisation de la tension",
+            "Décrire le principe de l'amplification"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.les-portes-logiques",
+      "ordreChapitre": 23,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Les portes logiques",
+      "competenceChapitre": "Identifier les portes logiques et établir leur fonctionnement.",
+      "exercicesChapitre": "Reconnaissance des symboles ; établissement de tables de vérité ; écriture d'équations logiques.",
+      "lessons": [
+        {
+          "idLesson": "physique.les-portes-logiques.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les types de portes logiques",
+          "objectifsLesson": [
+            "Reconnaître les symboles des portes logiques",
+            "Établir leurs tables de vérité",
+            "Écrire leurs équations logiques"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "physique.construction-des-circuits-logiques",
+      "ordreChapitre": 24,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Construction des circuits logiques",
+      "competenceChapitre": "Construire et analyser des circuits logiques à partir de tables de vérité.",
+      "exercicesChapitre": "Passage d'une table de vérité à un circuit et inversement ; simplification d'équations ; schématisation.",
+      "lessons": [
+        {
+          "idLesson": "physique.construction-des-circuits-logiques.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Circuits logiques et tables de vérité",
+          "objectifsLesson": [
+            "Construire le circuit logique associé à une table de vérité",
+            "Établir la table de vérité d'un circuit logique",
+            "Vérifier le fonctionnement du circuit"
+          ]
+        }
+      ]
+    }
+  ]
+}

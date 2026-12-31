@@ -1,0 +1,607 @@
+{
+  "idClasse": "6e",
+  "labelClasse": "Sixième",
+  "idMatiere": "svt",
+  "labelMatiere": "SVTEEHB",
+  "iconMatiere": "science",
+  "chapitres": [
+    {
+      "idChapitre": "svt.importance-des-caracteristiques-du-milieu-sur-la-production-animale-6e",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Importance des caractéristiques du milieu sur la production animale",
+      "competenceChapitre": "Comprendre l'influence du climat et du sol sur la production végétale.",
+      "exercicesChapitre": "Exercices d'application sur : Influence du climat (Température, pluviosité, luminosité) sur la production végétale ; Influence du sol sur la production végétale.",
+      "lessons": [
+        {
+          "idLesson": "svt.importance-des-caracteristiques-du-milieu-sur-la-production-animale-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Influence du climat (Température, pluviosité, luminosité) sur la production végétale",
+          "objectifsLesson": [
+            "Expliquer l'influence de la température sur la production végétale.",
+            "Expliquer l'influence de la pluviosité sur la production végétale.",
+            "Expliquer l'influence de la luminosité sur la production végétale."
+          ]
+        },
+        {
+          "idLesson": "svt.importance-des-caracteristiques-du-milieu-sur-la-production-animale-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Influence du sol sur la production végétale",
+          "objectifsLesson": [
+            "Identifier les différents types de sols.",
+            "Expliquer comment le sol influence la production végétale.",
+            "Choisir un sol adapté à une culture donnée."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.necessite-de-la-reproduction-chez-les-animaux-6e",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Nécessité de la reproduction chez les animaux",
+      "competenceChapitre": "Comprendre les modes de reproduction des plantes et leur rôle dans l'amélioration de la production végétale.",
+      "exercicesChapitre": "Exercices d'application sur : Multiplication par voie sexuée des plantes ; Multiplication végétative ; Rôle de la reproduction (sexuée et asexuée) dans l'amélioration de la production végétale.",
+      "lessons": [
+        {
+          "idLesson": "svt.necessite-de-la-reproduction-chez-les-animaux-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Multiplication par voie sexuée des plantes",
+          "objectifsLesson": [
+            "Disséquer une fleur complète pour identifier ses organes reproducteurs.",
+            "Disséquer une graine pour identifier ses parties.",
+            "Comprendre le rôle de la fleur et de la graine dans la reproduction sexuée."
+          ]
+        },
+        {
+          "idLesson": "svt.necessite-de-la-reproduction-chez-les-animaux-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Multiplication végétative",
+          "objectifsLesson": [
+            "Définir la multiplication végétative.",
+            "Pratiquer le bouturage, le greffage et/ou le marcottage.",
+            "Expliquer l'intérêt de la multiplication végétative pour l'amélioration de la production."
+          ]
+        },
+        {
+          "idLesson": "svt.necessite-de-la-reproduction-chez-les-animaux-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Rôle de la reproduction (sexuée et asexuée) dans l'amélioration de la production végétale",
+          "objectifsLesson": [
+            "Distinguer reproduction sexuée et reproduction asexuée.",
+            "Expliquer le rôle de chaque type de reproduction dans l'amélioration de la production végétale."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.moyens-d-ameliorer-la-quantite-et-la-qualite-de-la-production-animale-6e",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Moyens d'améliorer la quantité et la qualité de la production animale",
+      "competenceChapitre": "Améliorer la production végétale par la fertilisation des sols et la lutte contre les parasites.",
+      "exercicesChapitre": "Exercices d'application sur : Sols et production végétale - Fabrication du compost ; Moyens de lutte contre les parasites et les ravageurs des végétaux.",
+      "lessons": [
+        {
+          "idLesson": "svt.moyens-d-ameliorer-la-quantite-et-la-qualite-de-la-production-animale-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Sols et production végétale - Fabrication du compost",
+          "objectifsLesson": [
+            "Définir le compost.",
+            "Identifier les matériaux utilisables pour fabriquer du compost.",
+            "Réaliser un compost."
+          ]
+        },
+        {
+          "idLesson": "svt.moyens-d-ameliorer-la-quantite-et-la-qualite-de-la-production-animale-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Moyens de lutte contre les parasites et les ravageurs des végétaux",
+          "objectifsLesson": [
+            "Identifier les principaux parasites et ravageurs des végétaux.",
+            "Expliquer les dégâts causés par ces organismes.",
+            "Proposer des moyens de lutte.",
+            "Créer un jardin potager."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.techniques-de-transformation-et-conservation-des-produits-agricoles-6e",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Techniques de transformation et conservation des produits agricoles",
+      "competenceChapitre": "Transformer et conserver les produits agricoles pour réduire les pertes post-récolte.",
+      "exercicesChapitre": "Exercices d'application sur : Rôle des microorganismes dans les transformations des produits alimentaires : les fermentations (alcoolique et lactique) ; Transformation de quelques produits agricoles ; Technique d'extraction d'une huile végétale : principe et étapes.",
+      "lessons": [
+        {
+          "idLesson": "svt.techniques-de-transformation-et-conservation-des-produits-agricoles-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Rôle des microorganismes dans les transformations des produits alimentaires : les fermentations (alcoolique et lactique)",
+          "objectifsLesson": [
+            "Expliquer le rôle des microorganismes dans les fermentations.",
+            "Distinguer la fermentation alcoolique et la fermentation lactique.",
+            "Fabriquer des beignets, du pain ou du yaourt."
+          ]
+        },
+        {
+          "idLesson": "svt.techniques-de-transformation-et-conservation-des-produits-agricoles-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Transformation de quelques produits agricoles",
+          "objectifsLesson": [
+            "Citer des exemples de transformation de produits agricoles.",
+            "Expliquer le principe de transformation de quelques produits.",
+            "Décrire les étapes de transformation du manioc, du maïs, du mil."
+          ]
+        },
+        {
+          "idLesson": "svt.techniques-de-transformation-et-conservation-des-produits-agricoles-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Technique d'extraction d'une huile végétale : principe et étapes",
+          "objectifsLesson": [
+            "Expliquer le principe d'extraction d'une huile végétale.",
+            "Décrire les étapes d'extraction d'une huile végétale.",
+            "Extraire une huile végétale (huile de palme, d'arachide ou de Karité)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.quelques-proprietes-generales-de-la-matiere-6e",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Quelques propriétés générales de la matière",
+      "competenceChapitre": "Identifier et mesurer les caractéristiques physiques et chimiques de la matière.",
+      "exercicesChapitre": "Exercices d'application sur : Perméabilité, imperméabilité et solubilité de la matière ; Acidité et basicité d'une solution, lecture et interprétation des pictogrammes et des indications sur les produits alimentaires ; Température, état physique et forme de la matière ; Mesure et calcul du volume, de la masse et de la concentration massique.",
+      "lessons": [
+        {
+          "idLesson": "svt.quelques-proprietes-generales-de-la-matiere-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Perméabilité, imperméabilité et solubilité de la matière",
+          "objectifsLesson": [
+            "Définir la perméabilité et l'imperméabilité.",
+            "Définir la solubilité.",
+            "Mettre en évidence la perméabilité et l'imperméabilité d'un matériau."
+          ]
+        },
+        {
+          "idLesson": "svt.quelques-proprietes-generales-de-la-matiere-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Acidité et basicité d'une solution, lecture et interprétation des pictogrammes et des indications sur les produits alimentaires",
+          "objectifsLesson": [
+            "Définir l'acidité et la basicité.",
+            "Identifier une solution acide, basique ou neutre.",
+            "Utiliser du papier tournesol pour tester une solution.",
+            "Lire et interpréter les pictogrammes sur les produits alimentaires."
+          ]
+        },
+        {
+          "idLesson": "svt.quelques-proprietes-generales-de-la-matiere-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Température, état physique et forme de la matière",
+          "objectifsLesson": [
+            "Identifier les états de la matière (solide, liquide, gazeux).",
+            "Expliquer la relation entre température et changement d'état.",
+            "Reconnaître les différentes formes de la matière."
+          ]
+        },
+        {
+          "idLesson": "svt.quelques-proprietes-generales-de-la-matiere-6e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Mesure et calcul du volume, de la masse et de la concentration massique",
+          "objectifsLesson": [
+            "Mesurer le volume d'un solide ou d'un liquide.",
+            "Mesurer la masse d'un corps.",
+            "Calculer la concentration massique d'une solution."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.formes-et-sources-d-energies-6e",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Formes et sources d'énergies",
+      "competenceChapitre": "Identifier les formes et sources d'énergie et comprendre son impact sur l'environnement.",
+      "exercicesChapitre": "Exercices d'application sur : Notion d'énergie, formes et sources d'énergie : définitions, exemples et principe d'inter-convertibilité ; Énergie et environnement : cas des combustions.",
+      "lessons": [
+        {
+          "idLesson": "svt.formes-et-sources-d-energies-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Notion d'énergie, formes et sources d'énergie : définitions, exemples et principe d'inter-convertibilité",
+          "objectifsLesson": [
+            "Définir l'énergie.",
+            "Distinguer les formes d'énergie (mécanique, thermique, lumineuse, électrique).",
+            "Distinguer les sources d'énergie (renouvelables et non renouvelables).",
+            "Expliquer le principe d'interconvertibilité des énergies."
+          ]
+        },
+        {
+          "idLesson": "svt.formes-et-sources-d-energies-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Énergie et environnement : cas des combustions",
+          "objectifsLesson": [
+            "Expliquer le phénomène de combustion.",
+            "Identifier les produits d'une combustion.",
+            "Comprendre l'impact des combustions sur l'environnement."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.echange-d-energie-6e",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Échange d'énergie",
+      "competenceChapitre": "Comprendre les modes de transfert de chaleur et les risques associés.",
+      "exercicesChapitre": "Exercices d'application sur : Les modes de transferts de chaleur (conduction, convection et rayonnement) et les risques liés à l'utilisation de la chaleur et protection des personnes.",
+      "lessons": [
+        {
+          "idLesson": "svt.echange-d-energie-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les modes de transferts de chaleur (conduction, convection et rayonnement) et les risques liés à l'utilisation de la chaleur et protection des personnes",
+          "objectifsLesson": [
+            "Distinguer conduction, convection et rayonnement.",
+            "Mettre en évidence le transfert de chaleur.",
+            "Identifier les risques liés à l'utilisation de la chaleur.",
+            "Connaître les moyens de protection contre les brûlures."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.electricite-6e",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Électricité",
+      "competenceChapitre": "Comprendre les notions de conducteur, isolant, courant et circuit électrique.",
+      "exercicesChapitre": "Exercices d'application sur : Notions de conducteur, isolant, courant et circuit électrique.",
+      "lessons": [
+        {
+          "idLesson": "svt.electricite-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Notions de conducteur, isolant, courant et circuit électrique",
+          "objectifsLesson": [
+            "Définir un circuit électrique.",
+            "Identifier les éléments d'un circuit simple (pile, lampe, fil, interrupteur).",
+            "Distinguer conducteur et isolant électrique.",
+            "Mettre en évidence le caractère isolant ou conducteur électrique d'un matériau."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.lumiere-6e",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Lumière",
+      "competenceChapitre": "Comprendre les sources de lumière et sa propagation.",
+      "exercicesChapitre": "Exercices d'application sur : La lumière : ses sources, sa propagation.",
+      "lessons": [
+        {
+          "idLesson": "svt.lumiere-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La lumière : ses sources, sa propagation",
+          "objectifsLesson": [
+            "Identifier les sources de lumière (primaires et secondaires).",
+            "Expliquer la propagation rectiligne de la lumière.",
+            "Donner des exemples d'application de la propagation rectiligne."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.utilisation-de-l-energie-mecanique-6e",
+      "ordreChapitre": 10,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Utilisation de l'énergie mécanique",
+      "competenceChapitre": "Identifier les actions mécaniques et leurs effets.",
+      "exercicesChapitre": "Exercices d'application sur : Identification des actions mécaniques à partir de quelques situations et détermination de leurs effets.",
+      "lessons": [
+        {
+          "idLesson": "svt.utilisation-de-l-energie-mecanique-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Identification des actions mécaniques à partir de quelques situations et détermination de leurs effets",
+          "objectifsLesson": [
+            "Définir une action mécanique.",
+            "Identifier les actions mécaniques dans des situations de la vie courante.",
+            "Déterminer les effets des actions mécaniques."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.sante-de-la-reproduction-6e",
+      "ordreChapitre": 11,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Santé de la reproduction",
+      "competenceChapitre": "Comprendre la santé de la reproduction et lutter contre les comportements et pratiques néfastes.",
+      "exercicesChapitre": "Exercices d'application sur : La puberté, la fécondation et la grossesse ; Les grossesses précoces : conséquences et moyens de protection ; Les pratiques culturelles néfastes à la santé de la reproduction ; Les IST et le VIH/SIDA….",
+      "lessons": [
+        {
+          "idLesson": "svt.sante-de-la-reproduction-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La puberté, la fécondation et la grossesse",
+          "objectifsLesson": [
+            "Définir la puberté et décrire ses manifestations chez le garçon et la fille.",
+            "Expliquer le processus de la fécondation.",
+            "Décrire les grandes étapes de la grossesse."
+          ]
+        },
+        {
+          "idLesson": "svt.sante-de-la-reproduction-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les grossesses précoces : conséquences et moyens de protection",
+          "objectifsLesson": [
+            "Définir une grossesse précoce.",
+            "Identifier les conséquences des grossesses précoces.",
+            "Connaître les moyens de protection contre les grossesses précoces."
+          ]
+        },
+        {
+          "idLesson": "svt.sante-de-la-reproduction-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les pratiques culturelles néfastes à la santé de la reproduction",
+          "objectifsLesson": [
+            "Identifier les pratiques culturelles néfastes.",
+            "Expliquer les conséquences de ces pratiques sur la santé de la reproduction.",
+            "Proposer des moyens de lutte contre ces pratiques."
+          ]
+        },
+        {
+          "idLesson": "svt.sante-de-la-reproduction-6e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Les IST et le VIH/SIDA",
+          "objectifsLesson": [
+            "Définir une Infection Sexuellement Transmissible (IST).",
+            "Expliquer le mode de transmission du VIH/SIDA.",
+            "Connaître les moyens de prévention des IST et du VIH/SIDA."
+          ]
+        },
+        {
+          "idLesson": "svt.sante-de-la-reproduction-6e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Hygiène des organes reproducteurs",
+          "objectifsLesson": [
+            "Décrire les règles d'hygiène des organes reproducteurs.",
+            "Expliquer l'importance de l'hygiène pour la santé de la reproduction."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.alimentation-equilibree-6e",
+      "ordreChapitre": 12,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Alimentation équilibrée",
+      "competenceChapitre": "Identifier les catégories d'aliments, les maladies nutritionnelles et les moyens de lutte.",
+      "exercicesChapitre": "Exercices d'application sur : Les différentes catégories d'aliments et leur origine ; Les maladies nutritionnelles par carence et moyens de lutte ; Les maladies nutritionnelles par excès et moyens de lutte.",
+      "lessons": [
+        {
+          "idLesson": "svt.alimentation-equilibree-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les différentes catégories d'aliments et leur origine",
+          "objectifsLesson": [
+            "Identifier les différentes catégories d'aliments.",
+            "Distinguer l'origine animale et l'origine végétale des aliments."
+          ]
+        },
+        {
+          "idLesson": "svt.alimentation-equilibree-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les maladies nutritionnelles par carence et moyens de lutte",
+          "objectifsLesson": [
+            "Définir une maladie nutritionnelle par carence.",
+            "Identifier les principales maladies par carence.",
+            "Proposer des moyens de lutte contre ces maladies."
+          ]
+        },
+        {
+          "idLesson": "svt.alimentation-equilibree-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les maladies nutritionnelles par excès et moyens de lutte",
+          "objectifsLesson": [
+            "Définir une maladie nutritionnelle par excès.",
+            "Identifier les principales maladies par excès.",
+            "Proposer des moyens de lutte contre ces maladies."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.pollution-de-l-eau-et-ses-consequences-6e",
+      "ordreChapitre": 13,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Pollution de l'eau et ses conséquences",
+      "competenceChapitre": "Identifier les qualités d'une eau potable, la pollution de l'eau et les moyens de lutte.",
+      "exercicesChapitre": "Exercices d'application sur : L'eau dans l'environnement et les qualités d'une eau potable ; La pollution de l'eau : sources et conséquences sur la santé de l'Homme et la faune aquatique ; Lutte contre la pollution des eaux ; Les différents usages de l'eau et sa gestion durable.",
+      "lessons": [
+        {
+          "idLesson": "svt.pollution-de-l-eau-et-ses-consequences-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "L'eau dans l'environnement et les qualités d'une eau potable",
+          "objectifsLesson": [
+            "Identifier les différentes formes de l'eau dans l'environnement.",
+            "Définir les qualités d'une eau potable."
+          ]
+        },
+        {
+          "idLesson": "svt.pollution-de-l-eau-et-ses-consequences-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La pollution de l'eau : sources et conséquences sur la santé de l'Homme et la faune aquatique",
+          "objectifsLesson": [
+            "Définir la pollution de l'eau.",
+            "Identifier les sources de pollution de l'eau.",
+            "Expliquer les conséquences de la pollution de l'eau sur la santé de l'Homme.",
+            "Expliquer les conséquences de la pollution de l'eau sur la faune aquatique."
+          ]
+        },
+        {
+          "idLesson": "svt.pollution-de-l-eau-et-ses-consequences-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Lutte contre la pollution des eaux",
+          "objectifsLesson": [
+            "Proposer des moyens de lutte contre la pollution des eaux.",
+            "Fabriquer un filtre de traitement des eaux (projet)."
+          ]
+        },
+        {
+          "idLesson": "svt.pollution-de-l-eau-et-ses-consequences-6e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Les différents usages de l'eau et sa gestion durable",
+          "objectifsLesson": [
+            "Identifier les différents usages de l'eau.",
+            "Expliquer l'importance d'une gestion durable de l'eau."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.pollution-des-sols-et-ses-consequences-6e",
+      "ordreChapitre": 14,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Pollution des sols et ses conséquences",
+      "competenceChapitre": "Identifier la pollution des sols, ses conséquences et les moyens de lutte.",
+      "exercicesChapitre": "Exercices d'application sur : La pollution des sols et les conséquences de la pollution des sols ; Les moyens de lutte contre la pollution des sols.",
+      "lessons": [
+        {
+          "idLesson": "svt.pollution-des-sols-et-ses-consequences-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La pollution des sols et les conséquences de la pollution des sols",
+          "objectifsLesson": [
+            "Définir la pollution des sols.",
+            "Identifier les causes de la pollution des sols.",
+            "Expliquer les conséquences de la pollution des sols sur l'environnement et la santé."
+          ]
+        },
+        {
+          "idLesson": "svt.pollution-des-sols-et-ses-consequences-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les moyens de lutte contre la pollution des sols",
+          "objectifsLesson": [
+            "Proposer des méthodes de prévention de la pollution des sols.",
+            "Proposer des méthodes de lutte contre la pollution des sols.",
+            "Sensibiliser à l'importance de la protection des sols."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.plantes-medicinales-6e",
+      "ordreChapitre": 15,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Plantes médicinales",
+      "competenceChapitre": "Connaître les plantes médicinales et leurs méthodes d'utilisation.",
+      "exercicesChapitre": "Exercices d'application sur : Les plantes médicinales : recensement, cueillette et méthode d'utilisation.",
+      "lessons": [
+        {
+          "idLesson": "svt.plantes-medicinales-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les plantes médicinales : recensement, cueillette et méthode d'utilisation",
+          "objectifsLesson": [
+            "Recenser les plantes médicinales de son environnement.",
+            "Connaître les règles de cueillette des plantes médicinales.",
+            "Expliquer les méthodes d'utilisation des plantes médicinales."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.introduction-a-la-technologie-6e",
+      "ordreChapitre": 16,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Introduction à la technologie",
+      "competenceChapitre": "Comprendre la technologie, son rôle et la démarche technologique.",
+      "exercicesChapitre": "Exercices d'application sur : Technologie : définition, rôle et démarche technologique.",
+      "lessons": [
+        {
+          "idLesson": "svt.introduction-a-la-technologie-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Technologie : définition, rôle et démarche technologique",
+          "objectifsLesson": [
+            "Définir la technologie.",
+            "Expliquer le rôle de la technologie dans la vie quotidienne.",
+            "Décrire la démarche technologique."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.objet-technique-6e",
+      "ordreChapitre": 17,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Objet technique",
+      "competenceChapitre": "Distinguer objet technique et objet naturel, et identifier les caractéristiques d'un objet technique.",
+      "exercicesChapitre": "Exercices d'application sur : Objet technique : définition et caractéristiques.",
+      "lessons": [
+        {
+          "idLesson": "svt.objet-technique-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Objet technique : définition et caractéristiques",
+          "objectifsLesson": [
+            "Définir un objet technique.",
+            "Distinguer objet technique et objet naturel.",
+            "Identifier les caractéristiques d'un objet technique."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.cahier-des-charges-6e",
+      "ordreChapitre": 18,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Cahier des charges",
+      "competenceChapitre": "Comprendre et élaborer un cahier des charges.",
+      "exercicesChapitre": "Exercices d'application sur : Cahier des charges : définition et élaboration.",
+      "lessons": [
+        {
+          "idLesson": "svt.cahier-des-charges-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Cahier des charges : définition et élaboration",
+          "objectifsLesson": [
+            "Définir un cahier des charges.",
+            "Identifier les éléments d'un cahier des charges.",
+            "Élaborer un cahier des charges simple."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.notion-de-projet-6e",
+      "ordreChapitre": 19,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Notion de projet",
+      "competenceChapitre": "Comprendre et réaliser des projets simples.",
+      "exercicesChapitre": "Exercices d'application sur : Notion de projet : définition et étapes de réalisation ; Exemples de projets simples à réaliser : fabrication d'un filtre de traitement d'eau, suivi et évaluation ; Exemples de projets simples à réaliser : création d'un jardin potager, suivi et évaluation.",
+      "lessons": [
+        {
+          "idLesson": "svt.notion-de-projet-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Notion de projet : définition et étapes de réalisation",
+          "objectifsLesson": [
+            "Définir un projet.",
+            "Décrire les étapes de réalisation d'un projet.",
+            "Planifier un projet simple."
+          ]
+        },
+        {
+          "idLesson": "svt.notion-de-projet-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Exemples de projets simples à réaliser : fabrication d'un filtre de traitement d'eau, suivi et évaluation",
+          "objectifsLesson": [
+            "Fabriquer un filtre de traitement d'eau.",
+            "Assurer le suivi et l'évaluation du projet."
+          ]
+        },
+        {
+          "idLesson": "svt.notion-de-projet-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Exemples de projets simples à réaliser : création d'un jardin potager, suivi et évaluation",
+          "objectifsLesson": [
+            "Créer un jardin potager.",
+            "Assurer le suivi et l'évaluation du jardin potager."
+          ]
+        }
+      ]
+    }
+  ]
+}

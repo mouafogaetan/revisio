@@ -1,0 +1,359 @@
+{
+  "idClasse": "2nd-c",
+  "labelClasse": "Seconde C",
+  "idMatiere": "chimie",
+  "labelMatiere": "Chimie",
+  "iconMatiere": "science",
+  "chapitres": [
+    {
+      "idChapitre": "chimie.le-noyau-atomique",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Le noyau atomique",
+      "competenceChapitre": "Décrire la structure de l'atome et représenter son noyau.",
+      "exercicesChapitre": "Interprétation de l'expérience de Rutherford ; détermination du nombre de protons et de neutrons ; identification d'isotopes.",
+      "lessons": [
+        {
+          "idLesson": "chimie.le-noyau-atomique.l001",
+          "ordreLesson": 1,
+          "titreLesson": "L'expérience de Rutherford",
+          "objectifsLesson": [
+            "Décrire l'expérience",
+            "Interpréter les observations",
+            "En déduire l'existence du noyau"
+          ]
+        },
+        {
+          "idLesson": "chimie.le-noyau-atomique.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Le modèle atomique de Rutherford",
+          "objectifsLesson": [
+            "Décrire le modèle",
+            "Comparer les dimensions et les masses du noyau et de l'atome",
+            "Justifier la structure lacunaire"
+          ]
+        },
+        {
+          "idLesson": "chimie.le-noyau-atomique.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Représentation symbolique d'un noyau atomique et isotopes",
+          "objectifsLesson": [
+            "Utiliser la notation du noyau avec A et Z",
+            "Déterminer la composition d'un noyau",
+            "Définir et reconnaître des isotopes"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "chimie.structure-electronique-des-atomes",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Structure électronique des atomes",
+      "competenceChapitre": "Établir la structure électronique des atomes et expliquer la formation des ions.",
+      "exercicesChapitre": "Répartition des électrons par couches ; écriture de schémas de Lewis ; écriture de formules d'ions monoatomiques.",
+      "lessons": [
+        {
+          "idLesson": "chimie.structure-electronique-des-atomes.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Répartition des électrons autour du noyau et structure de Lewis",
+          "objectifsLesson": [
+            "Répartir les électrons sur les couches",
+            "Identifier la couche externe",
+            "Représenter un atome selon Lewis"
+          ]
+        },
+        {
+          "idLesson": "chimie.structure-electronique-des-atomes.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Formation des ions monoatomiques",
+          "objectifsLesson": [
+            "Énoncer les règles du duet et de l'octet",
+            "Expliquer la formation des cations et des anions",
+            "Écrire la formule d'un ion"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "chimie.classification-periodique",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Classification périodique des éléments",
+      "competenceChapitre": "Utiliser le tableau de classification périodique pour prévoir les propriétés des éléments.",
+      "exercicesChapitre": "Placement d'éléments dans le tableau ; identification de familles ; lecture d'informations.",
+      "lessons": [
+        {
+          "idLesson": "chimie.classification-periodique.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Intérêt et principe de la classification",
+          "objectifsLesson": [
+            "Expliquer l'intérêt de la classification",
+            "Énoncer son principe de construction",
+            "Relier la position à la structure électronique"
+          ]
+        },
+        {
+          "idLesson": "chimie.classification-periodique.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Présentation générale et utilisation du tableau de classification périodique des éléments",
+          "objectifsLesson": [
+            "Identifier périodes, colonnes et familles",
+            "Situer un élément",
+            "Prévoir des propriétés"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "chimie.molecules-et-volume-molaire",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Molécules et notion de volume molaire",
+      "competenceChapitre": "Représenter des molécules et utiliser le volume molaire et la loi des gaz parfaits.",
+      "exercicesChapitre": "Écriture de schémas de Lewis de molécules ; calculs de quantités de matière, de volumes gazeux et de densités ; application de PV = nRT.",
+      "lessons": [
+        {
+          "idLesson": "chimie.molecules-et-volume-molaire.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La liaison covalente et les autres liaisons",
+          "objectifsLesson": [
+            "Définir la liaison covalente",
+            "Représenter des molécules selon Lewis",
+            "Distinguer d'autres types de liaisons"
+          ]
+        },
+        {
+          "idLesson": "chimie.molecules-et-volume-molaire.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Volume molaire et loi des gaz parfaits",
+          "objectifsLesson": [
+            "Définir le volume molaire",
+            "Calculer une quantité de matière gazeuse",
+            "Appliquer la loi des gaz parfaits"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "chimie.composes-ioniques",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Structure des composés ioniques",
+      "competenceChapitre": "Décrire la structure de composés ioniques et écrire leur formule statistique.",
+      "exercicesChapitre": "Description du cristal de chlorure de sodium ; écriture de formules statistiques ; calculs de masses molaires.",
+      "lessons": [
+        {
+          "idLesson": "chimie.composes-ioniques.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Chlorure de sodium et formule statistique de quelques composés ioniques",
+          "objectifsLesson": [
+            "Décrire la structure du chlorure de sodium",
+            "Expliquer la liaison ionique",
+            "Écrire la formule statistique d'un composé ionique"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "chimie.introduction-a-la-chimie-organique",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Introduction à la chimie organique",
+      "competenceChapitre": "Situer la chimie organique et réaliser l'analyse élémentaire qualitative d'un composé.",
+      "exercicesChapitre": "Reconnaissance de composés organiques ; interprétation de tests d'identification du carbone, de l'hydrogène et d'autres éléments.",
+      "lessons": [
+        {
+          "idLesson": "chimie.introduction-a-la-chimie-organique.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Importance et domaine de la chimie organique",
+          "objectifsLesson": [
+            "Définir la chimie organique",
+            "Citer son importance",
+            "Reconnaître des composés organiques"
+          ]
+        },
+        {
+          "idLesson": "chimie.introduction-a-la-chimie-organique.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Principe de l'analyse élémentaire qualitative",
+          "objectifsLesson": [
+            "Expliquer le principe de l'analyse",
+            "Mettre en évidence le carbone et l'hydrogène",
+            "Interpréter les résultats"
+          ]
+        },
+        {
+          "idLesson": "chimie.introduction-a-la-chimie-organique.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Principe de l'analyse élémentaire qualitative (suite)",
+          "objectifsLesson": [
+            "Mettre en évidence l'azote, le chlore et le soufre",
+            "Choisir les tests appropriés",
+            "Conclure sur la composition d'un composé"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "chimie.caracterisation-des-ions",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Caractérisation de quelques ions",
+      "competenceChapitre": "Identifier des cations et des anions en solution par des tests caractéristiques.",
+      "exercicesChapitre": "Réalisation ou interprétation de tests de précipitation ; tableaux d'identification ; écriture d'équations.",
+      "lessons": [
+        {
+          "idLesson": "chimie.caracterisation-des-ions.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Mise en évidence des cations",
+          "objectifsLesson": [
+            "Réaliser les tests des cations usuels",
+            "Identifier un précipité",
+            "Écrire l'équation de précipitation"
+          ]
+        },
+        {
+          "idLesson": "chimie.caracterisation-des-ions.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Mise en évidence des anions",
+          "objectifsLesson": [
+            "Réaliser les tests des anions usuels",
+            "Identifier un anion",
+            "Écrire l'équation de précipitation"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "chimie.solutions-aqueuses",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Généralités sur les solutions aqueuses",
+      "competenceChapitre": "Préparer et caractériser des solutions aqueuses ioniques.",
+      "exercicesChapitre": "Interprétation de la dissolution ; équations de dissolution ; calculs de concentrations ; électroneutralité et dilution.",
+      "lessons": [
+        {
+          "idLesson": "chimie.solutions-aqueuses.l001",
+          "ordreLesson": 1,
+          "titreLesson": "L'eau : structure de la molécule et pouvoir solvant",
+          "objectifsLesson": [
+            "Décrire la molécule d'eau",
+            "Expliquer son caractère polaire",
+            "Justifier son pouvoir solvant"
+          ]
+        },
+        {
+          "idLesson": "chimie.solutions-aqueuses.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les solutions aqueuses ioniques : rôle du solvant et effet thermique de la dissolution",
+          "objectifsLesson": [
+            "Décrire les étapes de la dissolution",
+            "Écrire l'équation de dissolution",
+            "Distinguer les effets thermiques"
+          ]
+        },
+        {
+          "idLesson": "chimie.solutions-aqueuses.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Grandeurs caractéristiques d'une solution aqueuse, électroneutralité et dilution",
+          "objectifsLesson": [
+            "Calculer des concentrations molaires et massiques",
+            "Appliquer l'électroneutralité",
+            "Réaliser une dilution"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "chimie.solutions-acides-basiques-et-neutres",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Solutions acides, basiques et neutres",
+      "competenceChapitre": "Distinguer les solutions acides, basiques et neutres et connaître leurs propriétés.",
+      "exercicesChapitre": "Tests aux indicateurs colorés ; classement de solutions ; équations de réactions caractéristiques ; règles de sécurité.",
+      "lessons": [
+        {
+          "idLesson": "chimie.solutions-acides-basiques-et-neutres.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Solutions aqueuses acides",
+          "objectifsLesson": [
+            "Caractériser une solution acide",
+            "Identifier l'ion hydronium",
+            "Citer des propriétés et des précautions d'emploi"
+          ]
+        },
+        {
+          "idLesson": "chimie.solutions-acides-basiques-et-neutres.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Solutions aqueuses basiques",
+          "objectifsLesson": [
+            "Caractériser une solution basique",
+            "Identifier l'ion hydroxyde",
+            "Citer des propriétés et des précautions d'emploi"
+          ]
+        },
+        {
+          "idLesson": "chimie.solutions-acides-basiques-et-neutres.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Solutions neutres",
+          "objectifsLesson": [
+            "Caractériser une solution neutre",
+            "Utiliser des indicateurs colorés",
+            "Expliquer l'autoprotolyse de l'eau"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "chimie.notion-de-ph",
+      "ordreChapitre": 10,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Notion de pH",
+      "competenceChapitre": "Mesurer le pH d'une solution et déterminer une concentration par dosage.",
+      "exercicesChapitre": "Mesures et interprétation du pH ; réalisation d'un dosage acido-basique ; repérage de l'équivalence ; calculs de concentrations.",
+      "lessons": [
+        {
+          "idLesson": "chimie.notion-de-ph.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Domaines de pH et nature d'une solution",
+          "objectifsLesson": [
+            "Définir les domaines de pH",
+            "Déterminer la nature d'une solution",
+            "Relier le pH à la concentration en ions hydronium"
+          ]
+        },
+        {
+          "idLesson": "chimie.notion-de-ph.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Détermination expérimentale du pH d'une solution",
+          "objectifsLesson": [
+            "Utiliser le papier pH et le pH-mètre",
+            "Comparer la précision des méthodes",
+            "Interpréter une mesure"
+          ]
+        },
+        {
+          "idLesson": "chimie.notion-de-ph.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Mode opératoire et détermination du point d'équivalence",
+          "objectifsLesson": [
+            "Décrire le montage d'un dosage",
+            "Réaliser le mode opératoire",
+            "Repérer le point d'équivalence"
+          ]
+        },
+        {
+          "idLesson": "chimie.notion-de-ph.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Calcul de la concentration d'une entité à partir d'un dosage",
+          "objectifsLesson": [
+            "Écrire l'équation du dosage",
+            "Utiliser la relation à l'équivalence",
+            "Calculer la concentration inconnue"
+          ]
+        }
+      ]
+    }
+  ]
+}

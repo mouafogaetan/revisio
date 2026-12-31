@@ -1,0 +1,825 @@
+{
+  "idClasse": "tle-c",
+  "labelClasse": "Terminale C",
+  "idMatiere": "maths",
+  "labelMatiere": "Mathématiques",
+  "iconMatiere": "calculate",
+  "chapitres": [
+    {
+      "idChapitre": "maths.arithmetique-dans-z",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Arithmétique dans ℤ",
+      "competenceChapitre": "Résoudre des problèmes de divisibilité, de numération, de congruence et d'équations diophantiennes en mobilisant les propriétés de l'arithmétique dans ℤ.",
+      "exercicesChapitre": "Divisions euclidiennes et changements de base ; calculs de restes par les congruences et démonstrations de divisibilité ; décompositions en facteurs premiers ; calculs de PGCD et de PPCM (algorithme d'Euclide) ; applications de Bézout et de Gauss ; résolution d'équations ax + by = c ; problèmes concrets de codage, de partage et de périodicité.",
+      "lessons": [
+        {
+          "idLesson": "maths.arithmetique-dans-z.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Division euclidienne dans ℕ",
+          "objectifsLesson": [
+            "Déterminer le quotient et le reste d'une division euclidienne dans ℕ",
+            "Écrire et interpréter l'égalité a = bq + r avec 0 ≤ r < b",
+            "Résoudre des problèmes de partage et de recherche de multiples"
+          ]
+        },
+        {
+          "idLesson": "maths.arithmetique-dans-z.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Numération binaire et numération décimale",
+          "objectifsLesson": [
+            "Écrire un entier naturel dans une base b donnée",
+            "Convertir un nombre du système décimal au système binaire, et réciproquement",
+            "Effectuer des additions et des multiplications en base 2"
+          ]
+        },
+        {
+          "idLesson": "maths.arithmetique-dans-z.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Divisibilité dans ℤ et notion de congruence",
+          "objectifsLesson": [
+            "Définir la divisibilité dans ℤ et utiliser ses propriétés",
+            "Utiliser la congruence modulo n et sa compatibilité avec les opérations",
+            "Déterminer le reste d'une division euclidienne à l'aide des congruences",
+            "Établir et utiliser des critères de divisibilité"
+          ]
+        },
+        {
+          "idLesson": "maths.arithmetique-dans-z.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Nombres premiers",
+          "objectifsLesson": [
+            "Reconnaître un nombre premier",
+            "Utiliser le crible d'Ératosthène et le test de primalité",
+            "Décomposer un entier naturel en produit de facteurs premiers",
+            "Déterminer le nombre et la liste des diviseurs d'un entier"
+          ]
+        },
+        {
+          "idLesson": "maths.arithmetique-dans-z.l005",
+          "ordreLesson": 5,
+          "titreLesson": "PGCD et PPCM",
+          "objectifsLesson": [
+            "Calculer le PGCD par l'algorithme d'Euclide ou la décomposition en facteurs premiers",
+            "Calculer le PPCM de deux entiers",
+            "Utiliser la relation PGCD(a,b) × PPCM(a,b) = |ab|",
+            "Résoudre des problèmes de découpage et de périodicité"
+          ]
+        },
+        {
+          "idLesson": "maths.arithmetique-dans-z.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Propriétés de Bézout, de Gauss et équations diophantiennes",
+          "objectifsLesson": [
+            "Énoncer et utiliser le théorème de Bézout",
+            "Énoncer et utiliser le théorème de Gauss",
+            "Déterminer une solution particulière d'une équation ax + by = c",
+            "Résoudre dans ℤ × ℤ une équation diophantienne ax + by = c"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.nombres-complexes-approche-algebrique",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Nombres complexes : approche algébrique",
+      "competenceChapitre": "Calculer dans ℂ sous forme algébrique et résoudre des équations polynomiales de degré 2 et 3.",
+      "exercicesChapitre": "Calculs sous forme algébrique ; utilisation du conjugué et du module ; détermination d'ensembles de points ; recherche de racines carrées ; résolution d'équations du second degré et du troisième degré ; factorisation de polynômes.",
+      "lessons": [
+        {
+          "idLesson": "maths.nombres-complexes-approche-algebrique.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Écriture algébrique, calculs dans ℂ",
+          "objectifsLesson": [
+            "Écrire un nombre complexe sous la forme z = a + ib",
+            "Déterminer la partie réelle et la partie imaginaire",
+            "Effectuer la somme, le produit et le quotient de nombres complexes"
+          ]
+        },
+        {
+          "idLesson": "maths.nombres-complexes-approche-algebrique.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Nombres complexes conjugués",
+          "objectifsLesson": [
+            "Déterminer le conjugué d'un nombre complexe",
+            "Utiliser les propriétés du conjugué",
+            "Caractériser un réel ou un imaginaire pur à l'aide du conjugué"
+          ]
+        },
+        {
+          "idLesson": "maths.nombres-complexes-approche-algebrique.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Module d'un nombre complexe",
+          "objectifsLesson": [
+            "Calculer le module d'un nombre complexe",
+            "Utiliser les propriétés du module (produit, quotient, inégalité triangulaire)",
+            "Déterminer des ensembles de points définis par un module"
+          ]
+        },
+        {
+          "idLesson": "maths.nombres-complexes-approche-algebrique.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Équations de degré 2 et 3 dans ℂ",
+          "objectifsLesson": [
+            "Déterminer les racines carrées d'un nombre complexe",
+            "Résoudre une équation du second degré dans ℂ",
+            "Résoudre une équation de degré 3 dont on connaît ou peut trouver une solution",
+            "Factoriser un polynôme à coefficients complexes"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.fonctions-numeriques-variable-reelle",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Fonctions numériques d'une variable réelle",
+      "competenceChapitre": "Étudier les limites, la continuité et la dérivabilité d'une fonction pour la représenter graphiquement et résoudre des équations.",
+      "exercicesChapitre": "Calculs de limites trigonométriques et irrationnelles ; application du théorème des valeurs intermédiaires ; encadrement de solutions par dichotomie ; étude de bijections et dérivation de la réciproque ; inégalités des accroissements finis ; études complètes et tracés de courbes.",
+      "lessons": [
+        {
+          "idLesson": "maths.fonctions-numeriques-variable-reelle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Limites des fonctions trigonométriques et des fonctions irrationnelles",
+          "objectifsLesson": [
+            "Utiliser les limites trigonométriques de référence",
+            "Lever les indéterminations avec l'expression conjuguée",
+            "Calculer des limites par comparaison et encadrement"
+          ]
+        },
+        {
+          "idLesson": "maths.fonctions-numeriques-variable-reelle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Fonction continue sur un intervalle",
+          "objectifsLesson": [
+            "Étudier la continuité en un point et sur un intervalle",
+            "Déterminer l'image d'un intervalle par une fonction continue",
+            "Utiliser le théorème des valeurs intermédiaires"
+          ]
+        },
+        {
+          "idLesson": "maths.fonctions-numeriques-variable-reelle.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Fonction continue et strictement monotone",
+          "objectifsLesson": [
+            "Démontrer qu'une fonction réalise une bijection d'un intervalle sur son image",
+            "Justifier l'existence et l'unicité d'une solution de f(x) = k",
+            "Encadrer cette solution",
+            "Étudier la bijection réciproque et la fonction racine n-ième"
+          ]
+        },
+        {
+          "idLesson": "maths.fonctions-numeriques-variable-reelle.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Dérivabilité de la bijection réciproque et inégalités des accroissements finis",
+          "objectifsLesson": [
+            "Étudier la dérivabilité d'une bijection réciproque",
+            "Calculer le nombre dérivé de la réciproque",
+            "Énoncer et appliquer les inégalités des accroissements finis"
+          ]
+        },
+        {
+          "idLesson": "maths.fonctions-numeriques-variable-reelle.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Représentations graphiques des fonctions",
+          "objectifsLesson": [
+            "Étudier les branches infinies d'une courbe",
+            "Mener l'étude complète d'une fonction rationnelle, irrationnelle ou trigonométrique",
+            "Exploiter les éléments de symétrie et la périodicité",
+            "Construire la courbe représentative"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.espaces-vectoriels-applications-lineaires-tle",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Espaces vectoriels et applications linéaires en dimension 3",
+      "competenceChapitre": "Analyser les structures d'espace vectoriel et les applications linéaires en dimension 3.",
+      "exercicesChapitre": "Vérification de sous-espaces vectoriels ; étude de familles libres, génératrices et de bases ; détermination du noyau et de l'image ; application du théorème du rang ; écriture et utilisation de matrices.",
+      "lessons": [
+        {
+          "idLesson": "maths.espaces-vectoriels-applications-lineaires-tle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Espaces vectoriels sur ℝ",
+          "objectifsLesson": [
+            "Reconnaître un espace vectoriel et un sous-espace vectoriel",
+            "Étudier si une famille de vecteurs est libre, liée ou génératrice",
+            "Déterminer une base et la dimension d'un sous-espace"
+          ]
+        },
+        {
+          "idLesson": "maths.espaces-vectoriels-applications-lineaires-tle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Applications linéaires",
+          "objectifsLesson": [
+            "Montrer qu'une application est linéaire",
+            "Déterminer le noyau et l'image, avec une base et la dimension",
+            "Utiliser le théorème du rang",
+            "Écrire la matrice d'une application linéaire dans une base"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.statistiques-a-deux-variables",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Statistiques à deux variables",
+      "competenceChapitre": "Analyser une série statistique à deux variables et réaliser un ajustement linéaire pour faire des prévisions.",
+      "exercicesChapitre": "Lecture et construction de tableaux à double entrée ; séries marginales ; nuages de points et point moyen ; droites de Mayer et des moindres carrés ; coefficient de corrélation ; estimations et prévisions.",
+      "lessons": [
+        {
+          "idLesson": "maths.statistiques-a-deux-variables.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Tableaux d'effectifs et nuage de points",
+          "objectifsLesson": [
+            "Organiser des données dans un tableau à double entrée",
+            "Déterminer les effectifs marginaux et les fréquences",
+            "Représenter le nuage de points et le point moyen"
+          ]
+        },
+        {
+          "idLesson": "maths.statistiques-a-deux-variables.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Ajustements linéaires",
+          "objectifsLesson": [
+            "Réaliser un ajustement par la méthode de Mayer",
+            "Calculer la variance, la covariance et le coefficient de corrélation linéaire",
+            "Déterminer les droites de régression par les moindres carrés",
+            "Faire des prévisions et juger la qualité de l'ajustement"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.produit-vectoriel",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Produit vectoriel",
+      "competenceChapitre": "Utiliser le produit vectoriel pour résoudre des problèmes de géométrie dans l'espace.",
+      "exercicesChapitre": "Orientation de l'espace ; calculs de coordonnées d'un produit vectoriel ; équations de plans ; calculs d'aires, de volumes et de distances ; études d'alignement et de coplanarité.",
+      "lessons": [
+        {
+          "idLesson": "maths.produit-vectoriel.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Orientation de l'espace et produit vectoriel",
+          "objectifsLesson": [
+            "Orienter l'espace et reconnaître une base orthonormée directe",
+            "Définir le produit vectoriel de deux vecteurs",
+            "Déterminer sa direction, son sens et sa norme"
+          ]
+        },
+        {
+          "idLesson": "maths.produit-vectoriel.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Propriétés du produit vectoriel",
+          "objectifsLesson": [
+            "Utiliser l'antisymétrie et la bilinéarité",
+            "Caractériser la colinéarité de deux vecteurs",
+            "Calculer les coordonnées du produit vectoriel dans une base orthonormée directe"
+          ]
+        },
+        {
+          "idLesson": "maths.produit-vectoriel.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Applications du produit vectoriel",
+          "objectifsLesson": [
+            "Déterminer un vecteur normal et une équation de plan",
+            "Calculer l'aire d'un triangle ou d'un parallélogramme",
+            "Calculer le volume d'un tétraèdre",
+            "Calculer la distance d'un point à une droite"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.suites-numeriques-tle",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Suites numériques",
+      "competenceChapitre": "Étudier le comportement et la convergence de suites numériques.",
+      "exercicesChapitre": "Démonstrations par récurrence ; étude de monotonie et de bornes ; suites récurrentes u(n+1) = f(u(n)) avec représentation graphique ; calculs de limites par comparaison, encadrement et accroissements finis ; problèmes d'évolution.",
+      "lessons": [
+        {
+          "idLesson": "maths.suites-numeriques-tle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Raisonnement par récurrence",
+          "objectifsLesson": [
+            "Énoncer le principe de récurrence",
+            "Rédiger l'initialisation et l'hérédité",
+            "Démontrer des égalités, des inégalités et des divisibilités"
+          ]
+        },
+        {
+          "idLesson": "maths.suites-numeriques-tle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Suites monotones et suites bornées",
+          "objectifsLesson": [
+            "Étudier le sens de variation d'une suite",
+            "Montrer qu'une suite est majorée, minorée ou bornée",
+            "Utiliser le théorème de convergence des suites monotones bornées"
+          ]
+        },
+        {
+          "idLesson": "maths.suites-numeriques-tle.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Étude de la convergence de certaines suites définies par récurrence",
+          "objectifsLesson": [
+            "Étudier une suite u(n+1) = f(u(n))",
+            "Conjecturer son comportement par la représentation graphique",
+            "Déterminer la limite en résolvant f(l) = l"
+          ]
+        },
+        {
+          "idLesson": "maths.suites-numeriques-tle.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Limite d'une suite en utilisant les théorèmes de comparaison et les accroissements finis",
+          "objectifsLesson": [
+            "Calculer une limite par comparaison ou encadrement",
+            "Utiliser les inégalités des accroissements finis",
+            "Déterminer la limite de suites arithmétiques, géométriques et associées"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.notion-de-graphes",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Notion de graphes",
+      "competenceChapitre": "Modéliser des situations par des graphes et résoudre des problèmes de cheminement et d'optimisation.",
+      "exercicesChapitre": "Construction de graphes à partir de situations ; calculs de degrés ; recherche de chaînes et de cycles eulériens ; coloration ; recherche d'un plus court chemin par l'algorithme de Dijkstra ; arbres couvrants minimaux.",
+      "lessons": [
+        {
+          "idLesson": "maths.notion-de-graphes.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Quelques vocabulaires",
+          "objectifsLesson": [
+            "Définir un graphe, un sommet, une arête et le degré",
+            "Distinguer graphes simples, complets, orientés et pondérés",
+            "Identifier chaînes, cycles, sous-graphes et graphes connexes"
+          ]
+        },
+        {
+          "idLesson": "maths.notion-de-graphes.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Quelques propriétés et algorithmes",
+          "objectifsLesson": [
+            "Utiliser la somme des degrés",
+            "Reconnaître une chaîne ou un cycle eulérien",
+            "Appliquer les algorithmes de Dijkstra et de Kruskal ou Prim",
+            "Déterminer un arbre couvrant"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.nombres-complexes-approche-geometrique",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Nombres complexes : approche géométrique",
+      "competenceChapitre": "Utiliser les nombres complexes pour résoudre des problèmes de géométrie et de trigonométrie.",
+      "exercicesChapitre": "Placement de points et calculs d'affixes ; passage entre formes algébrique, trigonométrique et exponentielle ; linéarisation ; racines n-ièmes ; études de configurations, de transformations et de lieux géométriques.",
+      "lessons": [
+        {
+          "idLesson": "maths.nombres-complexes-approche-geometrique.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Représentation d'un complexe : image et affixe",
+          "objectifsLesson": [
+            "Associer à un complexe son image dans le plan",
+            "Déterminer l'affixe d'un point, d'un vecteur, d'un milieu et d'un barycentre",
+            "Interpréter un module comme une distance"
+          ]
+        },
+        {
+          "idLesson": "maths.nombres-complexes-approche-geometrique.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Écriture trigonométrique et notation exponentielle",
+          "objectifsLesson": [
+            "Déterminer le module et un argument",
+            "Passer d'une forme à l'autre",
+            "Calculer produits, quotients et puissances avec la formule de Moivre"
+          ]
+        },
+        {
+          "idLesson": "maths.nombres-complexes-approche-geometrique.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Linéarisation et racines n-ièmes",
+          "objectifsLesson": [
+            "Utiliser les formules d'Euler pour linéariser",
+            "Déterminer les racines n-ièmes d'un nombre complexe",
+            "Représenter ces racines et reconnaître un polygone régulier"
+          ]
+        },
+        {
+          "idLesson": "maths.nombres-complexes-approche-geometrique.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Complexes et géométrie",
+          "objectifsLesson": [
+            "Traduire alignement, orthogonalité et cocyclicité",
+            "Déterminer des ensembles de points",
+            "Reconnaître l'écriture complexe d'une translation, d'une homothétie et d'une rotation"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.similitudes-directes-planes",
+      "ordreChapitre": 10,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Similitudes directes planes",
+      "competenceChapitre": "Utiliser les similitudes directes pour analyser et construire des configurations du plan.",
+      "exercicesChapitre": "Détermination des écritures complexes et analytiques ; recherche des éléments caractéristiques ; composition et réciproque ; images de droites, de cercles et de figures ; problèmes de lieux géométriques.",
+      "lessons": [
+        {
+          "idLesson": "maths.similitudes-directes-planes.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Expressions complexes et expressions analytiques",
+          "objectifsLesson": [
+            "Reconnaître l'écriture z' = az + b d'une similitude directe",
+            "Déterminer le centre, le rapport et l'angle",
+            "Passer de l'écriture complexe à l'expression analytique, et réciproquement"
+          ]
+        },
+        {
+          "idLesson": "maths.similitudes-directes-planes.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Propriétés des similitudes directes et utilisations",
+          "objectifsLesson": [
+            "Utiliser les propriétés de conservation",
+            "Composer des similitudes et déterminer une réciproque",
+            "Déterminer l'image d'une figure",
+            "Résoudre des problèmes de lieux et de construction"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.primitives-d-une-fonction",
+      "ordreChapitre": 11,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Primitives d'une fonction",
+      "competenceChapitre": "Déterminer les primitives d'une fonction continue sur un intervalle.",
+      "exercicesChapitre": "Vérification d'une primitive ; utilisation des tableaux de primitives usuelles et composées ; linéarisation préalable ; recherche d'une primitive vérifiant une condition donnée.",
+      "lessons": [
+        {
+          "idLesson": "maths.primitives-d-une-fonction.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Primitives d'une fonction continue sur un intervalle",
+          "objectifsLesson": [
+            "Définir une primitive",
+            "Connaître l'ensemble des primitives d'une fonction",
+            "Déterminer la primitive prenant une valeur donnée en un point"
+          ]
+        },
+        {
+          "idLesson": "maths.primitives-d-une-fonction.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Détermination des primitives",
+          "objectifsLesson": [
+            "Utiliser les primitives des fonctions usuelles",
+            "Reconnaître les formes u'uⁿ, u'/√u et les composées",
+            "Utiliser la linéarité et la linéarisation"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.fonctions-logarithmes",
+      "ordreChapitre": 12,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Fonctions logarithmes",
+      "competenceChapitre": "Maîtriser les fonctions logarithmes pour résoudre des équations, des inéquations et étudier des fonctions.",
+      "exercicesChapitre": "Simplifications algébriques ; équations, inéquations et systèmes ; calculs de limites ; dérivées et primitives ; études complètes de fonctions ; applications du logarithme décimal.",
+      "lessons": [
+        {
+          "idLesson": "maths.fonctions-logarithmes.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Le logarithme népérien",
+          "objectifsLesson": [
+            "Définir ln et utiliser ses propriétés algébriques",
+            "Résoudre des équations et inéquations avec ln",
+            "Calculer les limites et dérivées",
+            "Étudier et représenter des fonctions comportant ln"
+          ]
+        },
+        {
+          "idLesson": "maths.fonctions-logarithmes.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Autres fonctions logarithmes",
+          "objectifsLesson": [
+            "Définir le logarithme de base a et le logarithme décimal",
+            "Utiliser leurs propriétés et la formule de changement de base",
+            "Résoudre des problèmes concrets (pH, décibels, ordre de grandeur)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.probabilites",
+      "ordreChapitre": 13,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Probabilités",
+      "competenceChapitre": "Calculer des probabilités et utiliser des lois de probabilité pour modéliser des situations aléatoires.",
+      "exercicesChapitre": "Dénombrements ; calculs de probabilités en situation d'équiprobabilité ; arbres pondérés et probabilités totales ; lois de variables aléatoires ; espérance et variance ; problèmes de loi binomiale.",
+      "lessons": [
+        {
+          "idLesson": "maths.probabilites.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Vocabulaire des probabilités",
+          "objectifsLesson": [
+            "Utiliser les notions d'univers et d'événement",
+            "Traduire des événements en langage ensembliste",
+            "Reconnaître des événements incompatibles ou contraires"
+          ]
+        },
+        {
+          "idLesson": "maths.probabilites.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Probabilité d'un évènement : calculs",
+          "objectifsLesson": [
+            "Calculer une probabilité en situation d'équiprobabilité",
+            "Utiliser le dénombrement",
+            "Appliquer les formules de la réunion et de l'événement contraire"
+          ]
+        },
+        {
+          "idLesson": "maths.probabilites.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Probabilités conditionnelles",
+          "objectifsLesson": [
+            "Calculer une probabilité conditionnelle",
+            "Construire un arbre pondéré",
+            "Utiliser les formules des probabilités totales et de Bayes",
+            "Reconnaître des événements indépendants"
+          ]
+        },
+        {
+          "idLesson": "maths.probabilites.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Variables aléatoires",
+          "objectifsLesson": [
+            "Déterminer la loi de probabilité d'une variable aléatoire",
+            "Calculer l'espérance, la variance et l'écart-type",
+            "Construire la fonction de répartition"
+          ]
+        },
+        {
+          "idLesson": "maths.probabilites.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Épreuves de Bernoulli et loi binomiale",
+          "objectifsLesson": [
+            "Reconnaître un schéma de Bernoulli",
+            "Calculer P(X = k) pour une loi binomiale",
+            "Calculer l'espérance np et la variance np(1 − p)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.fonctions-exponentielles",
+      "ordreChapitre": 14,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Fonctions exponentielles",
+      "competenceChapitre": "Maîtriser les fonctions exponentielles et puissances pour résoudre des problèmes et modéliser des phénomènes.",
+      "exercicesChapitre": "Équations, inéquations et systèmes ; calculs de limites et croissances comparées ; dérivées et primitives ; études complètes de fonctions ; problèmes de croissance et de décroissance.",
+      "lessons": [
+        {
+          "idLesson": "maths.fonctions-exponentielles.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Fonction exponentielle népérienne",
+          "objectifsLesson": [
+            "Définir exp comme réciproque de ln et utiliser ses propriétés",
+            "Résoudre des équations et inéquations",
+            "Calculer limites et dérivées",
+            "Étudier et représenter des fonctions comportant exp"
+          ]
+        },
+        {
+          "idLesson": "maths.fonctions-exponentielles.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Fonction exponentielle de base a",
+          "objectifsLesson": [
+            "Définir la fonction x ↦ aˣ avec a > 0",
+            "Étudier ses variations selon la valeur de a",
+            "Résoudre des équations et inéquations comportant aˣ"
+          ]
+        },
+        {
+          "idLesson": "maths.fonctions-exponentielles.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Fonctions puissances",
+          "objectifsLesson": [
+            "Définir la fonction x ↦ x^α pour x > 0",
+            "Étudier ses variations selon α",
+            "Comparer les croissances des fonctions exponentielle, puissance et logarithme"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.coniques",
+      "ordreChapitre": 15,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Coniques",
+      "competenceChapitre": "Étudier les propriétés géométriques et analytiques des coniques et les construire.",
+      "exercicesChapitre": "Identification d'une conique à partir de sa définition ou de son équation ; réduction d'équations ; détermination des foyers, directrices, sommets et asymptotes ; constructions ; tangentes ; images par une similitude directe.",
+      "lessons": [
+        {
+          "idLesson": "maths.coniques.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Présentation générale",
+          "objectifsLesson": [
+            "Identifier les trois types de coniques",
+            "Réduire une équation du second degré sans terme en xy",
+            "Déterminer la nature d'une conique"
+          ]
+        },
+        {
+          "idLesson": "maths.coniques.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Définition monofocale",
+          "objectifsLesson": [
+            "Définir une conique par foyer, directrice et excentricité",
+            "Classer les coniques selon l'excentricité",
+            "Déterminer les éléments caractéristiques"
+          ]
+        },
+        {
+          "idLesson": "maths.coniques.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Définition analytique et construction",
+          "objectifsLesson": [
+            "Établir les équations réduites de la parabole, de l'ellipse et de l'hyperbole",
+            "Utiliser les définitions bifocales",
+            "Construire une conique"
+          ]
+        },
+        {
+          "idLesson": "maths.coniques.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Tangente à une conique",
+          "objectifsLesson": [
+            "Déterminer une équation de la tangente en un point",
+            "Construire cette tangente",
+            "Utiliser ses propriétés géométriques"
+          ]
+        },
+        {
+          "idLesson": "maths.coniques.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Similitudes directes et coniques",
+          "objectifsLesson": [
+            "Déterminer l'image d'une conique par une similitude directe",
+            "Montrer la conservation de l'excentricité",
+            "Résoudre des problèmes associant coniques et nombres complexes"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.calcul-integral",
+      "ordreChapitre": 16,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Calcul intégral",
+      "competenceChapitre": "Calculer des intégrales et les appliquer à des problèmes d'aires, de volumes et d'approximation.",
+      "exercicesChapitre": "Calculs directs à partir de primitives ; utilisation de Chasles et de la linéarité ; encadrements ; intégration par parties et changement de variable ; aires et volumes ; méthodes des rectangles et des trapèzes ; suites d'intégrales.",
+      "lessons": [
+        {
+          "idLesson": "maths.calcul-integral.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Présentation et propriétés du calcul intégral",
+          "objectifsLesson": [
+            "Définir l'intégrale à l'aide d'une primitive",
+            "Utiliser la linéarité et la relation de Chasles",
+            "Exploiter la parité et la périodicité"
+          ]
+        },
+        {
+          "idLesson": "maths.calcul-integral.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Applications : calculs d'aires et de volumes",
+          "objectifsLesson": [
+            "Calculer l'aire d'un domaine plan",
+            "Convertir en unités d'aire",
+            "Calculer le volume d'un solide de révolution"
+          ]
+        },
+        {
+          "idLesson": "maths.calcul-integral.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Positivité et inégalité de la moyenne",
+          "objectifsLesson": [
+            "Utiliser la positivité et comparer des intégrales",
+            "Encadrer une intégrale par l'inégalité de la moyenne",
+            "Calculer la valeur moyenne d'une fonction"
+          ]
+        },
+        {
+          "idLesson": "maths.calcul-integral.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Quelques méthodes de calcul des intégrales",
+          "objectifsLesson": [
+            "Intégrer par parties",
+            "Effectuer un changement de variable affine",
+            "Calculer des intégrales de fonctions rationnelles et trigonométriques"
+          ]
+        },
+        {
+          "idLesson": "maths.calcul-integral.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Valeurs approchées d'une intégrale",
+          "objectifsLesson": [
+            "Encadrer une intégrale",
+            "Appliquer la méthode des rectangles et celle des trapèzes",
+            "Estimer la précision d'une approximation"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.isometries-de-l-espace",
+      "ordreChapitre": 17,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Isométries de l'espace",
+      "competenceChapitre": "Utiliser les réflexions et les demi-tours pour résoudre des problèmes de géométrie dans l'espace.",
+      "exercicesChapitre": "Détermination d'expressions analytiques ; reconnaissance d'une application à partir de son écriture ; recherche des invariants ; composées de réflexions et de demi-tours.",
+      "lessons": [
+        {
+          "idLesson": "maths.isometries-de-l-espace.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Réflexions de l'espace",
+          "objectifsLesson": [
+            "Définir la réflexion par rapport à un plan",
+            "Déterminer son expression analytique",
+            "Reconnaître une réflexion et son plan",
+            "Étudier la composée de deux réflexions"
+          ]
+        },
+        {
+          "idLesson": "maths.isometries-de-l-espace.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Demi-tours",
+          "objectifsLesson": [
+            "Définir le demi-tour d'axe donné",
+            "Déterminer son expression analytique",
+            "Étudier les composées de demi-tours et de réflexions"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.equations-differentielles",
+      "ordreChapitre": 18,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Équations différentielles",
+      "competenceChapitre": "Résoudre des équations différentielles linéaires et les utiliser pour modéliser des phénomènes d'évolution.",
+      "exercicesChapitre": "Vérification de solutions ; résolution d'équations du premier et du second ordre ; conditions initiales ; équations avec second membre se ramenant à une équation homogène ; problèmes de physique, de biologie et d'économie.",
+      "lessons": [
+        {
+          "idLesson": "maths.equations-differentielles.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Présentation",
+          "objectifsLesson": [
+            "Reconnaître une équation différentielle et son ordre",
+            "Vérifier qu'une fonction est solution",
+            "Modéliser une situation simple"
+          ]
+        },
+        {
+          "idLesson": "maths.equations-differentielles.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Équations y' = f(x) et y'' = f(x)",
+          "objectifsLesson": [
+            "Résoudre ces équations par recherche de primitives",
+            "Déterminer la solution vérifiant des conditions initiales"
+          ]
+        },
+        {
+          "idLesson": "maths.equations-differentielles.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Équations du type y' + ay = b",
+          "objectifsLesson": [
+            "Résoudre l'équation sans second membre y' + ay = 0",
+            "Résoudre l'équation avec second membre constant",
+            "Déterminer la solution vérifiant une condition initiale"
+          ]
+        },
+        {
+          "idLesson": "maths.equations-differentielles.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Équations du type y'' + ay' + by = 0",
+          "objectifsLesson": [
+            "Écrire et résoudre l'équation caractéristique",
+            "Exprimer les solutions selon le signe du discriminant",
+            "Traiter le cas y'' + ω²y = 0",
+            "Utiliser des conditions initiales"
+          ]
+        }
+      ]
+    }
+  ]
+}

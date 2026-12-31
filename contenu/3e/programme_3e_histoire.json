@@ -1,0 +1,321 @@
+{
+  "idClasse": "3eme",
+  "labelClasse": "Troisième",
+  "idMatiere": "histoire",
+  "labelMatiere": "Histoire",
+  "iconMatiere": "history_edu",
+  "chapitres": [
+    {
+      "idChapitre": "histoire.l-imperialisme-en-afrique-3e",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "L'impérialisme en Afrique",
+      "competenceChapitre": "Expliquer la conquête de l'Afrique, les résistances et l'exploitation coloniale.",
+      "exercicesChapitre": "Questions de cours ; frises chronologiques ; cartes ; analyse de documents.",
+      "lessons": [
+        {
+          "idLesson": "histoire.l-imperialisme-en-afrique-3e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Conquête et partage de l'Afrique par les Européens",
+          "objectifsLesson": [
+            "Expliquer les ambitions et les rivalités européennes",
+            "Situer la conférence de Berlin (1884-1885) et ses conséquences"
+          ]
+        },
+        {
+          "idLesson": "histoire.l-imperialisme-en-afrique-3e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les résistances en Afrique",
+          "objectifsLesson": [
+            "Identifier les formes de résistance",
+            "Présenter quelques résistants célèbres"
+          ]
+        },
+        {
+          "idLesson": "histoire.l-imperialisme-en-afrique-3e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les résistances en Afrique (suite et fin)",
+          "objectifsLesson": [
+            "Présenter les résistances au Cameroun",
+            "Comparer les réactions africaines face à la conquête"
+          ]
+        },
+        {
+          "idLesson": "histoire.l-imperialisme-en-afrique-3e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "L'Éthiopie et le Libéria : la survie de deux États africains",
+          "objectifsLesson": [
+            "Expliquer les conditions de survie de l'Éthiopie",
+            "Présenter la victoire d'Adoua (1896)"
+          ]
+        },
+        {
+          "idLesson": "histoire.l-imperialisme-en-afrique-3e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "L'Éthiopie et le Libéria : la survie de deux États africains (suite et fin)",
+          "objectifsLesson": [
+            "Présenter la formation du Libéria",
+            "Expliquer pourquoi il a échappé à la colonisation"
+          ]
+        },
+        {
+          "idLesson": "histoire.l-imperialisme-en-afrique-3e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "L'exploitation des colonies d'Afrique",
+          "objectifsLesson": [
+            "Décrire les systèmes d'administration coloniale",
+            "Expliquer les formes d'exploitation économique"
+          ]
+        },
+        {
+          "idLesson": "histoire.l-imperialisme-en-afrique-3e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "L'exploitation des colonies d'Afrique (suite et fin)",
+          "objectifsLesson": [
+            "Analyser les bouleversements sociaux et culturels"
+          ]
+        },
+        {
+          "idLesson": "histoire.l-imperialisme-en-afrique-3e.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Dossier : Les massacres de masse de la période coloniale : le cas des Hereros du Sud-Ouest africain",
+          "objectifsLesson": [
+            "Identifier les causes et le déroulement du massacre",
+            "Expliquer ses conséquences humaines et mémorielles"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "histoire.les-grandes-crises-de-la-premiere-moitie-du-xxe-siecle-3e",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Les grandes crises de la première moitié du XXe siècle",
+      "competenceChapitre": "Analyser les causes, le déroulement et les conséquences des grandes crises.",
+      "exercicesChapitre": "Questions de cours ; frises chronologiques ; cartes ; analyse de documents.",
+      "lessons": [
+        {
+          "idLesson": "histoire.les-grandes-crises-de-la-premiere-moitie-du-xxe-siecle-3e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La Première Guerre mondiale",
+          "objectifsLesson": [
+            "Présenter les causes du conflit",
+            "Décrire ses grandes phases",
+            "Expliquer ses conséquences"
+          ]
+        },
+        {
+          "idLesson": "histoire.les-grandes-crises-de-la-premiere-moitie-du-xxe-siecle-3e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La crise de 1929",
+          "objectifsLesson": [
+            "Expliquer l'origine de la crise",
+            "Montrer sa propagation et ses conséquences"
+          ]
+        },
+        {
+          "idLesson": "histoire.les-grandes-crises-de-la-premiere-moitie-du-xxe-siecle-3e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La Deuxième Guerre mondiale",
+          "objectifsLesson": [
+            "Identifier les causes",
+            "Présenter les grands événements",
+            "Montrer son caractère mondial"
+          ]
+        },
+        {
+          "idLesson": "histoire.les-grandes-crises-de-la-premiere-moitie-du-xxe-siecle-3e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Le génocide des Juifs",
+          "objectifsLesson": [
+            "Définir le génocide",
+            "Expliquer la politique nazie contre les Juifs",
+            "Décrire les conséquences"
+          ]
+        },
+        {
+          "idLesson": "histoire.les-grandes-crises-de-la-premiere-moitie-du-xxe-siecle-3e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Le règlement de la Deuxième Guerre mondiale",
+          "objectifsLesson": [
+            "Présenter les conférences de paix",
+            "Décrire le sort des vaincus"
+          ]
+        },
+        {
+          "idLesson": "histoire.les-grandes-crises-de-la-premiere-moitie-du-xxe-siecle-3e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Le règlement de la Deuxième Guerre mondiale (suite et fin)",
+          "objectifsLesson": [
+            "Expliquer la création de l'ONU et ses objectifs",
+            "Dresser le bilan du nouvel ordre mondial"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "histoire.la-decolonisation-3e",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 2,
+      "titreChapitre": "La décolonisation",
+      "competenceChapitre": "Expliquer le processus de décolonisation de l'Afrique noire.",
+      "exercicesChapitre": "Questions de cours ; frises chronologiques ; cartes ; analyse de documents.",
+      "lessons": [
+        {
+          "idLesson": "histoire.la-decolonisation-3e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les facteurs de la décolonisation",
+          "objectifsLesson": [
+            "Identifier les facteurs internes et externes",
+            "Montrer le rôle des mouvements nationalistes"
+          ]
+        },
+        {
+          "idLesson": "histoire.la-decolonisation-3e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La décolonisation de l'Afrique noire francophone",
+          "objectifsLesson": [
+            "Présenter les étapes vers les indépendances",
+            "Identifier quelques figures majeures"
+          ]
+        },
+        {
+          "idLesson": "histoire.la-decolonisation-3e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La décolonisation de l'Afrique noire anglophone et lusophone",
+          "objectifsLesson": [
+            "Comparer les voies pacifiques et armées",
+            "Présenter quelques exemples d'indépendance"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "histoire.de-la-creation-du-kamerun-au-mandat-3e",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 2,
+      "titreChapitre": "De la création du Kamerun au mandat",
+      "competenceChapitre": "Retracer l'histoire du Cameroun de la période allemande au mandat.",
+      "exercicesChapitre": "Questions de cours ; frises chronologiques ; cartes ; analyse de documents.",
+      "lessons": [
+        {
+          "idLesson": "histoire.de-la-creation-du-kamerun-au-mandat-3e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Le Cameroun allemand",
+          "objectifsLesson": [
+            "Décrire l'installation allemande",
+            "Expliquer le traité germano-douala de 1884"
+          ]
+        },
+        {
+          "idLesson": "histoire.de-la-creation-du-kamerun-au-mandat-3e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Le Cameroun allemand (suite et fin)",
+          "objectifsLesson": [
+            "Expliquer l'organisation de la colonie",
+            "Identifier les résistances et les effets de la domination"
+          ]
+        },
+        {
+          "idLesson": "histoire.de-la-creation-du-kamerun-au-mandat-3e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La Première Guerre mondiale au Cameroun",
+          "objectifsLesson": [
+            "Expliquer l'entrée du Cameroun dans le conflit",
+            "Décrire les combats"
+          ]
+        },
+        {
+          "idLesson": "histoire.de-la-creation-du-kamerun-au-mandat-3e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "La Première Guerre mondiale au Cameroun (suite et fin)",
+          "objectifsLesson": [
+            "Présenter la défaite allemande",
+            "Expliquer le partage franco-britannique"
+          ]
+        },
+        {
+          "idLesson": "histoire.de-la-creation-du-kamerun-au-mandat-3e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Le Cameroun sous mandat (1922-1945)",
+          "objectifsLesson": [
+            "Expliquer le système des mandats",
+            "Décrire l'administration française et britannique"
+          ]
+        },
+        {
+          "idLesson": "histoire.de-la-creation-du-kamerun-au-mandat-3e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Le Cameroun sous mandat (1922-1945) (suite et fin)",
+          "objectifsLesson": [
+            "Identifier les changements politiques, économiques et sociaux"
+          ]
+        },
+        {
+          "idLesson": "histoire.de-la-creation-du-kamerun-au-mandat-3e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "TD : Le système de l'indigénat au Cameroun",
+          "objectifsLesson": [
+            "Définir l'indigénat",
+            "Analyser ses effets sur les populations"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "histoire.la-naissance-de-l-etat-du-cameroun-3e",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 3,
+      "titreChapitre": "La naissance de l'État du Cameroun",
+      "competenceChapitre": "Retracer l'évolution du Cameroun de la tutelle à nos jours.",
+      "exercicesChapitre": "Questions de cours ; frises chronologiques ; cartes ; analyse de documents.",
+      "lessons": [
+        {
+          "idLesson": "histoire.la-naissance-de-l-etat-du-cameroun-3e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "L'évolution politique du Cameroun sous tutelle française (1945-1960)",
+          "objectifsLesson": [
+            "Présenter les partis et les revendications nationalistes",
+            "Retracer la marche vers l'indépendance du 1er janvier 1960"
+          ]
+        },
+        {
+          "idLesson": "histoire.la-naissance-de-l-etat-du-cameroun-3e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Dossier : Um Nyobè",
+          "objectifsLesson": [
+            "Présenter la vie et le combat de Ruben Um Nyobè",
+            "Expliquer le rôle de l'UPC"
+          ]
+        },
+        {
+          "idLesson": "histoire.la-naissance-de-l-etat-du-cameroun-3e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "L'évolution politique du Cameroun sous tutelle anglaise (1945-1961)",
+          "objectifsLesson": [
+            "Présenter la vie politique au Southern et au Northern Cameroons",
+            "Expliquer le plébiscite de 1961"
+          ]
+        },
+        {
+          "idLesson": "histoire.la-naissance-de-l-etat-du-cameroun-3e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Le Cameroun : de l'État fédéral à nos jours",
+          "objectifsLesson": [
+            "Présenter la République fédérale de 1961",
+            "Expliquer le passage à l'État unitaire en 1972 et à la République du Cameroun en 1984"
+          ]
+        },
+        {
+          "idLesson": "histoire.la-naissance-de-l-etat-du-cameroun-3e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "TD : La Conférence de Foumban",
+          "objectifsLesson": [
+            "Situer la conférence de juillet 1961",
+            "Identifier les acteurs et les décisions"
+          ]
+        }
+      ]
+    }
+  ]
+}

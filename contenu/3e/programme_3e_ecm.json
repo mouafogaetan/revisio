@@ -1,0 +1,259 @@
+{
+  "idClasse": "3eme",
+  "labelClasse": "Troisième",
+  "idMatiere": "ecm",
+  "labelMatiere": "Éducation Civique et Morale",
+  "iconMatiere": "public",
+  "chapitres": [
+    {
+      "idChapitre": "ecm.generalites-sur-la-democratie-3e",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Généralités sur la démocratie",
+      "competenceChapitre": "Comprendre la démocratie et participer au processus électoral.",
+      "exercicesChapitre": "Questions de cours ; calculs de sièges ; simulation d'élection ; débats.",
+      "lessons": [
+        {
+          "idLesson": "ecm.generalites-sur-la-democratie-3e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les fondements de la démocratie",
+          "objectifsLesson": [
+            "Identifier les principes fondamentaux",
+            "Montrer l'importance de la participation citoyenne"
+          ]
+        },
+        {
+          "idLesson": "ecm.generalites-sur-la-democratie-3e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les formes de démocratie",
+          "objectifsLesson": [
+            "Définir la démocratie",
+            "Distinguer démocratie directe, représentative et semi-directe"
+          ]
+        },
+        {
+          "idLesson": "ecm.generalites-sur-la-democratie-3e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "TD : Les manifestations de la démocratie dans le monde",
+          "objectifsLesson": [
+            "Identifier des exemples de pratiques démocratiques",
+            "Les comparer"
+          ]
+        },
+        {
+          "idLesson": "ecm.generalites-sur-la-democratie-3e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Les élections au Cameroun",
+          "objectifsLesson": [
+            "Différencier les types d'élections et les modes de scrutin",
+            "Présenter les organes en charge des élections (ELECAM, Conseil constitutionnel)"
+          ]
+        },
+        {
+          "idLesson": "ecm.generalites-sur-la-democratie-3e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "TP : Calcul des sièges à l'issue d'un scrutin proportionnel",
+          "objectifsLesson": [
+            "Appliquer le principe de la proportionnelle",
+            "Répartir les sièges à partir d'un exemple"
+          ]
+        },
+        {
+          "idLesson": "ecm.generalites-sur-la-democratie-3e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Le processus électoral au Cameroun",
+          "objectifsLesson": [
+            "Décrire les étapes : inscription, campagne, vote, dépouillement et proclamation"
+          ]
+        },
+        {
+          "idLesson": "ecm.generalites-sur-la-democratie-3e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "TD : La simulation des phases de l'élection municipale",
+          "objectifsLesson": [
+            "Organiser les phases d'une élection simulée",
+            "Respecter les règles du vote"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "ecm.les-associations-a-caractere-politique-et-social-3e",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Les associations à caractère politique et social",
+      "competenceChapitre": "Expliquer le rôle des partis politiques et des syndicats.",
+      "exercicesChapitre": "Questions de cours ; analyse de documents ; enquêtes ; débats.",
+      "lessons": [
+        {
+          "idLesson": "ecm.les-associations-a-caractere-politique-et-social-3e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les partis politiques",
+          "objectifsLesson": [
+            "Définir un parti politique",
+            "Expliquer ses missions"
+          ]
+        },
+        {
+          "idLesson": "ecm.les-associations-a-caractere-politique-et-social-3e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les partis politiques (suite et fin)",
+          "objectifsLesson": [
+            "Identifier des partis camerounais",
+            "Montrer leur place dans la démocratie"
+          ]
+        },
+        {
+          "idLesson": "ecm.les-associations-a-caractere-politique-et-social-3e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Dossier : Les problèmes des partis politiques au Cameroun",
+          "objectifsLesson": [
+            "Identifier les difficultés des partis"
+          ]
+        },
+        {
+          "idLesson": "ecm.les-associations-a-caractere-politique-et-social-3e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Dossier : Les problèmes des partis politiques au Cameroun (suite et fin)",
+          "objectifsLesson": [
+            "Proposer des solutions"
+          ]
+        },
+        {
+          "idLesson": "ecm.les-associations-a-caractere-politique-et-social-3e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Les syndicats",
+          "objectifsLesson": [
+            "Définir un syndicat",
+            "Identifier ses missions"
+          ]
+        },
+        {
+          "idLesson": "ecm.les-associations-a-caractere-politique-et-social-3e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Les syndicats (suite et fin)",
+          "objectifsLesson": [
+            "Expliquer son importance dans la défense des travailleurs"
+          ]
+        },
+        {
+          "idLesson": "ecm.les-associations-a-caractere-politique-et-social-3e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Dossier : Les problèmes des syndicats au Cameroun",
+          "objectifsLesson": [
+            "Identifier les difficultés des syndicats"
+          ]
+        },
+        {
+          "idLesson": "ecm.les-associations-a-caractere-politique-et-social-3e.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Dossier : Les problèmes des syndicats au Cameroun (suite et fin)",
+          "objectifsLesson": [
+            "Proposer des solutions"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "ecm.les-associations-a-caractere-economique-3e",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Les associations à caractère économique",
+      "competenceChapitre": "Expliquer l'intérêt des tontines et des coopératives.",
+      "exercicesChapitre": "Études de cas ; enquêtes ; exposés.",
+      "lessons": [
+        {
+          "idLesson": "ecm.les-associations-a-caractere-economique-3e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les tontines",
+          "objectifsLesson": [
+            "Définir la tontine",
+            "Expliquer son fonctionnement et son rôle"
+          ]
+        },
+        {
+          "idLesson": "ecm.les-associations-a-caractere-economique-3e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les coopératives",
+          "objectifsLesson": [
+            "Définir la coopérative",
+            "Expliquer son fonctionnement et son intérêt"
+          ]
+        },
+        {
+          "idLesson": "ecm.les-associations-a-caractere-economique-3e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "TD : Étude d'une coopérative : l'UCCAO",
+          "objectifsLesson": [
+            "Présenter l'UCCAO et ses activités",
+            "Évaluer son apport au développement"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "ecm.generalites-sur-l-economie-3e",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Généralités sur l'économie",
+      "competenceChapitre": "Comprendre les bases de la vie économique.",
+      "exercicesChapitre": "Définitions ; schémas ; questions de cours.",
+      "lessons": [
+        {
+          "idLesson": "ecm.generalites-sur-l-economie-3e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Généralités sur l'économie",
+          "objectifsLesson": [
+            "Définir l'économie",
+            "Identifier les activités et les acteurs économiques"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "ecm.l-entrepreneuriat-3e",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 3,
+      "titreChapitre": "L'entrepreneuriat",
+      "competenceChapitre": "Développer l'esprit d'entreprise et monter un micro-projet.",
+      "exercicesChapitre": "Études de cas ; enquêtes ; montage d'un micro-projet.",
+      "lessons": [
+        {
+          "idLesson": "ecm.l-entrepreneuriat-3e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les entreprises",
+          "objectifsLesson": [
+            "Définir l'entreprise",
+            "Identifier les types d'entreprises"
+          ]
+        },
+        {
+          "idLesson": "ecm.l-entrepreneuriat-3e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Le fonctionnement d'une entreprise",
+          "objectifsLesson": [
+            "Présenter les fonctions et les acteurs de l'entreprise"
+          ]
+        },
+        {
+          "idLesson": "ecm.l-entrepreneuriat-3e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les petits métiers",
+          "objectifsLesson": [
+            "Identifier des petits métiers",
+            "Montrer leur utilité économique"
+          ]
+        },
+        {
+          "idLesson": "ecm.l-entrepreneuriat-3e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "TD : Le montage d'un micro-projet",
+          "objectifsLesson": [
+            "Identifier un besoin",
+            "Établir un budget et un plan d'action"
+          ]
+        }
+      ]
+    }
+  ]
+}

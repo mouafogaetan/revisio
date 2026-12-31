@@ -1,0 +1,329 @@
+{
+  "idClasse": "6e",
+  "labelClasse": "Sixième",
+  "idMatiere": "ecm",
+  "labelMatiere": "Éducation Civique et Morale",
+  "iconMatiere": "public",
+  "chapitres": [
+    {
+      "idChapitre": "ecm.introduction-6e",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Introduction",
+      "competenceChapitre": "Comprendre la notion d'Éducation à la Citoyenneté.",
+      "exercicesChapitre": "Exercices d'application sur : La notion d'Éducation à la Citoyenneté.",
+      "lessons": [
+        {
+          "idLesson": "ecm.introduction-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La notion d'Éducation à la Citoyenneté",
+          "objectifsLesson": [
+            "Définir l'Éducation à la Citoyenneté.",
+            "Identifier les domaines de vie abordés (famille, école, société).",
+            "Expliquer l'importance d'être un bon citoyen."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "ecm.la-famille-6e",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "La famille",
+      "competenceChapitre": "Comprendre la structure de la famille, le mariage, les droits et devoirs des membres, et la protection de la famille.",
+      "exercicesChapitre": "Exercices d'application sur : La Famille ; Le Mariage ; La cérémonie de dot au Cameroun ; Les Droits et les Devoirs des membres d'une famille….",
+      "lessons": [
+        {
+          "idLesson": "ecm.la-famille-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La Famille",
+          "objectifsLesson": [
+            "Définir la notion de famille.",
+            "Distinguer la famille nucléaire de la famille élargie.",
+            "Identifier les rôles de chaque membre de la famille."
+          ]
+        },
+        {
+          "idLesson": "ecm.la-famille-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Le Mariage",
+          "objectifsLesson": [
+            "Définir le mariage comme une institution sociale et légale.",
+            "Distinguer les différents types de mariage (civil, religieux, traditionnel).",
+            "Connaître les conditions et les étapes de la célébration du mariage."
+          ]
+        },
+        {
+          "idLesson": "ecm.la-famille-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La cérémonie de dot au Cameroun",
+          "objectifsLesson": [
+            "Définir la dot comme une pratique traditionnelle.",
+            "Décrire les différentes étapes de la cérémonie de la dot.",
+            "Discuter du caractère symbolique et des dérives possibles de la dot."
+          ]
+        },
+        {
+          "idLesson": "ecm.la-famille-6e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Les Droits et les Devoirs des membres d'une famille",
+          "objectifsLesson": [
+            "Identifier les droits des enfants (éducation, santé, protection).",
+            "Identifier les devoirs des enfants (respect, obéissance, entraide).",
+            "Identifier les droits et devoirs des parents."
+          ]
+        },
+        {
+          "idLesson": "ecm.la-famille-6e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Les États civils",
+          "objectifsLesson": [
+            "Définir l'état civil et son importance.",
+            "Identifier les principaux actes d'état civil (naissance, mariage, décès).",
+            "Connaître l'utilité de chaque acte et les démarches pour l'obtenir."
+          ]
+        },
+        {
+          "idLesson": "ecm.la-famille-6e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Institutions et mesures de protection de la Famille",
+          "objectifsLesson": [
+            "Identifier les institutions de protection de la famille (tribunal, conseil de famille, ONG).",
+            "Expliquer les mesures de protection (pension alimentaire, autorité parentale).",
+            "Discuter du rôle de l'État dans la protection de la famille."
+          ]
+        },
+        {
+          "idLesson": "ecm.la-famille-6e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Le patrimoine familial",
+          "objectifsLesson": [
+            "Définir la notion de patrimoine familial.",
+            "Distinguer les biens meubles des biens immeubles.",
+            "Identifier les règles de gestion et de transmission du patrimoine."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "ecm.de-la-maison-a-l-ecole-6e",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "De la maison à l'école",
+      "competenceChapitre": "Comprendre les règles de la route et le code de la route.",
+      "exercicesChapitre": "Exercices d'application sur : La Route ; Le code de la route ; Les comportements irresponsables sur la route : types, conséquences et mesures de protection.",
+      "lessons": [
+        {
+          "idLesson": "ecm.de-la-maison-a-l-ecole-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La Route",
+          "objectifsLesson": [
+            "Identifier les différents usagers de la route (piétons, cyclistes, conducteurs).",
+            "Reconnaître les panneaux de signalisation et les lignes au sol.",
+            "Adopter les comportements sécuritaires de base."
+          ]
+        },
+        {
+          "idLesson": "ecm.de-la-maison-a-l-ecole-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Le code de la route",
+          "objectifsLesson": [
+            "Expliquer l'importance du code de la route.",
+            "Identifier les principales règles de conduite (priorité, dépassement, stationnement).",
+            "Comprendre les obligations des conducteurs et des piétons."
+          ]
+        },
+        {
+          "idLesson": "ecm.de-la-maison-a-l-ecole-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les comportements irresponsables sur la route : types, conséquences et mesures de protection",
+          "objectifsLesson": [
+            "Identifier les comportements à risque (excès de vitesse, alcool, téléphone, non-port de la ceinture).",
+            "Expliquer les conséquences de ces comportements (accidents, morts, handicaps).",
+            "Proposer des solutions pour lutter contre l'insécurité routière."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "ecm.l-eleve-dans-son-etablissement-6e",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 1,
+      "titreChapitre": "L'élève dans son établissement",
+      "competenceChapitre": "Comprendre le fonctionnement de l'établissement scolaire et l'environnement scolaire.",
+      "exercicesChapitre": "Exercices d'application sur : L'Établissement scolaire ; L'Environnement scolaire.",
+      "lessons": [
+        {
+          "idLesson": "ecm.l-eleve-dans-son-etablissement-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "L'Établissement scolaire",
+          "objectifsLesson": [
+            "Identifier les différentes parties d'un établissement scolaire (salles de classe, administration, bibliothèque, cantine).",
+            "Connaître le rôle du personnel (chef d'établissement, conseiller principal d'éducation, professeurs, surveillants).",
+            "Comprendre le règlement intérieur."
+          ]
+        },
+        {
+          "idLesson": "ecm.l-eleve-dans-son-etablissement-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "L'Environnement scolaire",
+          "objectifsLesson": [
+            "Identifier les éléments du patrimoine scolaire (bâtiments, équipements, espaces verts).",
+            "Adopter des comportements de propreté et de respect des biens communs.",
+            "Participer à l'inventaire et à la préservation du cadre de vie scolaire."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "ecm.le-divorce-6e",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Le divorce",
+      "competenceChapitre": "Comprendre les causes et les conséquences du divorce.",
+      "exercicesChapitre": "Exercices d'application sur : Le Divorce.",
+      "lessons": [
+        {
+          "idLesson": "ecm.le-divorce-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Le Divorce",
+          "objectifsLesson": [
+            "Définir le divorce comme la rupture légale du mariage.",
+            "Identifier les causes du divorce.",
+            "Expliquer les conséquences du divorce sur les époux et surtout sur les enfants."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "ecm.la-succession-6e",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 2,
+      "titreChapitre": "La succession",
+      "competenceChapitre": "Comprendre la procédure de succession et les conflits de succession.",
+      "exercicesChapitre": "Exercices d'application sur : La Procédure de succession ; Les Conflits de Succession.",
+      "lessons": [
+        {
+          "idLesson": "ecm.la-succession-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La Procédure de succession",
+          "objectifsLesson": [
+            "Définir la succession comme la transmission des biens d'une personne décédée.",
+            "Identifier les différents types d'héritiers.",
+            "Expliquer l'importance d'un testament."
+          ]
+        },
+        {
+          "idLesson": "ecm.la-succession-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les Conflits de Succession",
+          "objectifsLesson": [
+            "Identifier les causes des conflits de succession.",
+            "Expliquer les conséquences de ces conflits sur la famille.",
+            "Proposer des solutions pour les résoudre (dialogue, conseil de famille, tribunal)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "ecm.les-conflits-a-l-ecole-6e",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Les conflits à l'école",
+      "competenceChapitre": "Comprendre les causes et les moyens de résolution des conflits à l'école.",
+      "exercicesChapitre": "Exercices d'application sur : Les Conflits à l'École ; Les Conflits au sein de la Communauté : frères/voisins.",
+      "lessons": [
+        {
+          "idLesson": "ecm.les-conflits-a-l-ecole-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les Conflits à l'École",
+          "objectifsLesson": [
+            "Identifier les types de conflits au sein de l'école (bagarres, racket, brimades).",
+            "Expliquer les rôles des acteurs pour résoudre les conflits (éducateurs, délégués).",
+            "Proposer des moyens de résolution (médiation, règlement intérieur)."
+          ]
+        },
+        {
+          "idLesson": "ecm.les-conflits-a-l-ecole-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les Conflits au sein de la Communauté : frères/voisins",
+          "objectifsLesson": [
+            "Identifier les causes fréquentes de conflits entre frères et sœurs (jalousie, partage, jeux).",
+            "Identifier les causes de conflits de voisinage (nuisances sonores, limites de terrain).",
+            "Proposer des stratégies de résolution pacifique (dialogue, respect, autorité parentale)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "ecm.les-droits-fondamentaux-6e",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Les droits fondamentaux",
+      "competenceChapitre": "Comprendre les droits de la personne humaine et les instruments de protection.",
+      "exercicesChapitre": "Exercices d'application sur : Droits de la personne humaine ; Les instruments de protection des droits de l'homme.",
+      "lessons": [
+        {
+          "idLesson": "ecm.les-droits-fondamentaux-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Droits de la personne humaine",
+          "objectifsLesson": [
+            "Définir la personne humaine.",
+            "Identifier les droits fondamentaux de l'homme (droit à la vie, à la liberté, à la sécurité).",
+            "Expliquer l'importance du respect de la dignité humaine."
+          ]
+        },
+        {
+          "idLesson": "ecm.les-droits-fondamentaux-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les instruments de protection des droits de l'homme",
+          "objectifsLesson": [
+            "Identifier les grandes déclarations (Déclaration Universelle des Droits de l'Homme).",
+            "Identifier les organisations de protection (UNICEF, ONG, HCR).",
+            "Comprendre le rôle de la Convention relative aux droits de l'enfant."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "ecm.les-formes-d-exploitation-et-d-abus-sur-les-enfants-6e",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Les formes d'exploitation et d'abus sur les enfants",
+      "competenceChapitre": "Identifier les formes d'exploitation et d'abus sur les enfants et adopter des comportements de protection.",
+      "exercicesChapitre": "Exercices d'application sur : Les formes d'exploitation et d'abus sur les enfants.",
+      "lessons": [
+        {
+          "idLesson": "ecm.les-formes-d-exploitation-et-d-abus-sur-les-enfants-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les formes d'exploitation et d'abus sur les enfants",
+          "objectifsLesson": [
+            "Identifier les formes d'exploitation (travail des enfants, traite, mendicité forcée).",
+            "Identifier les abus (violences physiques, abus sexuels, négligence).",
+            "Discuter des causes et des conséquences de ces violences sur l'enfant."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "ecm.la-delinquance-juvenile-6e",
+      "ordreChapitre": 10,
+      "trimestreChapitre": 3,
+      "titreChapitre": "La délinquance juvénile",
+      "competenceChapitre": "Comprendre les causes de la délinquance juvénile et les mesures de prévention.",
+      "exercicesChapitre": "Exercices d'application sur : La délinquance juvénile.",
+      "lessons": [
+        {
+          "idLesson": "ecm.la-delinquance-juvenile-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La délinquance juvénile",
+          "objectifsLesson": [
+            "Définir la délinquance juvénile.",
+            "Identifier les causes de la délinquance (famille, école, pauvreté, mauvaises fréquentations).",
+            "Identifier les mesures de prévention et de réinsertion des jeunes délinquants."
+          ]
+        }
+      ]
+    }
+  ]
+}

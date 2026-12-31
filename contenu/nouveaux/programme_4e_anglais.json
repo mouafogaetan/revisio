@@ -1,0 +1,239 @@
+{
+  "idClasse": "4e",
+  "labelClasse": "Quatrième",
+  "idMatiere": "anglais",
+  "labelMatiere": "Anglais",
+  "iconMatiere": "translate",
+  "chapitres": [
+    {
+      "idChapitre": "anglais.social-integration-and-conflict-resolution-4e",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Social integration and conflict resolution",
+      "competenceChapitre": "The learner can use language to talk about social integration (traditions and customs of Cameroon) and conflict resolution.",
+      "exercicesChapitre": "Exercices d'application sur : Participating in Traditional and Cultural Manifestations ; Socialising with Friends and Neighbours ; Participating in Conflict Resolution in the Family ; Participating in Conflict Resolution in the School Community.",
+      "lessons": [
+        {
+          "idLesson": "anglais.social-integration-and-conflict-resolution-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Participating in Traditional and Cultural Manifestations",
+          "objectifsLesson": [
+            "Read simple texts and song lyrics about traditional and cultural manifestations.",
+            "Use the simple past tense of regular verbs correctly.",
+            "Give, receive, and exchange information about cultural manifestations."
+          ]
+        },
+        {
+          "idLesson": "anglais.social-integration-and-conflict-resolution-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Socialising with Friends and Neighbours",
+          "objectifsLesson": [
+            "Read simple illustrated stories about socializing with friends and neighbours.",
+            "Use the present perfect tense.",
+            "Complete and rearrange simple narrative paragraphs about socializing."
+          ]
+        },
+        {
+          "idLesson": "anglais.social-integration-and-conflict-resolution-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Participating in Conflict Resolution in the Family",
+          "objectifsLesson": [
+            "Read role-plays and dialogues about conflict resolution in the family.",
+            "Use reciprocal pronouns (each other, one another, one another's).",
+            "Participate in role-plays giving advice on conflict resolution."
+          ]
+        },
+        {
+          "idLesson": "anglais.social-integration-and-conflict-resolution-4e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Participating in Conflict Resolution in the School Community",
+          "objectifsLesson": [
+            "Read meeting reports and short newspaper briefs on conflict resolution.",
+            "Use relative pronouns (who, which, that, as well as whom and whose).",
+            "Write short narrative and process paragraphs on conflict resolution."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.future-professional-life-and-leisure-4e",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Future professional life and leisure",
+      "competenceChapitre": "The learner can use language to talk about future professional life, participate in leisure activities, and enjoy entertainment products.",
+      "exercicesChapitre": "Exercices d'application sur : Preparing for a Job Interview ; Sharing Interests in Entertainment Products ; Identifying and Discussing Recreational Activities ; Practising Recreational Activities.",
+      "lessons": [
+        {
+          "idLesson": "anglais.future-professional-life-and-leisure-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Preparing for a Job Interview",
+          "objectifsLesson": [
+            "Read short texts and dialogues about preparing for a job interview.",
+            "Use passive and active voice.",
+            "Fill out information forms about preparing for a job interview."
+          ]
+        },
+        {
+          "idLesson": "anglais.future-professional-life-and-leisure-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Sharing Interests in Entertainment Products",
+          "objectifsLesson": [
+            "Listen to radio and television news reports about entertainment products.",
+            "Use modals and their equivalent expressions (can to be able to, may to be allowed to, must to have to).",
+            "Express opinions, likes, and dislikes about entertainment products."
+          ]
+        },
+        {
+          "idLesson": "anglais.future-professional-life-and-leisure-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Identifying and Discussing Recreational Activities",
+          "objectifsLesson": [
+            "Read descriptions and flyers about recreational activities.",
+            "Use basic phrasal verbs beginning with 'put', 'look', and 'give'.",
+            "Exchange information about recreational activities through dialogues."
+          ]
+        },
+        {
+          "idLesson": "anglais.future-professional-life-and-leisure-4e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Practising Recreational Activities",
+          "objectifsLesson": [
+            "Read instructions and rules related to practising recreational activities.",
+            "Make suggestions (let's ..., what if ...).",
+            "Write short descriptive or process paragraphs on practising recreational activities."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.environmental-protection-and-health-4e",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Environmental protection and health",
+      "competenceChapitre": "The learner can use language to talk about the protection of the environment, the fight against endemic and pandemic diseases, and endangered species.",
+      "exercicesChapitre": "Exercices d'application sur : Prevention of Bush Fires and Felling of Trees ; Protecting Endangered Species of Animals ; Fighting Endemic and Pandemic Diseases.",
+      "lessons": [
+        {
+          "idLesson": "anglais.environmental-protection-and-health-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Prevention of Bush Fires and Felling of Trees",
+          "objectifsLesson": [
+            "Read short texts and magazine stories about bush fires and tree felling.",
+            "Identify and use noun phrases (countable and uncountable).",
+            "Rearrange and write simple paragraphs on the prevention of bush fires."
+          ]
+        },
+        {
+          "idLesson": "anglais.environmental-protection-and-health-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Protecting Endangered Species of Animals",
+          "objectifsLesson": [
+            "Read descriptions and guides on protecting endangered species.",
+            "Use comparatives and superlatives.",
+            "Complete dialogues and fill out simple forms on protecting animals."
+          ]
+        },
+        {
+          "idLesson": "anglais.environmental-protection-and-health-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Fighting Endemic and Pandemic Diseases",
+          "objectifsLesson": [
+            "Read short texts and song lyrics about fighting endemic diseases.",
+            "Use exclamations (e.g., What a ...!).",
+            "Share personal experiences and stories about fighting diseases."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.gender-issues-and-mutual-acceptance-4e",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Gender issues and mutual acceptance",
+      "competenceChapitre": "The learner can use language to talk about gender issues, mutual acceptance, violence, and volunteering for conflict resolution.",
+      "exercicesChapitre": "Exercices d'application sur : Gender Discrimination and Harassment ; Participating in Gender Equality Promotion Activities ; Exploring Problems of Violence ; Volunteering for Conflict Resolution.",
+      "lessons": [
+        {
+          "idLesson": "anglais.gender-issues-and-mutual-acceptance-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Gender Discrimination and Harassment",
+          "objectifsLesson": [
+            "Read short texts and reports on being a victim of gender discrimination.",
+            "Use possessive adjectives (my, your, etc.) and possessive pronouns (mine, yours, etc.).",
+            "Write simple paragraphs on gender discrimination."
+          ]
+        },
+        {
+          "idLesson": "anglais.gender-issues-and-mutual-acceptance-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Participating in Gender Equality Promotion Activities",
+          "objectifsLesson": [
+            "Read stories and poems about participating in gender equality activities.",
+            "Use universal pronouns (each, all, every, etc.).",
+            "Sing songs and recite poems on gender equality."
+          ]
+        },
+        {
+          "idLesson": "anglais.gender-issues-and-mutual-acceptance-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Exploring Problems of Violence",
+          "objectifsLesson": [
+            "Read descriptions and instructions on exploring problems of violence.",
+            "Use adverbs of degree (slightly, quite, too, very, etc.).",
+            "Express thoughts, feelings, and preferences about violence."
+          ]
+        },
+        {
+          "idLesson": "anglais.gender-issues-and-mutual-acceptance-4e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Volunteering for Conflict Resolution",
+          "objectifsLesson": [
+            "Read announcements and illustrations about volunteering for conflict resolution.",
+            "Fill out simple forms and write friendly letters to pen pals.",
+            "Write simple questions and answers about volunteering."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.ict-and-modern-inventions-4e",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Ict and modern inventions",
+      "competenceChapitre": "The learner can use language to explore ICTs, modern inventions, and worries over ICT illiteracy.",
+      "exercicesChapitre": "Exercices d'application sur : Exploring Modern Inventions ; Worrying over ICT Illiteracy ; Writing About ICTs and Modern Inventions.",
+      "lessons": [
+        {
+          "idLesson": "anglais.ict-and-modern-inventions-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Exploring Modern Inventions",
+          "objectifsLesson": [
+            "Read simple texts and brochures about modern inventions (WWW, MP3, USB, WhatsApp, Viber).",
+            "Use general revision of speech work and grammar.",
+            "Exchange information about modern inventions through dialogues."
+          ]
+        },
+        {
+          "idLesson": "anglais.ict-and-modern-inventions-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Worrying over ICT Illiteracy",
+          "objectifsLesson": [
+            "Read complaints and stories related to worrying over ICT illiteracy.",
+            "Use general revision of vocabulary related to ICT.",
+            "Express preferences, worries, and personal views on ICT illiteracy."
+          ]
+        },
+        {
+          "idLesson": "anglais.ict-and-modern-inventions-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Writing About ICTs and Modern Inventions",
+          "objectifsLesson": [
+            "Write short descriptive and process paragraphs on modern inventions.",
+            "Write short stories, dialogues, poems, and song lyrics on ICTs.",
+            "Write friendly emails, SMS, blogs, and chats on modern inventions."
+          ]
+        }
+      ]
+    }
+  ]
+}

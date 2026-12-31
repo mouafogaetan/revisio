@@ -1,0 +1,458 @@
+{
+  "idClasse": "3eme",
+  "labelClasse": "Troisième",
+  "idMatiere": "info",
+  "labelMatiere": "Informatique",
+  "iconMatiere": "computer",
+  "chapitres": [
+    {
+      "idChapitre": "info.decouverte-d-un-environnement-d-ia",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Découverte d'un environnement d'IA",
+      "competenceChapitre": "Utiliser de manière responsable un outil d'intelligence artificielle pour réaliser des tâches simples.",
+      "exercicesChapitre": "Questions de définition ; classement d'exemples d'IA ; analyse d'avantages et de risques ; rédaction et amélioration de prompts.",
+      "lessons": [
+        {
+          "idLesson": "info.decouverte-d-un-environnement-d-ia.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Généralités sur l'intelligence artificielle",
+          "objectifsLesson": [
+            "Définir intelligence artificielle",
+            "Citer les types d'IA avec des exemples",
+            "Distinguer une machine ordinaire d'un système utilisant l'IA"
+          ]
+        },
+        {
+          "idLesson": "info.decouverte-d-un-environnement-d-ia.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Importance et usages de l'IA",
+          "objectifsLesson": [
+            "Présenter l'importance de l'IA",
+            "Citer des usages de l'IA dans son environnement"
+          ]
+        },
+        {
+          "idLesson": "info.decouverte-d-un-environnement-d-ia.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Avantages, inconvénients et utilisation responsable de l'IA",
+          "objectifsLesson": [
+            "Citer les avantages de l'IA",
+            "Citer ses limites et ses dangers",
+            "Adopter un usage responsable dans le cadre scolaire"
+          ]
+        },
+        {
+          "idLesson": "info.decouverte-d-un-environnement-d-ia.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Apprendre à échanger avec une IA",
+          "objectifsLesson": [
+            "Définir chatbot et prompt",
+            "Citer les caractéristiques d'un bon prompt",
+            "Rédiger et améliorer un prompt"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.architecture-de-l-ordinateur",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Description de l'architecture de l'ordinateur",
+      "competenceChapitre": "Décrire l'architecture d'un micro-ordinateur et celle de ses processeurs.",
+      "exercicesChapitre": "Identification des composants et de leurs rôles ; schématisation de l'architecture ; comparaison des architectures RISC et CISC.",
+      "lessons": [
+        {
+          "idLesson": "info.architecture-de-l-ordinateur.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Présentation de l'architecture d'un ordinateur",
+          "objectifsLesson": [
+            "Définir l'architecture d'un ordinateur",
+            "Donner le rôle des principaux composants",
+            "Représenter l'architecture de Von Neumann"
+          ]
+        },
+        {
+          "idLesson": "info.architecture-de-l-ordinateur.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Architectures RISC et CISC",
+          "objectifsLesson": [
+            "Donner le rôle des composants d'un microprocesseur",
+            "Décrire les architectures RISC et CISC",
+            "Comparer leurs avantages et leurs inconvénients"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.maintenance-de-premier-niveau",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Maintenance de premier niveau",
+      "competenceChapitre": "Réaliser les tâches de maintenance de premier niveau d'un ordinateur.",
+      "exercicesChapitre": "Classement de tâches par type de maintenance ; installation et mise à jour d'applications ; analyse d'un disque avec un antivirus.",
+      "lessons": [
+        {
+          "idLesson": "info.maintenance-de-premier-niveau.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Notions de base sur la maintenance informatique",
+          "objectifsLesson": [
+            "Définir la maintenance informatique",
+            "Citer les types de maintenance",
+            "Donner des tâches pour chaque type"
+          ]
+        },
+        {
+          "idLesson": "info.maintenance-de-premier-niveau.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Installation et mise à jour d'applications simples",
+          "objectifsLesson": [
+            "Installer une application",
+            "Mettre à jour une application",
+            "Analyser un support avec un antivirus"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.organisation-des-donnees",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Organisation des données en informatique",
+      "competenceChapitre": "Organiser, représenter et codifier des données dans un ordinateur.",
+      "exercicesChapitre": "Classement de données structurées et non structurées ; conversions entre bases ; codage de caractères en ASCII.",
+      "lessons": [
+        {
+          "idLesson": "info.organisation-des-donnees.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Organisation structurée des données",
+          "objectifsLesson": [
+            "Distinguer donnée et information",
+            "Différencier données structurées et non structurées",
+            "Citer des outils de structuration"
+          ]
+        },
+        {
+          "idLesson": "info.organisation-des-donnees.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Représentation des données dans l'ordinateur",
+          "objectifsLesson": [
+            "Définir un format de données",
+            "Décrire les systèmes binaire, octal, décimal et hexadécimal",
+            "Effectuer des conversions simples"
+          ]
+        },
+        {
+          "idLesson": "info.organisation-des-donnees.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Codification des données",
+          "objectifsLesson": [
+            "Définir code, codage et codification",
+            "Coder des caractères en ASCII",
+            "Décrire le codage des images matricielles et vectorielles"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.logiciel-de-traitement-de-texte",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Utilisation d'un logiciel de traitement de texte",
+      "competenceChapitre": "Produire un document structuré et mis en forme à l'aide d'un traitement de texte.",
+      "exercicesChapitre": "Manipulations pratiques de mise en forme et de mise en page ; insertion d'objets ; génération d'une table des matières.",
+      "lessons": [
+        {
+          "idLesson": "info.logiciel-de-traitement-de-texte.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Utilisation des fonctions de mise en forme et de mise en page",
+          "objectifsLesson": [
+            "Mettre en forme des caractères et des paragraphes",
+            "Définir les marges, l'orientation et les en-têtes",
+            "Enregistrer et prévisualiser un document"
+          ]
+        },
+        {
+          "idLesson": "info.logiciel-de-traitement-de-texte.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Utilisation des fonctions d'insertion",
+          "objectifsLesson": [
+            "Insérer des tableaux et des images",
+            "Insérer des formes, des symboles et des numéros de page",
+            "Positionner les objets insérés"
+          ]
+        },
+        {
+          "idLesson": "info.logiciel-de-traitement-de-texte.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Génération automatique d'une table des matières ou d'une liste d'éléments",
+          "objectifsLesson": [
+            "Appliquer des styles de titres",
+            "Générer et mettre à jour une table des matières",
+            "Créer une liste d'éléments"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.utilisation-d-un-tableur",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Utilisation d'un tableur",
+      "competenceChapitre": "Effectuer des calculs et présenter des données à l'aide d'un tableur.",
+      "exercicesChapitre": "Saisie de formules et de fonctions ; références de cellules ; mise en forme et mise en page d'un classeur.",
+      "lessons": [
+        {
+          "idLesson": "info.utilisation-d-un-tableur.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Utilisation des formules et des fonctions mathématiques et logiques dans un classeur",
+          "objectifsLesson": [
+            "Saisir une formule",
+            "Utiliser SOMME, MOYENNE, MIN, MAX et SI",
+            "Recopier une formule avec des références relatives ou absolues"
+          ]
+        },
+        {
+          "idLesson": "info.utilisation-d-un-tableur.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Mise en forme et mise en page d'un classeur",
+          "objectifsLesson": [
+            "Mettre en forme des cellules",
+            "Définir la mise en page",
+            "Préparer l'impression"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.initiation-a-la-pao",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Initiation à la publication assistée par ordinateur",
+      "competenceChapitre": "Expliquer les notions de base de l'infographie et de la publication assistée par ordinateur.",
+      "exercicesChapitre": "Questions de définition ; distinction entre types d'images ; identification de logiciels et de supports de publication.",
+      "lessons": [
+        {
+          "idLesson": "info.initiation-a-la-pao.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Notions de base sur l'infographie",
+          "objectifsLesson": [
+            "Définir infographie et PAO",
+            "Distinguer image matricielle et image vectorielle",
+            "Citer des logiciels"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.logiciel-de-publication",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Utilisation d'un logiciel de publication",
+      "competenceChapitre": "Produire un support de communication avec un logiciel de PAO.",
+      "exercicesChapitre": "Identification des éléments de l'interface ; réalisation pratique d'une affiche, d'un dépliant ou d'une carte.",
+      "lessons": [
+        {
+          "idLesson": "info.logiciel-de-publication.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Présentation de l'interface d'un logiciel de PAO",
+          "objectifsLesson": [
+            "Lancer le logiciel",
+            "Identifier les éléments de l'interface",
+            "Donner le rôle des principaux outils"
+          ]
+        },
+        {
+          "idLesson": "info.logiciel-de-publication.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Production d'un objet de publication assistée par ordinateur",
+          "objectifsLesson": [
+            "Choisir un modèle",
+            "Insérer et organiser textes et images",
+            "Exporter ou imprimer la production"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.maitrise-des-medias-et-de-l-information",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Acquisition d'une maîtrise des médias et de l'information",
+      "competenceChapitre": "Évaluer la qualité d'une information issue des médias numériques.",
+      "exercicesChapitre": "Analyse d'informations ; détection de fausses nouvelles ; vérification des sources.",
+      "lessons": [
+        {
+          "idLesson": "info.maitrise-des-medias-et-de-l-information.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Critères d'une bonne information",
+          "objectifsLesson": [
+            "Citer les qualités d'une bonne information",
+            "Expliquer les notions de fake news et de deepfake",
+            "Appliquer des techniques de vérification"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.loi-et-ethique-numerique",
+      "ordreChapitre": 10,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Connaissance de la loi nationale et internationale relative à l'éthique numérique",
+      "competenceChapitre": "Identifier les actes contraires à l'éthique numérique et les sanctions prévues.",
+      "exercicesChapitre": "Études de cas de cybercriminalité ; association des infractions à leurs sanctions.",
+      "lessons": [
+        {
+          "idLesson": "info.loi-et-ethique-numerique.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Sanctions au niveau national et international",
+          "objectifsLesson": [
+            "Citer des actes contraires à l'éthique numérique",
+            "Présenter les sanctions prévues par la législation camerounaise",
+            "Présenter des dispositions internationales"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.ethique-et-empathie-numeriques",
+      "ordreChapitre": 11,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Application cumulée de l'éthique et de l'empathie",
+      "competenceChapitre": "Adopter une attitude citoyenne et empathique dans les échanges numériques.",
+      "exercicesChapitre": "Mises en situation ; analyse de comportements en ligne ; rédaction de messages respectueux.",
+      "lessons": [
+        {
+          "idLesson": "info.ethique-et-empathie-numeriques.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Adoption d'une attitude citoyenne vis-à-vis d'autrui",
+          "objectifsLesson": [
+            "Définir l'empathie numérique",
+            "Respecter les autres cultures et croyances en ligne",
+            "Réagir de manière responsable face aux abus"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.sante-et-bien-etre-numerique",
+      "ordreChapitre": 12,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Gestion de la santé et du bien-être social",
+      "competenceChapitre": "Préserver sa santé et son bien-être dans l'usage du numérique.",
+      "exercicesChapitre": "Identification des risques sanitaires ; propositions de bonnes pratiques ; analyse de situations d'usage excessif.",
+      "lessons": [
+        {
+          "idLesson": "info.sante-et-bien-etre-numerique.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Hygiène du numérique",
+          "objectifsLesson": [
+            "Décrire les effets des outils numériques sur la santé",
+            "Adopter une bonne posture",
+            "Gérer son temps d'écran"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.langage-de-definition-des-algorithmes",
+      "ordreChapitre": 13,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Présentation du langage de définition des algorithmes",
+      "competenceChapitre": "Décrire la structure d'un algorithme écrit en langage de définition des algorithmes.",
+      "exercicesChapitre": "Identification des parties d'un algorithme ; déclaration de variables et de constantes ; complétion d'algorithmes.",
+      "lessons": [
+        {
+          "idLesson": "info.langage-de-definition-des-algorithmes.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Structure de base d'un algorithme",
+          "objectifsLesson": [
+            "Définir algorithme et LDA",
+            "Décrire l'en-tête, la partie déclarative et le corps",
+            "Déclarer des variables et des constantes"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.structures-de-controle",
+      "ordreChapitre": 14,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Utilisation des structures de contrôle",
+      "competenceChapitre": "Écrire et représenter des algorithmes simples utilisant des structures de contrôle.",
+      "exercicesChapitre": "Écriture d'algorithmes ; utilisation de structures alternatives et itératives ; tracé d'algorigrammes ; exécution à la main.",
+      "lessons": [
+        {
+          "idLesson": "info.structures-de-controle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Écriture d'un algorithme simple",
+          "objectifsLesson": [
+            "Utiliser les instructions de lecture, d'écriture et d'affectation",
+            "Utiliser les opérateurs",
+            "Écrire un algorithme de calcul"
+          ]
+        },
+        {
+          "idLesson": "info.structures-de-controle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Utilisation des structures alternatives et itératives dans un algorithme",
+          "objectifsLesson": [
+            "Utiliser la structure Si…Alors…Sinon",
+            "Utiliser les boucles Pour, Tant que et Répéter",
+            "Choisir la structure adaptée"
+          ]
+        },
+        {
+          "idLesson": "info.structures-de-controle.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Représentation d'un algorithme par un algorigramme",
+          "objectifsLesson": [
+            "Connaître les symboles d'un algorigramme",
+            "Représenter un algorithme",
+            "Traduire un algorigramme en LDA"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.concepts-du-developpement-logiciel",
+      "ordreChapitre": 15,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Utilisation des concepts de base du développement logiciel",
+      "competenceChapitre": "Utiliser le vocabulaire et les outils de base du développement logiciel.",
+      "exercicesChapitre": "Questions de définition ; association des outils à leurs rôles ; identification d'environnements de développement.",
+      "lessons": [
+        {
+          "idLesson": "info.concepts-du-developpement-logiciel.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Notions de base sur le développement logiciel",
+          "objectifsLesson": [
+            "Distinguer programme et logiciel",
+            "Définir langage de programmation, code source et code exécutable",
+            "Donner le rôle de l'éditeur, du compilateur, de l'interpréteur et d'un IDE"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.approches-de-developpement-logiciel",
+      "ordreChapitre": 16,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Introduction aux approches de développement logiciel",
+      "competenceChapitre": "Décrire le cycle de vie d'un logiciel et quelques modèles de développement.",
+      "exercicesChapitre": "Ordonnancement des étapes du cycle de vie ; comparaison de modèles de développement ; identification des intervenants.",
+      "lessons": [
+        {
+          "idLesson": "info.approches-de-developpement-logiciel.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Notions de base sur le cycle de développement des logiciels",
+          "objectifsLesson": [
+            "Définir le cycle de vie d'un logiciel",
+            "Décrire ses étapes",
+            "Comparer des modèles (cascade, en V, prototypage, itératif, Agile)"
+          ]
+        }
+      ]
+    }
+  ]
+}

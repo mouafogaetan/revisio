@@ -1,0 +1,332 @@
+{
+  "idClasse": "2nd-a",
+  "labelClasse": "Seconde A",
+  "idMatiere": "svt",
+  "labelMatiere": "SVTEEHB",
+  "iconMatiere": "science",
+  "chapitres": [
+    {
+      "idChapitre": "svt.la-planete-terre-2nd-a",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "La planète Terre",
+      "competenceChapitre": "L'élève sera capable de situer la Terre dans le système solaire, de nommer et décrire les enveloppes externes de la Terre, d'expliquer la variation de température en fonction de la distance au Soleil et de montrer que l'eau existe sous trois états.",
+      "exercicesChapitre": "Exercices d'application sur : La Terre dans le système solaire ; Les enveloppes externes de la Terre ; La masse de la Terre et sa distance au Soleil.",
+      "lessons": [
+        {
+          "idLesson": "svt.la-planete-terre-2nd-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La Terre dans le système solaire",
+          "objectifsLesson": [
+            "Situer la planète Terre dans le système solaire.",
+            "Définir une année-lumière (AL) et une unité astronomique (UA).",
+            "Distinguer les planètes telluriques (internes) des planètes gazeuses (externes).",
+            "Citer les caractéristiques principales du Soleil, des planètes, des astéroïdes et des comètes.",
+            "Connaître les satellites naturels de la Terre (Lune) et des autres planètes."
+          ]
+        },
+        {
+          "idLesson": "svt.la-planete-terre-2nd-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les enveloppes externes de la Terre",
+          "objectifsLesson": [
+            "Nommer les trois enveloppes externes de la Terre : atmosphère, hydrosphère, lithosphère.",
+            "Décrire la composition de l'atmosphère (azote, oxygène, CO₂, etc.).",
+            "Décrire les différentes couches de l'atmosphère : troposphère, stratosphère, mésosphère, thermosphère/ionosphère, exosphère.",
+            "Définir l'hydrosphère (eau sous forme liquide, solide, vapeur).",
+            "Définir la lithosphère (croûte continentale granitique, croûte océanique basaltique)."
+          ]
+        },
+        {
+          "idLesson": "svt.la-planete-terre-2nd-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La masse de la Terre et sa distance au Soleil",
+          "objectifsLesson": [
+            "Expliquer que la température de la Terre est fonction de sa distance au Soleil.",
+            "Montrer que les régions polaires sont plus froides que les régions équatoriales à cause de l'épaisseur de l'atmosphère traversée.",
+            "Connaître la température moyenne de la Terre (15°C).",
+            "Expliquer l'origine de l'activité interne de la Terre (volcanisme, séismes) : désintégration d'éléments radioactifs.",
+            "Montrer que l'eau existe sous trois états (liquide, solide, gazeux) et dépend des conditions de température et de pression.",
+            "Citer les fonctions biologiques de l'eau et de l'air."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.la-biosphere-et-le-monde-vivant-2nd-a",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "La biosphère et le monde vivant",
+      "competenceChapitre": "L'élève sera capable de décrire la diversité des écosystèmes, de définir les notions d'adaptation, d'évolution et de convergence, de montrer l'interdépendance des êtres vivants et d'établir les pyramides de masse et d'énergie.",
+      "exercicesChapitre": "Exercices d'application sur : La diversité du monde vivant et le peuplement des milieux ; Interdépendance des êtres vivants.",
+      "lessons": [
+        {
+          "idLesson": "svt.la-biosphere-et-le-monde-vivant-2nd-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La diversité du monde vivant et le peuplement des milieux",
+          "objectifsLesson": [
+            "Définir la biosphère (ensemble des êtres vivants et de leurs milieux).",
+            "Définir le biotope (milieu de vie) et la biocénose (communauté d'êtres vivants).",
+            "Décrire les adaptations des plantes du désert (racines profondes, épines, réserves d'eau, plantes éphémères).",
+            "Décrire les adaptations des animaux du désert (économie d'eau, urines concentrées, réserves d'eau).",
+            "Décrire les adaptations des plantes de la savane (perte des feuilles en saison sèche, tronc fibreux, graines).",
+            "Définir l'adaptation (structures anatomiques, morphologiques, physiologiques permettant de vivre dans un milieu).",
+            "Définir la convergence évolutive (espèces différentes présentant des caractères adaptatifs semblables dans un même milieu).",
+            "Citer des exemples de convergence : milieu aquatique (forme hydrodynamique), milieu aérien (ailes).",
+            "Définir le climax (groupement stable en équilibre avec le milieu)."
+          ]
+        },
+        {
+          "idLesson": "svt.la-biosphere-et-le-monde-vivant-2nd-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Interdépendance des êtres vivants",
+          "objectifsLesson": [
+            "Définir une chaîne alimentaire (suite ordonnée d'êtres vivants où chacun mange celui qui le précède).",
+            "Définir le niveau trophique (place d'une espèce dans la chaîne alimentaire).",
+            "Distinguer les producteurs primaires (autotrophes), les consommateurs (herbivores, carnivores) et les décomposeurs (minéralisateurs).",
+            "Définir un réseau trophique (ensemble des chaînes alimentaires imbriquées).",
+            "Construire et interpréter une pyramide de masse (diminution de la matière vivante à chaque niveau trophique).",
+            "Construire et interpréter une pyramide d'énergie (transfert d'énergie d'un niveau à l'autre).",
+            "Distinguer relations intraspécifiques (effet de masse, compétition) et relations interspécifiques (symbiose, parasitisme, commensalisme, épiphytisme, prédation, coopération).",
+            "Définir le comportement animal (actes réflexes, taxies, réactions d'évitement)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.origine-et-evolution-des-sols-2nd-a",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Origine et évolution des sols",
+      "competenceChapitre": "L'élève sera capable d'expliquer le mécanisme de formation du sol à partir de la roche-mère, de décrire les différents horizons d'un sol, de définir la granulométrie et d'expliquer l'action des êtres vivants sur l'évolution du sol.",
+      "exercicesChapitre": "Exercices d'application sur : La formation des sols ; Les composants du sol et l'action des êtres vivants.",
+      "lessons": [
+        {
+          "idLesson": "svt.origine-et-evolution-des-sols-2nd-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La formation des sols",
+          "objectifsLesson": [
+            "Expliquer les trois étapes de formation d'un sol : dégradation de la roche-mère, accumulation et décomposition de la matière organique, différenciation des horizons.",
+            "Distinguer désagrégation (phénomènes physiques) et altération (phénomènes chimiques).",
+            "Définir la litière, l'humus, la minéralisation et l'humification.",
+            "Décrire les différents horizons d'un sol : horizon A (éluvial, lessivage), horizon B (illuvial, accumulation), horizon C (roche-mère).",
+            "Citer quelques types de sols au Cameroun : sols ferralitiques (sud), sols ferrugineux tropicaux (nord de l'Adamaoua), sols hydromorphes, sols à minéraux bruts, sols peu évolués."
+          ]
+        },
+        {
+          "idLesson": "svt.origine-et-evolution-des-sols-2nd-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les composants du sol et l'action des êtres vivants",
+          "objectifsLesson": [
+            "Décrire les quatre fractions du sol : solide (organique), liquide (eau + substances dissoutes), gazeuse (CO₂, O₂), minérale (argile, sable).",
+            "Définir la granulométrie (étude de la taille des particules du sol).",
+            "Définir la texture (richesse en graviers, sable, limons, argile) et la structure (grumeleuse, compacte, particulaire).",
+            "Définir le pH du sol (acidité liée à la concentration en ions H⁺).",
+            "Expliquer l'action mécanique des racines et des animaux fouisseurs (aération, incorporation de l'humus).",
+            "Expliquer le rôle des microorganismes décomposeurs dans la formation de l'humus et la libération des substances minérales."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.le-role-du-sol-dans-la-production-primaire-2nd-a",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Le rôle du sol dans la production primaire",
+      "competenceChapitre": "L'élève sera capable de décrire les différents supports des végétaux, de donner l'influence des caractéristiques du sol sur la production primaire, de dégager la notion de fertilité du sol et de relever les moyens d'amélioration de la fertilité.",
+      "exercicesChapitre": "Exercices d'application sur : Les sols : supports des végétaux.",
+      "lessons": [
+        {
+          "idLesson": "svt.le-role-du-sol-dans-la-production-primaire-2nd-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les sols : supports des végétaux",
+          "objectifsLesson": [
+            "Montrer que le sol est une source d'eau et d'ions minéraux indispensables aux végétaux.",
+            "Définir la porosité, la perméabilité et la capacité de rétention en eau d'un sol.",
+            "Expliquer l'influence de la composition chimique du sol (disponibilité des ions, pH) sur la nutrition des végétaux.",
+            "Définir le pouvoir absorbant du sol (capacité à fixer les ions et à faciliter leur transfert aux racines).",
+            "Définir la fertilité du sol (aptitude à favoriser la production primaire).",
+            "Citer les moyens d'amélioration de la fertilité : apport d'engrais, labour, hersage, amendement calcique ou potassique, assolement, rotation des cultures, irrigation, drainage."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.la-nutrition-et-l-organisation-d-un-vegetal-chlorophyllien-2nd-a",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 2,
+      "titreChapitre": "La nutrition et l'organisation d'un végétal chlorophyllien",
+      "competenceChapitre": "L'élève sera capable de montrer qu'il y a synthèse d'un glucide au cours de la photosynthèse, de donner les conditions de réalisation de la photosynthèse, de localiser la chlorophylle, de schématiser un chloroplaste et de définir les notions d'autotrophie et d'hétérotrophie.",
+      "exercicesChapitre": "Exercices d'application sur : La photosynthèse ; L'absorption et la circulation de la sève.",
+      "lessons": [
+        {
+          "idLesson": "svt.la-nutrition-et-l-organisation-d-un-vegetal-chlorophyllien-2nd-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La photosynthèse",
+          "objectifsLesson": [
+            "Définir la photosynthèse (fabrication de matière organique à partir de matière minérale et d'énergie lumineuse).",
+            "Mettre en évidence l'amidon dans une feuille (test à l'eau iodée).",
+            "Citer les conditions nécessaires à la photosynthèse : lumière, chlorophylle, CO₂, eau, sels minéraux.",
+            "Mettre en évidence les échanges gazeux chlorophylliens (absorption de CO₂, rejet d'O₂).",
+            "Localiser la chlorophylle dans les chloroplastes (parenchyme palissadique).",
+            "Décrire la structure d'un chloroplaste (membrane, thylakoïdes, stroma).",
+            "Extraire et séparer les pigments chlorophylliens (chlorophylle a, chlorophylle b, xanthophylle, carotène) par solvants ou chromatographie.",
+            "Interpréter le spectre d'absorption et le spectre d'action de la chlorophylle (expérience d'Engelmann)."
+          ]
+        },
+        {
+          "idLesson": "svt.la-nutrition-et-l-organisation-d-un-vegetal-chlorophyllien-2nd-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "L'absorption et la circulation de la sève",
+          "objectifsLesson": [
+            "Expliquer l'absorption de l'eau et des ions minéraux par les racines (assise pilifère, perméabilité sélective).",
+            "Expliquer l'absorption du CO₂ par les feuilles (stomates, ostioles).",
+            "Définir la sève brute (eau + sels minéraux) et la sève élaborée (eau + matière organique).",
+            "Décrire la circulation de la sève brute (xylème, vaisseaux du bois, de bas en haut).",
+            "Décrire la circulation de la sève élaborée (phloème, tubes criblés, de haut en bas).",
+            "Définir la transpiration foliaire (perte d'eau par les stomates, rôle dans la circulation de la sève brute).",
+            "Distinguer autotrophes (producteurs primaires) et hétérotrophes (consommateurs).",
+            "Citer les organes de réserve des végétaux : racines (tubercules), tiges (canne à sucre), feuilles (légumes), fruits, graines."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.le-resultat-de-l-activite-photosynthetique-la-production-primaire-2nd-a",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Le résultat de l'activité photosynthétique : la production primaire",
+      "competenceChapitre": "L'élève sera capable de montrer l'influence des facteurs génétiques et du milieu sur la production végétale, ainsi que l'action de l'homme sur les facteurs limitants.",
+      "exercicesChapitre": "Exercices d'application sur : Facteurs influençant la production végétale ; Les plantes performantes.",
+      "lessons": [
+        {
+          "idLesson": "svt.le-resultat-de-l-activite-photosynthetique-la-production-primaire-2nd-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Facteurs influençant la production végétale",
+          "objectifsLesson": [
+            "Montrer que les facteurs génétiques (durée du cycle, taille des épis, résistance aux maladies) influencent la production.",
+            "Définir l'hybridation (croisement d'individus de deux espèces différentes) et la sélection.",
+            "Citer les facteurs du milieu influençant la croissance : éclairement, teneur en CO₂, pluviométrie, vent, température, facteurs biotiques (mauvaises herbes, parasites), facteurs édaphiques (propriétés du sol).",
+            "Interpréter les courbes d'influence de l'intensité d'éclairement et de la teneur en CO₂ sur la photosynthèse.",
+            "Définir le point de compensation (équilibre entre absorption et rejet de CO₂).",
+            "Distinguer plantes sciaphiles (ombre), héliophiles (lumière) et indifférentes.",
+            "Définir la notion de facteur limitant.",
+            "Décrire les actions de l'homme sur les facteurs limitants en plein champ (labour, engrais, irrigation, lutte contre les mauvaises herbes, phytosanitaires), sous abri (serres, contrôle de la température et du CO₂) et hors sol (substrat imbibé de solutions nutritives)."
+          ]
+        },
+        {
+          "idLesson": "svt.le-resultat-de-l-activite-photosynthetique-la-production-primaire-2nd-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les plantes performantes",
+          "objectifsLesson": [
+            "Définir une plante performante (culture économiquement rentable).",
+            "Décrire la culture de méristèmes (tissus à cellules indifférenciées).",
+            "Définir la totipotence (toute cellule possède le programme génétique complet).",
+            "Décrire la culture de protoplastes (cellules sans paroi).",
+            "Décrire le microbouturage (fragmentation et multiplication végétative, clone).",
+            "Expliquer le principe de l'hybridation (pollinisation croisée entre variétés A et B pour obtenir des hybrides A×B cumulant les qualités des parents)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.l-action-de-l-homme-sur-l-environnement-2nd-a",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 3,
+      "titreChapitre": "L'action de l'homme sur l'environnement",
+      "competenceChapitre": "L'élève sera capable de citer les différents réservoirs d'eau, les sources de pollution, de montrer la nécessité d'une bonne gestion de l'eau, de citer les actions de l'homme sur les sols et la végétation et leurs conséquences, ainsi que les mesures de protection.",
+      "exercicesChapitre": "Exercices d'application sur : L'eau, les sols, la faune et la flore.",
+      "lessons": [
+        {
+          "idLesson": "svt.l-action-de-l-homme-sur-l-environnement-2nd-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "L'eau, les sols, la faune et la flore",
+          "objectifsLesson": [
+            "Définir l'environnement (ensemble des éléments naturels et artificiels qui nous entourent).",
+            "Citer les réservoirs d'eau : superficiels (rivières, lacs, retenues) et nappes souterraines (aquifères, nappe phréatique, niveau piézométrique).",
+            "Citer les différentes sources de pollution des eaux : matières organiques, minérales (nitrates, phosphates), substances toxiques (métaux lourds, pesticides), radioactive, thermique, bactériologique.",
+            "Montrer la nécessité d'une bonne gestion des eaux superficielles et des nappes (limiter les prélèvements, constituer des réserves, protéger contre la pollution, éviter la surexploitation).",
+            "Citer les actions de l'homme sur les sols : érosion, salinisation, dégradation.",
+            "Citer les mesures de protection des sols : éviter le surpâturage, utiliser des engrais organiques, haies brise-vent, éviter le déboisement.",
+            "Citer les facteurs de destruction de la végétation : déforestation, surpâturage, utilisation abusive des pesticides et insecticides.",
+            "Citer les mesures de protection de la faune et de la flore : proscrire les feux de brousse, interdire l'utilisation abusive d'insecticides, utiliser la lutte biologique.",
+            "Expliquer la notion d'équilibre biologique (exemple : vipère/rongeurs, fourmis/chenilles)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.les-grands-phenomenes-geologiques-et-la-notion-des-temps-geologiques-2nd-a",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Les grands phénomènes géologiques et la notion des temps géologiques",
+      "competenceChapitre": "L'élève sera capable de décrire le volcanisme, le plutonisme, les roches sédimentaires et métamorphiques, et de situer les grandes ères géologiques.",
+      "exercicesChapitre": "Exercices d'application sur : Le volcanisme ; Le plutonisme ; Les roches sédimentaires et métamorphiques.",
+      "lessons": [
+        {
+          "idLesson": "svt.les-grands-phenomenes-geologiques-et-la-notion-des-temps-geologiques-2nd-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Le volcanisme",
+          "objectifsLesson": [
+            "Décrire les roches volcaniques (structure microlitique : verre, microlites, phénocristaux).",
+            "Distinguer les différents types de magmas (juvénile, granitique, hybride).",
+            "Citer les principales roches volcaniques : basalte, trachyte, rhyolite, andésite.",
+            "Distinguer les types de volcans : hawaïen (laves fluides), strombolien (semi-fluides), vulcanien (laves visqueuses), peléen (laves presque solides), katmaïen (ignimbrites).",
+            "Décrire le volcanisme camerounais (ligne du Cameroun, Mont Cameroun, Monts Bamboutos, Mont Manengouba, Adamaoua, Kapsiki)."
+          ]
+        },
+        {
+          "idLesson": "svt.les-grands-phenomenes-geologiques-et-la-notion-des-temps-geologiques-2nd-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Le plutonisme",
+          "objectifsLesson": [
+            "Définir un pluton (montagne formée par un magma refroidi sous terre).",
+            "Décrire la formation des plutons (filons transverses, filons-couches, amas lenticulaire).",
+            "Décrire la structure des roches plutoniques (structure grenue, cristaux disposés en désordre).",
+            "Citer les principales roches plutoniques : granite, gabbro, syénite, diorite, péridotite."
+          ]
+        },
+        {
+          "idLesson": "svt.les-grands-phenomenes-geologiques-et-la-notion-des-temps-geologiques-2nd-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les roches sédimentaires et métamorphiques",
+          "objectifsLesson": [
+            "Définir une roche sédimentaire (issue de la décomposition d'une roche préexistante, transportée et déposée).",
+            "Distinguer les origines des roches sédimentaires : détritique (sable, grès, argile), chimique (sel gemme), organique (pétrole, houille).",
+            "Décrire les quatre étapes de formation des roches sédimentaires : destruction, transport, dépôt, sédimentation/diagenèse.",
+            "Définir le métamorphisme (modification de la composition minérale et de la structure d'une roche sous l'effet de la température et de la pression).",
+            "Décrire le degré de métamorphisme : basse pression/température (schistes), pression/température élevées (micaschistes).",
+            "Décrire la structure des roches métamorphiques (cristallophyllienne : cristaux disposés en feuillets).",
+            "Distinguer les types de métamorphisme : régional (d'enfouissement), de contact (d'auréole), hydrothermal.",
+            "Citer les séries métamorphiques : argile → schistes → micaschistes → gneiss ; sable/grès → quartzite ; calcaire → marbre.",
+            "Connaître la division des temps géologiques : Précambrien (4 premiers milliards d'années) et les ères (Primaire, Secondaire, Tertiaire, Quaternaire)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.les-formations-geologiques-du-cameroun-2nd-a",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Les formations géologiques du Cameroun",
+      "competenceChapitre": "L'élève sera capable de décrire les principales formations géologiques du Cameroun (volcaniques, plutoniques, sédimentaires, métamorphiques) et de situer les grands ensembles géologiques.",
+      "exercicesChapitre": "Exercices d'application sur : Les formations géologiques du Cameroun.",
+      "lessons": [
+        {
+          "idLesson": "svt.les-formations-geologiques-du-cameroun-2nd-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les formations géologiques du Cameroun",
+          "objectifsLesson": [
+            "Décrire le volcanisme camerounais (ligne du Cameroun du Golfe de Guinée au Lac Tchad).",
+            "Citer les principaux édifices volcaniques : Mont Cameroun (actif, laves basaltiques), Monts Bamboutos (bouclier hawaïen), Mont Manengouba (laves andésitiques), Adamaoua (basalte, trachyte, rhyolite, phonolite), Kapsiki (aiguilles de trachyte).",
+            "Décrire les formations plutoniques (granites, gabbros, etc.).",
+            "Décrire les formations sédimentaires (bassins côtiers, bassin du Tchad).",
+            "Décrire les formations métamorphiques (schistes, micaschistes, gneiss, quartzites, marbres).",
+            "Décrire les formations quaternaires (sables, alluvions dans le bassin du Tchad et les bassins côtiers).",
+            "Comprendre le cycle des roches : érosion → sédimentation → métamorphisme → anatexie → volcanisme → nouvelle érosion."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,556 @@
+{
+  "idClasse": "1re-d",
+  "labelClasse": "Première D",
+  "idMatiere": "maths",
+  "labelMatiere": "Mathématiques",
+  "iconMatiere": "calculate",
+  "chapitres": [
+    {
+      "idChapitre": "maths.equations-inequations-polynomiales-irrationnelles",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Équations, inéquations polynômiales et irrationnelles",
+      "competenceChapitre": "Résoudre des équations et inéquations du second et du troisième degré, ainsi que des équations et inéquations irrationnelles, en utilisant la factorisation et l'étude du signe.",
+      "exercicesChapitre": "Résolution d'équations du second degré (discriminant, racines, factorisation) ; inéquations du second degré avec tableau de signes ; polynômes de degré 3 : recherche de racines, factorisation par (x-a), divisibilité ; signe d'un polynôme de degré 3 ; équations irrationnelles (avec racines carrées) : conditions d'existence, élévation au carré, vérification des solutions ; inéquations irrationnelles ; systèmes se ramenant à une équation du second degré ; activités d'intégration.",
+      "lessons": [
+        {
+          "idLesson": "maths.equations-inequations-polynomiales-irrationnelles.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Équations et inéquations de degré deux dans R",
+          "objectifsLesson": [
+            "Calculer le discriminant Δ = b² − 4ac",
+            "Déterminer les racines d'une équation du second degré selon le signe de Δ",
+            "Factoriser un trinôme du second degré",
+            "Résoudre une inéquation du second degré à l'aide d'un tableau de signes",
+            "Utiliser les relations somme et produit des racines"
+          ]
+        },
+        {
+          "idLesson": "maths.equations-inequations-polynomiales-irrationnelles.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Systèmes d'équations à deux inconnues se ramenant à une équation du second degré dans R",
+          "objectifsLesson": [
+            "Traduire un problème concret par un système d'équations",
+            "Résoudre un système se ramenant à une équation du second degré (substitution)",
+            "Vérifier la cohérence des solutions avec le contexte"
+          ]
+        },
+        {
+          "idLesson": "maths.equations-inequations-polynomiales-irrationnelles.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Polynômes de degré 3 ; Zéro ou racine d'un polynôme ; Factorisation, divisibilité par x - a",
+          "objectifsLesson": [
+            "Définir un polynôme de degré 3 et identifier ses coefficients",
+            "Déterminer une racine évidente d'un polynôme de degré 3",
+            "Factoriser un polynôme de degré 3 par (x − a)",
+            "Utiliser la divisibilité par (x − a) et le théorème du facteur",
+            "Résoudre une équation de degré 3 par factorisation"
+          ]
+        },
+        {
+          "idLesson": "maths.equations-inequations-polynomiales-irrationnelles.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Signe d'un polynôme de degré 3",
+          "objectifsLesson": [
+            "Déterminer le signe d'un polynôme de degré 3 à partir de sa forme factorisée",
+            "Construire un tableau de signes pour un polynôme de degré 3",
+            "Résoudre une inéquation polynomiale de degré 3"
+          ]
+        },
+        {
+          "idLesson": "maths.equations-inequations-polynomiales-irrationnelles.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Équations irrationnelles",
+          "objectifsLesson": [
+            "Déterminer les conditions d'existence d'une équation irrationnelle",
+            "Résoudre une équation irrationnelle par élévation au carré",
+            "Vérifier les solutions pour éliminer les solutions parasites",
+            "Résoudre des équations avec plusieurs racines carrées"
+          ]
+        },
+        {
+          "idLesson": "maths.equations-inequations-polynomiales-irrationnelles.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Inéquations irrationnelles",
+          "objectifsLesson": [
+            "Déterminer les conditions d'existence d'une inéquation irrationnelle",
+            "Résoudre une inéquation irrationnelle en discutant selon le signe des membres",
+            "Utiliser la compatibilité des conditions pour conclure",
+            "Vérifier les solutions sur un tableau de signes"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.systemes-equations-lineaires",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Systèmes d'équations à deux ou trois inconnues",
+      "competenceChapitre": "Résoudre des systèmes d'équations linéaires à deux ou trois inconnues par substitution et par la méthode du pivot de Gauss, et interpréter les solutions.",
+      "exercicesChapitre": "Résolution de systèmes 2×2 par substitution et par combinaison linéaire ; résolution de systèmes 3×3 par la méthode du pivot de Gauss ; systèmes se ramenant à des systèmes linéaires ; discussion selon les paramètres ; problèmes concrets (géométrie, économie) ; activités d'intégration.",
+      "lessons": [
+        {
+          "idLesson": "maths.systemes-equations-lineaires.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Systèmes d'équations linéaires à deux inconnues",
+          "objectifsLesson": [
+            "Résoudre un système 2×2 par substitution",
+            "Résoudre un système 2×2 par combinaison linéaire",
+            "Interpréter graphiquement les solutions (droites sécantes, parallèles, confondues)",
+            "Modéliser un problème concret par un système 2×2"
+          ]
+        },
+        {
+          "idLesson": "maths.systemes-equations-lineaires.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Systèmes d'équations linéaires à trois inconnues",
+          "objectifsLesson": [
+            "Résoudre un système 3×3 par la méthode du pivot de Gauss",
+            "Obtenir un système triangulaire et résoudre par remontée",
+            "Identifier les cas d'absence de solution ou d'infinité de solutions",
+            "Modéliser un problème concret par un système 3×3"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.trigonometrie",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Trigonométrie",
+      "competenceChapitre": "Maîtriser les formules de trigonométrie (addition, duplication, linéarisation) et résoudre des équations et inéquations trigonométriques.",
+      "exercicesChapitre": "Application des formules d'addition et de duplication ; linéarisation d'expressions trigonométriques ; résolution d'équations trigonométriques (cos x = cos α, sin x = sin α, tan x = tan α) ; équations du type a cos x + b sin x = c ; inéquations trigonométriques par méthode graphique sur le cercle trigonométrique ; activités d'intégration.",
+      "lessons": [
+        {
+          "idLesson": "maths.trigonometrie.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Formules de transformation",
+          "objectifsLesson": [
+            "Connaître et appliquer les formules d'addition : cos(a±b), sin(a±b)",
+            "Connaître et appliquer les formules de duplication : cos(2a), sin(2a), tan(2a)",
+            "Utiliser les formules de linéarisation : cos²a, sin²a, sin a cos b",
+            "Transformer une expression trigonométrique en une autre forme"
+          ]
+        },
+        {
+          "idLesson": "maths.trigonometrie.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Équations et inéquations trigonométriques",
+          "objectifsLesson": [
+            "Définir le cercle trigonométrique et la mesure principale d'un angle",
+            "Utiliser la congruence modulo 2π",
+            "Résoudre les équations de base cos x = cos α, sin x = sin α, tan x = tan α",
+            "Résoudre une équation du type a cos x + b sin x = c",
+            "Résoudre une inéquation trigonométrique par la méthode graphique"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.denombrement",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Dénombrement",
+      "competenceChapitre": "Compter le nombre de résultats possibles d'une expérience en utilisant les p-uplets, arrangements, permutations et combinaisons, et appliquer la formule du binôme de Newton.",
+      "exercicesChapitre": "Diagrammes de Venn et principe d'inclusion-exclusion ; arbres de choix ; principe multiplicatif ; p-uplets (n^p) ; arrangements A_n^p ; permutations n! ; combinaisons C_n^p ; propriétés des combinaisons ; formule du binôme de Newton ; triangle de Pascal ; problèmes concrets (codes, podiums, mains de cartes, élections) ; activités d'intégration.",
+      "lessons": [
+        {
+          "idLesson": "maths.denombrement.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Premiers outils de dénombrement",
+          "objectifsLesson": [
+            "Utiliser les diagrammes de Venn et la formule Card(A∪B) = Card(A) + Card(B) − Card(A∩B)",
+            "Construire un arbre de choix pour dénombrer les issues",
+            "Appliquer le principe multiplicatif (produit cartésien)",
+            "Distinguer les situations avec et sans remise"
+          ]
+        },
+        {
+          "idLesson": "maths.denombrement.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Les p-listes, arrangements et combinaisons : p-listes d'éléments d'un ensemble (p-uplets)",
+          "objectifsLesson": [
+            "Calculer le nombre de p-uplets d'un ensemble à n éléments (n^p)",
+            "Calculer le nombre d'arrangements A_n^p (sans répétition, avec ordre)",
+            "Calculer le nombre de permutations n!",
+            "Calculer le nombre de combinaisons C_n^p (sans ordre)",
+            "Utiliser les propriétés C_n^p = C_n^{n−p} et C_n^0 = C_n^n = 1",
+            "Énoncer et appliquer la formule du binôme de Newton",
+            "Choisir l'outil adapté face à un énoncé (remise ? ordre ?)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.barycentres",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Barycentres",
+      "competenceChapitre": "Définir et construire le barycentre de points pondérés, utiliser la réduction vectorielle pour simplifier des expressions et résoudre des problèmes d'alignement, de concours et de lieux géométriques.",
+      "exercicesChapitre": "Définition et condition d'existence du barycentre ; placement d'un barycentre sur une droite ; homogénéité des coefficients ; réduction vectorielle aMA + bMB = (a+b)MG ; coordonnées du barycentre ; isobarycentre (milieu, centre de gravité) ; barycentre de trois points ; théorème du barycentre partiel ; démonstration d'alignement ; démonstration de concours de droites ; lignes de niveau ; activités d'intégration.",
+      "lessons": [
+        {
+          "idLesson": "maths.barycentres.l013",
+          "ordreLesson": 13,
+          "titreLesson": "Barycentre",
+          "objectifsLesson": [
+            "Définir le barycentre de deux points pondérés et vérifier la condition a+b≠0",
+            "Placer un barycentre à l'aide de la formule AG = b/(a+b) AB",
+            "Utiliser l'homogénéité des coefficients",
+            "Appliquer la réduction vectorielle aMA + bMB = (a+b)MG",
+            "Calculer les coordonnées d'un barycentre",
+            "Définir et construire l'isobarycentre (milieu, centre de gravité)",
+            "Étendre la définition au barycentre de trois points",
+            "Utiliser le théorème du barycentre partiel (associativité)",
+            "Démontrer un alignement ou un concours de droites à l'aide du barycentre"
+          ]
+        },
+        {
+          "idLesson": "maths.barycentres.l014",
+          "ordreLesson": 14,
+          "titreLesson": "Ligne de niveau",
+          "objectifsLesson": [
+            "Déterminer l'ensemble des points M tels que MA² + MB² = k (cercle de centre le milieu de [AB])",
+            "Utiliser le barycentre pour résoudre des problèmes de lieux géométriques",
+            "Déterminer l'ensemble des points M tels que αMA² + βMB² = k"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.generalites-fonctions-numeriques",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Généralités sur les fonctions numériques",
+      "competenceChapitre": "Étudier les fonctions numériques (parité, périodicité, symétries, translations) et construire des courbes à partir de transformations.",
+      "exercicesChapitre": "Notion de fonction et d'application ; ensemble de définition ; parité et périodicité ; éléments de symétrie (axe x=a, centre Ω(a,b)) ; transformations de courbes (translations, symétries, valeur absolue) ; activités d'intégration.",
+      "lessons": [
+        {
+          "idLesson": "maths.generalites-fonctions-numeriques.l015",
+          "ordreLesson": 15,
+          "titreLesson": "Notion de fonctions et d'applications",
+          "objectifsLesson": [
+            "Définir une fonction et une application",
+            "Déterminer l'ensemble de définition d'une fonction",
+            "Distinguer fonction paire et fonction impaire",
+            "Reconnaître la périodicité d'une fonction",
+            "Déterminer un axe de symétrie ou un centre de symétrie d'une courbe",
+            "Définir la restriction et le prolongement d'une fonction"
+          ]
+        },
+        {
+          "idLesson": "maths.generalites-fonctions-numeriques.l016",
+          "ordreLesson": 16,
+          "titreLesson": "Symétries et translations dans la construction des courbes",
+          "objectifsLesson": [
+            "Tracer la courbe de −f(x) par symétrie par rapport à l'axe des abscisses",
+            "Tracer la courbe de f(−x) par symétrie par rapport à l'axe des ordonnées",
+            "Tracer la courbe de |f(x)| en retournant la partie négative",
+            "Tracer la courbe de f(x−a) par translation horizontale",
+            "Tracer la courbe de f(x)+b par translation verticale"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.continuite-limites",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Continuité et Limites d'une fonction",
+      "competenceChapitre": "Calculer des limites aux bornes du domaine et utiliser la continuité pour résoudre des équations.",
+      "exercicesChapitre": "Calcul de limites aux bornes du domaine ; formes indéterminées ; théorème de comparaison ; continuité en un point et sur un intervalle ; prolongement par continuité ; théorème des valeurs intermédiaires ; activités d'intégration.",
+      "lessons": [
+        {
+          "idLesson": "maths.continuite-limites.l017",
+          "ordreLesson": 17,
+          "titreLesson": "Limites",
+          "objectifsLesson": [
+            "Calculer une limite à l'infini (limite finie ou infinie)",
+            "Calculer une limite en un point (limite finie, infinie, à gauche et à droite)",
+            "Identifier et lever les formes indéterminées (∞−∞, 0×∞, ∞/∞, 0/0)",
+            "Appliquer la règle du terme prépondérant pour les polynômes et fractions rationnelles",
+            "Utiliser le théorème de comparaison (gendarmes)"
+          ]
+        },
+        {
+          "idLesson": "maths.continuite-limites.l018",
+          "ordreLesson": 18,
+          "titreLesson": "Continuité",
+          "objectifsLesson": [
+            "Définir la continuité en un point et sur un intervalle",
+            "Reconnaître les fonctions usuelles continues",
+            "Utiliser les opérations sur les fonctions continues",
+            "Déterminer un prolongement par continuité",
+            "Énoncer et appliquer le théorème des valeurs intermédiaires pour résoudre f(x)=0"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.derivation",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Dérivation",
+      "competenceChapitre": "Calculer le nombre dérivé et la fonction dérivée, utiliser la dérivée pour étudier les variations d'une fonction et résoudre des problèmes d'optimisation.",
+      "exercicesChapitre": "Calcul du nombre dérivé par la limite du taux d'accroissement ; équation de la tangente ; dérivabilité et continuité ; calcul de dérivées (polynômes, racines, trigonométriques, composées) ; opérations sur les dérivées (somme, produit, quotient, composition) ; signe de la dérivée et tableau de variation ; recherche d'extremum ; approximation affine ; activités d'intégration.",
+      "lessons": [
+        {
+          "idLesson": "maths.derivation.l019",
+          "ordreLesson": 19,
+          "titreLesson": "Nombre dérivé et fonction dérivée",
+          "objectifsLesson": [
+            "Définir le nombre dérivé comme limite du taux d'accroissement",
+            "Interpréter le nombre dérivé comme coefficient directeur de la tangente",
+            "Déterminer l'équation de la tangente y = f'(x₀)(x−x₀) + f(x₀)",
+            "Étudier la dérivabilité à gauche et à droite",
+            "Connaître les formules de dérivation des fonctions usuelles",
+            "Calculer la dérivée d'une somme, d'un produit, d'un quotient et d'une composée"
+          ]
+        },
+        {
+          "idLesson": "maths.derivation.l020",
+          "ordreLesson": 20,
+          "titreLesson": "Utilisation de la fonction dérivée",
+          "objectifsLesson": [
+            "Déterminer le sens de variation d'une fonction à partir du signe de sa dérivée",
+            "Dresser un tableau de variation complet",
+            "Identifier un extremum local par changement de signe de la dérivée",
+            "Résoudre des problèmes d'optimisation",
+            "Utiliser l'approximation affine f(x₀+h) ≈ f(x₀) + h·f'(x₀)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.transformations-affines-plan",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Transformations affines du plan",
+      "competenceChapitre": "Étudier les isométries et les homothéties du plan, leurs compositions et leurs propriétés, et les utiliser pour résoudre des problèmes géométriques.",
+      "exercicesChapitre": "Composition de symétries orthogonales (axes parallèles ou sécants) ; composition de rotations (même centre) ; composition d'homothéties (même centre, centres distincts) ; composition d'une homothétie et d'une translation ; applications à la démonstration d'égalités et de configurations ; activités d'intégration.",
+      "lessons": [
+        {
+          "idLesson": "maths.transformations-affines-plan.l021",
+          "ordreLesson": 21,
+          "titreLesson": "Composée de deux symétries orthogonales",
+          "objectifsLesson": [
+            "Déterminer la composée de deux symétries orthogonales d'axes parallèles (translation)",
+            "Déterminer la composée de deux symétries orthogonales d'axes sécants (rotation)",
+            "Reconnaître les propriétés conservées par une isométrie (distances, angles, aires)",
+            "Démontrer une égalité de longueurs ou d'angles à l'aide d'une isométrie"
+          ]
+        },
+        {
+          "idLesson": "maths.transformations-affines-plan.l022",
+          "ordreLesson": 22,
+          "titreLesson": "Composée de deux rotations de même centre",
+          "objectifsLesson": [
+            "Déterminer la composée de deux rotations de même centre (rotation d'angle la somme)",
+            "Déterminer la composée de deux rotations de centres distincts",
+            "Reconnaître une translation lorsque la somme des angles est nulle",
+            "Utiliser les rotations pour résoudre des problèmes de configurations"
+          ]
+        },
+        {
+          "idLesson": "maths.transformations-affines-plan.l023",
+          "ordreLesson": 23,
+          "titreLesson": "Composée de deux homothéties de même centre ; d'une homothétie et d'une translation",
+          "objectifsLesson": [
+            "Définir une homothétie de centre O et de rapport k",
+            "Déterminer la composée de deux homothéties de même centre (rapport produit)",
+            "Déterminer la composée d'une homothétie et d'une translation",
+            "Appliquer les propriétés des homothéties (conservation de l'alignement, du parallélisme, des angles, des aires ×k²)",
+            "Déterminer l'image d'une droite, d'un cercle par une homothétie"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.representation-graphique-fonction",
+      "ordreChapitre": 10,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Représentation graphique d'une fonction numérique",
+      "competenceChapitre": "Étudier et tracer la courbe représentative d'une fonction polynôme ou rationnelle en déterminant ses limites, ses asymptotes, ses variations et ses points particuliers.",
+      "exercicesChapitre": "Étude complète de fonctions polynômes (degré 2, 3) : domaine, limites, dérivée, tableau de variation, tracé ; étude de fonctions rationnelles (homographiques, avec dénominateur) : domaine, asymptotes verticales et horizontales, dérivée, tableau de variation, tracé ; recherche d'asymptotes obliques ; positions relatives de la courbe et des asymptotes ; activités d'intégration.",
+      "lessons": [
+        {
+          "idLesson": "maths.representation-graphique-fonction.l024",
+          "ordreLesson": 24,
+          "titreLesson": "Représentation des fonctions polynômes",
+          "objectifsLesson": [
+            "Déterminer le domaine de définition d'une fonction polynôme",
+            "Calculer les limites aux bornes du domaine",
+            "Calculer la dérivée et étudier son signe",
+            "Dresser le tableau de variation",
+            "Déterminer les points d'intersection avec les axes et les extrema",
+            "Tracer la courbe représentative"
+          ]
+        },
+        {
+          "idLesson": "maths.representation-graphique-fonction.l025",
+          "ordreLesson": 25,
+          "titreLesson": "Représentation des fonctions rationnelles",
+          "objectifsLesson": [
+            "Déterminer le domaine de définition (valeurs interdites)",
+            "Calculer les limites aux bornes et identifier les asymptotes verticales et horizontales",
+            "Rechercher une asymptote oblique",
+            "Calculer la dérivée et étudier son signe",
+            "Dresser le tableau de variation",
+            "Étudier la position relative de la courbe et de l'asymptote",
+            "Tracer la courbe représentative (hyperbole, etc.)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.suites-numeriques",
+      "ordreChapitre": 11,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Suites numériques",
+      "competenceChapitre": "Étudier les suites numériques (variations, limites), maîtriser les suites arithmétiques et géométriques, et résoudre des problèmes concrets.",
+      "exercicesChapitre": "Modes de définition d'une suite (explicite, récurrence) ; représentation graphique ; sens de variation (u_{n+1}−u_n, quotient) ; convergence et limite ; suites arithmétiques (terme général, somme, variations, limite) ; suites géométriques (terme général, somme, limite de q^n) ; problèmes concrets (intérêts, populations) ; activités d'intégration.",
+      "lessons": [
+        {
+          "idLesson": "maths.suites-numeriques.l026",
+          "ordreLesson": 26,
+          "titreLesson": "Généralités sur les suites numériques",
+          "objectifsLesson": [
+            "Définir une suite par une formule explicite ou par récurrence",
+            "Représenter graphiquement une suite",
+            "Étudier le sens de variation d'une suite (u_{n+1}−u_n ou quotient)",
+            "Définir la convergence et la divergence d'une suite",
+            "Calculer la limite d'une suite"
+          ]
+        },
+        {
+          "idLesson": "maths.suites-numeriques.l027",
+          "ordreLesson": 27,
+          "titreLesson": "Suites arithmétiques et suites géométriques",
+          "objectifsLesson": [
+            "Reconnaître une suite arithmétique et déterminer sa raison",
+            "Calculer le terme général d'une suite arithmétique",
+            "Calculer la somme des termes d'une suite arithmétique",
+            "Étudier les variations et la limite d'une suite arithmétique",
+            "Reconnaître une suite géométrique et déterminer sa raison",
+            "Calculer le terme général d'une suite géométrique",
+            "Calculer la somme des termes d'une suite géométrique",
+            "Étudier la limite de q^n selon la valeur de q",
+            "Résoudre des problèmes concrets avec des suites arithmétiques ou géométriques"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.statistiques",
+      "ordreChapitre": 12,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Séries statistiques regroupées en classes",
+      "competenceChapitre": "Analyser des séries statistiques regroupées en classes (caractéristiques de position et de dispersion) et étudier la corrélation entre deux caractères.",
+      "exercicesChapitre": "Effectifs et fréquences cumulés (croissants, décroissants) ; polygones des effectifs cumulés ; classe modale ; médiane par interpolation linéaire ; moyenne avec centres de classe ; écart moyen ; variance et écart-type (formule de Kœnig) ; séries doubles : tableau à double entrée, séries marginales, nuage de points, point moyen ; covariance ; droites de régression de y en x et de x en y ; coefficient de corrélation linéaire r ; prévisions ; activités d'intégration.",
+      "lessons": [
+        {
+          "idLesson": "maths.statistiques.l028",
+          "ordreLesson": 28,
+          "titreLesson": "Caractéristiques de positions et de dispersions",
+          "objectifsLesson": [
+            "Déterminer la classe modale d'une série regroupée en classes",
+            "Déterminer la médiane par interpolation linéaire",
+            "Calculer la moyenne à partir des centres de classe",
+            "Calculer l'écart moyen",
+            "Calculer la variance (formule de Kœnig) et l'écart-type",
+            "Interpréter l'écart-type comme mesure de dispersion"
+          ]
+        },
+        {
+          "idLesson": "maths.statistiques.l029",
+          "ordreLesson": 29,
+          "titreLesson": "Regroupement en classe : représentation graphique",
+          "objectifsLesson": [
+            "Construire un tableau avec effectifs et fréquences cumulés",
+            "Tracer le polygone des effectifs cumulés croissants et décroissants",
+            "Déterminer graphiquement la médiane à l'intersection des polygones",
+            "Représenter une série statistique par un histogramme"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.orthogonalite-espace",
+      "ordreChapitre": 13,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Orthogonalité dans l'espace",
+      "competenceChapitre": "Étudier les relations d'orthogonalité entre droites et plans dans l'espace, et les utiliser pour résoudre des problèmes de distances et de configurations.",
+      "exercicesChapitre": "Droites orthogonales (définition, propriétés) ; droite orthogonale à un plan (définition, critère avec deux droites sécantes) ; projection orthogonale d'un point sur un plan ; plan médiateur ; plans perpendiculaires ; théorème de la porte ; calcul de distances ; démonstration d'orthogonalité ; configurations classiques (tétraèdre, cube) ; activités d'intégration.",
+      "lessons": [
+        {
+          "idLesson": "maths.orthogonalite-espace.l030",
+          "ordreLesson": 30,
+          "titreLesson": "Droites orthogonales",
+          "objectifsLesson": [
+            "Définir deux droites orthogonales dans l'espace",
+            "Distinguer droites orthogonales et droites perpendiculaires",
+            "Utiliser les propriétés : si deux droites sont parallèles, toute orthogonale à l'une est orthogonale à l'autre",
+            "Démontrer que deux droites sont orthogonales à l'aide d'un plan intermédiaire"
+          ]
+        },
+        {
+          "idLesson": "maths.orthogonalite-espace.l031",
+          "ordreLesson": 31,
+          "titreLesson": "Plans orthogonaux",
+          "objectifsLesson": [
+            "Définir deux plans perpendiculaires",
+            "Utiliser le théorème : si deux plans sont perpendiculaires, toute droite de l'un perpendiculaire à leur intersection est perpendiculaire à l'autre",
+            "Utiliser la réciproque : si un plan est perpendiculaire à deux plans sécants, il est perpendiculaire à leur droite d'intersection",
+            "Démontrer que deux plans sont perpendiculaires"
+          ]
+        },
+        {
+          "idLesson": "maths.orthogonalite-espace.l032",
+          "ordreLesson": 32,
+          "titreLesson": "Droites et plans orthogonaux",
+          "objectifsLesson": [
+            "Définir une droite orthogonale à un plan (orthogonale à deux droites sécantes du plan)",
+            "Démontrer qu'une droite est orthogonale à un plan",
+            "Déterminer le projeté orthogonal d'un point sur un plan",
+            "Calculer la distance d'un point à un plan via le projeté orthogonal",
+            "Définir et utiliser le plan médiateur d'un segment",
+            "Déterminer le centre de la sphère circonscrite à un tétraèdre"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.theorie-graphes",
+      "ordreChapitre": 14,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Introduction à la théorie des graphes",
+      "competenceChapitre": "Décrire un graphe, déterminer le nombre d'arêtes et la somme des degrés, et utiliser les graphes pour modéliser des situations concrètes.",
+      "exercicesChapitre": "Vocabulaire des graphes (sommets, arêtes, degré, graphe orienté/non orienté, chaîne, cycle) ; représentation d'un graphe ; calcul du nombre d'arêtes et de la somme des degrés ; théorème de la somme des degrés ; graphe complet ; modélisation de situations par un graphe ; activités d'intégration.",
+      "lessons": [
+        {
+          "idLesson": "maths.theorie-graphes.l033",
+          "ordreLesson": 33,
+          "titreLesson": "Présentation du concept de graphe",
+          "objectifsLesson": [
+            "Définir un graphe (sommets, arêtes)",
+            "Distinguer graphe orienté et graphe non orienté",
+            "Représenter un graphe par un diagramme ou une matrice d'adjacence",
+            "Modéliser une situation concrète par un graphe (réseaux, relations)"
+          ]
+        },
+        {
+          "idLesson": "maths.theorie-graphes.l034",
+          "ordreLesson": 34,
+          "titreLesson": "Nombre d'arêtes et somme des degrés d'un graphe",
+          "objectifsLesson": [
+            "Définir le degré d'un sommet",
+            "Calculer la somme des degrés d'un graphe",
+            "Énoncer et appliquer le théorème : la somme des degrés est égale au double du nombre d'arêtes",
+            "Déterminer le nombre d'arêtes d'un graphe complet",
+            "Résoudre des problèmes de dénombrement à l'aide des graphes"
+          ]
+        }
+      ]
+    }
+  ]
+}

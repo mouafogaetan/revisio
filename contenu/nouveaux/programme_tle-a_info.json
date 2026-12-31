@@ -1,0 +1,317 @@
+{
+  "idClasse": "tle-a",
+  "labelClasse": "Terminale A",
+  "idMatiere": "info",
+  "labelMatiere": "Informatique",
+  "iconMatiere": "computer",
+  "chapitres": [
+    {
+      "idChapitre": "info.description-de-l-architecture-d-un-ordinateur-tle-a",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Description de l'architecture d'un ordinateur",
+      "competenceChapitre": "Comprendre la composition d'un ordinateur et les bonnes pratiques pour le protéger.",
+      "exercicesChapitre": "Exercices d'application sur : Caractéristiques des composants et périphériques ; Schéma fonctionnel de l'ordinateur.",
+      "lessons": [
+        {
+          "idLesson": "info.description-de-l-architecture-d-un-ordinateur-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Caractéristiques des composants et périphériques",
+          "objectifsLesson": [
+            "Identifier les principaux composants internes (processeur, RAM, disque dur, carte mère) et externes (écran, clavier, souris, imprimante) d'un ordinateur."
+          ]
+        },
+        {
+          "idLesson": "info.description-de-l-architecture-d-un-ordinateur-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Schéma fonctionnel de l'ordinateur",
+          "objectifsLesson": [
+            "Établir le schéma fonctionnel simplifié de l'ordinateur en identifiant les échanges de données entre l'unité centrale, les entrées et les sorties."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.protection-de-l-environnement-de-travail-tle-a",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Protection de l'environnement de travail",
+      "competenceChapitre": "Comprendre les risques et les bonnes pratiques pour protéger l'environnement informatique.",
+      "exercicesChapitre": "Exercices d'application sur : Logiciels informatiques ; Dysfonctionnements matériels et protection ; Sécurité logicielle.",
+      "lessons": [
+        {
+          "idLesson": "info.protection-de-l-environnement-de-travail-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Logiciels informatiques",
+          "objectifsLesson": [
+            "Distinguer un système d'exploitation d'un logiciel d'application à partir d'une liste."
+          ]
+        },
+        {
+          "idLesson": "info.protection-de-l-environnement-de-travail-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Dysfonctionnements matériels et protection",
+          "objectifsLesson": [
+            "Identifier les risques liés aux coupures et fluctuations de courant, et proposer un équipement de protection (régulateur de tension, onduleur)."
+          ]
+        },
+        {
+          "idLesson": "info.protection-de-l-environnement-de-travail-tle-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Sécurité logicielle",
+          "objectifsLesson": [
+            "Citer les risques liés à l'absence d'antivirus (virus, perte de données, piratage)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.generalites-sur-les-reseaux-tle-a",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Généralités sur les réseaux",
+      "competenceChapitre": "Comprendre les bases des réseaux et utiliser les services de communication électronique.",
+      "exercicesChapitre": "Exercices d'application sur : Définition et types de réseaux ; Adressage IP.",
+      "lessons": [
+        {
+          "idLesson": "info.generalites-sur-les-reseaux-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Définition et types de réseaux",
+          "objectifsLesson": [
+            "Définir un réseau informatique et citer des services Internet."
+          ]
+        },
+        {
+          "idLesson": "info.generalites-sur-les-reseaux-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Adressage IP",
+          "objectifsLesson": [
+            "Distinguer l'adressage statique de l'adressage dynamique."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.services-de-communication-electronique-tle-a",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Services de communication électronique",
+      "competenceChapitre": "Maîtriser les outils de communication électronique et de collaboration en ligne.",
+      "exercicesChapitre": "Exercices d'application sur : La visioconférence ; Messagerie électronique et forums ; Plateformes de collaboration et Cloud.",
+      "lessons": [
+        {
+          "idLesson": "info.services-de-communication-electronique-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La visioconférence",
+          "objectifsLesson": [
+            "Définir la visioconférence et citer des applications permettant de l'utiliser (Zoom, Google Meet, Teams)."
+          ]
+        },
+        {
+          "idLesson": "info.services-de-communication-electronique-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Messagerie électronique et forums",
+          "objectifsLesson": [
+            "Expliquer la différence entre la messagerie électronique (communication privée) et un forum de discussion (échange public ou thématique)."
+          ]
+        },
+        {
+          "idLesson": "info.services-de-communication-electronique-tle-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Plateformes de collaboration et Cloud",
+          "objectifsLesson": [
+            "Définir une plateforme de collaboration, citer des exemples (Google Drive, Dropbox) et donner un avantage et un inconvénient de la sauvegarde dans le Cloud."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.traitement-de-texte-tle-a",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Traitement de texte",
+      "competenceChapitre": "Maîtriser les outils bureautiques pour produire des documents professionnels.",
+      "exercicesChapitre": "Exercices d'application sur : Notions fondamentales ; Insertion d'objets dans un document.",
+      "lessons": [
+        {
+          "idLesson": "info.traitement-de-texte-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Notions fondamentales",
+          "objectifsLesson": [
+            "Définir un logiciel de traitement de texte et citer deux exemples (Word, Writer, Google Docs)."
+          ]
+        },
+        {
+          "idLesson": "info.traitement-de-texte-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Insertion d'objets dans un document",
+          "objectifsLesson": [
+            "Proposer une procédure pour insérer une image ou un tableau dans un document texte."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.tableur-tle-a",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Tableur",
+      "competenceChapitre": "Maîtriser les fonctions de base du tableur pour effectuer des calculs et analyser des données.",
+      "exercicesChapitre": "Exercices d'application sur : Notions fondamentales ; Fonctions de calcul ; Formules et références ; Mise en forme et fusion.",
+      "lessons": [
+        {
+          "idLesson": "info.tableur-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Notions fondamentales",
+          "objectifsLesson": [
+            "Définir un tableur, une cellule, une plage de cellules, et citer deux exemples de tableur (Excel, Calc)."
+          ]
+        },
+        {
+          "idLesson": "info.tableur-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Fonctions de calcul",
+          "objectifsLesson": [
+            "Utiliser la fonction MOYENNE() pour calculer une moyenne et la fonction RANG() pour classer des valeurs."
+          ]
+        },
+        {
+          "idLesson": "info.tableur-tle-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Formules et références",
+          "objectifsLesson": [
+            "Écrire une formule simple de calcul (somme, moyenne) en utilisant les références de cellules."
+          ]
+        },
+        {
+          "idLesson": "info.tableur-tle-a.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Mise en forme et fusion",
+          "objectifsLesson": [
+            "Identifier une plage de cellules fusionnée dans un tableau."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.concepts-de-base-des-systemes-d-information-tle-a",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Concepts de base des systèmes d'information",
+      "competenceChapitre": "Comprendre le rôle des systèmes d'information dans les organisations.",
+      "exercicesChapitre": "Exercices d'application sur : Définition d'un système d'information ; Composants et fonctions d'un système d'information.",
+      "lessons": [
+        {
+          "idLesson": "info.concepts-de-base-des-systemes-d-information-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Définition d'un système d'information",
+          "objectifsLesson": [
+            "Définir un système d'information automatisé et identifier ses acteurs."
+          ]
+        },
+        {
+          "idLesson": "info.concepts-de-base-des-systemes-d-information-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Composants et fonctions d'un système d'information",
+          "objectifsLesson": [
+            "Identifier les ressources matérielles d'un système d'information et associer des verbes d'action aux fonctions du système (saisir, générer)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.generalites-sur-les-bases-de-donnees-tle-a",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Généralités sur les bases de données",
+      "competenceChapitre": "Comprendre la structure et l'interrogation d'une base de données.",
+      "exercicesChapitre": "Exercices d'application sur : Concepts fondamentaux ; Identification de la clé primaire.",
+      "lessons": [
+        {
+          "idLesson": "info.generalites-sur-les-bases-de-donnees-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Concepts fondamentaux",
+          "objectifsLesson": [
+            "Définir une base de données, une clé primaire, un enregistrement, et donner un exemple de SGBD (Access, MySQL, LibreOffice Base)."
+          ]
+        },
+        {
+          "idLesson": "info.generalites-sur-les-bases-de-donnees-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Identification de la clé primaire",
+          "objectifsLesson": [
+            "Identifier le champ qui constitue la clé primaire dans une table donnée."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.langage-sql-structured-query-language-tle-a",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Langage SQL (Structured Query Language)",
+      "competenceChapitre": "Maîtriser les requêtes de base du langage SQL pour interroger et manipuler une base de données.",
+      "exercicesChapitre": "Exercices d'application sur : La requête SELECT ; La requête INSERT ; La requête UPDATE ; La requête DELETE.",
+      "lessons": [
+        {
+          "idLesson": "info.langage-sql-structured-query-language-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La requête SELECT",
+          "objectifsLesson": [
+            "Écrire une requête SQL simple (SELECT) pour afficher des colonnes spécifiques d'une table avec une condition (WHERE)."
+          ]
+        },
+        {
+          "idLesson": "info.langage-sql-structured-query-language-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La requête INSERT",
+          "objectifsLesson": [
+            "Écrire une requête SQL (INSERT INTO) pour ajouter une nouvelle ligne dans une table."
+          ]
+        },
+        {
+          "idLesson": "info.langage-sql-structured-query-language-tle-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La requête UPDATE",
+          "objectifsLesson": [
+            "Écrire et expliquer une requête SQL (UPDATE) pour modifier des données dans une table."
+          ]
+        },
+        {
+          "idLesson": "info.langage-sql-structured-query-language-tle-a.l004",
+          "ordreLesson": 4,
+          "titreLesson": "La requête DELETE",
+          "objectifsLesson": [
+            "Expliquer le fonctionnement d'une requête DELETE (sans nécessairement l'écrire en examen, mais en comprenant son rôle)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.systemes-d-information-en-entreprise-tle-a",
+      "ordreChapitre": 10,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Systèmes d'information en entreprise",
+      "competenceChapitre": "Analyser le rôle des systèmes d'information dans une entreprise.",
+      "exercicesChapitre": "Exercices d'application sur : Systèmes de l'entreprise ; Fonctions du système d'information.",
+      "lessons": [
+        {
+          "idLesson": "info.systemes-d-information-en-entreprise-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Systèmes de l'entreprise",
+          "objectifsLesson": [
+            "Identifier les différents systèmes d'une entreprise (système de pilotage, système opérant) et leurs ressources."
+          ]
+        },
+        {
+          "idLesson": "info.systemes-d-information-en-entreprise-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Fonctions du système d'information",
+          "objectifsLesson": [
+            "Relever dans un texte les fonctions du système d'information (collecte, stockage, traitement, diffusion)."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "idClasse": "1re-a",
+  "labelClasse": "Première A",
+  "idMatiere": "maths",
+  "labelMatiere": "Mathématiques",
+  "iconMatiere": "calculate",
+  "chapitres": [
+    {
+      "idChapitre": "maths.equations-inequations-et-systemes-lineaires-dans-r-2-1ere-a",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Équations, inéquations et systèmes linéaires dans R^2",
+      "competenceChapitre": "Maîtriser les techniques de résolution d'équations, d'inéquations et de systèmes de deux équations à deux inconnues, et les appliquer à des problèmes concrets.",
+      "exercicesChapitre": "Exercices d'application sur : Équations et inéquations du second degré ; Systèmes linéaires et problèmes concrets.",
+      "lessons": [
+        {
+          "idLesson": "maths.equations-inequations-et-systemes-lineaires-dans-r-2-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Équations et inéquations du second degré",
+          "objectifsLesson": [
+            "Résoudre une équation du second degré dans R (discriminant Δ, racines).",
+            "Résoudre une inéquation du second degré dans R (tableau de signes)."
+          ]
+        },
+        {
+          "idLesson": "maths.equations-inequations-et-systemes-lineaires-dans-r-2-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Systèmes linéaires et problèmes concrets",
+          "objectifsLesson": [
+            "Résoudre un système linéaire de deux équations à deux inconnues par combinaison ou substitution.",
+            "Modéliser et résoudre des problèmes concrets (partage d'argent, dimensions d'un terrain, problèmes économiques) à l'aide d'équations, d'inéquations ou de systèmes."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.denombrement-1ere-a",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Dénombrement",
+      "competenceChapitre": "Acquérir les techniques de base du dénombrement (arrangements, combinaisons) pour calculer des nombres de possibilités dans des situations de choix.",
+      "exercicesChapitre": "Exercices d'application sur : Principes de base du dénombrement.",
+      "lessons": [
+        {
+          "idLesson": "maths.denombrement-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Principes de base du dénombrement",
+          "objectifsLesson": [
+            "Distinguer les situations avec ou sans remise, avec ou sans ordre.",
+            "Utiliser les formules de combinaisons (C_n^k) pour des tirages simultanés.",
+            "Utiliser les formules d'arrangements (A_n^k) pour des tirages successifs sans remise.",
+            "Calculer le nombre de façons de choisir un groupe, un encadrement, un échantillon."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.generalites-sur-les-fonctions-numeriques-1ere-a",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Généralités sur les fonctions numériques",
+      "competenceChapitre": "Maîtriser les concepts de base liés aux fonctions (lecture graphique, ensemble de définition, variation) pour analyser des phénomènes modélisés.",
+      "exercicesChapitre": "Exercices d'application sur : Lecture graphique et analyse de fonctions.",
+      "lessons": [
+        {
+          "idLesson": "maths.generalites-sur-les-fonctions-numeriques-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Lecture graphique et analyse de fonctions",
+          "objectifsLesson": [
+            "Lire graphiquement : ensemble de définition, image, antécédent, signe, sens de variation.",
+            "Déterminer graphiquement l'ensemble solution d'une inéquation (f(x) ≥ 0).",
+            "Construire la courbe d'une fonction valeur absolue à partir de celle de f."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.limites-continuite-1ere-a",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Limites, continuité",
+      "competenceChapitre": "Comprendre le comportement d'une fonction aux bornes de son domaine de définition et l'existence d'asymptotes.",
+      "exercicesChapitre": "Exercices d'application sur : Calcul de limites et asymptotes.",
+      "lessons": [
+        {
+          "idLesson": "maths.limites-continuite-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Calcul de limites et asymptotes",
+          "objectifsLesson": [
+            "Calculer une limite à gauche et à droite en un point où la fonction n'est pas définie.",
+            "Déterminer l'existence d'une asymptote verticale (lim_{x → a} f(x) = ±∞).",
+            "Calculer les limites d'une fonction rationnelle aux bornes de son ensemble de définition."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.derivees-1ere-a",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Dérivées",
+      "competenceChapitre": "Maîtriser le calcul de dérivées et l'étude des variations des fonctions polynomiales et rationnelles.",
+      "exercicesChapitre": "Exercices d'application sur : Calcul de dérivées et tableaux de variations ; Applications de la dérivation.",
+      "lessons": [
+        {
+          "idLesson": "maths.derivees-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Calcul de dérivées et tableaux de variations",
+          "objectifsLesson": [
+            "Calculer la dérivée d'une fonction polynomiale (f(x) = ax^2 + bx + c) et d'une fonction rationnelle (f(x) = (ax+b)/(x+c)).",
+            "Déterminer le signe de la dérivée et dresser le tableau de variations d'une fonction."
+          ]
+        },
+        {
+          "idLesson": "maths.derivees-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Applications de la dérivation",
+          "objectifsLesson": [
+            "Déterminer l'équation de la tangente à une courbe en un point (y = f'(x0)(x - x0) + f(x0)).",
+            "Trouver les coordonnées du sommet d'une parabole (maximum ou minimum) et résoudre des problèmes d'optimisation."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.statistique-1ere-a",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Statistique",
+      "competenceChapitre": "Analyser des séries statistiques (caractère quantitatif continu) en calculant des paramètres de position et de dispersion, et en construisant des représentations graphiques.",
+      "exercicesChapitre": "Exercices d'application sur : Paramètres de position ; Paramètres de dispersion.",
+      "lessons": [
+        {
+          "idLesson": "maths.statistique-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Paramètres de position",
+          "objectifsLesson": [
+            "Calculer la moyenne d'une série statistique groupée en classes.",
+            "Calculer les effectifs cumulés croissants et décroissants.",
+            "Construire le polygone des effectifs (ou fréquences) cumulés croissants.",
+            "Déterminer graphiquement la médiane (ou la classe médiane) d'une série."
+          ]
+        },
+        {
+          "idLesson": "maths.statistique-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Paramètres de dispersion",
+          "objectifsLesson": [
+            "Calculer la variance et l'écart-type d'une série."
+          ]
+        }
+      ]
+    }
+  ]
+}

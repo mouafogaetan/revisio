@@ -1,0 +1,379 @@
+{
+  "idClasse": "2nd-c",
+  "labelClasse": "Seconde C",
+  "idMatiere": "info",
+  "labelMatiere": "Informatique",
+  "iconMatiere": "computer",
+  "chapitres": [
+    {
+      "idChapitre": "info.comprehension-et-usage-de-l-ia",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Approfondir la compréhension et l'usage de l'IA",
+      "competenceChapitre": "Choisir et utiliser un outil d'IA de manière efficace, critique et responsable.",
+      "exercicesChapitre": "Comparaison d'outils d'IA ; vérification de productions ; rédaction d'une charte d'usage ; études de cas.",
+      "lessons": [
+        {
+          "idLesson": "info.comprehension-et-usage-de-l-ia.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Principes d'apprentissage à travers l'intelligence artificielle",
+          "objectifsLesson": [
+            "Expliquer comment l'IA peut soutenir l'apprentissage",
+            "Rédiger des demandes adaptées",
+            "Éviter la dépendance à l'outil"
+          ]
+        },
+        {
+          "idLesson": "info.comprehension-et-usage-de-l-ia.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Choix du bon outil d'IA pour une tâche",
+          "objectifsLesson": [
+            "Identifier les familles d'outils d'IA",
+            "Définir des critères de choix",
+            "Sélectionner l'outil adapté à une tâche"
+          ]
+        },
+        {
+          "idLesson": "info.comprehension-et-usage-de-l-ia.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Vérification d'une production assistée par IA",
+          "objectifsLesson": [
+            "Repérer les erreurs et les inventions d'une IA",
+            "Recouper avec des sources fiables",
+            "Corriger la production"
+          ]
+        },
+        {
+          "idLesson": "info.comprehension-et-usage-de-l-ia.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Charte d'usage responsable de l'IA",
+          "objectifsLesson": [
+            "Citer les règles d'un usage responsable",
+            "Protéger les données personnelles",
+            "Rédiger une charte"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.mise-en-oeuvre-de-l-ordinateur",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Mise en œuvre de l'ordinateur",
+      "competenceChapitre": "Connecter un ordinateur à ses périphériques et lire ses caractéristiques.",
+      "exercicesChapitre": "Identification des ports ; branchement de périphériques ; lecture et comparaison de fiches techniques.",
+      "lessons": [
+        {
+          "idLesson": "info.mise-en-oeuvre-de-l-ordinateur.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Ports d'un ordinateur",
+          "objectifsLesson": [
+            "Identifier les ports d'un ordinateur",
+            "Associer chaque port aux périphériques",
+            "Brancher correctement un périphérique"
+          ]
+        },
+        {
+          "idLesson": "info.mise-en-oeuvre-de-l-ordinateur.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Caractéristiques matérielles d'un PC",
+          "objectifsLesson": [
+            "Citer les principales caractéristiques d'un PC",
+            "Interpréter une fiche technique",
+            "Choisir un ordinateur selon un besoin"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.configuration-d-un-ordinateur",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Configuration d'un ordinateur",
+      "competenceChapitre": "Gérer les logiciels et les fichiers d'un ordinateur.",
+      "exercicesChapitre": "Installation, désinstallation et mise à jour de logiciels ; identification d'extensions ; compression et décompression.",
+      "lessons": [
+        {
+          "idLesson": "info.configuration-d-un-ordinateur.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Installation, désinstallation et mise à jour d'un logiciel",
+          "objectifsLesson": [
+            "Installer un logiciel",
+            "Le désinstaller proprement",
+            "Le mettre à jour"
+          ]
+        },
+        {
+          "idLesson": "info.configuration-d-un-ordinateur.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Types de fichiers et compression d'un fichier",
+          "objectifsLesson": [
+            "Reconnaître les types de fichiers par leur extension",
+            "Compresser un fichier",
+            "Décompresser une archive"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.optimisation-de-l-ordinateur",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Optimisation de l'ordinateur",
+      "competenceChapitre": "Entretenir un ordinateur pour améliorer son fonctionnement.",
+      "exercicesChapitre": "Analyse et nettoyage de supports de stockage ; identification des éléments de la carte mère et de l'outillage.",
+      "lessons": [
+        {
+          "idLesson": "info.optimisation-de-l-ordinateur.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Entretien d'un support de stockage",
+          "objectifsLesson": [
+            "Nettoyer et défragmenter un support",
+            "Analyser un disque",
+            "Appliquer les bonnes pratiques de conservation"
+          ]
+        },
+        {
+          "idLesson": "info.optimisation-de-l-ordinateur.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Outillage de la carte mère",
+          "objectifsLesson": [
+            "Identifier les éléments de la carte mère",
+            "Choisir les outils d'intervention",
+            "Appliquer les précautions de manipulation"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.production-d-un-document-numerique",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Production d'un document numérique",
+      "competenceChapitre": "Produire des documents texte, des présentations et des feuilles de calcul.",
+      "exercicesChapitre": "Travaux pratiques de saisie et de mise en forme ; conception de diaporamas ; utilisation de formules dans un tableur.",
+      "lessons": [
+        {
+          "idLesson": "info.production-d-un-document-numerique.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Production d'un document texte",
+          "objectifsLesson": [
+            "Saisir et mettre en forme un texte",
+            "Insérer des objets",
+            "Mettre en page et imprimer"
+          ]
+        },
+        {
+          "idLesson": "info.production-d-un-document-numerique.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Production d'un document de présentation",
+          "objectifsLesson": [
+            "Créer des diapositives",
+            "Insérer des éléments multimédia",
+            "Appliquer des transitions et des animations"
+          ]
+        },
+        {
+          "idLesson": "info.production-d-un-document-numerique.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Introduction aux tableurs",
+          "objectifsLesson": [
+            "Identifier l'interface d'un tableur",
+            "Distinguer cellule, ligne, colonne et feuille",
+            "Saisir des données"
+          ]
+        },
+        {
+          "idLesson": "info.production-d-un-document-numerique.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Utilisation d'une feuille de calcul",
+          "objectifsLesson": [
+            "Écrire des formules",
+            "Utiliser des fonctions usuelles",
+            "Créer un graphique"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.execution-des-algorithmes",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Exécution des algorithmes",
+      "competenceChapitre": "Écrire, exécuter et programmer des algorithmes simples.",
+      "exercicesChapitre": "Écriture et trace d'algorithmes ; utilisation de structures de contrôle ; programmation et test en langage C.",
+      "lessons": [
+        {
+          "idLesson": "info.execution-des-algorithmes.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Notions de base en algorithmique",
+          "objectifsLesson": [
+            "Définir un algorithme",
+            "Déclarer des variables et des constantes",
+            "Utiliser les instructions de base"
+          ]
+        },
+        {
+          "idLesson": "info.execution-des-algorithmes.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Structures de contrôle",
+          "objectifsLesson": [
+            "Utiliser les structures alternatives",
+            "Utiliser les structures itératives",
+            "Choisir la structure adaptée"
+          ]
+        },
+        {
+          "idLesson": "info.execution-des-algorithmes.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Écriture et exécution d'un algorithme",
+          "objectifsLesson": [
+            "Écrire un algorithme résolvant un problème",
+            "L'exécuter à la main",
+            "Corriger les erreurs"
+          ]
+        },
+        {
+          "idLesson": "info.execution-des-algorithmes.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Programmation en langage C",
+          "objectifsLesson": [
+            "Décrire la structure d'un programme C",
+            "Traduire un algorithme en C",
+            "Compiler et exécuter le programme"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.programmation-en-html",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Programmation en HTML",
+      "competenceChapitre": "Réaliser une petite application web à l'aide du langage HTML.",
+      "exercicesChapitre": "Identification de balises ; écriture et correction de pages HTML ; réalisation d'un mini-projet web.",
+      "lessons": [
+        {
+          "idLesson": "info.programmation-en-html.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Généralités sur le HTML",
+          "objectifsLesson": [
+            "Définir HTML et page web",
+            "Décrire la structure d'un document HTML",
+            "Utiliser un éditeur et un navigateur"
+          ]
+        },
+        {
+          "idLesson": "info.programmation-en-html.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Notion de balises en HTML",
+          "objectifsLesson": [
+            "Définir balise et attribut",
+            "Utiliser les balises de texte, de liste, de lien et d'image",
+            "Créer un tableau"
+          ]
+        },
+        {
+          "idLesson": "info.programmation-en-html.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Réalisation d'une mini-application web",
+          "objectifsLesson": [
+            "Concevoir les pages",
+            "Les relier par des liens",
+            "Tester et présenter l'application"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.contenus-multimedia",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Utilisation des contenus multimédia",
+      "competenceChapitre": "Créer et traiter des contenus multimédia.",
+      "exercicesChapitre": "Identification de formats ; retouche d'images ; réalisation d'un montage vidéo.",
+      "lessons": [
+        {
+          "idLesson": "info.contenus-multimedia.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Notion d'infographie",
+          "objectifsLesson": [
+            "Définir l'infographie",
+            "Distinguer image matricielle et image vectorielle",
+            "Citer des logiciels"
+          ]
+        },
+        {
+          "idLesson": "info.contenus-multimedia.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Fichiers multimédia",
+          "objectifsLesson": [
+            "Identifier les types de fichiers multimédia",
+            "Reconnaître leurs formats",
+            "Convertir un fichier"
+          ]
+        },
+        {
+          "idLesson": "info.contenus-multimedia.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Traitement des fichiers multimédia et réalisation d'un montage vidéo",
+          "objectifsLesson": [
+            "Retoucher une image et un son",
+            "Assembler des séquences",
+            "Exporter un montage vidéo"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.reseaux-sociaux-et-humanite-numerique",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Réseaux sociaux et humanité numérique",
+      "competenceChapitre": "Communiquer, rechercher et collaborer en ligne de manière responsable.",
+      "exercicesChapitre": "Envoi de courriels ; recherches avancées ; création et administration d'un groupe ; analyse de comportements en ligne.",
+      "lessons": [
+        {
+          "idLesson": "info.reseaux-sociaux-et-humanite-numerique.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Messagerie électronique",
+          "objectifsLesson": [
+            "Créer un compte de messagerie",
+            "Envoyer un courriel avec pièce jointe",
+            "Respecter les règles de courtoisie"
+          ]
+        },
+        {
+          "idLesson": "info.reseaux-sociaux-et-humanite-numerique.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Recherche sur Internet",
+          "objectifsLesson": [
+            "Utiliser un moteur de recherche",
+            "Formuler des requêtes précises",
+            "Évaluer la fiabilité des sources"
+          ]
+        },
+        {
+          "idLesson": "info.reseaux-sociaux-et-humanite-numerique.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Réseaux sociaux",
+          "objectifsLesson": [
+            "Définir un réseau social",
+            "Citer des usages et des risques",
+            "Paramétrer la confidentialité"
+          ]
+        },
+        {
+          "idLesson": "info.reseaux-sociaux-et-humanite-numerique.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Création et administration d'un groupe dans un réseau social",
+          "objectifsLesson": [
+            "Créer un groupe",
+            "Gérer les membres et les droits",
+            "Définir et faire respecter des règles"
+          ]
+        }
+      ]
+    }
+  ]
+}

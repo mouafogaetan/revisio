@@ -1,0 +1,679 @@
+{
+  "idClasse": "1re-d",
+  "labelClasse": "Première D",
+  "idMatiere": "svt",
+  "labelMatiere": "SVTEEHB",
+  "iconMatiere": "science",
+  "chapitres": [
+    {
+      "idChapitre": "svt.identite-biologique-des-organismes",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Identité biologique des organismes",
+      "competenceChapitre": "Comprendre comment une cellule-œuf donne un organisme complexe tout en conservant la même information génétique dans toutes ses cellules, et identifier le rôle de l'ADN et de la mitose dans la pérennité de l'identité biologique.",
+      "exercicesChapitre": "QCM sur les différences entre cellules animales et végétales (paroi, chloroplastes, vacuoles, centrioles), la composition du nucléotide (acide phosphorique, désoxyribose, base azotée) et la complémentarité des bases (A-T, C-G). Analyse de courbes d'évolution de la quantité d'ADN au cours du cycle cellulaire (plateau G1, pente S, plateau G2, chute de la mitose). Analyse de l'expérience de Taylor avec la thymidine radioactive pour confirmer la réplication semi-conservative. Identification de cellules à partir d'un tableau (bactérie, cellule végétale, cellule animale). Ordonnancement de schémas des phases de la mitose. Rédaction d'un texte argumenté sur le cancer ou la cicatrisation.",
+      "lessons": [
+        {
+          "idLesson": "svt.identite-biologique-des-organismes.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Cellules animale et végétale vues au microscope optique",
+          "objectifsLesson": [
+            "Distinguer une cellule animale d'une cellule végétale au microscope optique",
+            "Identifier les principaux organites visibles (noyau, cytoplasme, membrane, paroi, vacuole, chloroplastes)"
+          ]
+        },
+        {
+          "idLesson": "svt.identite-biologique-des-organismes.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Ultrastructures et rôles des organites cellulaires",
+          "objectifsLesson": [
+            "Identifier les organites cellulaires au microscope électronique (mitochondries, réticulum endoplasmique, appareil de Golgi, lysosomes, centrioles)",
+            "Décrire le rôle de chaque organite dans la cellule"
+          ]
+        },
+        {
+          "idLesson": "svt.identite-biologique-des-organismes.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Structure et composition chimique d'un chromosome",
+          "objectifsLesson": [
+            "Décrire la structure d'un chromosome (chromatides, centromère)",
+            "Connaître la composition chimique d'un chromosome (ADN et histones)"
+          ]
+        },
+        {
+          "idLesson": "svt.identite-biologique-des-organismes.l004",
+          "ordreLesson": 4,
+          "titreLesson": "L'ADN, support de l'information génétique",
+          "objectifsLesson": [
+            "Décrire la structure de la molécule d'ADN (double hélice, nucléotides, bases azotées)",
+            "Expliquer la complémentarité des bases azotées (A-T, C-G)",
+            "Définir le gène, le locus et les allèles"
+          ]
+        },
+        {
+          "idLesson": "svt.identite-biologique-des-organismes.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Division cellulaire",
+          "objectifsLesson": [
+            "Décrire les étapes de la mitose (prophase, métaphase, anaphase, télophase)",
+            "Expliquer le mécanisme de la réplication de l'ADN (semi-conservatif)"
+          ]
+        },
+        {
+          "idLesson": "svt.identite-biologique-des-organismes.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Cycle cellulaire et rôles de la mitose",
+          "objectifsLesson": [
+            "Définir le cycle cellulaire (interphase et mitose)",
+            "Expliquer les rôles de la mitose (croissance, renouvellement, conservation de l'identité biologique)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.renouvellement-moleculaire-et-code-genetique",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Le renouvellement moléculaire et le code génétique",
+      "competenceChapitre": "Comprendre comment les cellules renouvellent constamment leurs molécules (équilibre dynamique) et comment l'information génétique portée par l'ADN est utilisée pour fabriquer les protéines (transcription et traduction).",
+      "exercicesChapitre": "QCM sur la demi-vie (turn-over), l'ARNm (synthétisé dans le noyau par l'ARN polymérase) et le code génétique (correspondance entre codons de l'ARNm et acides aminés). Analyse de courbes de turn-over (radioactivité qui monte puis descend) pour identifier l'anabolisme et le catabolisme et déduire la demi-vie. Exploitation du code génétique : à partir d'une séquence d'ADN, trouver le brin transcrit, transcrire en ARNm et traduire en acides aminés en commençant par le codon AUG et en s'arrêtant au codon STOP. Analyse d'expériences (expérience de Taylor) pour déterminer le trajet des protéines (Réticulum → Golgi → Vésicules → Extérieur). Résolution de situation-problème sur les constantes physiologiques malgré le renouvellement.",
+      "lessons": [
+        {
+          "idLesson": "svt.renouvellement-moleculaire-et-code-genetique.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Le renouvellement permanent des molécules des cellules",
+          "objectifsLesson": [
+            "Expliquer l'équilibre dynamique (dégradation et synthèse continues des molécules)",
+            "Calculer la demi-vie (turn-over) d'une molécule",
+            "Identifier l'origine des précurseurs (alimentation et recyclage)"
+          ]
+        },
+        {
+          "idLesson": "svt.renouvellement-moleculaire-et-code-genetique.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La biosynthèse des protéines : la transcription",
+          "objectifsLesson": [
+            "Décrire le mécanisme de la transcription (ARN polymérase, brin transcrit, complémentarité des bases)",
+            "Expliquer la maturation de l'ARNm (épissage des exons et introns)"
+          ]
+        },
+        {
+          "idLesson": "svt.renouvellement-moleculaire-et-code-genetique.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Biosynthèse des protéines : la traduction",
+          "objectifsLesson": [
+            "Décrire le mécanisme de la traduction (ribosomes, ARNt, anticodons, acides aminés)",
+            "Utiliser le code génétique (codons, codon initiateur AUG, codons stop)",
+            "Expliquer les étapes : initiation, élongation, terminaison"
+          ]
+        },
+        {
+          "idLesson": "svt.renouvellement-moleculaire-et-code-genetique.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Biosynthèse des protéines : le devenir des protéines synthétisées",
+          "objectifsLesson": [
+            "Décrire le trajet des protéines dans la cellule (Réticulum Endoplasmique → Appareil de Golgi → vésicules de sécrétion)",
+            "Expliquer les modifications post-traductionnelles et l'exocytose"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.genie-genetique-et-amelioration-des-caracteristiques-des-organismes",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Génie génétique et l'amélioration des caractéristiques des organismes",
+      "competenceChapitre": "Comprendre les techniques du génie génétique (transgénèse), les étapes de fabrication d'une plante transgénique (OGM) et les avantages et inconvénients de leur utilisation.",
+      "exercicesChapitre": "QCM sur le vocabulaire du génie génétique (enzymes de restriction qui coupent l'ADN, ligases qui soudent, plasmide vecteur, transgène). Description chronologique des étapes de fabrication d'un OGM à partir d'un schéma (extraction du gène d'intérêt, insertion dans un plasmide, transfert dans une bactérie, transformation de la cellule végétale, sélection et régénération, acclimatation). Analyse de textes sur le débat autour des OGM (relever les arguments contre, expliquer avec les connaissances sur la pollution génétique et les super-mauvaises herbes, justifier). Résolution de situation-problème (cas de Timo, l'agriculteur déçu) : analyser les causes possibles (fuite du gène, résistance des insectes, conditions climatiques) et proposer des solutions (zones tampons, alternance des cultures, refuges). Expression écrite (slogans, affiches, textes de sensibilisation).",
+      "lessons": [
+        {
+          "idLesson": "svt.genie-genetique-et-amelioration-des-caracteristiques-des-organismes.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Génie génétique et l'amélioration des caractéristiques des organismes : caractéristiques des plantes transgéniques",
+          "objectifsLesson": [
+            "Définir un OGM et un transgène",
+            "Citer les caractéristiques recherchées chez les plantes transgéniques (résistance aux insectes, herbicides, sécheresse, meilleur rendement)",
+            "Donner des exemples (maïs Bt, soja, tomate)"
+          ]
+        },
+        {
+          "idLesson": "svt.genie-genetique-et-amelioration-des-caracteristiques-des-organismes.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Génie génétique et l'amélioration des caractéristiques des organismes : technique d'obtention des plantes transgéniques",
+          "objectifsLesson": [
+            "Décrire les étapes de la transgénèse (isolement du gène, insertion dans un vecteur, transfert, sélection, régénération, acclimatation)",
+            "Distinguer les avantages et les inconvénients des OGM"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.la-catalyse-enzymatique",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 1,
+      "titreChapitre": "La catalyse enzymatique",
+      "competenceChapitre": "Comprendre comment les enzymes (protéines) accélèrent les réactions chimiques du métabolisme, en identifiant leurs caractéristiques (spécificité, influence de la température et du pH) et leur relation structure-fonction (site actif).",
+      "exercicesChapitre": "QCM sur le site actif (forme complémentaire au substrat), le catalyseur (agit à faible dose, non consommé), l'inactivation à 0°C et la dénaturation à 100°C, et la saturation (plateau de Vmax). Analyse d'expériences sur l'action de la température ou du pH (tubes à essais) : décrire les résultats, expliquer en reliant aux conditions du tube, conclure sur l'influence du paramètre. Exploitation de courbes de cinétique (vitesse en fonction de la concentration en substrat) : décrire la montée et le plateau, interpréter la saturation. Étude de document sur le site actif (modèle clé-serrure) : identifier les éléments, expliquer le mécanisme et la dénaturation. Résolution de situation-problème (aider un brasseur ou expliquer un fromage) : faire le lien avec l'équipement enzymatique, l'importance du milieu (pH, température) et proposer un protocole.",
+      "lessons": [
+        {
+          "idLesson": "svt.la-catalyse-enzymatique.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Relation entre l'équipement enzymatique d'une cellule et ses réactions",
+          "objectifsLesson": [
+            "Définir une enzyme, un substrat et un produit",
+            "Expliquer qu'une enzyme est un catalyseur biologique (non consommé, agit à faible dose, abaisse l'énergie d'activation)",
+            "Relier l'équipement enzymatique d'une cellule à son patrimoine génétique et à ses besoins"
+          ]
+        },
+        {
+          "idLesson": "svt.la-catalyse-enzymatique.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Caractéristiques de l'activité enzymatique",
+          "objectifsLesson": [
+            "Expliquer l'influence de la température sur l'activité enzymatique (optimum, dénaturation, inactivation)",
+            "Expliquer l'influence du pH sur l'activité enzymatique (pH optimal propre à chaque enzyme)",
+            "Définir la spécificité de substrat et la spécificité d'action"
+          ]
+        },
+        {
+          "idLesson": "svt.la-catalyse-enzymatique.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Relation entre structure et fonction de la protéine",
+          "objectifsLesson": [
+            "Décrire le site actif (site de fixation et site catalytique)",
+            "Expliquer le modèle clé-serrure et l'ajustement induit",
+            "Expliquer la dénaturation de l'enzyme par destruction de sa structure 3D"
+          ]
+        },
+        {
+          "idLesson": "svt.la-catalyse-enzymatique.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Quelques applications de la catalyse enzymatique dans l'agro-alimentaire",
+          "objectifsLesson": [
+            "Expliquer le rôle des enzymes dans la fabrication du fromage (coagulation, égouttage, affinage)",
+            "Expliquer le rôle des enzymes dans la fabrication du sirop de glucose (amylases)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.l-energetique-biologique",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 1,
+      "titreChapitre": "L'énergétique biologique",
+      "competenceChapitre": "Comprendre comment les organismes dépensent et se procurent l'énergie nécessaire au fonctionnement de leurs cellules, et comment cette énergie est produite (respiration et fermentation).",
+      "exercicesChapitre": "QCM sur les méthodes de mesure de la dépense énergétique (calorimétrie directe = mesure de la chaleur, indirecte = mesure de l'O2), les facteurs de variation (âge, sexe, masse corporelle, activité physique, température ambiante) et le métabolisme de base. Exercices de calcul de l'Intensité Respiratoire (IR = Volume O2 / (temps en h × masse en kg)) et de la Dépense Énergétique (DE = IR × 20 kJ). Calcul des apports énergétiques d'un repas (1g glucides = 17 kJ, 1g protides = 17 kJ, 1g lipides = 37 kJ) et comparaison avec les dépenses. Analyse de courbes (consommation d'O2, production de CO2/éthanol) pour distinguer respiration et fermentation. Analyse de l'expérience de Pasteur avec les levures. Résolution de situation-problème sur la production d'énergie selon la disponibilité en dioxygène.",
+      "lessons": [
+        {
+          "idLesson": "svt.l-energetique-biologique.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Évaluation de la dépense énergétique d'un animal",
+          "objectifsLesson": [
+            "Connaître les méthodes de mesure de la dépense énergétique (calorimétrie directe et indirecte)",
+            "Calculer l'Intensité Respiratoire (IR) et la Dépense Énergétique (DE)"
+          ]
+        },
+        {
+          "idLesson": "svt.l-energetique-biologique.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Facteurs de variation de la dépense énergétique",
+          "objectifsLesson": [
+            "Identifier les facteurs internes de variation (âge, sexe, masse corporelle, activité physique, état physiologique)",
+            "Identifier les facteurs externes de variation (température ambiante)"
+          ]
+        },
+        {
+          "idLesson": "svt.l-energetique-biologique.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Le métabolisme de base",
+          "objectifsLesson": [
+            "Définir le Métabolisme de Base (MB)",
+            "Connaître les conditions de mesure du MB (à jeun, allongé, éveillé, neutralité thermique)",
+            "Identifier les facteurs de variation du MB (âge, sexe, surface corporelle)"
+          ]
+        },
+        {
+          "idLesson": "svt.l-energetique-biologique.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Les apports énergétiques",
+          "objectifsLesson": [
+            "Connaître les valeurs énergétiques des glucides, protides et lipides",
+            "Calculer les apports énergétiques d'un repas et les comparer aux dépenses",
+            "Expliquer les conséquences d'un déséquilibre (obésité, maladies)"
+          ]
+        },
+        {
+          "idLesson": "svt.l-energetique-biologique.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Dépenses énergétiques produites par la respiration",
+          "objectifsLesson": [
+            "Décrire les étapes de la respiration cellulaire (glycolyse, cycle de Krebs, chaîne respiratoire)",
+            "Localiser chaque étape dans la cellule (cytoplasme, mitochondrie)"
+          ]
+        },
+        {
+          "idLesson": "svt.l-energetique-biologique.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Le mécanisme de la respiration et localisation cellulaire",
+          "objectifsLesson": [
+            "Expliquer le rôle des transporteurs d'électrons (NADH, FADH2) dans la production d'ATP",
+            "Calculer le rendement énergétique de la respiration (environ 40%)"
+          ]
+        },
+        {
+          "idLesson": "svt.l-energetique-biologique.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Dépenses énergétiques produites par la fermentation",
+          "objectifsLesson": [
+            "Décrire les différents types de fermentation (alcoolique, lactique, acétique, méthanique)",
+            "Identifier les produits de chaque type de fermentation"
+          ]
+        },
+        {
+          "idLesson": "svt.l-energetique-biologique.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Les mécanismes de la fermentation et localisation cellulaire",
+          "objectifsLesson": [
+            "Localiser la fermentation dans la cellule (cytoplasme uniquement)",
+            "Expliquer le mécanisme de la fermentation (catabolisme incomplet, absence d'O2)"
+          ]
+        },
+        {
+          "idLesson": "svt.l-energetique-biologique.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Rendement énergétique de la respiration et de la fermentation et comparaison entre la respiration et la fermentation",
+          "objectifsLesson": [
+            "Comparer les rendements énergétiques (respiration environ 40%, fermentation environ 2%)",
+            "Comparer la respiration et la fermentation (localisation, présence d'O2, rendement, produits)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.conversion-de-l-energie-lumineuse-en-energie-chimique",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 2,
+      "titreChapitre": "La conversion de l'énergie lumineuse en énergie chimique",
+      "competenceChapitre": "Comprendre comment les végétaux verts captent l'énergie lumineuse grâce aux pigments chlorophylliens pour fabriquer leur propre matière organique et libérer du dioxygène (photosynthèse).",
+      "exercicesChapitre": "QCM sur les pigments (chlorophylle a, b, caroténoïdes), l'extraction (solvant organique), les spectres (absorption et action) et les phases (photolyse de l'eau dans les thylakoïdes, premier corps stable de la phase sombre = APG). Analyse de documents (spectres, chromatographie, expériences) : décrire, identifier, confronter plusieurs documents pour prouver que les radiations absorbées sont celles qui servent à la photosynthèse. Interprétation d'expériences historiques (Ruben et Kamen avec l'isotope 18O : le O2 provient de l'eau ; Gaffron avec le 14CO2 : la phase sombre nécessite une phase d'éclairement préalable ; Hill : la phase claire peut se faire sans CO2). Résolution de situation-problème (expliquer à Manga le lien entre l'énergie lumineuse et l'énergie consommable par l'Homme).",
+      "lessons": [
+        {
+          "idLesson": "svt.conversion-de-l-energie-lumineuse-en-energie-chimique.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Le captage de l'énergie lumineuse par les végétaux verts",
+          "objectifsLesson": [
+            "Identifier les pigments chlorophylliens (chlorophylle a, b, xanthophylles, carotènes)",
+            "Expliquer l'extraction et la séparation des pigments (chromatographie)",
+            "Analyser les spectres d'absorption et d'action (radiations bleu-violet et rouge les plus efficaces)"
+          ]
+        },
+        {
+          "idLesson": "svt.conversion-de-l-energie-lumineuse-en-energie-chimique.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Mécanisme de la photosynthèse : la phase chimique",
+          "objectifsLesson": [
+            "Localiser la phase chimique (stroma du chloroplaste)",
+            "Décrire le cycle de Calvin (fixation du CO2, formation de l'APG, synthèse des sucres)",
+            "Expliquer le couplage avec la phase photochimique (ATP et NADPH)"
+          ]
+        },
+        {
+          "idLesson": "svt.conversion-de-l-energie-lumineuse-en-energie-chimique.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Mécanisme de la photosynthèse : la phase photochimique",
+          "objectifsLesson": [
+            "Localiser la phase photochimique (membranes des thylakoïdes)",
+            "Expliquer la photolyse de l'eau (origine du O2 rejeté)",
+            "Expliquer la production d'ATP et de NADPH,H+"
+          ]
+        },
+        {
+          "idLesson": "svt.conversion-de-l-energie-lumineuse-en-energie-chimique.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Importance de la photosynthèse, les réactions de la photosynthèse et le programme génétique",
+          "objectifsLesson": [
+            "Expliquer le rôle de la photosynthèse (producteur primaire, source de O2, régulation du climat)",
+            "Relier la photosynthèse au programme génétique (équipement enzymatique, pigments)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.flux-d-energie-et-cycles-du-carbone-et-de-l-azote-dans-les-ecosystemes",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Le flux d'énergie et les cycles du carbone et de l'azote dans les écosystèmes",
+      "competenceChapitre": "Comprendre comment l'énergie circule de façon unidirectionnelle et comment la matière (carbone et azote) est recyclée en boucle dans les écosystèmes, et comment les activités humaines perturbent ces équilibres.",
+      "exercicesChapitre": "QCM sur les niveaux trophiques (producteurs, consommateurs, décomposeurs), le flux d'énergie (unidirectionnel), le rendement écologique (10%) et les cycles biogéochimiques (carbone et azote). Analyse de pyramides écologiques (énergies, biomasses, nombres) et explication des cas inversés (milieu aquatique). Étude de schéma du cycle du carbone : identifier les réservoirs (lithosphère, hydrosphère, atmosphère, biosphère) et les flux (photosynthèse, respiration, décomposition, fossilisation). Étude de schéma du cycle de l'azote : identifier la minéralisation (humification, ammonisation, nitrification), la fixation de l'azote et la dénitrification. Résolution de situation-problème : expliquer le paradoxe de la stabilité du CO2 atmosphérique malgré les rejets humains (rôle des puits de carbone) et alerter sur les limites de ces mécanismes.",
+      "lessons": [
+        {
+          "idLesson": "svt.flux-d-energie-et-cycles-du-carbone-et-de-l-azote-dans-les-ecosystemes.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Organisation d'un écosystème",
+          "objectifsLesson": [
+            "Définir un écosystème (biotope + biocénose)",
+            "Identifier les niveaux trophiques (producteurs primaires, consommateurs de 1er et 2e ordre, décomposeurs)"
+          ]
+        },
+        {
+          "idLesson": "svt.flux-d-energie-et-cycles-du-carbone-et-de-l-azote-dans-les-ecosystemes.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Le flux et la dissipation de l'énergie dans un écosystème",
+          "objectifsLesson": [
+            "Expliquer le flux d'énergie (unidirectionnel) et sa dissipation sous forme de chaleur",
+            "Calculer et interpréter le rendement écologique (10%)",
+            "Analyser les pyramides écologiques (énergies, biomasses, nombres) et expliquer les cas inversés"
+          ]
+        },
+        {
+          "idLesson": "svt.flux-d-energie-et-cycles-du-carbone-et-de-l-azote-dans-les-ecosystemes.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Le cycle biogéochimique du carbone : principaux réservoirs et cycle naturel du carbone",
+          "objectifsLesson": [
+            "Identifier les réservoirs de carbone (lithosphère, hydrosphère, atmosphère, biosphère)",
+            "Décrire les flux du cycle naturel du carbone (photosynthèse, respiration, décomposition, fossilisation)"
+          ]
+        },
+        {
+          "idLesson": "svt.flux-d-energie-et-cycles-du-carbone-et-de-l-azote-dans-les-ecosystemes.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Le cycle biogéochimique du carbone : les modifications du cycle de carbone par les activités humaines",
+          "objectifsLesson": [
+            "Identifier les perturbations humaines du cycle du carbone (combustion des énergies fossiles, déforestation)",
+            "Expliquer le rôle régulateur de l'océan (puits de carbone)"
+          ]
+        },
+        {
+          "idLesson": "svt.flux-d-energie-et-cycles-du-carbone-et-de-l-azote-dans-les-ecosystemes.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Le cycle biogéochimique de l'azote",
+          "objectifsLesson": [
+            "Identifier les étapes de la minéralisation (humification, ammonisation, nitrification)",
+            "Expliquer la fixation de l'azote (bactéries symbiotiques comme Rhizobium)",
+            "Expliquer la dénitrification (retour du N2 dans l'atmosphère)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.le-soi-et-le-non-soi",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Le soi et le non-soi",
+      "competenceChapitre": "Comprendre comment l'organisme distingue ses propres cellules (le soi) des éléments étrangers (le non-soi) et identifier les principales cellules immunitaires impliquées dans la défense.",
+      "exercicesChapitre": "QCM sur les marqueurs du soi (CMH/HLA, groupes sanguins ABO et Rhésus) et le non-soi (virus, bactéries, cellules cancéreuses), les cellules immunitaires (granulocytes, monocytes/macrophages, lymphocytes B et T), et le rejet de greffe. Analyse de documents sur les greffes de peau (isogreffe acceptée, greffe rejetée) : décrire, relier au système HLA, conclure. Identification des cellules immunitaires à partir de schémas ou de tableaux et description de leurs rôles (phagocytose, production d'anticorps, destruction des cellules infectées).",
+      "lessons": [
+        {
+          "idLesson": "svt.le-soi-et-le-non-soi.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Le soi",
+          "objectifsLesson": [
+            "Définir le soi (ensemble des molécules propres à un individu)",
+            "Identifier les marqueurs du soi (marqueurs mineurs : groupes sanguins ; marqueurs majeurs : CMH/HLA)",
+            "Expliquer le rôle du CMH dans le rejet de greffe"
+          ]
+        },
+        {
+          "idLesson": "svt.le-soi-et-le-non-soi.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Le non-soi",
+          "objectifsLesson": [
+            "Définir le non-soi (éléments étrangers ou cellules modifiées)",
+            "Identifier les éléments du non-soi (virus, bactéries, parasites, toxines, cellules cancéreuses)"
+          ]
+        },
+        {
+          "idLesson": "svt.le-soi-et-le-non-soi.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les principales cellules immunitaires",
+          "objectifsLesson": [
+            "Identifier les principales cellules immunitaires (granulocytes, monocytes/macrophages, lymphocytes B et T)",
+            "Décrire le rôle de chaque type de cellule immunitaire (phagocytose, production d'anticorps, destruction des cellules infectées)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.deficience-du-systeme-immunitaire-le-vih-sida",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 2,
+      "titreChapitre": "La déficience du système immunitaire : le VIH / Sida",
+      "competenceChapitre": "Comprendre le mode d'action du VIH, sa multiplication dans l'organisme, ses conséquences (destruction des LT4, maladies opportunistes) et les moyens de lutte contre le VIH/SIDA.",
+      "exercicesChapitre": "QCM sur les voies de transmission du VIH (sang, sperme, sécrétions vaginales) et le mécanisme d'action du VIH (récepteur CD4, transcriptase inverse). Étude de schéma sur le cycle du VIH et sa spécificité pour les LT4. Analyse de courbes d'évolution des LT4 et de la charge virale pour identifier les 3 phases de la maladie (primo-infection, asymptomatique, SIDA déclaré). Rédaction de textes argumentés ou d'affiches de prévention contre le VIH/SIDA. Résolution de situation-problème (cas de Monsieur Kimba ou Henga) : expliquer la séropositivité, l'absence de symptômes en phase asymptomatique et la mort par maladie opportuniste en phase SIDA déclaré.",
+      "lessons": [
+        {
+          "idLesson": "svt.deficience-du-systeme-immunitaire-le-vih-sida.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Le virus et son mode d'action",
+          "objectifsLesson": [
+            "Décrire le VIH (parasite strict, fragile, ARN)",
+            "Expliquer le mode d'action du VIH (protéine gp120, récepteur CD4 des LT4)",
+            "Décrire le cycle de multiplication du virus (transcriptase inverse, intégration, bourgeonnement)"
+          ]
+        },
+        {
+          "idLesson": "svt.deficience-du-systeme-immunitaire-le-vih-sida.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La multiplication du virus dans l'organisme, ses conséquences et les moyens de lutte contre le VIH/Sida",
+          "objectifsLesson": [
+            "Identifier les 3 phases de l'infection (primo-infection, asymptomatique, SIDA déclaré)",
+            "Expliquer le lien entre la destruction des LT4 et l'apparition des maladies opportunistes",
+            "Proposer des moyens de prévention et expliquer le rôle de la trithérapie"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.problemes-lies-a-la-sante-reproductive-des-adolescents",
+      "ordreChapitre": 10,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Quelques problèmes liés à la santé reproductive des adolescents",
+      "competenceChapitre": "Comprendre les transformations liées à la puberté et identifier les risques liés à une sexualité précoce, aux mutilations génitales et à la consommation de drogues pour protéger la santé reproductive des jeunes.",
+      "exercicesChapitre": "QCM sur les caractères sexuels primaires et secondaires, les conséquences de la sexualité précoce (grossesse précoce, IVG clandestine, IST/VIH, déscolarisation), les types de MGF (excision, infibulation) et les conséquences des drogues (cannabis, tabac, alcool) sur la santé reproductive. Analyse de textes (ex: cas d'Anatolie) pour identifier les causes et conséquences de la sexualité précoce. Analyse de documents sur les MGF et sur les effets du tabac sur les poumons et la fertilité. Exploitation de courbes de température pour déterminer la période d'ovulation et de fécondité. Résolution de situation-problème (cas de Mademoiselle Aboulma) : rédaction d'un texte argumenté ou d'une campagne de sensibilisation pour la santé reproductive des jeunes.",
+      "lessons": [
+        {
+          "idLesson": "svt.problemes-lies-a-la-sante-reproductive-des-adolescents.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La sexualité précoce et ses conséquences",
+          "objectifsLesson": [
+            "Définir la puberté et distinguer les caractères sexuels primaires et secondaires",
+            "Identifier les causes de la sexualité précoce",
+            "Identifier les conséquences de la sexualité précoce (grossesse précoce, IVG clandestine, IST/VIH, déscolarisation)"
+          ]
+        },
+        {
+          "idLesson": "svt.problemes-lies-a-la-sante-reproductive-des-adolescents.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les mutilations génitales et leurs conséquences sur la santé",
+          "objectifsLesson": [
+            "Définir les MGF et identifier les différents types (excision, infibulation)",
+            "Identifier les conséquences immédiates et à long terme des MGF (douleurs, hémorragies, infections, complications lors de l'accouchement, traumatismes psychologiques)"
+          ]
+        },
+        {
+          "idLesson": "svt.problemes-lies-a-la-sante-reproductive-des-adolescents.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La prise des stupéfiants et ses conséquences sur la santé reproductive",
+          "objectifsLesson": [
+            "Définir une drogue et distinguer les drogues licites (tabac, alcool) et illicites (cannabis, cocaïne, héroïne)",
+            "Identifier les conséquences des drogues sur la santé reproductive (troubles de la fertilité, avortement, rapports non protégés, syndrome d'alcoolisation fœtale)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.education-nutritionnelle",
+      "ordreChapitre": 11,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Education nutritionnelle",
+      "competenceChapitre": "Comprendre les principes d'une alimentation équilibrée et les conséquences d'une mauvaise alimentation et de l'inactivité physique sur la santé.",
+      "exercicesChapitre": "QCM sur les 7 groupes d'aliments et leurs rôles (bâtisseurs, énergétiques, protecteurs), les maladies nutritionnelles (Kwashiorkor = carence en protéines, marasme = carence globale, avitaminoses, obésité) et les bienfaits de l'activité physique. Calcul de l'IMC (IMC = Poids / Taille²) et interprétation (normal, surpoids, obésité). Analyse de documents médicaux sur le Kwashiorkor et le marasme. Analyse de graphiques sur le taux de cholestérol (LDL/HDL) et les maladies coronariennes. Choix et composition de menus équilibrés. Résolution de situation-problème : conseils à donner à un adolescent ou à une mère pour équilibrer son alimentation et lutter contre la sédentarité.",
+      "lessons": [
+        {
+          "idLesson": "svt.education-nutritionnelle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "L'alimentation équilibrée : définition et la répartition de l'apport alimentaire",
+          "objectifsLesson": [
+            "Définir une alimentation équilibrée",
+            "Identifier les 7 groupes d'aliments et leurs rôles",
+            "Connaître la répartition journalière des repas (petit-déjeuner, déjeuner, dîner, goûter)"
+          ]
+        },
+        {
+          "idLesson": "svt.education-nutritionnelle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "L'alimentation équilibrée : Un menu équilibré",
+          "objectifsLesson": [
+            "Composer un menu équilibré en tenant compte des besoins nutritionnels",
+            "Justifier le choix des aliments en fonction de leurs rôles"
+          ]
+        },
+        {
+          "idLesson": "svt.education-nutritionnelle.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les conséquences de la mauvaise alimentation et de l'inactivité physique",
+          "objectifsLesson": [
+            "Identifier les maladies nutritionnelles par carence (Kwashiorkor, marasme, avitaminoses, carences minérales)",
+            "Identifier les maladies nutritionnelles par excès (surpoids, obésité, diabète, maladies cardiovasculaires)",
+            "Calculer l'IMC et interpréter le résultat",
+            "Expliquer les bienfaits de l'activité physique"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.rayonnement-solaire-et-ses-influences-a-la-surface-de-la-terre",
+      "ordreChapitre": 12,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Le rayonnement solaire et ses influences à la surface de la Terre",
+      "competenceChapitre": "Comprendre l'origine de l'énergie solaire, son trajet jusqu'à la Terre, le rôle de l'atmosphère et de l'effet de serre dans la régulation du climat, et les conséquences des activités humaines.",
+      "exercicesChapitre": "QCM sur l'origine de l'énergie solaire (fusion thermonucléaire, E=mc²), la constante solaire, l'albédo, l'effet de serre naturel et les gaz à effet de serre. Analyse de graphiques du bilan radiatif en fonction de la latitude pour expliquer les excédents/déficits thermiques et les transferts de chaleur par les vents et les courants. Analyse d'expériences sur l'effet de serre (deux enceintes avec/sans verre) et sur la convection/densité de l'eau. Résolution de situation-problème : rédaction d'un texte argumenté pour éduquer sur le climat (mécanisme naturel de l'effet de serre, perturbation par les activités humaines, solutions individuelles et collectives).",
+      "lessons": [
+        {
+          "idLesson": "svt.rayonnement-solaire-et-ses-influences-a-la-surface-de-la-terre.l001",
+          "ordreLesson": 1,
+          "titreLesson": "L'origine de l'énergie reçue par la planète Terre",
+          "objectifsLesson": [
+            "Expliquer l'origine de l'énergie solaire (fusion thermonucléaire, E=mc²)",
+            "Connaître la perte de masse du Soleil"
+          ]
+        },
+        {
+          "idLesson": "svt.rayonnement-solaire-et-ses-influences-a-la-surface-de-la-terre.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Le devenir du rayonnement solaire à la surface de la planète Terre : la terre ne reçoit qu'une partie du rayonnement solaire et notion d'albédo",
+          "objectifsLesson": [
+            "Expliquer les phénomènes de réflexion, absorption et diffusion du rayonnement solaire par l'atmosphère",
+            "Définir l'albédo et connaître les valeurs (neige, océan, forêt)",
+            "Expliquer que la Terre absorbe environ 70% de l'énergie solaire"
+          ]
+        },
+        {
+          "idLesson": "svt.rayonnement-solaire-et-ses-influences-a-la-surface-de-la-terre.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Le devenir du rayonnement solaire à la surface de la planète Terre : la notion de constance solaire et le bilan radiatif",
+          "objectifsLesson": [
+            "Définir la constante solaire (1368 W/m²)",
+            "Définir le bilan radiatif et expliquer qu'il est globalement nul",
+            "Expliquer les inégalités du bilan radiatif (excédent à l'équateur, déficit aux pôles)"
+          ]
+        },
+        {
+          "idLesson": "svt.rayonnement-solaire-et-ses-influences-a-la-surface-de-la-terre.l004",
+          "ordreLesson": 4,
+          "titreLesson": "L'effet de serre",
+          "objectifsLesson": [
+            "Expliquer le mécanisme de l'effet de serre naturel (gaz à effet de serre, absorption des infrarouges)",
+            "Expliquer l'importance vitale de l'effet de serre (15°C au lieu de -18°C)",
+            "Expliquer l'intensification de l'effet de serre par les activités humaines (GES) et ses conséquences"
+          ]
+        },
+        {
+          "idLesson": "svt.rayonnement-solaire-et-ses-influences-a-la-surface-de-la-terre.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Les causes de l'inégale répartition de l'énergie solaire",
+          "objectifsLesson": [
+            "Expliquer l'inégale répartition de l'énergie solaire (sphéricité de la Terre, angle d'incidence des rayons)",
+            "Expliquer la conséquence : transferts de chaleur par les vents et les courants marins"
+          ]
+        },
+        {
+          "idLesson": "svt.rayonnement-solaire-et-ses-influences-a-la-surface-de-la-terre.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Les mouvements atmosphériques",
+          "objectifsLesson": [
+            "Expliquer les mouvements atmosphériques (vents, force de Coriolis, cellules de circulation)",
+            "Analyser le bilan radiatif en fonction de la latitude pour expliquer les transferts de chaleur"
+          ]
+        },
+        {
+          "idLesson": "svt.rayonnement-solaire-et-ses-influences-a-la-surface-de-la-terre.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Les mouvements océaniques",
+          "objectifsLesson": [
+            "Distinguer les courants de surface (dus aux vents) des courants profonds (thermohalins)",
+            "Expliquer le rôle des courants dans la régulation du climat"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.structure-et-energie-interne-de-la-terre",
+      "ordreChapitre": 13,
+      "trimestreChapitre": 3,
+      "titreChapitre": "La structure et l'énergie interne de la Terre",
+      "competenceChapitre": "Comprendre la structure interne de la Terre et l'origine de son énergie interne en utilisant des méthodes indirectes (sismologie, météorites, calcul de densité).",
+      "exercicesChapitre": "QCM sur les ondes sismiques (P, S, L) et leur propagation, les discontinuités (Moho, Gutenberg, Lehman) et la nature des enveloppes internes (lithosphère, asthénosphère, noyau externe liquide, noyau interne solide). Expliquer la zone d'ombre sismique. Analyse de tableaux de vitesses des ondes et de densités pour expliquer l'augmentation de la vitesse avec la profondeur. QCM sur la composition chimique (SiAl, SiMa, NiFe). Analyse de graphiques du flux géothermique. QCM sur les sources d'énergie interne (chaleur initiale, radioactivité) et les modes de dissipation (conduction, convection). Résolution de situation-problème : expliquer comment on connaît l'intérieur de la Terre sans y aller et dessiner un schéma légendé de la structure interne.",
+      "lessons": [
+        {
+          "idLesson": "svt.structure-et-energie-interne-de-la-terre.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les éléments de sismologie : origine et différents types d'ondes sismiques",
+          "objectifsLesson": [
+            "Définir un séisme, un foyer et un épicentre",
+            "Distinguer les ondes P (longitudinales, solides et liquides), S (transversales, solides) et L (surface)",
+            "Utiliser les sismogrammes pour calculer le retard des ondes S et localiser un séisme"
+          ]
+        },
+        {
+          "idLesson": "svt.structure-et-energie-interne-de-la-terre.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les éléments de sismologie : comportement des ondes sismiques à l'intérieur du globe",
+          "objectifsLesson": [
+            "Expliquer la réflexion et la réfraction des ondes sismiques",
+            "Expliquer la zone d'ombre sismique (disparition des ondes S dans le noyau externe liquide)"
+          ]
+        },
+        {
+          "idLesson": "svt.structure-et-energie-interne-de-la-terre.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La structure interne de la Terre : Les discontinuités et les enveloppes internes du globe terrestre",
+          "objectifsLesson": [
+            "Identifier les discontinuités (Moho, Gutenberg, Lehman)",
+            "Décrire la nature des enveloppes internes de la Terre (croûte, manteau, noyau externe liquide, noyau interne solide)"
+          ]
+        },
+        {
+          "idLesson": "svt.structure-et-energie-interne-de-la-terre.l004",
+          "ordreLesson": 4,
+          "titreLesson": "La structure interne de la Terre : la composition chimique des enveloppes internes du globe terrestre et la densité de la Terre",
+          "objectifsLesson": [
+            "Connaître la composition chimique des enveloppes (SiAl, SiMa, NiFe)",
+            "Expliquer l'augmentation de la vitesse des ondes avec la profondeur (pression et densité)",
+            "Calculer la densité moyenne de la Terre et expliquer l'apport des météorites"
+          ]
+        },
+        {
+          "idLesson": "svt.structure-et-energie-interne-de-la-terre.l005",
+          "ordreLesson": 5,
+          "titreLesson": "L'énergie interne de la Terre",
+          "objectifsLesson": [
+            "Identifier les sources d'énergie interne (chaleur initiale, radioactivité)",
+            "Expliquer les modes de dissipation (conduction, convection)",
+            "Analyser le gradient et le flux géothermique"
+          ]
+        }
+      ]
+    }
+  ]
+}

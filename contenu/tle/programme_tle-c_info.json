@@ -1,0 +1,376 @@
+{
+  "idClasse": "tle-c",
+  "labelClasse": "Terminale C",
+  "idMatiere": "info",
+  "labelMatiere": "Informatique",
+  "iconMatiere": "computer",
+  "chapitres": [
+    {
+      "idChapitre": "info.intelligence-artificielle-projet-et-insertion",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Intelligence artificielle, projet et insertion",
+      "competenceChapitre": "Analyser le fonctionnement, les usages et les enjeux de l'intelligence artificielle pour concevoir une solution simple et responsable.",
+      "exercicesChapitre": "Questions de définitions ; classement de situations d'apprentissage ; analyse de cas d'usage et de risques ; réalisation et soutenance d'un projet.",
+      "lessons": [
+        {
+          "idLesson": "info.intelligence-artificielle-projet-et-insertion.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Principes des modèles d'apprentissage automatique",
+          "objectifsLesson": [
+            "Définir apprentissage supervisé, modèle et prédiction",
+            "Différencier apprentissage supervisé et non supervisé",
+            "Définir entraînement et test",
+            "Donner des exemples d'applications concrètes"
+          ]
+        },
+        {
+          "idLesson": "info.intelligence-artificielle-projet-et-insertion.l002",
+          "ordreLesson": 2,
+          "titreLesson": "IA générative : opportunités pour les études supérieures et le monde professionnel",
+          "objectifsLesson": [
+            "Définir l'IA générative et présenter son panorama (texte, image, code)",
+            "Présenter des usages pertinents dans les études et en entreprise",
+            "Identifier les limites et les risques de dépendance"
+          ]
+        },
+        {
+          "idLesson": "info.intelligence-artificielle-projet-et-insertion.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Cadre éthique, réglementaire et sécurité de l'IA",
+          "objectifsLesson": [
+            "Présenter les grands principes réglementaires encadrant l'IA",
+            "Identifier les risques de cybersécurité (deepfake, hameçonnage assisté)",
+            "Préciser les responsabilités de l'utilisateur et du concepteur"
+          ]
+        },
+        {
+          "idLesson": "info.intelligence-artificielle-projet-et-insertion.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Projet de synthèse : concevoir une solution intégrant l'IA",
+          "objectifsLesson": [
+            "Identifier un besoin pertinent",
+            "Choisir et justifier un outil ou une approche IA",
+            "Présenter et soutenir la solution"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.architecture-d-un-systeme-informatique",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Description de l'architecture d'un système informatique",
+      "competenceChapitre": "Décrire l'architecture matérielle et logicielle d'un système informatique.",
+      "exercicesChapitre": "Questions de cours ; classement de matériels et de logiciels ; identification de composants sur des images ; lecture de fiches techniques ; choix d'un équipement.",
+      "lessons": [
+        {
+          "idLesson": "info.architecture-d-un-systeme-informatique.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Systèmes informatiques et logiciels",
+          "objectifsLesson": [
+            "Définir un système informatique",
+            "Distinguer logiciels système et logiciels d'application",
+            "Préciser le rôle du système d'exploitation"
+          ]
+        },
+        {
+          "idLesson": "info.architecture-d-un-systeme-informatique.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Composants et périphériques d'un système informatique",
+          "objectifsLesson": [
+            "Identifier les composants internes et leurs caractéristiques",
+            "Classer les périphériques d'entrée, de sortie et d'entrée-sortie"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.protection-d-un-environnement-de-travail",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Protection d'un environnement de travail",
+      "competenceChapitre": "Protéger et entretenir un environnement informatique.",
+      "exercicesChapitre": "Diagnostic de pannes à partir de situations ; choix d'équipements et de logiciels de protection ; élaboration d'un plan de maintenance.",
+      "lessons": [
+        {
+          "idLesson": "info.protection-d-un-environnement-de-travail.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Dysfonctionnements et risques liés à l'environnement informatique",
+          "objectifsLesson": [
+            "Identifier les dysfonctionnements courants",
+            "Citer les risques électriques, environnementaux et logiciels",
+            "Déterminer leurs causes"
+          ]
+        },
+        {
+          "idLesson": "info.protection-d-un-environnement-de-travail.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Protection et maintenance du matériel informatique",
+          "objectifsLesson": [
+            "Distinguer les types de maintenance",
+            "Choisir des équipements de protection (onduleur, régulateur)",
+            "Utiliser des logiciels de sécurité"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.conception-d-un-systeme-d-information",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Conception d'un système d'information",
+      "competenceChapitre": "Modéliser les données d'un système d'information.",
+      "exercicesChapitre": "Identification d'entités, d'attributs et d'associations ; détermination des cardinalités ; construction de MCD ; passage au MLD.",
+      "lessons": [
+        {
+          "idLesson": "info.conception-d-un-systeme-d-information.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Conception du modèle conceptuel de données",
+          "objectifsLesson": [
+            "Identifier entités, propriétés et identifiants",
+            "Définir les associations",
+            "Déterminer les cardinalités",
+            "Construire un MCD"
+          ]
+        },
+        {
+          "idLesson": "info.conception-d-un-systeme-d-information.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Passage du modèle conceptuel au modèle logique de données",
+          "objectifsLesson": [
+            "Appliquer les règles de transformation",
+            "Déterminer les clés primaires et étrangères",
+            "Écrire le schéma relationnel"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.algorithmes-et-structures-de-donnees",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Écriture et exécution des algorithmes intégrant une structure de données",
+      "competenceChapitre": "Écrire et exécuter des algorithmes utilisant des structures de contrôle et des tableaux.",
+      "exercicesChapitre": "Écriture, correction et complétion d'algorithmes ; trace d'exécution ; traitements sur des tableaux ; algorithmes de recherche.",
+      "lessons": [
+        {
+          "idLesson": "info.algorithmes-et-structures-de-donnees.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Structures de contrôle et structures de données en algorithmique",
+          "objectifsLesson": [
+            "Utiliser les structures conditionnelles et itératives",
+            "Distinguer les types de données",
+            "Exécuter un algorithme à la main"
+          ]
+        },
+        {
+          "idLesson": "info.algorithmes-et-structures-de-donnees.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Manipulation des tableaux en algorithmique",
+          "objectifsLesson": [
+            "Déclarer et initialiser un tableau",
+            "Saisir, afficher et parcourir ses éléments",
+            "Réaliser des calculs sur un tableau"
+          ]
+        },
+        {
+          "idLesson": "info.algorithmes-et-structures-de-donnees.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Algorithmes de recherche dans un tableau",
+          "objectifsLesson": [
+            "Écrire une recherche séquentielle",
+            "Décrire la recherche dichotomique dans un tableau trié",
+            "Comparer les deux méthodes"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.production-d-un-classeur",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Production d'un classeur",
+      "competenceChapitre": "Produire, exploiter, protéger et imprimer un classeur à l'aide d'un tableur.",
+      "exercicesChapitre": "Manipulations sur tableur ; écriture de formules ; recopie avec références relatives et absolues ; graphiques ; mise en page et protection.",
+      "lessons": [
+        {
+          "idLesson": "info.production-d-un-classeur.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Découverte et mise en forme d'un tableur",
+          "objectifsLesson": [
+            "Identifier l'interface d'un tableur",
+            "Saisir et organiser des données",
+            "Mettre en forme cellules et tableaux"
+          ]
+        },
+        {
+          "idLesson": "info.production-d-un-classeur.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Calculs et exploitation des données d'un tableur",
+          "objectifsLesson": [
+            "Écrire des formules",
+            "Utiliser des fonctions (SOMME, MOYENNE, SI, NB.SI)",
+            "Trier, filtrer et représenter graphiquement"
+          ]
+        },
+        {
+          "idLesson": "info.production-d-un-classeur.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Protection et impression d'une feuille de calcul",
+          "objectifsLesson": [
+            "Protéger une feuille et un classeur",
+            "Paramétrer la mise en page",
+            "Imprimer une feuille de calcul"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.configuration-d-un-reseau-informatique",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Configuration d'un réseau informatique",
+      "competenceChapitre": "Décrire et configurer un réseau informatique simple.",
+      "exercicesChapitre": "Classement de réseaux et de topologies ; identification d'équipements ; exercices d'adressage IP ; configuration et tests de connectivité.",
+      "lessons": [
+        {
+          "idLesson": "info.configuration-d-un-reseau-informatique.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Types, topologies et architectures des réseaux",
+          "objectifsLesson": [
+            "Distinguer les types de réseaux",
+            "Décrire les topologies",
+            "Comparer les architectures client-serveur et poste à poste"
+          ]
+        },
+        {
+          "idLesson": "info.configuration-d-un-reseau-informatique.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Supports physiques et équipements d'interconnexion",
+          "objectifsLesson": [
+            "Identifier les supports de transmission",
+            "Préciser le rôle des équipements d'interconnexion"
+          ]
+        },
+        {
+          "idLesson": "info.configuration-d-un-reseau-informatique.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Protocoles et adressage IP",
+          "objectifsLesson": [
+            "Définir un protocole",
+            "Décrire une adresse IPv4 et sa classe",
+            "Utiliser le masque de sous-réseau"
+          ]
+        },
+        {
+          "idLesson": "info.configuration-d-un-reseau-informatique.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Configuration d'une carte réseau et d'un réseau informatique",
+          "objectifsLesson": [
+            "Configurer une carte réseau",
+            "Mettre en place un petit réseau",
+            "Tester avec ipconfig et ping"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.programmation-en-langage-c",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Programmation en langage C",
+      "competenceChapitre": "Traduire des algorithmes en programmes C, les exécuter et les corriger.",
+      "exercicesChapitre": "Écriture et complétion de programmes ; traduction d'algorithmes ; lecture de code ; recherche et correction d'erreurs ; travaux pratiques.",
+      "lessons": [
+        {
+          "idLesson": "info.programmation-en-langage-c.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Introduction à la programmation en C",
+          "objectifsLesson": [
+            "Identifier la structure d'un programme C",
+            "Déclarer des variables et utiliser des opérateurs",
+            "Utiliser printf et scanf"
+          ]
+        },
+        {
+          "idLesson": "info.programmation-en-langage-c.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Structures de contrôle et de données en C",
+          "objectifsLesson": [
+            "Utiliser les instructions conditionnelles",
+            "Utiliser les boucles",
+            "Manipuler des tableaux"
+          ]
+        },
+        {
+          "idLesson": "info.programmation-en-langage-c.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Traduction des algorithmes en langage C",
+          "objectifsLesson": [
+            "Établir les correspondances entre algorithme et C",
+            "Traduire un algorithme complet"
+          ]
+        },
+        {
+          "idLesson": "info.programmation-en-langage-c.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Exécution, débogage et correction d'un programme C",
+          "objectifsLesson": [
+            "Compiler et exécuter un programme dans un environnement de développement",
+            "Distinguer les types d'erreurs",
+            "Déboguer et corriger"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.implementation-d-une-base-de-donnees",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Implémentation d'une base de données",
+      "competenceChapitre": "Créer, manipuler et interroger une base de données relationnelle.",
+      "exercicesChapitre": "Écriture de requêtes SQL de définition, de manipulation et d'interrogation ; jointures ; travaux pratiques sous MS Access.",
+      "lessons": [
+        {
+          "idLesson": "info.implementation-d-une-base-de-donnees.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Généralités sur les SGBD",
+          "objectifsLesson": [
+            "Définir une base de données et un SGBD",
+            "Citer les fonctions et des exemples de SGBD"
+          ]
+        },
+        {
+          "idLesson": "info.implementation-d-une-base-de-donnees.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Définition des données en SQL",
+          "objectifsLesson": [
+            "Créer des tables avec CREATE TABLE et leurs contraintes",
+            "Modifier et supprimer avec ALTER TABLE et DROP TABLE"
+          ]
+        },
+        {
+          "idLesson": "info.implementation-d-une-base-de-donnees.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Manipulation des données dans une base de données avec SQL",
+          "objectifsLesson": [
+            "Insérer, modifier et supprimer des données",
+            "Interroger avec SELECT, WHERE et ORDER BY",
+            "Réaliser des jointures"
+          ]
+        },
+        {
+          "idLesson": "info.implementation-d-une-base-de-donnees.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Création graphique d'une base de données avec MS Access",
+          "objectifsLesson": [
+            "Créer des tables et des relations",
+            "Saisir des données",
+            "Créer des requêtes et des formulaires"
+          ]
+        }
+      ]
+    }
+  ]
+}

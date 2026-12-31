@@ -1,0 +1,196 @@
+{
+  "idClasse": "4e",
+  "labelClasse": "Quatrième",
+  "idMatiere": "info",
+  "labelMatiere": "Informatique",
+  "iconMatiere": "computer",
+  "chapitres": [
+    {
+      "idChapitre": "info.connaissance-du-materiel-et-des-logiciels-4e",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Connaissance du matériel et des logiciels",
+      "competenceChapitre": "L'élève sera capable de présenter les composants internes de l'unité centrale, de décrire les mémoires, et de présenter les logiciels systèmes et applicatifs.",
+      "exercicesChapitre": "Exercices d'application sur : Présentation des composants de l'unité centrale ; Description des mémoires ; Description des logiciels systèmes ; Description des logiciels applicatifs.",
+      "lessons": [
+        {
+          "idLesson": "info.connaissance-du-materiel-et-des-logiciels-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Présentation des composants de l'unité centrale",
+          "objectifsLesson": [
+            "Lister les composants internes de l'unité centrale : Disque dur, Mémoire (RAM, ROM), Processeur, Pile CMOS, Carte mère, Chipset, Alimentation, BUS.",
+            "Énoncer les fonctions des différents composants.",
+            "Décrire les interactions entre les différents composants internes."
+          ]
+        },
+        {
+          "idLesson": "info.connaissance-du-materiel-et-des-logiciels-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Description des mémoires",
+          "objectifsLesson": [
+            "Classer les mémoires selon leur critère de volatilité : SDRAM, DDRAM, Mémoire vive, Mémoire morte, ROM, PROM, EPROM, EEPROM, FLASH.",
+            "Classer les mémoires selon leur technologie (électronique, optique et magnétique) : Disquette, CD/DVD ROM, Bande magnétique, HDD, SSD.",
+            "Décrire le fonctionnement des mémoires selon leur technologie."
+          ]
+        },
+        {
+          "idLesson": "info.connaissance-du-materiel-et-des-logiciels-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Description des logiciels systèmes",
+          "objectifsLesson": [
+            "Donner les fonctions d'un système d'exploitation.",
+            "Classer les systèmes d'exploitation selon leur mode d'acquisition : Logiciel système, Système d'exploitation, Utilitaire, Compilateur, Pilote.",
+            "Classer les systèmes d'exploitation selon leur mode d'utilisation (tâche, utilisateur, poste).",
+            "Énoncer les rôles des compilateurs, pilotes et utilitaires."
+          ]
+        },
+        {
+          "idLesson": "info.connaissance-du-materiel-et-des-logiciels-4e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Description des logiciels applicatifs",
+          "objectifsLesson": [
+            "Déterminer les besoins pour installer un logiciel d'application : Logiciel applicatif, Interface générique, Installation de logiciel.",
+            "Installer un logiciel d'application.",
+            "Décrire l'interface générique d'un logiciel applicatif."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.internet-et-production-des-contenus-numeriques-4e",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Internet et production des contenus numériques",
+      "competenceChapitre": "L'élève sera capable d'utiliser les TIC pour effectuer des recherches, communiquer, et utiliser un traitement de texte et un tableur.",
+      "exercicesChapitre": "Exercices d'application sur : Recherche d'une information sur Internet ; Communication sur Internet ; Utilisation d'un traitement de texte ; Utilisation d'un tableur.",
+      "lessons": [
+        {
+          "idLesson": "info.internet-et-production-des-contenus-numeriques-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Recherche d'une information sur Internet",
+          "objectifsLesson": [
+            "Lister les principaux fournisseurs des services Internet du pays.",
+            "Expliquer les principaux services de l'Internet : WWW, Mail, FTP, Chat, Téléphonie IP, E-learning, Visio-conférence.",
+            "Décrire l'interface d'un moteur de recherche.",
+            "Utiliser un moteur de recherche pour trouver une information.",
+            "Ouvrir un moteur de recherche (entrer l'URL : Internet, Navigateur, URL, Moteur de recherche, Mot-clé) dans un navigateur."
+          ]
+        },
+        {
+          "idLesson": "info.internet-et-production-des-contenus-numeriques-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Communication sur Internet",
+          "objectifsLesson": [
+            "Décrire l'interface d'une application de messagerie électronique.",
+            "Utiliser une messagerie électronique (Messagerie électronique, Email)."
+          ]
+        },
+        {
+          "idLesson": "info.internet-et-production-des-contenus-numeriques-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Utilisation d'un traitement de texte",
+          "objectifsLesson": [
+            "Identifier les parties de l'interface d'un traitement de texte.",
+            "Saisir un texte au clavier.",
+            "Appliquer les opérations de mise en forme : Police, Paragraphe, Style.",
+            "Enregistrer un document dans un emplacement précis (Enregistrement).",
+            "Insérer des tableaux, des illustrations et autres objets (Insertion).",
+            "Faire la mise en page d'un document (Mise en page).",
+            "Imprimer un document (Impression)."
+          ]
+        },
+        {
+          "idLesson": "info.internet-et-production-des-contenus-numeriques-4e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Utilisation d'un tableur",
+          "objectifsLesson": [
+            "Identifier les parties de l'interface d'un tableur.",
+            "Identifier l'adresse de cellules et de plages de cellules : Tableur, Classeur, Cellule, Adresse de cellule, Plage de cellules.",
+            "Formater les cellules.",
+            "Réaliser les opérations arithmétiques simples (addition, soustraction, multiplication, division, moyenne).",
+            "Se déplacer dans une feuille de calcul.",
+            "Sélectionner les plages de cellules.",
+            "Faire la mise en page et imprimer les données d'un tableur.",
+            "Gérer les feuilles d'un classeur (renommer, déplacer, copier, insérer, supprimer)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.citoyennete-numerique-iii-4e",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Citoyenneté numérique iii",
+      "competenceChapitre": "L'élève sera capable de protéger sa vie privée, gérer son empreinte numérique, et respecter la propriété intellectuelle sur Internet.",
+      "exercicesChapitre": "Exercices d'application sur : Vie privée et sécurité informatique ; Gestion de son empreinte numérique ; Protection de la propriété intellectuelle et du copyright.",
+      "lessons": [
+        {
+          "idLesson": "info.citoyennete-numerique-iii-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Vie privée et sécurité informatique",
+          "objectifsLesson": [
+            "Lister des pratiques induisant une violation de la vie privée.",
+            "Lister des pratiques informatiques visant à garantir la vie privée et la sécurité (Vie privée, Sécurité informatique)."
+          ]
+        },
+        {
+          "idLesson": "info.citoyennete-numerique-iii-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Gestion de son empreinte numérique",
+          "objectifsLesson": [
+            "Lister les éléments caractéristiques (immuable, inaltérable, individuelle et classifiable) d'une empreinte numérique.",
+            "Lister quelques pratiques permettant de préserver une bonne empreinte numérique.",
+            "Lister quelques pratiques permettant d'effacer son empreinte numérique.",
+            "Naviguer en toute sécurité sur Internet en tenant compte de l'historique des sites consultés (Empreinte numérique, Navigation sécurisée)."
+          ]
+        },
+        {
+          "idLesson": "info.citoyennete-numerique-iii-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Protection de la propriété intellectuelle et du copyright",
+          "objectifsLesson": [
+            "Décrire quelques pratiques de violation de la propriété intellectuelle et du copyright.",
+            "Lister quelques ressources numériques protégées par des droits d'auteur : Propriété intellectuelle, Copyright, Droit d'auteur.",
+            "Lister les dangers de l'usage abusif des ressources numériques.",
+            "Décrire quelques pratiques préservant la propriété intellectuelle et le copyright.",
+            "Expliquer les commandements 6, 8 et 10 de l'éthique sur Internet."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.initiation-aux-algorithmes-4e",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Initiation aux algorithmes",
+      "competenceChapitre": "L'élève sera capable de proposer une solution algorithmique simple pour résoudre un problème, et d'utiliser les structures de contrôle.",
+      "exercicesChapitre": "Exercices d'application sur : Proposition d'algorithmes pour la résolution d'un problème simple ; Pratique d'activités algorithmiques (utilisation des structures de contrôle).",
+      "lessons": [
+        {
+          "idLesson": "info.initiation-aux-algorithmes-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Proposition d'algorithmes pour la résolution d'un problème simple",
+          "objectifsLesson": [
+            "Donner les étapes de résolution d'un problème.",
+            "Évaluer les solutions proposées pour un problème donné.",
+            "Tester les solutions proposées.",
+            "Énoncer les qualités d'un algorithme (Algorithme, Étapes de résolution).",
+            "Choisir la meilleure solution à un problème donné.",
+            "Proposer un algorithme équivalent à la résolution de ce problème."
+          ]
+        },
+        {
+          "idLesson": "info.initiation-aux-algorithmes-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Pratique d'activités algorithmiques (utilisation des structures de contrôle)",
+          "objectifsLesson": [
+            "Lister les structures de contrôle utilisables dans le cas de la résolution des problèmes : Structure de contrôle, Structure alternative, Itération, Boucle, Condition.",
+            "Présenter la structure alternative.",
+            "Présenter les structures itératives.",
+            "Appliquer les différentes structures de contrôle à la résolution de problèmes spécifiques."
+          ]
+        }
+      ]
+    }
+  ]
+}

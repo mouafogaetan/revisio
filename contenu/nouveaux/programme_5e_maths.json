@@ -1,0 +1,356 @@
+{
+  "idClasse": "5e",
+  "labelClasse": "Cinquième",
+  "idMatiere": "maths",
+  "labelMatiere": "Mathématiques",
+  "iconMatiere": "calculate",
+  "chapitres": [
+    {
+      "idChapitre": "maths.arithmetique-5e",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Arithmétique",
+      "competenceChapitre": "Effectuer des calculs sur les nombres entiers (division, puissances) et résoudre des problèmes de multiples et diviseurs (PPCM, PGCD).",
+      "exercicesChapitre": "Exercices d'application sur : Division euclidienne et puissances ; Multiples, diviseurs, PPCM et PGCD.",
+      "lessons": [
+        {
+          "idLesson": "maths.arithmetique-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Division euclidienne et puissances",
+          "objectifsLesson": [
+            "Déterminer le quotient et le reste d'une division euclidienne.",
+            "Calculer des puissances entières d'un nombre naturel (définition et propriétés : a^m × a^n = a^(m+n)).",
+            "Écrire un nombre sous forme d'une puissance entière."
+          ]
+        },
+        {
+          "idLesson": "maths.arithmetique-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Multiples, diviseurs, PPCM et PGCD",
+          "objectifsLesson": [
+            "Utiliser les critères de divisibilité par 4 et 25.",
+            "Décomposer un nombre en produit de facteurs premiers.",
+            "Déterminer la liste des diviseurs d'un nombre entier naturel.",
+            "Calculer le PPCM (Plus Petit Commun Multiple) de deux entiers naturels.",
+            "Calculer le PGCD (Plus Grand Commun Diviseur) de deux entiers naturels.",
+            "Résoudre des problèmes concrets (partage, regroupement) utilisant le PPCM et le PGCD."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.fractions-5e",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Fractions",
+      "competenceChapitre": "Utiliser les fractions pour comparer, encadrer et effectuer les quatre opérations arithmétiques de base.",
+      "exercicesChapitre": "Exercices d'application sur : Simplification et comparaison de fractions ; Opérations sur les fractions.",
+      "lessons": [
+        {
+          "idLesson": "maths.fractions-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Simplification et comparaison de fractions",
+          "objectifsLesson": [
+            "Simplifier une fraction pour la rendre irréductible.",
+            "Réduire deux ou plusieurs fractions au même dénominateur.",
+            "Comparer des fractions (avec dénominateurs communs ou non).",
+            "Encadrer des fractions entre deux nombres décimaux consécutifs."
+          ]
+        },
+        {
+          "idLesson": "maths.fractions-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Opérations sur les fractions",
+          "objectifsLesson": [
+            "Additionner et soustraire des fractions (même dénominateur ou après réduction).",
+            "Multiplier des fractions (multiplication des numérateurs et des dénominateurs).",
+            "Diviser des fractions (multiplier par l'inverse).",
+            "Résoudre des problèmes concrets mettant en jeu des fractions."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.nombres-decimaux-relatifs-5e",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Nombres décimaux relatifs",
+      "competenceChapitre": "Effectuer des opérations sur les nombres décimaux relatifs (y compris puissances) et résoudre des équations simples.",
+      "exercicesChapitre": "Exercices d'application sur : Comparaison et opérations sur les décimaux relatifs ; Initiation au calcul littéral.",
+      "lessons": [
+        {
+          "idLesson": "maths.nombres-decimaux-relatifs-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Comparaison et opérations sur les décimaux relatifs",
+          "objectifsLesson": [
+            "Définir l'opposé d'un nombre décimal relatif.",
+            "Comparer des nombres décimaux relatifs (même signe ou signes contraires).",
+            "Additionner, soustraire, multiplier et diviser des nombres décimaux relatifs.",
+            "Calculer la puissance d'un nombre décimal relatif (exposant entier non nul)."
+          ]
+        },
+        {
+          "idLesson": "maths.nombres-decimaux-relatifs-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Initiation au calcul littéral",
+          "objectifsLesson": [
+            "Déterminer la valeur d'une expression littérale pour des variables fixées.",
+            "Résoudre des équations de la forme : a + x = b (avec a, b entiers ou décimaux).",
+            "Résoudre des équations de la forme : ax = b (avec a non nul, a, b entiers ou décimaux).",
+            "Résoudre des problèmes se ramenant à ces équations."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.droites-et-distances-5e",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Droites et distances",
+      "competenceChapitre": "Comprendre les propriétés des distances et caractériser la médiatrice.",
+      "exercicesChapitre": "Exercices d'application sur : Distances et médiatrice.",
+      "lessons": [
+        {
+          "idLesson": "maths.droites-et-distances-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Distances et médiatrice",
+          "objectifsLesson": [
+            "Définir la distance entre deux points.",
+            "Caractériser un segment par les distances (MA + MB = AB ⇔ M ∈ [AB]).",
+            "Utiliser l'inégalité triangulaire.",
+            "Caractériser la médiatrice d'un segment par l'égalité des distances.",
+            "Construire la médiatrice à la règle graduée, à l'équerre et au compas."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.triangles-5e",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Triangles",
+      "competenceChapitre": "Reconnaître, construire et caractériser les triangles ainsi que leurs droites remarquables.",
+      "exercicesChapitre": "Exercices d'application sur : Construction et angles d'un triangle ; Droites particulières et aire du triangle.",
+      "lessons": [
+        {
+          "idLesson": "maths.triangles-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Construction et angles d'un triangle",
+          "objectifsLesson": [
+            "Construire un triangle connaissant un côté et les angles aux extrémités.",
+            "Construire un triangle connaissant deux côtés et l'angle compris.",
+            "Connaître la somme des angles d'un triangle (180°).",
+            "Caractériser les triangles particuliers (rectangle, isocèle, équilatéral)."
+          ]
+        },
+        {
+          "idLesson": "maths.triangles-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Droites particulières et aire du triangle",
+          "objectifsLesson": [
+            "Identifier et construire les droites particulières : hauteur, médiane, médiatrice, bissectrice.",
+            "Calculer l'aire d'un triangle.",
+            "Résoudre des problèmes de périmètre et d'aire."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.polygones-et-parallelogrammes-5e",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Polygones et parallélogrammes",
+      "competenceChapitre": "Analyser les propriétés des polygones, en particulier des parallélogrammes, et calculer leurs aires.",
+      "exercicesChapitre": "Exercices d'application sur : Polygones usuels ; Propriétés et aires du parallélogramme.",
+      "lessons": [
+        {
+          "idLesson": "maths.polygones-et-parallelogrammes-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Polygones usuels",
+          "objectifsLesson": [
+            "Distinguer les polygones usuels : trapèze, pentagone, hexagone, octogone régulier.",
+            "Connaître les propriétés des polygones réguliers (angle au centre = 360°/n).",
+            "Reconnaître et nommer un parallélogramme, un losange, un rectangle, un carré."
+          ]
+        },
+        {
+          "idLesson": "maths.polygones-et-parallelogrammes-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Propriétés et aires du parallélogramme",
+          "objectifsLesson": [
+            "Connaître les propriétés du parallélogramme (côtés opposés parallèles et égaux, diagonales se coupent en leur milieu).",
+            "Construire un parallélogramme.",
+            "Calculer l'aire d'un parallélogramme.",
+            "Calculer l'aire d'un trapèze."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.cercles-5e",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Cercles",
+      "competenceChapitre": "Maîtriser les propriétés du cercle, en particulier le cercle circonscrit à un triangle.",
+      "exercicesChapitre": "Exercices d'application sur : Cercle circonscrit.",
+      "lessons": [
+        {
+          "idLesson": "maths.cercles-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Cercle circonscrit",
+          "objectifsLesson": [
+            "Construire le cercle circonscrit à un triangle (intersection des médiatrices).",
+            "Savoir que le cercle circonscrit à un triangle rectangle a pour diamètre l'hypoténuse.",
+            "Définir les positions relatives d'un point par rapport à un cercle (intérieur, extérieur, sur le cercle).",
+            "Définir les positions relatives de deux cercles."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.symetries-5e",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Symétries",
+      "competenceChapitre": "Maîtriser les symétries centrale et axiale ainsi que leurs propriétés.",
+      "exercicesChapitre": "Exercices d'application sur : Symétrie centrale et symétrie orthogonale.",
+      "lessons": [
+        {
+          "idLesson": "maths.symetries-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Symétrie centrale et symétrie orthogonale",
+          "objectifsLesson": [
+            "Construire des figures symétriques par rapport à un point (symétrie centrale).",
+            "Construire des figures symétriques par rapport à une droite (symétrie axiale/orthogonale).",
+            "Utiliser les propriétés de conservation (distances, angles, parallélisme, orthogonalité).",
+            "Reconnaître une configuration admettant un axe ou un centre de symétrie."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.angles-5e",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Angles",
+      "competenceChapitre": "Reconnaître et utiliser les différentes configurations d'angles (complémentaires, supplémentaires, formés par des parallèles).",
+      "exercicesChapitre": "Exercices d'application sur : Angles complémentaires, supplémentaires et opposés par le sommet ; Angles formés par deux droites parallèles et une sécante.",
+      "lessons": [
+        {
+          "idLesson": "maths.angles-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Angles complémentaires, supplémentaires et opposés par le sommet",
+          "objectifsLesson": [
+            "Identifier des angles complémentaires (somme = 90°) et supplémentaires (somme = 180°).",
+            "Reconnaître les angles opposés par le sommet (égaux)."
+          ]
+        },
+        {
+          "idLesson": "maths.angles-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Angles formés par deux droites parallèles et une sécante",
+          "objectifsLesson": [
+            "Reconnaître les angles alternes-internes, alternes-externes et correspondants.",
+            "Utiliser ces propriétés pour justifier l'égalité d'angles ou le parallélisme de deux droites."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.proportionnalite-5e",
+      "ordreChapitre": 10,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Proportionnalité",
+      "competenceChapitre": "Reconnaître et utiliser des situations de proportionnalité dans des contextes variés (vitesse, débit, pourcentage, échelle).",
+      "exercicesChapitre": "Exercices d'application sur : Coefficients de proportionnalité particuliers ; Pourcentage, échelle et représentation graphique.",
+      "lessons": [
+        {
+          "idLesson": "maths.proportionnalite-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Coefficients de proportionnalité particuliers",
+          "objectifsLesson": [
+            "Calculer un coefficient de proportionnalité dans une situation donnée.",
+            "Utiliser la vitesse moyenne (v = d/t).",
+            "Utiliser la masse volumique (ρ = m/V).",
+            "Utiliser le débit (Q = V/t)."
+          ]
+        },
+        {
+          "idLesson": "maths.proportionnalite-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Pourcentage, échelle et représentation graphique",
+          "objectifsLesson": [
+            "Calculer un pourcentage (taux, augmentation, réduction).",
+            "Appliquer un pourcentage à une quantité.",
+            "Utiliser une échelle (dimension sur le plan / dimension réelle).",
+            "Représenter graphiquement une situation de proportionnalité (droite passant par l'origine).",
+            "Identifier et exploiter un graphique de proportionnalité."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.reperage-et-statistiques-5e",
+      "ordreChapitre": 11,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Repérage et statistiques",
+      "competenceChapitre": "Se repérer sur un quadrillage et traiter des données statistiques simples.",
+      "exercicesChapitre": "Exercices d'application sur : Repérage sur un quadrillage ; Statistiques.",
+      "lessons": [
+        {
+          "idLesson": "maths.reperage-et-statistiques-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Repérage sur un quadrillage",
+          "objectifsLesson": [
+            "Définir un couple de coordonnées (abscisse, ordonnée) sur un quadrillage.",
+            "Placer des points sur un quadrillage dont on connaît les coordonnées.",
+            "Lire les coordonnées d'un point donné."
+          ]
+        },
+        {
+          "idLesson": "maths.reperage-et-statistiques-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Statistiques",
+          "objectifsLesson": [
+            "Définir le vocabulaire : population, caractère, modalités, effectif, fréquence.",
+            "Élaborer un tableau des effectifs et des fréquences (fraction, nombre décimal, pourcentage).",
+            "Calculer la moyenne d'une série statistique simple.",
+            "Comprendre et interpréter des taux de prévalence (ex: VIH/SIDA, tuberculose) dans une perspective citoyenne."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.solides-prisme-droit-et-sphere-5e",
+      "ordreChapitre": 12,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Solides : prisme droit et sphère",
+      "competenceChapitre": "Reconnaître, décrire et calculer des éléments métriques de prismes droits et de sphères.",
+      "exercicesChapitre": "Exercices d'application sur : Prisme droit ; Sphère et boule.",
+      "lessons": [
+        {
+          "idLesson": "maths.solides-prisme-droit-et-sphere-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Prisme droit",
+          "objectifsLesson": [
+            "Décrire un prisme droit (faces, bases, arêtes, hauteur).",
+            "Reconnaître un prisme droit dans l'environnement.",
+            "Réaliser le patron d'un prisme droit.",
+            "Calculer l'aire latérale, l'aire totale et le volume d'un prisme droit."
+          ]
+        },
+        {
+          "idLesson": "maths.solides-prisme-droit-et-sphere-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Sphère et boule",
+          "objectifsLesson": [
+            "Définir la sphère et la boule (centre, rayon, diamètre).",
+            "Calculer l'aire d'une sphère (A = 4πr²).",
+            "Calculer le volume d'une boule (V = 4/3 πr³).",
+            "Résoudre des problèmes concrets (ballon, planète, globe)."
+          ]
+        }
+      ]
+    }
+  ]
+}

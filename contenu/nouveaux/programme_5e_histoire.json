@@ -1,0 +1,219 @@
+{
+  "idClasse": "5e",
+  "labelClasse": "Cinquième",
+  "idMatiere": "histoire",
+  "labelMatiere": "Histoire",
+  "iconMatiere": "history_edu",
+  "chapitres": [
+    {
+      "idChapitre": "histoire.module-i-peuplement-et-organisation-sociopolitique-du-cameroun-5e",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Module i : peuplement et organisation sociopolitique du cameroun",
+      "competenceChapitre": "L'élève est capable d'expliquer les différentes vagues de peuplement et l'organisation socio-politique des sociétés précoloniales au Cameroun.",
+      "exercicesChapitre": "Exercices d'application sur : Aux origines du peuplement : les Pygmées et les Sao ; Les migrations anciennes ; Les migrations récentes ; Les sociétés étatiques du Cameroun précolonial….",
+      "lessons": [
+        {
+          "idLesson": "histoire.module-i-peuplement-et-organisation-sociopolitique-du-cameroun-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Aux origines du peuplement : les Pygmées et les Sao",
+          "objectifsLesson": [
+            "Identifier les premiers occupants du Cameroun (Pygmées et Sao).",
+            "Décrire l'organisation sociale et économique des Pygmées.",
+            "Présenter la civilisation Sao et ses réalisations artistiques."
+          ]
+        },
+        {
+          "idLesson": "histoire.module-i-peuplement-et-organisation-sociopolitique-du-cameroun-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les migrations anciennes",
+          "objectifsLesson": [
+            "Situer sur une carte les différentes aires migratoires.",
+            "Expliquer les causes des migrations anciennes au Cameroun.",
+            "Identifier les différentes vagues de migration et leur impact sur le peuplement."
+          ]
+        },
+        {
+          "idLesson": "histoire.module-i-peuplement-et-organisation-sociopolitique-du-cameroun-5e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les migrations récentes",
+          "objectifsLesson": [
+            "Distinguer les migrations internes des migrations externes.",
+            "Analyser les conséquences socio-économiques des migrations récentes.",
+            "Présenter les phénomènes d'urbanisation et de brassage culturel."
+          ]
+        },
+        {
+          "idLesson": "histoire.module-i-peuplement-et-organisation-sociopolitique-du-cameroun-5e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Les sociétés étatiques du Cameroun précolonial",
+          "objectifsLesson": [
+            "Définir ce qu'est une société étatique.",
+            "Identifier les royaumes du Nord (Diboum, Mandara) et de la forêt (Bamoun, Douala).",
+            "Décrire l'organisation politique centralisée autour du roi ou lamido."
+          ]
+        },
+        {
+          "idLesson": "histoire.module-i-peuplement-et-organisation-sociopolitique-du-cameroun-5e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Les sociétés égalitaires (chefferies et lignages)",
+          "objectifsLesson": [
+            "Définir les sociétés acéphales ou égalitaires.",
+            "Identifier les peuples du Sud-Cameroun (Beti, Bassa, Bulu).",
+            "Expliquer le rôle du conseil des notables et de la chefferie de village."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "histoire.module-ii-l-age-d-or-de-l-afrique-occidentale-et-centrale-5e",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Module ii : l'âge d'or de l'afrique occidentale et centrale",
+      "competenceChapitre": "L'élève est capable de démontrer l'impact des grands empires et royaumes africains sur le développement du continent avant le 16e siècle.",
+      "exercicesChapitre": "Exercices d'application sur : L'Empire du Ghana (9e-10e siècle) ; L'Empire du Mali ; Le Royaume Songhaï ; Les Cités Yorubas et le Bénin….",
+      "lessons": [
+        {
+          "idLesson": "histoire.module-ii-l-age-d-or-de-l-afrique-occidentale-et-centrale-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "L'Empire du Ghana (9e-10e siècle)",
+          "objectifsLesson": [
+            "Situer l'Empire du Ghana dans l'espace et le temps.",
+            "Expliquer les sources de sa richesse (or et sel).",
+            "Décrire l'organisation politique et la fin de l'empire."
+          ]
+        },
+        {
+          "idLesson": "histoire.module-ii-l-age-d-or-de-l-afrique-occidentale-et-centrale-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "L'Empire du Mali",
+          "objectifsLesson": [
+            "Présenter les grands souverains (Soundiata Keita, Kankou Moussa).",
+            "Décrire l'extension et l'administration de l'empire.",
+            "Expliquer le rôle de l'Islam et de Tombouctou comme centre intellectuel."
+          ]
+        },
+        {
+          "idLesson": "histoire.module-ii-l-age-d-or-de-l-afrique-occidentale-et-centrale-5e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Le Royaume Songhaï",
+          "objectifsLesson": [
+            "Situer l'apogée du Songhaï sous Askia Mohamed.",
+            "Identifier les facteurs de prospérité et de déclin de l'empire.",
+            "Comparer l'organisation du Songhaï avec celle du Mali."
+          ]
+        },
+        {
+          "idLesson": "histoire.module-ii-l-age-d-or-de-l-afrique-occidentale-et-centrale-5e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Les Cités Yorubas et le Bénin",
+          "objectifsLesson": [
+            "Identifier les principales cités Yorubas (Ife, Oyo).",
+            "Découvrir l'art raffiné du bronze et de l'ivoire à la cour du Bénin.",
+            "Expliquer l'organisation politique et religieuse."
+          ]
+        },
+        {
+          "idLesson": "histoire.module-ii-l-age-d-or-de-l-afrique-occidentale-et-centrale-5e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Le Royaume Kongo",
+          "objectifsLesson": [
+            "Situer géographiquement le Kongo.",
+            "Décrire l'organisation administrative (Manikongo et provinces).",
+            "Expliquer l'impact des premiers contacts avec les Portugais."
+          ]
+        },
+        {
+          "idLesson": "histoire.module-ii-l-age-d-or-de-l-afrique-occidentale-et-centrale-5e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Les Royaumes Mossi",
+          "objectifsLesson": [
+            "Présenter la résistance Mossi face aux empires soudanais.",
+            "Décrire l'organisation sociale et militaire.",
+            "Expliquer la pérennité des royaumes Mossi."
+          ]
+        },
+        {
+          "idLesson": "histoire.module-ii-l-age-d-or-de-l-afrique-occidentale-et-centrale-5e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "L'art africain",
+          "objectifsLesson": [
+            "Identifier les fonctions de l'art africain (religieux, politique, esthétique).",
+            "Distinguer les différents types d'art (masques, statuaires, textiles).",
+            "Présenter l'originalité et l'influence de l'art africain sur l'art moderne."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "histoire.module-iii-les-relations-entre-l-afrique-et-le-reste-du-monde-5e",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Module iii : les relations entre l'afrique et le reste du monde",
+      "competenceChapitre": "L'élève est capable d'analyser l'impact des contacts entre l'Afrique, le monde arabe et l'Europe avant le 16e siècle.",
+      "exercicesChapitre": "Exercices d'application sur : L'Afrique occidentale et le monde arabo-musulman ; L'Afrique orientale et l'Océan Indien ; Premiers contacts du Cameroun avec les Européens (15e siècle).",
+      "lessons": [
+        {
+          "idLesson": "histoire.module-iii-les-relations-entre-l-afrique-et-le-reste-du-monde-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "L'Afrique occidentale et le monde arabo-musulman",
+          "objectifsLesson": [
+            "Retracer les grandes routes commerciales transsahariennes.",
+            "Expliquer l'impact de l'Islam sur les sociétés soudanaises.",
+            "Identifier les apports culturels et religieux des commerçants arabes."
+          ]
+        },
+        {
+          "idLesson": "histoire.module-iii-les-relations-entre-l-afrique-et-le-reste-du-monde-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "L'Afrique orientale et l'Océan Indien",
+          "objectifsLesson": [
+            "Présenter l'essor des cités-états swahilies (Kilwa, Mombasa).",
+            "Décrire le commerce de l'Océan Indien (ivoire, or, épices).",
+            "Expliquer le métissage culturel afro-arabe."
+          ]
+        },
+        {
+          "idLesson": "histoire.module-iii-les-relations-entre-l-afrique-et-le-reste-du-monde-5e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Premiers contacts du Cameroun avec les Européens (15e siècle)",
+          "objectifsLesson": [
+            "Identifier les navigateurs européens ayant atteint la côte camerounaise (Fernão do Pó).",
+            "Expliquer l'origine du nom 'Cameroun'.",
+            "Décrire les premiers échanges (commerce de poivre, ivoire)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "histoire.module-iv-regards-sur-le-monde-europe-et-ameriques-5e",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Module iv : regards sur le monde (europe et amériques)",
+      "competenceChapitre": "L'élève est capable de comparer l'évolution des grandes civilisations européennes et précolombiennes à la fin du Moyen-Âge.",
+      "exercicesChapitre": "Exercices d'application sur : L'Europe médiévale : du désordre à la Renaissance ; L'Amérique précolombienne (8e-15e siècle).",
+      "lessons": [
+        {
+          "idLesson": "histoire.module-iv-regards-sur-le-monde-europe-et-ameriques-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "L'Europe médiévale : du désordre à la Renaissance",
+          "objectifsLesson": [
+            "Décrire l'organisation féodale de la société médiévale.",
+            "Identifier les facteurs de renouveau (commercial, intellectuel, artistique).",
+            "Expliquer les grandes inventions et découvertes scientifiques."
+          ]
+        },
+        {
+          "idLesson": "histoire.module-iv-regards-sur-le-monde-europe-et-ameriques-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "L'Amérique précolombienne (8e-15e siècle)",
+          "objectifsLesson": [
+            "Situer les trois grandes aires civilisationnelles (Mayas, Aztèques, Incas).",
+            "Décrire les réalisations architecturales et scientifiques.",
+            "Expliquer les spécificités des systèmes politiques et religieux."
+          ]
+        }
+      ]
+    }
+  ]
+}

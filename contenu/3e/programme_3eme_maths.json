@@ -1,0 +1,659 @@
+{
+  "idClasse": "3eme",
+  "labelClasse": "Troisième",
+  "idMatiere": "maths",
+  "labelMatiere": "Mathématiques",
+  "iconMatiere": "calculate",
+  "chapitres": [
+    {
+      "idChapitre": "maths.arithmetique-3e",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Arithmétique",
+      "competenceChapitre": "Déterminer le PGCD et le PPCM de deux entiers naturels et les utiliser pour résoudre des problèmes de partage et de coïncidence.",
+      "exercicesChapitre": "Calculs de PGCD par soustractions successives et par l'algorithme d'Euclide ; calculs de PPCM ; simplification de fractions ; problèmes concrets de partage, de découpage et d'événements périodiques.",
+      "lessons": [
+        {
+          "idLesson": "maths.arithmetique.l001",
+          "ordreLesson": 1,
+          "titreLesson": "PGCD : algorithme des soustractions",
+          "objectifsLesson": [
+            "Définir le PGCD de deux entiers naturels",
+            "Appliquer l'algorithme des soustractions successives",
+            "Reconnaître des nombres premiers entre eux"
+          ]
+        },
+        {
+          "idLesson": "maths.arithmetique.l002",
+          "ordreLesson": 2,
+          "titreLesson": "PGCD : algorithme d'Euclide",
+          "objectifsLesson": [
+            "Effectuer une division euclidienne",
+            "Appliquer l'algorithme d'Euclide",
+            "Rendre une fraction irréductible à l'aide du PGCD"
+          ]
+        },
+        {
+          "idLesson": "maths.arithmetique.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Relation entre le PPCM et le PGCD de deux entiers naturels",
+          "objectifsLesson": [
+            "Définir le PPCM de deux entiers naturels",
+            "Utiliser la relation PPCM(a, b) × PGCD(a, b) = a × b",
+            "Résoudre des problèmes de coïncidence"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.thales-dans-le-triangle",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Thalès dans le triangle",
+      "competenceChapitre": "Utiliser la propriété de Thalès et sa réciproque pour calculer des longueurs et démontrer un parallélisme.",
+      "exercicesChapitre": "Reconnaissance de configurations de Thalès ; calculs de longueurs ; démonstration que deux droites sont parallèles ou non ; problèmes de mesure de distances inaccessibles.",
+      "lessons": [
+        {
+          "idLesson": "maths.thales-dans-le-triangle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Propriété directe de Thalès",
+          "objectifsLesson": [
+            "Reconnaître une configuration de Thalès",
+            "Énoncer la propriété directe",
+            "Calculer une longueur inconnue"
+          ]
+        },
+        {
+          "idLesson": "maths.thales-dans-le-triangle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Propriété réciproque de Thalès",
+          "objectifsLesson": [
+            "Énoncer la propriété réciproque",
+            "Vérifier l'égalité de rapports et l'ordre des points",
+            "Démontrer que deux droites sont parallèles"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.nombres-reels",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Nombres réels",
+      "competenceChapitre": "Calculer, comparer et encadrer des nombres réels, y compris des expressions comportant des radicaux et des puissances.",
+      "exercicesChapitre": "Calculs et simplifications de racines carrées ; suppression des radicaux au dénominateur ; calculs avec des puissances et écriture scientifique ; comparaisons et encadrements ; intersections et réunions d'intervalles ; activités d'intégration.",
+      "lessons": [
+        {
+          "idLesson": "maths.nombres-reels.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Racines carrées d'un réel positif",
+          "objectifsLesson": [
+            "Définir la racine carrée d'un réel positif",
+            "Calculer et simplifier des racines carrées",
+            "Résoudre une équation du type x² = a"
+          ]
+        },
+        {
+          "idLesson": "maths.nombres-reels.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Ensemble des nombres réels",
+          "objectifsLesson": [
+            "Distinguer les ensembles ℕ, ℤ, 𝔻, ℚ et ℝ",
+            "Différencier nombres rationnels et irrationnels",
+            "Placer des réels sur une droite graduée"
+          ]
+        },
+        {
+          "idLesson": "maths.nombres-reels.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Somme et produit de nombres réels comportant un radical",
+          "objectifsLesson": [
+            "Réduire une somme de radicaux",
+            "Calculer un produit d'expressions comportant des radicaux",
+            "Utiliser les identités remarquables"
+          ]
+        },
+        {
+          "idLesson": "maths.nombres-reels.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Quotient de nombres réels comportant un radical",
+          "objectifsLesson": [
+            "Utiliser la propriété de la racine carrée d'un quotient",
+            "Écrire un quotient sans radical au dénominateur",
+            "Utiliser l'expression conjuguée"
+          ]
+        },
+        {
+          "idLesson": "maths.nombres-reels.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Puissances entières d'un nombre réel",
+          "objectifsLesson": [
+            "Définir une puissance d'exposant entier",
+            "Appliquer les règles de calcul sur les puissances",
+            "Donner l'écriture scientifique d'un nombre"
+          ]
+        },
+        {
+          "idLesson": "maths.nombres-reels.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Comparaison de deux nombres réels comportant un radical",
+          "objectifsLesson": [
+            "Comparer a√b et c√d à l'aide de leurs carrés",
+            "Étudier le signe d'une différence",
+            "Ranger des nombres réels"
+          ]
+        },
+        {
+          "idLesson": "maths.nombres-reels.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Encadrement d'un nombre réel",
+          "objectifsLesson": [
+            "Encadrer un réel à une précision donnée",
+            "Encadrer une somme, un produit ou un quotient",
+            "Donner une valeur approchée par défaut ou par excès"
+          ]
+        },
+        {
+          "idLesson": "maths.nombres-reels.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Intervalles de ℝ",
+          "objectifsLesson": [
+            "Traduire une inégalité en intervalle",
+            "Représenter un intervalle sur une droite graduée",
+            "Déterminer l'intersection et la réunion de deux intervalles"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.trigonometrie-dans-le-triangle-rectangle",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Trigonométrie dans le triangle rectangle",
+      "competenceChapitre": "Utiliser le sinus, le cosinus et la tangente d'un angle aigu pour calculer des angles et des longueurs.",
+      "exercicesChapitre": "Écriture des rapports trigonométriques ; utilisation de la calculatrice ou des tables ; calculs de longueurs et d'angles ; problèmes de hauteur, de pente et de distance ; activités d'intégration.",
+      "lessons": [
+        {
+          "idLesson": "maths.trigonometrie-dans-le-triangle-rectangle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Sinus, cosinus et tangente d'un angle aigu dans un triangle rectangle",
+          "objectifsLesson": [
+            "Définir les trois rapports trigonométriques",
+            "Utiliser les relations cos²α + sin²α = 1 et tan α = sin α / cos α",
+            "Connaître les valeurs remarquables"
+          ]
+        },
+        {
+          "idLesson": "maths.trigonometrie-dans-le-triangle-rectangle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Mesure d'un angle aigu et longueur d'un côté dans un triangle rectangle",
+          "objectifsLesson": [
+            "Calculer la longueur d'un côté connaissant un angle et un autre côté",
+            "Déterminer la mesure d'un angle aigu",
+            "Résoudre des problèmes concrets"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.calcul-litteral",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Calcul littéral",
+      "competenceChapitre": "Transformer et utiliser des expressions littérales et des fractions rationnelles pour résoudre des problèmes.",
+      "exercicesChapitre": "Calculs de valeurs numériques ; réductions, développements et factorisations ; utilisation des identités remarquables ; conditions d'existence et simplification de fractions rationnelles ; mise en expression de situations concrètes.",
+      "lessons": [
+        {
+          "idLesson": "maths.calcul-litteral.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Expression littérale",
+          "objectifsLesson": [
+            "Reconnaître une expression littérale et ses variables",
+            "Calculer une valeur numérique",
+            "Traduire une situation par une expression littérale"
+          ]
+        },
+        {
+          "idLesson": "maths.calcul-litteral.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Monômes et polynômes",
+          "objectifsLesson": [
+            "Définir un monôme et un polynôme",
+            "Déterminer le coefficient et le degré",
+            "Réduire et ordonner un polynôme"
+          ]
+        },
+        {
+          "idLesson": "maths.calcul-litteral.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Développement et réduction d'une expression littérale",
+          "objectifsLesson": [
+            "Appliquer la distributivité",
+            "Développer à l'aide des identités remarquables",
+            "Réduire une expression"
+          ]
+        },
+        {
+          "idLesson": "maths.calcul-litteral.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Factorisation d'une expression littérale",
+          "objectifsLesson": [
+            "Factoriser par un facteur commun",
+            "Factoriser à l'aide des identités remarquables",
+            "Choisir la méthode adaptée"
+          ]
+        },
+        {
+          "idLesson": "maths.calcul-litteral.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Fractions rationnelles",
+          "objectifsLesson": [
+            "Déterminer la condition d'existence d'une fraction rationnelle",
+            "Simplifier une fraction rationnelle",
+            "Calculer sa valeur numérique"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.section-pyramide-cone",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Section d'une pyramide ou d'un cône par un plan parallèle à la base",
+      "competenceChapitre": "Déterminer la nature et les éléments métriques des solides obtenus par section d'une pyramide ou d'un cône par un plan parallèle à la base.",
+      "exercicesChapitre": "Représentation en perspective ; détermination du rapport de réduction ; calculs de longueurs, d'aires et de volumes de la section, du petit solide et du tronc ; problèmes sur des objets usuels ; activités d'intégration.",
+      "lessons": [
+        {
+          "idLesson": "maths.section-pyramide-cone.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Section d'un cône et éléments métriques",
+          "objectifsLesson": [
+            "Identifier la nature de la section",
+            "Déterminer le rapport de réduction",
+            "Calculer les aires et les volumes du petit cône et du tronc de cône"
+          ]
+        },
+        {
+          "idLesson": "maths.section-pyramide-cone.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Section d'une pyramide et éléments métriques",
+          "objectifsLesson": [
+            "Identifier la nature de la section",
+            "Déterminer le rapport de réduction",
+            "Calculer les aires et les volumes de la petite pyramide et du tronc de pyramide"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.multiplication-vecteur-reel",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Multiplication d'un vecteur par un nombre réel",
+      "competenceChapitre": "Utiliser le produit d'un vecteur par un réel pour caractériser la colinéarité, l'alignement et le parallélisme.",
+      "exercicesChapitre": "Constructions de vecteurs ; simplification d'expressions vectorielles ; démonstrations d'alignement et de parallélisme ; recherche de vecteurs directeurs.",
+      "lessons": [
+        {
+          "idLesson": "maths.multiplication-vecteur-reel.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Produit d'un vecteur par un nombre réel",
+          "objectifsLesson": [
+            "Construire le vecteur k·u",
+            "Utiliser les propriétés de calcul",
+            "Simplifier une expression vectorielle"
+          ]
+        },
+        {
+          "idLesson": "maths.multiplication-vecteur-reel.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Vecteurs colinéaires et vecteurs directeurs d'une droite",
+          "objectifsLesson": [
+            "Reconnaître des vecteurs colinéaires",
+            "Définir un vecteur directeur d'une droite",
+            "Démontrer un alignement ou un parallélisme"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.coordonnees-d-un-vecteur",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Coordonnées d'un vecteur",
+      "competenceChapitre": "Utiliser les coordonnées pour calculer des distances et étudier la colinéarité et l'orthogonalité dans un repère.",
+      "exercicesChapitre": "Calculs de coordonnées de vecteurs et de milieux ; calculs de distances ; vérification de la colinéarité et de l'orthogonalité ; étude de la nature de triangles et de quadrilatères.",
+      "lessons": [
+        {
+          "idLesson": "maths.coordonnees-d-un-vecteur.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Coordonnées du vecteur AB",
+          "objectifsLesson": [
+            "Calculer les coordonnées d'un vecteur à partir de deux points",
+            "Déterminer les coordonnées du milieu d'un segment",
+            "Utiliser l'égalité de deux vecteurs"
+          ]
+        },
+        {
+          "idLesson": "maths.coordonnees-d-un-vecteur.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Distance de deux points",
+          "objectifsLesson": [
+            "Utiliser la formule de la distance dans un repère orthonormé",
+            "Calculer la longueur d'un segment",
+            "Déterminer la nature d'un triangle"
+          ]
+        },
+        {
+          "idLesson": "maths.coordonnees-d-un-vecteur.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Condition de colinéarité",
+          "objectifsLesson": [
+            "Énoncer la condition xy' − x'y = 0",
+            "Vérifier la colinéarité de deux vecteurs",
+            "Démontrer un alignement ou un parallélisme"
+          ]
+        },
+        {
+          "idLesson": "maths.coordonnees-d-un-vecteur.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Condition d'orthogonalité",
+          "objectifsLesson": [
+            "Énoncer la condition xx' + yy' = 0",
+            "Vérifier l'orthogonalité de deux vecteurs",
+            "Démontrer que deux droites sont perpendiculaires"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.equations-inequations-dans-r",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Équations et inéquations du 1er degré à une inconnue dans ℝ",
+      "competenceChapitre": "Résoudre des équations et des inéquations du premier degré à une inconnue et les utiliser pour traiter des problèmes.",
+      "exercicesChapitre": "Résolution d'équations et d'inéquations ; équations produit ; représentation des solutions sur une droite graduée ; mise en équation de problèmes ; activités d'intégration.",
+      "lessons": [
+        {
+          "idLesson": "maths.equations-inequations-dans-r.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Équations de la forme ax + b = 0",
+          "objectifsLesson": [
+            "Reconnaître une équation du premier degré",
+            "Résoudre une équation de la forme ax + b = 0",
+            "Vérifier une solution"
+          ]
+        },
+        {
+          "idLesson": "maths.equations-inequations-dans-r.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Équations se ramenant à une équation du 1er degré à une inconnue dans ℝ",
+          "objectifsLesson": [
+            "Résoudre une équation produit",
+            "Résoudre une équation après transformation",
+            "Mettre un problème en équation"
+          ]
+        },
+        {
+          "idLesson": "maths.equations-inequations-dans-r.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Inéquations de la forme ax + b > 0",
+          "objectifsLesson": [
+            "Utiliser les propriétés des inégalités",
+            "Résoudre une inéquation du premier degré",
+            "Représenter l'ensemble des solutions"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.equations-de-droites",
+      "ordreChapitre": 10,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Équations de droites",
+      "competenceChapitre": "Déterminer et exploiter l'équation d'une droite pour la tracer et étudier les positions relatives de droites.",
+      "exercicesChapitre": "Détermination d'équations de droites selon les données ; passage de la forme cartésienne à la forme réduite ; tracés ; étude du parallélisme, de la perpendicularité et des points d'intersection.",
+      "lessons": [
+        {
+          "idLesson": "maths.equations-de-droites.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Équation cartésienne d'une droite passant par deux points",
+          "objectifsLesson": [
+            "Exprimer la colinéarité de deux vecteurs",
+            "Écrire l'équation cartésienne d'une droite passant par deux points",
+            "Vérifier l'appartenance d'un point à une droite"
+          ]
+        },
+        {
+          "idLesson": "maths.equations-de-droites.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Équation cartésienne d'une droite de vecteur directeur donné",
+          "objectifsLesson": [
+            "Déterminer un vecteur directeur d'une droite",
+            "Écrire l'équation d'une droite passant par un point et de vecteur directeur donné",
+            "Tracer la droite"
+          ]
+        },
+        {
+          "idLesson": "maths.equations-de-droites.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Équation cartésienne d'une droite de coefficient directeur donné",
+          "objectifsLesson": [
+            "Définir le coefficient directeur",
+            "Écrire l'équation réduite d'une droite",
+            "Tracer une droite à partir de son équation"
+          ]
+        },
+        {
+          "idLesson": "maths.equations-de-droites.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Positions relatives de deux droites",
+          "objectifsLesson": [
+            "Reconnaître des droites parallèles ou sécantes",
+            "Reconnaître des droites perpendiculaires",
+            "Déterminer un point d'intersection"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.equations-dans-rxr",
+      "ordreChapitre": 11,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Équations du 1er degré dans ℝ × ℝ",
+      "competenceChapitre": "Résoudre des équations et des systèmes d'équations du premier degré à deux inconnues et les appliquer à des problèmes.",
+      "exercicesChapitre": "Recherche de couples solutions ; résolution de systèmes par substitution, combinaison et méthode graphique ; mise en système de problèmes concrets.",
+      "lessons": [
+        {
+          "idLesson": "maths.equations-dans-rxr.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Équations du premier degré dans ℝ × ℝ",
+          "objectifsLesson": [
+            "Reconnaître une équation à deux inconnues",
+            "Vérifier qu'un couple est solution",
+            "Représenter graphiquement l'ensemble des solutions"
+          ]
+        },
+        {
+          "idLesson": "maths.equations-dans-rxr.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Systèmes de deux équations du premier degré dans ℝ × ℝ",
+          "objectifsLesson": [
+            "Résoudre un système par substitution",
+            "Résoudre un système par combinaison",
+            "Résoudre graphiquement et traduire un problème en système"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.angles-inscrits",
+      "ordreChapitre": 12,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Angles inscrits",
+      "competenceChapitre": "Utiliser les propriétés des angles inscrits et des angles au centre pour calculer et démontrer.",
+      "exercicesChapitre": "Identification d'angles inscrits, d'angles au centre et d'arcs interceptés ; calculs de mesures d'angles ; démonstrations sur des figures inscrites dans un cercle.",
+      "lessons": [
+        {
+          "idLesson": "maths.angles-inscrits.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Angles inscrits et angles au centre associés",
+          "objectifsLesson": [
+            "Reconnaître un angle inscrit et l'angle au centre associé",
+            "Utiliser la relation entre leurs mesures",
+            "Calculer la mesure d'un angle"
+          ]
+        },
+        {
+          "idLesson": "maths.angles-inscrits.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Angles inscrits interceptant le même arc",
+          "objectifsLesson": [
+            "Reconnaître des angles inscrits interceptant le même arc",
+            "Utiliser leur égalité",
+            "Rédiger une démonstration"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.polygones-reguliers",
+      "ordreChapitre": 13,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Polygones réguliers",
+      "competenceChapitre": "Construire des polygones réguliers particuliers et calculer leurs éléments caractéristiques.",
+      "exercicesChapitre": "Constructions à la règle et au compas ; calculs d'angles au centre, de côtés et de périmètres ; réalisation de motifs ; activités d'intégration.",
+      "lessons": [
+        {
+          "idLesson": "maths.polygones-reguliers.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Polygones réguliers particuliers : triangle équilatéral et hexagone régulier",
+          "objectifsLesson": [
+            "Construire un triangle équilatéral et un hexagone régulier inscrits dans un cercle",
+            "Calculer l'angle au centre",
+            "Calculer le côté en fonction du rayon"
+          ]
+        },
+        {
+          "idLesson": "maths.polygones-reguliers.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Polygones réguliers particuliers : carré et octogone régulier",
+          "objectifsLesson": [
+            "Construire un carré et un octogone régulier inscrits dans un cercle",
+            "Calculer l'angle au centre",
+            "Calculer des longueurs et des périmètres"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.statistiques-3e",
+      "ordreChapitre": 14,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Statistiques",
+      "competenceChapitre": "Organiser, représenter et interpréter une série statistique regroupée en classes.",
+      "exercicesChapitre": "Regroupement de données en classes ; calculs de fréquences et de la moyenne ; détermination de la classe modale ; construction d'histogrammes et de diagrammes circulaires.",
+      "lessons": [
+        {
+          "idLesson": "maths.statistiques.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Regroupement en classes : classe modale et fréquence d'une classe",
+          "objectifsLesson": [
+            "Regrouper des données en classes de même amplitude",
+            "Calculer l'effectif et la fréquence d'une classe",
+            "Déterminer la classe modale"
+          ]
+        },
+        {
+          "idLesson": "maths.statistiques.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Regroupement en classes : moyenne d'une série statistique",
+          "objectifsLesson": [
+            "Calculer le centre d'une classe",
+            "Calculer la moyenne d'une série regroupée",
+            "Interpréter le résultat"
+          ]
+        },
+        {
+          "idLesson": "maths.statistiques.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Représentations graphiques d'une série statistique regroupée en classes",
+          "objectifsLesson": [
+            "Construire un histogramme",
+            "Construire un diagramme circulaire",
+            "Lire et interpréter un graphique"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.homothetie",
+      "ordreChapitre": 15,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Homothétie",
+      "competenceChapitre": "Construire l'image d'un point ou d'une figure par une homothétie et exploiter les agrandissements et réductions.",
+      "exercicesChapitre": "Constructions d'images ; détermination du centre et du rapport ; calculs de longueurs et d'aires dans un agrandissement ou une réduction.",
+      "lessons": [
+        {
+          "idLesson": "maths.homothetie.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Image d'un point par une homothétie",
+          "objectifsLesson": [
+            "Définir une homothétie de centre et de rapport donnés",
+            "Construire l'image d'un point",
+            "Déterminer le rapport d'une homothétie"
+          ]
+        },
+        {
+          "idLesson": "maths.homothetie.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Agrandissement et réduction",
+          "objectifsLesson": [
+            "Reconnaître un agrandissement ou une réduction",
+            "Construire l'image d'une figure",
+            "Calculer les nouvelles longueurs et aires"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.applications-lineaires-et-affines",
+      "ordreChapitre": 16,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Applications linéaires et affines",
+      "competenceChapitre": "Étudier et représenter des applications affines, y compris par intervalles, pour modéliser des situations.",
+      "exercicesChapitre": "Calculs d'images et d'antécédents ; étude du sens de variation ; représentations graphiques ; modélisation de tarifs et de situations concrètes ; activités d'intégration.",
+      "lessons": [
+        {
+          "idLesson": "maths.applications-lineaires-et-affines.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Applications affines : images, antécédents et sens de variation",
+          "objectifsLesson": [
+            "Définir une application affine et une application linéaire",
+            "Calculer des images et des antécédents",
+            "Déterminer le sens de variation"
+          ]
+        },
+        {
+          "idLesson": "maths.applications-lineaires-et-affines.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Représentation graphique d'une application affine",
+          "objectifsLesson": [
+            "Tracer la représentation graphique",
+            "Lire des images et des antécédents",
+            "Déterminer l'expression d'une application à partir de son graphique"
+          ]
+        },
+        {
+          "idLesson": "maths.applications-lineaires-et-affines.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Applications affines par intervalles",
+          "objectifsLesson": [
+            "Reconnaître une application affine par intervalles",
+            "La représenter graphiquement",
+            "Résoudre un problème de tarification par tranches"
+          ]
+        }
+      ]
+    }
+  ]
+}

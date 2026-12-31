@@ -1,0 +1,609 @@
+{
+  "idClasse": "3eme",
+  "labelClasse": "Troisième",
+  "idMatiere": "svt",
+  "labelMatiere": "SVTEEHB",
+  "iconMatiere": "eco",
+  "chapitres": [
+    {
+      "idChapitre": "svt.ressemblances-et-differences",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Ressemblances et différences au sein de l'espèce humaine",
+      "competenceChapitre": "Distinguer, chez l'être humain, les caractères de l'espèce, les caractères héréditaires et ceux modifiés par l'environnement.",
+      "exercicesChapitre": "Observation et comparaison d'individus ; classement de caractères ; analyse de documents et de situations de vie.",
+      "lessons": [
+        {
+          "idLesson": "svt.ressemblances-et-differences.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Ressemblances entre les individus : les caractères de l'espèce humaine",
+          "objectifsLesson": [
+            "Identifier les caractères communs aux êtres humains",
+            "Définir l'espèce",
+            "Montrer l'unité de l'espèce humaine"
+          ]
+        },
+        {
+          "idLesson": "svt.ressemblances-et-differences.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Différences entre les individus : caractères héréditaires et caractères modifiés par l'environnement",
+          "objectifsLesson": [
+            "Relever les différences entre individus",
+            "Définir caractère héréditaire",
+            "Distinguer les caractères héréditaires des caractères modifiés par l'environnement"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.information-genetique",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Localisation et nature de l'information génétique déterminant les caractères héréditaires",
+      "competenceChapitre": "Localiser l'information génétique dans la cellule et en préciser la nature.",
+      "exercicesChapitre": "Analyse d'expériences de transfert de noyau ; annotation de schémas de cellules et de chromosomes ; travaux pratiques d'observation et de maquettes.",
+      "lessons": [
+        {
+          "idLesson": "svt.information-genetique.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Localisation de l'information génétique : résultats d'expériences de transfert de noyau",
+          "objectifsLesson": [
+            "Analyser des expériences de transfert de noyau",
+            "Localiser l'information génétique dans le noyau",
+            "Rédiger une conclusion argumentée"
+          ]
+        },
+        {
+          "idLesson": "svt.information-genetique.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Nature de l'information génétique : notions de chromosome et d'ADN",
+          "objectifsLesson": [
+            "Définir chromosome et ADN",
+            "Décrire la relation entre chromosome et ADN",
+            "Schématiser un chromosome"
+          ]
+        },
+        {
+          "idLesson": "svt.information-genetique.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Mise en évidence du matériel génétique d'une cellule (TP 1)",
+          "objectifsLesson": [
+            "Préparer et colorer des cellules",
+            "Observer le noyau au microscope",
+            "Réaliser un dessin d'observation"
+          ]
+        },
+        {
+          "idLesson": "svt.information-genetique.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Conception de maquettes des paires de chromosomes homologues (TP 2)",
+          "objectifsLesson": [
+            "Distinguer chromosomes monochromatidiens et bichromatidiens",
+            "Définir chromosomes homologues",
+            "Réaliser les maquettes"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.expression-de-l-information-genetique",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Expression de l'information génétique",
+      "competenceChapitre": "Expliquer le rôle des chromosomes et des gènes dans l'expression des caractères et la diversité humaine.",
+      "exercicesChapitre": "Analyse et réalisation de caryotypes ; exercices sur les groupes sanguins et le facteur Rhésus ; travaux pratiques ; apprentissage de l'intégration.",
+      "lessons": [
+        {
+          "idLesson": "svt.expression-de-l-information-genetique.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Nature de l'information génétique : les chromosomes de l'espèce humaine",
+          "objectifsLesson": [
+            "Donner le nombre de chromosomes de l'espèce humaine",
+            "Distinguer autosomes et chromosomes sexuels",
+            "Interpréter un caryotype"
+          ]
+        },
+        {
+          "idLesson": "svt.expression-de-l-information-genetique.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Conception d'une maquette de caryotype humain (TP 3)",
+          "objectifsLesson": [
+            "Classer les chromosomes par paires",
+            "Réaliser la maquette d'un caryotype",
+            "Reconnaître le sexe à partir du caryotype"
+          ]
+        },
+        {
+          "idLesson": "svt.expression-de-l-information-genetique.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les gènes humains",
+          "objectifsLesson": [
+            "Définir gène et allèle",
+            "Localiser un gène sur un chromosome",
+            "Relier un gène à un caractère"
+          ]
+        },
+        {
+          "idLesson": "svt.expression-de-l-information-genetique.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Gènes et diversité humaine : le groupe sanguin ABO et le facteur Rhésus",
+          "objectifsLesson": [
+            "Citer les allèles des systèmes ABO et Rhésus",
+            "Déterminer des génotypes et des phénotypes",
+            "Expliquer les règles de la transfusion sanguine"
+          ]
+        },
+        {
+          "idLesson": "svt.expression-de-l-information-genetique.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Recherche des groupes sanguins du système ABO et du facteur Rhésus (TP 4)",
+          "objectifsLesson": [
+            "Réaliser ou interpréter un test d'agglutination",
+            "Déterminer un groupe sanguin",
+            "Respecter les règles d'hygiène et de sécurité"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.microorganismes-dans-notre-environnement",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Microorganismes dans notre environnement",
+      "competenceChapitre": "Identifier les microorganismes, leurs modes de vie et leurs voies de pénétration dans l'organisme.",
+      "exercicesChapitre": "Observation microscopique ; classement des microorganismes ; analyse de documents sur la reproduction, la nutrition et la contamination.",
+      "lessons": [
+        {
+          "idLesson": "svt.microorganismes-dans-notre-environnement.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Différents groupes de microorganismes",
+          "objectifsLesson": [
+            "Citer les groupes de microorganismes",
+            "Distinguer bactéries, virus, champignons microscopiques et organismes unicellulaires",
+            "Distinguer microbes utiles et pathogènes"
+          ]
+        },
+        {
+          "idLesson": "svt.microorganismes-dans-notre-environnement.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Observation des microbes au microscope optique (TP 5)",
+          "objectifsLesson": [
+            "Réaliser une préparation microscopique",
+            "Observer des microbes",
+            "Dessiner et légender les observations"
+          ]
+        },
+        {
+          "idLesson": "svt.microorganismes-dans-notre-environnement.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Mode de vie des microbes : reproduction",
+          "objectifsLesson": [
+            "Décrire la reproduction des bactéries et des champignons",
+            "Décrire la multiplication des virus",
+            "Interpréter une courbe de multiplication"
+          ]
+        },
+        {
+          "idLesson": "svt.microorganismes-dans-notre-environnement.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Mode de vie des microbes : nutrition et respiration",
+          "objectifsLesson": [
+            "Décrire les modes de nutrition des microbes",
+            "Distinguer respiration et fermentation",
+            "Préciser les conditions favorables à leur développement"
+          ]
+        },
+        {
+          "idLesson": "svt.microorganismes-dans-notre-environnement.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Contamination par les microorganismes : voies de pénétration dans l'organisme",
+          "objectifsLesson": [
+            "Définir contamination et infection",
+            "Citer les voies de pénétration",
+            "Relier chaque voie à des exemples de maladies"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.prevention-de-la-contamination",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Pratiques pour éviter la contamination et l'infection",
+      "competenceChapitre": "Adopter des pratiques permettant d'éviter la contamination et l'infection.",
+      "exercicesChapitre": "Distinction entre asepsie et antisepsie ; analyse de situations à risque ; travaux pratiques d'hygiène.",
+      "lessons": [
+        {
+          "idLesson": "svt.prevention-de-la-contamination.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Des pratiques pour éviter la contamination : asepsie, antisepsie et préservatifs",
+          "objectifsLesson": [
+            "Définir asepsie et antisepsie",
+            "Citer des produits et des techniques utilisés",
+            "Expliquer le rôle des préservatifs"
+          ]
+        },
+        {
+          "idLesson": "svt.prevention-de-la-contamination.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Pratique de l'asepsie et de l'antisepsie (TP 6)",
+          "objectifsLesson": [
+            "Désinfecter une plaie",
+            "Stériliser du petit matériel",
+            "Appliquer les règles d'hygiène"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.reponse-immunitaire",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Réponse immunitaire",
+      "competenceChapitre": "Expliquer les mécanismes de défense non spécifique et spécifique de l'organisme.",
+      "exercicesChapitre": "Analyse de documents et de schémas ; ordonnancement des étapes de la réaction inflammatoire et de la phagocytose ; identification des lymphocytes ; apprentissage de l'intégration.",
+      "lessons": [
+        {
+          "idLesson": "svt.reponse-immunitaire.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La réponse immunitaire non spécifique : la peau, les muqueuses et leurs mécanismes de fonctionnement",
+          "objectifsLesson": [
+            "Identifier les barrières naturelles",
+            "Décrire leurs mécanismes de défense",
+            "Expliquer l'importance de leur intégrité"
+          ]
+        },
+        {
+          "idLesson": "svt.reponse-immunitaire.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La réponse immunitaire non spécifique : la réaction inflammatoire et la phagocytose",
+          "objectifsLesson": [
+            "Citer les signes de l'inflammation",
+            "Décrire les étapes de la phagocytose",
+            "Schématiser la phagocytose"
+          ]
+        },
+        {
+          "idLesson": "svt.reponse-immunitaire.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La réponse immunitaire spécifique : les différents types de lymphocytes",
+          "objectifsLesson": [
+            "Distinguer les lymphocytes B et T",
+            "Donner le rôle des anticorps et des cellules tueuses",
+            "Expliquer la mémoire immunitaire"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.vih-sida",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Perturbations du système immunitaire : le VIH/Sida",
+      "competenceChapitre": "Expliquer l'action du VIH sur le système immunitaire et adopter des comportements de prévention.",
+      "exercicesChapitre": "Analyse du cycle de multiplication du VIH et de courbes d'évolution ; études de cas sur la prévention et le traitement ; apprentissage de l'intégration.",
+      "lessons": [
+        {
+          "idLesson": "svt.vih-sida.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La multiplication du VIH dans l'organisme : les étapes du mécanisme d'action",
+          "objectifsLesson": [
+            "Décrire la structure du VIH",
+            "Ordonner les étapes de sa multiplication",
+            "Expliquer la destruction des lymphocytes T4"
+          ]
+        },
+        {
+          "idLesson": "svt.vih-sida.l002",
+          "ordreLesson": 2,
+          "titreLesson": "VIH/Sida : phases de la maladie, prévention et traitement par les ARV",
+          "objectifsLesson": [
+            "Décrire les phases de la maladie",
+            "Citer les moyens de prévention",
+            "Expliquer l'action des antirétroviraux"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.aide-au-systeme-immunitaire",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Aide au système immunitaire",
+      "competenceChapitre": "Expliquer les principes des moyens d'aide au système immunitaire.",
+      "exercicesChapitre": "Comparaison de l'antibiothérapie, de la sérothérapie, de la vaccinothérapie et de la séro-vaccinothérapie ; choix d'un traitement dans une situation ; apprentissage de l'intégration.",
+      "lessons": [
+        {
+          "idLesson": "svt.aide-au-systeme-immunitaire.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Antibiothérapie et sérothérapie : principes et définitions",
+          "objectifsLesson": [
+            "Définir antibiothérapie et sérothérapie",
+            "Expliquer leurs principes",
+            "Préciser les précautions liées à l'usage des antibiotiques"
+          ]
+        },
+        {
+          "idLesson": "svt.aide-au-systeme-immunitaire.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Vaccinothérapie et séro-vaccinothérapie : principes et définitions",
+          "objectifsLesson": [
+            "Définir vaccination et séro-vaccination",
+            "Comparer vaccin et sérum",
+            "Justifier l'importance du calendrier vaccinal"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.circulation-sanguine",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Circulation sanguine",
+      "competenceChapitre": "Décrire l'appareil circulatoire et appliquer les mesures d'hygiène et de premiers secours.",
+      "exercicesChapitre": "Annotation de schémas ; dissection d'un cœur ; analyse de situations d'accidents circulatoires ; pratique des premiers secours.",
+      "lessons": [
+        {
+          "idLesson": "svt.circulation-sanguine.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Siège de la circulation sanguine : les vaisseaux sanguins",
+          "objectifsLesson": [
+            "Distinguer artères, veines et capillaires",
+            "Décrire leur structure",
+            "Préciser leur rôle"
+          ]
+        },
+        {
+          "idLesson": "svt.circulation-sanguine.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Siège de la circulation sanguine : le cœur",
+          "objectifsLesson": [
+            "Décrire l'anatomie du cœur",
+            "Expliquer le trajet du sang",
+            "Schématiser la double circulation"
+          ]
+        },
+        {
+          "idLesson": "svt.circulation-sanguine.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Dissection d'un cœur de mammifère (TP 7)",
+          "objectifsLesson": [
+            "Réaliser la dissection",
+            "Identifier les cavités, les valvules et les vaisseaux",
+            "Légender un schéma du cœur"
+          ]
+        },
+        {
+          "idLesson": "svt.circulation-sanguine.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Hygiène de la circulation : les accidents de la circulation du sang (hémorragies et moyens de lutte)",
+          "objectifsLesson": [
+            "Distinguer les types d'hémorragies",
+            "Décrire les gestes à effectuer",
+            "Citer les moyens de prévention"
+          ]
+        },
+        {
+          "idLesson": "svt.circulation-sanguine.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Hygiène de la circulation : les accidents de l'appareil circulatoire et moyens de lutte (maladies cardiovasculaires et AVC)",
+          "objectifsLesson": [
+            "Citer les principales maladies cardiovasculaires",
+            "Identifier les causes et les signes d'un AVC",
+            "Citer les facteurs de risque"
+          ]
+        },
+        {
+          "idLesson": "svt.circulation-sanguine.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Hygiène de la circulation : les accidents de l'appareil circulatoire et moyens de lutte (maladies cardiovasculaires et AVC) (fin)",
+          "objectifsLesson": [
+            "Proposer des moyens de lutte",
+            "Adopter une hygiène de vie favorable au cœur",
+            "Reconnaître l'urgence d'une prise en charge"
+          ]
+        },
+        {
+          "idLesson": "svt.circulation-sanguine.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Pratique des premiers secours en cas d'AVC et d'hémorragie (TP 8)",
+          "objectifsLesson": [
+            "Reconnaître les signes d'alerte",
+            "Arrêter une hémorragie",
+            "Alerter les secours et protéger la victime"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.oeil-et-vision",
+      "ordreChapitre": 10,
+      "trimestreChapitre": 2,
+      "titreChapitre": "L'œil et la vision",
+      "competenceChapitre": "Relier l'anatomie de l'œil aux anomalies de la vision et adopter une hygiène visuelle.",
+      "exercicesChapitre": "Annotation du schéma de l'œil ; interprétation des anomalies et de leur correction ; analyse de comportements à risque ; apprentissage de l'intégration.",
+      "lessons": [
+        {
+          "idLesson": "svt.oeil-et-vision.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Anatomie de l'œil, anomalies et maladies de la vision",
+          "objectifsLesson": [
+            "Annoter un schéma de l'œil",
+            "Expliquer la myopie, l'hypermétropie et la presbytie",
+            "Décrire le glaucome et la cataracte"
+          ]
+        },
+        {
+          "idLesson": "svt.oeil-et-vision.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Hygiène de la vision",
+          "objectifsLesson": [
+            "Citer les comportements nuisibles à la vue",
+            "Proposer des mesures de protection",
+            "Justifier les contrôles réguliers de la vue"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.endemies-et-epidemies",
+      "ordreChapitre": 11,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Quelques exemples d'endémies et d'épidémies",
+      "competenceChapitre": "Expliquer les causes de quelques endémies et épidémies et participer à la lutte contre elles.",
+      "exercicesChapitre": "Analyse de documents sur le paludisme, Ebola, la Covid-19 et le choléra ; propositions de mesures de lutte ; utilisation de moustiquaires ; apprentissage de l'intégration.",
+      "lessons": [
+        {
+          "idLesson": "svt.endemies-et-epidemies.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Un exemple d'endémie : le paludisme",
+          "objectifsLesson": [
+            "Définir endémie",
+            "Donner les causes et les manifestations du paludisme",
+            "Citer les moyens de lutte"
+          ]
+        },
+        {
+          "idLesson": "svt.endemies-et-epidemies.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Utilisation de moustiquaires imprégnées (TP 9)",
+          "objectifsLesson": [
+            "Installer correctement une moustiquaire imprégnée",
+            "L'entretenir",
+            "Justifier son utilité"
+          ]
+        },
+        {
+          "idLesson": "svt.endemies-et-epidemies.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Quelques exemples d'épidémies : Ebola, Covid-19 et choléra",
+          "objectifsLesson": [
+            "Définir épidémie",
+            "Donner les causes de ces maladies",
+            "Proposer des moyens de lutte"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.seismes",
+      "ordreChapitre": 12,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Séismes",
+      "competenceChapitre": "Expliquer l'origine et la répartition des séismes et adopter des mesures de protection.",
+      "exercicesChapitre": "Exploitation de cartes et de sismogrammes ; comparaison des échelles d'intensité ; analyse de situations de risque.",
+      "lessons": [
+        {
+          "idLesson": "svt.seismes.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Manifestations, origine des séismes et évaluation de leur intensité",
+          "objectifsLesson": [
+            "Décrire les manifestations d'un séisme",
+            "Expliquer son origine",
+            "Citer les méthodes d'évaluation de l'intensité"
+          ]
+        },
+        {
+          "idLesson": "svt.seismes.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Localisation des séismes à l'échelle mondiale et prévision",
+          "objectifsLesson": [
+            "Localiser les zones sismiques sur une carte",
+            "Relier leur répartition aux limites de plaques",
+            "Citer des méthodes de prévision et de prévention"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.mouvements-de-terrain",
+      "ordreChapitre": 13,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Accidents en zones montagneuses ou liés aux mouvements de terrain",
+      "competenceChapitre": "Identifier les causes des mouvements de terrain et proposer des mesures de prévention et de protection.",
+      "exercicesChapitre": "Analyse de photographies et de coupes géologiques ; identification des déformations ; propositions de techniques de protection ; apprentissage de l'intégration.",
+      "lessons": [
+        {
+          "idLesson": "svt.mouvements-de-terrain.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les causes des risques liés aux mouvements de terrain : les déformations souples et cassantes",
+          "objectifsLesson": [
+            "Distinguer plis et failles",
+            "Relier ces déformations aux contraintes",
+            "Évaluer les risques associés"
+          ]
+        },
+        {
+          "idLesson": "svt.mouvements-de-terrain.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les causes des risques liés aux mouvements de terrain : l'action mécanique et chimique de l'eau et l'action de l'homme",
+          "objectifsLesson": [
+            "Expliquer l'action mécanique et chimique de l'eau",
+            "Identifier les actions humaines aggravantes",
+            "Analyser un cas d'éboulement ou de glissement"
+          ]
+        },
+        {
+          "idLesson": "svt.mouvements-de-terrain.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Techniques de prévention et de protection contre les accidents liés aux mouvements de terrain",
+          "objectifsLesson": [
+            "Citer des techniques de prévention",
+            "Citer des techniques de protection",
+            "Proposer des solutions adaptées à un site"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.ecosystemes-foret-et-savane",
+      "ordreChapitre": 14,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Étude des écosystèmes : la forêt et la savane",
+      "competenceChapitre": "Décrire la biodiversité de la forêt et de la savane et agir pour sa conservation.",
+      "exercicesChapitre": "Étude de chaînes alimentaires ; analyse des activités destructrices ; propositions de restauration ; pratique du reboisement ; apprentissage de l'intégration.",
+      "lessons": [
+        {
+          "idLesson": "svt.ecosystemes-foret-et-savane.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Biodiversité dans les écosystèmes et interdépendance",
+          "objectifsLesson": [
+            "Définir écosystème et biodiversité",
+            "Comparer la forêt et la savane",
+            "Construire des chaînes et des réseaux alimentaires"
+          ]
+        },
+        {
+          "idLesson": "svt.ecosystemes-foret-et-savane.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Activités humaines détruisant les écosystèmes",
+          "objectifsLesson": [
+            "Identifier les feux de brousse, la déforestation et le braconnage",
+            "Expliquer leurs conséquences",
+            "Proposer des comportements responsables"
+          ]
+        },
+        {
+          "idLesson": "svt.ecosystemes-foret-et-savane.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Restauration et conservation de la biodiversité d'un écosystème",
+          "objectifsLesson": [
+            "Citer des mesures de restauration",
+            "Donner le rôle des aires protégées",
+            "Proposer un projet de conservation"
+          ]
+        },
+        {
+          "idLesson": "svt.ecosystemes-foret-et-savane.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Pratique du reboisement (TP 10)",
+          "objectifsLesson": [
+            "Choisir les plants adaptés",
+            "Planter et entretenir un arbre",
+            "Justifier l'intérêt du reboisement"
+          ]
+        }
+      ]
+    }
+  ]
+}

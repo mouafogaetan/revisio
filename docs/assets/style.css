@@ -1,0 +1,31 @@
+:root{--bg:#fff;--fg:#1e1b4b;--mut:#5b5a7a;--pri:#4f46e5;--pri2:#4338ca;--soft:#eef2ff;--line:#e0e3f5;--card:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1020;--fg:#eceafe;--mut:#a5a6c8;--soft:#1a1b36;--line:#2b2d52;--card:#16172e}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+a{color:var(--pri)}h1{font-size:clamp(1.7rem,4.5vw,2.6rem);line-height:1.2;margin:.6em 0 .4em}h2{font-size:1.5rem;margin:2em 0 .6em}h3{margin:.2em 0 .4em}
+.top{position:sticky;top:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;flex-wrap:wrap}
+.brand{display:flex;gap:8px;align-items:center;font-weight:800;font-size:1.2rem;color:var(--fg);text-decoration:none}
+.menu{display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:.95rem}.menu a{text-decoration:none;color:var(--fg)}.menu a:hover{color:var(--pri)}
+.btn{display:inline-block;background:var(--pri);color:#fff!important;padding:12px 20px;border-radius:12px;font-weight:700;text-decoration:none;margin:4px 6px 4px 0}
+.btn:hover{background:var(--pri2)}.btn.small{padding:7px 14px;margin:0}.btn.ghost{background:transparent;color:var(--pri)!important;border:2px solid var(--pri)}
+.hero{display:grid;grid-template-columns:1.3fr .7fr;gap:32px;align-items:center;padding:32px 0}
+.kicker{color:var(--pri);font-weight:700;text-transform:uppercase;font-size:.8rem;letter-spacing:.06em;margin:0}.lead{font-size:1.15rem;color:var(--mut)}
+.stats{display:flex;gap:22px;list-style:none;padding:0;flex-wrap:wrap;color:var(--mut)}.stats b{display:block;font-size:1.7rem;color:var(--fg)}
+.phone{justify-self:center;width:230px;border:8px solid #1e1b4b;border-radius:34px;background:var(--soft);padding:16px;box-shadow:0 20px 50px #4f46e533}
+.screen{display:flex;flex-direction:column;gap:9px;font-size:.9rem}.task{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px}.task.done{border-color:var(--pri)}
+.chip{display:inline-block;background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:.85rem;text-decoration:none;margin:3px 2px;color:var(--fg)}
+.chip.big{font-size:1rem;padding:8px 16px}.chip:hover{border-color:var(--pri)}
+.grid3{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}.card p{margin:0;color:var(--mut)}
+a.card.link{text-decoration:none;color:var(--fg);display:block}a.card.link:hover{border-color:var(--pri);transform:translateY(-2px)}.card span{color:var(--pri);font-weight:600;font-size:.9rem;display:block;margin-top:8px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+details{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:8px 0;background:var(--card)}summary{cursor:pointer;font-weight:600}
+.cta{margin:48px 0;background:linear-gradient(135deg,#4f46e5,#3730a3);color:#fff;border-radius:20px;padding:28px;text-align:center}.cta h2{margin-top:0}.cta .btn{background:#fff;color:#3730a3!important}.cta .btn.ghost{background:transparent;color:#fff!important;border-color:#fff}
+.bc{font-size:.85rem;color:var(--mut);margin-top:16px}.bc a{text-decoration:none}
+.toc{background:var(--soft);border-radius:14px;padding:12px 20px;margin:16px 0}.toc ol{columns:2;margin:6px 0}
+.chap{border-top:1px solid var(--line);padding-top:6px}.meta{color:var(--mut);margin:0}.lessons>li{margin:8px 0}.lessons ul{color:var(--mut);margin:2px 0 6px}
+.cols{columns:2}.steps li{margin:8px 0}.note{background:var(--soft);border-left:4px solid var(--pri);padding:10px 14px;border-radius:8px;color:var(--mut)}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:32px 0;font-size:.9rem;color:var(--mut)}.fcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px}.fcols a{display:block;color:var(--mut);text-decoration:none;padding:2px 0}.fcols strong{color:var(--fg)}.copy{margin-top:20px}
+@media(max-width:760px){.hero,.two{grid-template-columns:1fr}.phone{display:none}.toc ol,.cols{columns:1}.menu{font-size:.85rem;gap:10px}}

@@ -1,0 +1,577 @@
+{
+	"idClasse": "1re-c",
+	"labelClasse": "Première C",
+	"idMatiere": "info",
+	"labelMatiere": "Informatique",
+	"iconMatiere": "computer",
+	"chapitres": [
+		{
+			"idChapitre": "info.intelligence-artificielle-appliquee-et-enjeux-professionnels",
+			"ordreChapitre": 1,
+			"trimestreChapitre": 1,
+			"titreChapitre": "Intelligence Artificielle appliquée et enjeux professionnels",
+			"competenceChapitre": "L'élève doit être capable, face à une situation professionnelle ou scolaire faisant appel au numérique, de mobiliser l'IA à bon escient tout en respectant le cadre légal et éthique de son usage.",
+			"exercicesChapitre": "Exercices de définition et d'identification des applications de l'IA dans les métiers ; réalisation d'un projet scolaire assisté par IA ; analyse de cas sur le cadre juridique et la protection des données ; étude de cas sur les biais algorithmiques et l'équité ; exercices de réflexion sur les limites éthiques de l'IA.",
+			"lessons": [
+				{
+					"idLesson": "info.intelligence-artificielle-appliquee-et-enjeux-professionnels.l001",
+					"ordreLesson": 1,
+					"titreLesson": "L'IA dans les métiers et les filières professionnelles",
+					"objectifsLesson": [
+						"Définir l'automatisation et présenter des exemples d'automatisation par IA dans différents secteurs",
+						"Présenter l'impact de l'IA sur les compétences recherchées",
+						"Présenter un lien entre l'IA et la filière ou série de l'élève"
+					]
+				},
+				{
+					"idLesson": "info.intelligence-artificielle-appliquee-et-enjeux-professionnels.l002",
+					"ordreLesson": 2,
+					"titreLesson": "Réalisation d'un projet scolaire assisté par l'IA",
+					"objectifsLesson": [
+						"Utiliser l'IA pour rechercher les idées et les structurer",
+						"Utiliser la rédaction assistée et la reformulation et connaître les limites à respecter (travail personnel, plagiat)"
+					]
+				},
+				{
+					"idLesson": "info.intelligence-artificielle-appliquee-et-enjeux-professionnels.l003",
+					"ordreLesson": 3,
+					"titreLesson": "Cadre juridique et protection des données face à l'IA",
+					"objectifsLesson": [
+						"Présenter les principes de protection des données (consentement, minimisation) ainsi que les droits de la personne concernée"
+					]
+				},
+				{
+					"idLesson": "info.intelligence-artificielle-appliquee-et-enjeux-professionnels.l004",
+					"ordreLesson": 4,
+					"titreLesson": "Biais algorithmiques et équité de l'IA",
+					"objectifsLesson": [
+						"Définir le biais algorithmique et présenter l'origine des biais dans les données d'entraînement",
+						"Présenter les conséquences sur les décisions automatisées",
+						"Lister les pistes pour un usage plus équitable de l'IA"
+					]
+				}
+			]
+		},
+		{
+			"idChapitre": "info.utilisation-des-structures-iteratives",
+			"ordreChapitre": 2,
+			"trimestreChapitre": 1,
+			"titreChapitre": "Utilisation des structures itératives",
+			"competenceChapitre": "L'élève doit être capable d'écrire des algorithmes simples, d'utiliser les structures itératives, de manipuler les structures de données et d'exécuter un algorithme utilisant les tableaux.",
+			"exercicesChapitre": "Exercices d'écriture d'algorithmes simples ; mise en œuvre des boucles POUR, TANT QUE et RÉPÉTER JUSQU'À ; déclaration et manipulation de tableaux ; opérations sur les tableaux (saisie, affichage, recherche, tri) ; exécution d'algorithmes utilisant les tableaux.",
+			"lessons": [
+				{
+					"idLesson": "info.utilisation-des-structures-iteratives.l001",
+					"ordreLesson": 5,
+					"titreLesson": "Écriture des algorithmes simples",
+					"objectifsLesson": [
+						"Maîtriser la syntaxe de base d'un algorithme",
+						"Déclarer des variables et des constantes",
+						"Écrire des instructions d'entrée/sortie et d'affectation",
+						"Structurer un algorithme simple"
+					]
+				},
+				{
+					"idLesson": "info.utilisation-des-structures-iteratives.l002",
+					"ordreLesson": 6,
+					"titreLesson": "Structures itératives",
+					"objectifsLesson": [
+						"Définir une structure itérative (permet de répéter une séquence d'instructions)",
+						"Utiliser la boucle POUR (FOR) lorsque le nombre d'itérations est connu",
+						"Utiliser la boucle TANT QUE (WHILE) lorsque le nombre d'itérations dépend d'une condition",
+						"Utiliser la boucle RÉPÉTER JUSQU'À (DO...WHILE) qui s'exécute au moins une fois"
+					]
+				},
+				{
+					"idLesson": "info.utilisation-des-structures-iteratives.l003",
+					"ordreLesson": 7,
+					"titreLesson": "Structures de données",
+					"objectifsLesson": [
+						"Définir une structure de données (organisation logique des données en mémoire)",
+						"Distinguer les variables simples (entier, réel, caractère, booléen), les tableaux, les listes, les piles et les files",
+						"Choisir la structure de données adaptée à un problème donné"
+					]
+				},
+				{
+					"idLesson": "info.utilisation-des-structures-iteratives.l004",
+					"ordreLesson": 8,
+					"titreLesson": "Opérations sur les tableaux",
+					"objectifsLesson": [
+						"Définir un tableau (structure permettant de stocker plusieurs valeurs de même type accessibles par un indice)",
+						"Déclarer un tableau en algorithmique et en langage C",
+						"Manipuler les éléments d'un tableau par indice (accès, modification)",
+						"Effectuer des opérations de saisie, d'affichage, de recherche et de tri sur un tableau"
+					]
+				},
+				{
+					"idLesson": "info.utilisation-des-structures-iteratives.l005",
+					"ordreLesson": 9,
+					"titreLesson": "Exécution d'un algorithme utilisant les tableaux",
+					"objectifsLesson": [
+						"Tracer l'exécution d'un algorithme utilisant des tableaux",
+						"Identifier les erreurs d'indice et de débordement",
+						"Interpréter les résultats d'un algorithme sur les tableaux",
+						"Optimiser un algorithme utilisant les tableaux"
+					]
+				}
+			]
+		},
+		{
+			"idChapitre": "info.utilisation-des-fonctions-et-des-procedures",
+			"ordreChapitre": 3,
+			"trimestreChapitre": 1,
+			"titreChapitre": "Utilisation des fonctions et des procédures",
+			"competenceChapitre": "L'élève doit être capable de définir et d'utiliser des fonctions et des procédures, de maîtriser les modes de passage des paramètres et d'exécuter un algorithme intégrant ces sous-programmes.",
+			"exercicesChapitre": "Exercices de définition de fonctions et de procédures ; distinction entre variable locale et globale ; modes de passage des paramètres (par valeur, par référence) ; exécution d'algorithmes intégrant des fonctions et des procédures ; traduction en langage C.",
+			"lessons": [
+				{
+					"idLesson": "info.utilisation-des-fonctions-et-des-procedures.l001",
+					"ordreLesson": 10,
+					"titreLesson": "Fonctions et procédures",
+					"objectifsLesson": [
+						"Définir une fonction (sous-programme qui retourne une valeur)",
+						"Définir une procédure (sous-programme qui ne retourne pas de valeur)",
+						"Distinguer variable locale et variable globale",
+						"Identifier une fonction dans un algorithme (fonctions prédéfinies et définies par l'utilisateur)",
+						"Maîtriser la syntaxe en C : type_retour nom_fonction(paramètres) { instructions; return valeur; }"
+					]
+				},
+				{
+					"idLesson": "info.utilisation-des-fonctions-et-des-procedures.l002",
+					"ordreLesson": 11,
+					"titreLesson": "Modes de passage des paramètres d'un sous algorithme",
+					"objectifsLesson": [
+						"Distinguer le passage par valeur et le passage par référence",
+						"Comprendre l'effet du passage par valeur sur les variables",
+						"Comprendre l'effet du passage par référence sur les variables",
+						"Choisir le mode de passage adapté à un sous-programme"
+					]
+				},
+				{
+					"idLesson": "info.utilisation-des-fonctions-et-des-procedures.l003",
+					"ordreLesson": 12,
+					"titreLesson": "Exécution d'un algorithme intégrant les fonctions et les procédures",
+					"objectifsLesson": [
+						"Tracer l'exécution d'un algorithme avec appels de fonctions et de procédures",
+						"Identifier la portée des variables lors des appels",
+						"Interpréter les résultats retournés par les fonctions",
+						"Détecter les erreurs liées aux appels de sous-programmes"
+					]
+				}
+			]
+		},
+		{
+			"idChapitre": "info.programmation-en-langage-c",
+			"ordreChapitre": 4,
+			"trimestreChapitre": 2,
+			"titreChapitre": "Programmation en langage C",
+			"competenceChapitre": "L'élève doit être capable d'installer un compilateur, de comprendre la notion de bibliothèque et de fonctions d'entrée/sortie, et d'utiliser les structures itératives en langage C.",
+			"exercicesChapitre": "Installation d'un compilateur C ; exercices sur l'inclusion des bibliothèques (stdio.h) et l'utilisation de printf() et scanf() ; traduction des structures itératives (for, while, do...while) en langage C ; exercices de compilation et d'exécution de programmes C.",
+			"lessons": [
+				{
+					"idLesson": "info.programmation-en-langage-c.l001",
+					"ordreLesson": 13,
+					"titreLesson": "Installation d'un compilateur",
+					"objectifsLesson": [
+						"Définir un compilateur",
+						"Installer un compilateur C (ex. Code::Blocks, Dev-C++)",
+						"Configurer l'environnement de développement",
+						"Compiler et exécuter un premier programme C"
+					]
+				},
+				{
+					"idLesson": "info.programmation-en-langage-c.l002",
+					"ordreLesson": 14,
+					"titreLesson": "Notion de bibliothèque et de fonctions d'entrée/sortie",
+					"objectifsLesson": [
+						"Définir une bibliothèque en langage C",
+						"Comprendre le rôle de #include <stdio.h>",
+						"Utiliser printf() pour l'affichage",
+						"Utiliser scanf() pour la saisie de données"
+					]
+				},
+				{
+					"idLesson": "info.programmation-en-langage-c.l003",
+					"ordreLesson": 15,
+					"titreLesson": "Structures itératives en langage C",
+					"objectifsLesson": [
+						"Traduire la boucle POUR en langage C : for (i = 1; i <= N; i++)",
+						"Traduire la boucle TANT QUE en langage C : while (condition)",
+						"Traduire la boucle RÉPÉTER JUSQU'À en langage C : do { } while (condition);",
+						"Utiliser l'opérateur d'incrémentation ++"
+					]
+				}
+			]
+		},
+		{
+			"idChapitre": "info.programmation-en-html",
+			"ordreChapitre": 5,
+			"trimestreChapitre": 2,
+			"titreChapitre": "Programmation en HTML",
+			"competenceChapitre": "L'élève doit être capable d'insérer des tableaux et des fichiers multimédias dans une page web, de créer des formulaires, de mettre en forme une page web avec le CSS et d'organiser les dossiers d'un site web.",
+			"exercicesChapitre": "Exercices de création de tableaux HTML avec les balises <table>, <tr>, <td> et l'attribut colspan ; insertion d'images, de sons et de vidéos ; création de formulaires avec <form>, <input>, <button> ; mise en forme avec le CSS ; organisation de l'arborescence des dossiers d'un site web.",
+			"lessons": [
+				{
+					"idLesson": "info.programmation-en-html.l001",
+					"ordreLesson": 16,
+					"titreLesson": "Insertion des tableaux et des fichiers multimédias dans une page web",
+					"objectifsLesson": [
+						"Définir le HTML (HyperText Markup Language)",
+						"Connaître la structure de base d'une page HTML",
+						"Créer un tableau avec les balises <table>, <tr>, <td>",
+						"Utiliser l'attribut colspan pour fusionner des colonnes",
+						"Insérer des images avec <img src='...' alt='...'/>",
+						"Insérer des fichiers multimédias (audio, vidéo)"
+					]
+				},
+				{
+					"idLesson": "info.programmation-en-html.l002",
+					"ordreLesson": 17,
+					"titreLesson": "Création des formulaires",
+					"objectifsLesson": [
+						"Créer un formulaire avec la balise <form>",
+						"Utiliser les champs de saisie <input> (text, password, email, etc.)",
+						"Insérer un bouton avec <button>",
+						"Comprendre l'attribut action et la méthode d'envoi (GET/POST)"
+					]
+				},
+				{
+					"idLesson": "info.programmation-en-html.l003",
+					"ordreLesson": 18,
+					"titreLesson": "Mise en forme d'une page web avec le CSS",
+					"objectifsLesson": [
+						"Définir le CSS (Cascading Style Sheets)",
+						"Appliquer des styles en ligne, interne et externe",
+						"Utiliser les sélecteurs CSS (balise, classe, id)",
+						"Maîtriser les propriétés de base (couleur, police, marges, bordures)"
+					]
+				},
+				{
+					"idLesson": "info.programmation-en-html.l004",
+					"ordreLesson": 19,
+					"titreLesson": "Organisation des dossiers d'un site web",
+					"objectifsLesson": [
+						"Créer une arborescence de dossiers pour un site web",
+						"Organiser les fichiers HTML, CSS, images et scripts",
+						"Utiliser des chemins relatifs et absolus",
+						"Nommer les fichiers de manière cohérente"
+					]
+				}
+			]
+		},
+		{
+			"idChapitre": "info.programmation-en-javascript",
+			"ordreChapitre": 6,
+			"trimestreChapitre": 2,
+			"titreChapitre": "Programmation en JavaScript",
+			"competenceChapitre": "L'élève doit être capable d'intégrer JavaScript dans une page HTML, de déclarer des variables, d'utiliser les instructions d'entrée/sortie, les opérations de base, les fonctions, les événements et de traduire des algorithmes en JavaScript.",
+			"exercicesChapitre": "Exercices d'intégration de JavaScript dans une page HTML avec la balise <SCRIPT> ; déclaration de variables ; utilisation de prompt(), parseFloat(), parseInt(), document.write() ; opérations arithmétiques et logiques ; traduction d'algorithmes en JavaScript ; définition et appel de fonctions ; gestion des événements (onClick, onLoad, onMouseOver, onChange) ; programmation d'un convertisseur.",
+			"lessons": [
+				{
+					"idLesson": "info.programmation-en-javascript.l001",
+					"ordreLesson": 20,
+					"titreLesson": "Introduction au JavaScript",
+					"objectifsLesson": [
+						"Définir JavaScript (langage de programmation côté client pour rendre les pages web interactives)",
+						"Intégrer JavaScript dans une page HTML avec la balise <SCRIPT language='Javascript'> // code </SCRIPT>",
+						"Comprendre le rôle de la balise <SCRIPT>"
+					]
+				},
+				{
+					"idLesson": "info.programmation-en-javascript.l002",
+					"ordreLesson": 21,
+					"titreLesson": "Variables et Instructions d'entrée/sortie en JavaScript",
+					"objectifsLesson": [
+						"Déclarer des variables en JavaScript",
+						"Utiliser parseFloat() pour convertir une chaîne en nombre décimal",
+						"Utiliser parseInt() pour convertir une chaîne en nombre entier",
+						"Utiliser prompt() pour saisir une valeur",
+						"Utiliser document.write() pour écrire dans la page web"
+					]
+				},
+				{
+					"idLesson": "info.programmation-en-javascript.l003",
+					"ordreLesson": 22,
+					"titreLesson": "Opérations de base en JavaScript",
+					"objectifsLesson": [
+						"Effectuer des opérations arithmétiques (addition, soustraction, multiplication, division, modulo)",
+						"Utiliser les opérateurs de comparaison et logiques",
+						"Maîtriser les structures conditionnelles en JavaScript",
+						"Maîtriser les structures itératives en JavaScript"
+					]
+				},
+				{
+					"idLesson": "info.programmation-en-javascript.l004",
+					"ordreLesson": 23,
+					"titreLesson": "Traduction des algorithmes en JavaScript",
+					"objectifsLesson": [
+						"Traduire un algorithme simple en JavaScript",
+						"Traduire les structures conditionnelles et itératives en JavaScript",
+						"Traduire la manipulation des tableaux en JavaScript",
+						"Tester et déboguer le code JavaScript"
+					]
+				},
+				{
+					"idLesson": "info.programmation-en-javascript.l005",
+					"ordreLesson": 24,
+					"titreLesson": "Fonctions et évènements en JS",
+					"objectifsLesson": [
+						"Définir une fonction en JavaScript : function nomFonction() { // instructions }",
+						"Définir un événement (action de l'utilisateur détectée par le navigateur)",
+						"Utiliser les événements courants : onClick, onLoad, onMouseOver, onChange",
+						"Associer une fonction à un événement : <button onClick='surfaceRect();'>Calculer</button>"
+					]
+				},
+				{
+					"idLesson": "info.programmation-en-javascript.l006",
+					"ordreLesson": 25,
+					"titreLesson": "Programmation d'un convertisseur",
+					"objectifsLesson": [
+						"Concevoir l'interface d'un convertisseur en HTML",
+						"Écrire les fonctions JavaScript de conversion",
+						"Gérer les événements de saisie et de clic",
+						"Afficher les résultats dynamiquement"
+					]
+				}
+			]
+		},
+		{
+			"idChapitre": "info.installation-dun-systeme-dexploitation",
+			"ordreChapitre": 7,
+			"trimestreChapitre": 2,
+			"titreChapitre": "Installation d'un système d'exploitation",
+			"competenceChapitre": "L'élève doit être capable d'identifier les besoins matériels pour l'installation d'un SE, d'installer un système d'exploitation et de le configurer.",
+			"exercicesChapitre": "Exercices sur les prérequis matériels (processeur, RAM, disque dur) ; étapes d'installation d'un SE ; configuration post-installation (pilotes, comptes utilisateurs, paramètres système) ; création de points de restauration ; exercices pratiques d'installation en environnement virtuel.",
+			"lessons": [
+				{
+					"idLesson": "info.installation-dun-systeme-dexploitation.l001",
+					"ordreLesson": 26,
+					"titreLesson": "Besoins matériels pour l'installation d'un SE",
+					"objectifsLesson": [
+						"Définir un système d'exploitation (SE)",
+						"Connaître les types de systèmes d'exploitation (Windows, Linux, macOS)",
+						"Identifier les prérequis matériels (processeur, RAM, espace disque)",
+						"Comprendre la notion de partition (primaire, secondaire, logique)"
+					]
+				},
+				{
+					"idLesson": "info.installation-dun-systeme-dexploitation.l002",
+					"ordreLesson": 27,
+					"titreLesson": "Installation d'un SE",
+					"objectifsLesson": [
+						"Décrire les étapes d'installation d'un SE",
+						"Préparer le support d'installation (clé USB bootable, DVD)",
+						"Configurer le BIOS/UEFI pour démarrer sur le support",
+						"Suivre l'assistant d'installation"
+					]
+				},
+				{
+					"idLesson": "info.installation-dun-systeme-dexploitation.l003",
+					"ordreLesson": 28,
+					"titreLesson": "Configuration d'un SE",
+					"objectifsLesson": [
+						"Installer les pilotes (drivers) des périphériques",
+						"Configurer les paramètres système",
+						"Créer des comptes utilisateurs",
+						"Installer les logiciels nécessaires",
+						"Créer un point de restauration et restaurer le système"
+					]
+				}
+			]
+		},
+		{
+			"idChapitre": "info.utilisation-de-linvite-de-commandes",
+			"ordreChapitre": 8,
+			"trimestreChapitre": 3,
+			"titreChapitre": "Utilisation de l'invite de commandes",
+			"competenceChapitre": "L'élève doit être capable d'utiliser l'invite de commandes et d'exécuter les commandes DOS de base.",
+			"exercicesChapitre": "Exercices de définition de l'invite de commandes ; utilisation des commandes DOS de base (DIR, CD, MD, RD, REN, DEL, COPY, TYPE) ; exercices pratiques de navigation dans l'arborescence et de manipulation de fichiers et répertoires.",
+			"lessons": [
+				{
+					"idLesson": "info.utilisation-de-linvite-de-commandes.l001",
+					"ordreLesson": 29,
+					"titreLesson": "Introduction à l'invite de commandes",
+					"objectifsLesson": [
+						"Définir l'invite de commandes (interface textuelle pour interagir avec le système)",
+						"Connaître les commandes DOS de base",
+						"Comprendre la syntaxe des commandes"
+					]
+				},
+				{
+					"idLesson": "info.utilisation-de-linvite-de-commandes.l002",
+					"ordreLesson": 30,
+					"titreLesson": "Utilisation de l'invite de commandes",
+					"objectifsLesson": [
+						"Utiliser DIR pour afficher les fichiers et sous-répertoires",
+						"Utiliser CD pour changer de répertoire",
+						"Utiliser MD/MKDIR pour créer un répertoire",
+						"Utiliser RD/RMDIR pour supprimer un répertoire",
+						"Utiliser REN pour renommer un fichier ou répertoire",
+						"Utiliser DEL pour supprimer des fichiers",
+						"Utiliser COPY pour copier des fichiers",
+						"Utiliser TYPE pour afficher le contenu d'un fichier"
+					]
+				}
+			]
+		},
+		{
+			"idChapitre": "info.application-des-concepts-fondamentaux-de-la-securite-informatique",
+			"ordreChapitre": 9,
+			"trimestreChapitre": 3,
+			"titreChapitre": "Application des concepts fondamentaux de la sécurité informatique",
+			"competenceChapitre": "L'élève doit être capable d'appliquer les concepts fondamentaux de la sécurité informatique, de comprendre la cybercriminalité et la cybersécurité, et de mettre en œuvre des techniques de protection des données.",
+			"exercicesChapitre": "Exercices sur les principes fondamentaux (intégrité, confidentialité, disponibilité, authentification) ; étude des menaces (DoS, malwares, phishing, ransomware) ; exercices sur les techniques de protection (chiffrement, pare-feu, antivirus, sauvegarde) ; analyse de cas de cybercriminalité ; exercices pratiques de sécurisation.",
+			"lessons": [
+				{
+					"idLesson": "info.application-des-concepts-fondamentaux-de-la-securite-informatique.l001",
+					"ordreLesson": 31,
+					"titreLesson": "Concepts fondamentaux de la sécurité Informatique",
+					"objectifsLesson": [
+						"Définir la cybersécurité",
+						"Comprendre les enjeux de la sécurité informatique",
+						"Maîtriser les principes fondamentaux : intégrité, confidentialité, disponibilité, authentification",
+						"Identifier les menaces : déni de service, malwares, hameçonnage, ransomware"
+					]
+				},
+				{
+					"idLesson": "info.application-des-concepts-fondamentaux-de-la-securite-informatique.l002",
+					"ordreLesson": 32,
+					"titreLesson": "Introduction à la cybercriminalité et la cybersécurité",
+					"objectifsLesson": [
+						"Définir la cybercriminalité",
+						"Identifier les types d'attaques informatiques",
+						"Comprendre le rôle de la cybersécurité",
+						"Connaître les aspects juridiques de la cybercriminalité"
+					]
+				},
+				{
+					"idLesson": "info.application-des-concepts-fondamentaux-de-la-securite-informatique.l003",
+					"ordreLesson": 33,
+					"titreLesson": "Techniques de protection des données",
+					"objectifsLesson": [
+						"Utiliser l'authentification et le chiffrement",
+						"Mettre en place un pare-feu et un antivirus",
+						"Effectuer des sauvegardes régulières",
+						"Appliquer les mises à jour de sécurité",
+						"Configurer le contrôle d'accès et les points de restauration"
+					]
+				}
+			]
+		},
+		{
+			"idChapitre": "info.utilisation-des-fichiers-multimedias",
+			"ordreChapitre": 10,
+			"trimestreChapitre": 3,
+			"titreChapitre": "Utilisation des fichiers multimédias",
+			"competenceChapitre": "L'élève doit être capable d'utiliser les fichiers multimédias et de calculer la taille d'une image.",
+			"exercicesChapitre": "Exercices sur les notions d'image numérique (définition, dimensions, résolution, profondeur des couleurs) ; calculs de taille de fichiers multimédias ; conversion d'unités (bits, octets, Ko, Mo) ; exercices pratiques sur des images réelles.",
+			"lessons": [
+				{
+					"idLesson": "info.utilisation-des-fichiers-multimedias.l001",
+					"ordreLesson": 34,
+					"titreLesson": "Notions sur les images numériques",
+					"objectifsLesson": [
+						"Définir les concepts liés aux images numériques",
+						"Maîtriser les caractéristiques d'une image : définition, dimensions, résolution, profondeur des couleurs",
+						"Distinguer les formats d'images (JPEG, PNG, GIF, etc.)"
+					]
+				},
+				{
+					"idLesson": "info.utilisation-des-fichiers-multimedias.l002",
+					"ordreLesson": 35,
+					"titreLesson": "Calcul de la résolution et de la taille des fichiers multimédias",
+					"objectifsLesson": [
+						"Calculer la taille d'une image : Taille (bits) = Définition × Profondeur",
+						"Convertir en octets : Taille (octets) = (Définition × Profondeur) / 8",
+						"Convertir en Ko et Mo : 1 Ko = 1024 octets, 1 Mo = 1024 Ko",
+						"Appliquer à un exemple concret (image 3840×2160 pixels, 24 bits → 23,73 Mo)"
+					]
+				}
+			]
+		},
+		{
+			"idChapitre": "info.description-des-concepts-de-base-des-systemes-dinformation",
+			"ordreChapitre": 11,
+			"trimestreChapitre": 3,
+			"titreChapitre": "Description des concepts de base des systèmes d'information",
+			"competenceChapitre": "L'élève doit être capable de décrire les concepts de base des systèmes d'information, de définir un SI, ses fonctions, ses acteurs et ses intérêts, et de connaître les méthodes d'analyse et de conception.",
+			"exercicesChapitre": "Exercices de définition d'un système d'information et d'un SI automatisé ; identification des fonctions d'un SI (collecte, stockage, traitement, diffusion) ; analyse des intérêts d'un SI ; étude des acteurs (système opérant, système de pilotage, système d'information) ; présentation des méthodes MERISE, UML, classique et agile.",
+			"lessons": [
+				{
+					"idLesson": "info.description-des-concepts-de-base-des-systemes-dinformation.l001",
+					"ordreLesson": 36,
+					"titreLesson": "Notion d'entreprise",
+					"objectifsLesson": [
+						"Définir une entreprise",
+						"Distinguer les types d'entreprises",
+						"Comprendre le rôle de l'information dans l'entreprise",
+						"Identifier les besoins en systèmes d'information"
+					]
+				},
+				{
+					"idLesson": "info.description-des-concepts-de-base-des-systemes-dinformation.l002",
+					"ordreLesson": 37,
+					"titreLesson": "Introduction au SI (1)",
+					"objectifsLesson": [
+						"Définir un système d'information (SI)",
+						"Définir un système d'information automatisé",
+						"Définir une information (donnée interprétée ayant un sens)",
+						"Maîtriser les fonctions d'un SI : collecte, stockage, traitement, diffusion"
+					]
+				},
+				{
+					"idLesson": "info.description-des-concepts-de-base-des-systemes-dinformation.l003",
+					"ordreLesson": 38,
+					"titreLesson": "Introduction au SI (2)",
+					"objectifsLesson": [
+						"Identifier les intérêts d'un SI : amélioration de la qualité de service, augmentation du rendement, rapidité, fiabilité, aide à la décision, réduction des erreurs",
+						"Distinguer les acteurs d'un SI : système opérant, système de pilotage, système d'information",
+						"Comprendre les méthodes d'analyse et de conception : MERISE, UML, classique (cycle de vie en cascade), agile"
+					]
+				}
+			]
+		},
+		{
+			"idChapitre": "info.description-des-concepts-des-bases-de-donnees",
+			"ordreChapitre": 12,
+			"trimestreChapitre": 3,
+			"titreChapitre": "Description des concepts des bases de données",
+			"competenceChapitre": "L'élève doit être capable de décrire les concepts des bases de données, de définir une base de données, un SGBD, une table, ses caractéristiques et ses fonctions.",
+			"exercicesChapitre": "Exercices de définition d'une base de données et d'un SGBD ; étude des caractéristiques d'une table (champ, enregistrement, clé primaire, contraintes d'intégrité) ; opérations sur les tables (sélection, projection, suppression, mise à jour) ; exercices sur les fonctions d'une base de données (interrogation, ajout, modification, suppression, génération d'états).",
+			"lessons": [
+				{
+					"idLesson": "info.description-des-concepts-des-bases-de-donnees.l001",
+					"ordreLesson": 39,
+					"titreLesson": "Notion de base de données",
+					"objectifsLesson": [
+						"Définir une base de données (ensemble structuré de données stockées de façon organisée)",
+						"Définir un système de gestion de base de données (SGBD)",
+						"Distinguer les types de bases de données"
+					]
+				},
+				{
+					"idLesson": "info.description-des-concepts-des-bases-de-donnees.l002",
+					"ordreLesson": 40,
+					"titreLesson": "Notion de table",
+					"objectifsLesson": [
+						"Définir une table (structure de données organisée en lignes et colonnes)",
+						"Maîtriser le vocabulaire : champ (colonne), enregistrement (ligne), clé primaire",
+						"Comprendre les contraintes d'intégrité",
+						"Effectuer les opérations sur les tables : sélection, projection, suppression, mise à jour"
+					]
+				},
+				{
+					"idLesson": "info.description-des-concepts-des-bases-de-donnees.l003",
+					"ordreLesson": 41,
+					"titreLesson": "Notion de SGBD",
+					"objectifsLesson": [
+						"Définir un SGBD et son rôle",
+						"Interroger une base de données",
+						"Ajouter, modifier et supprimer des données",
+						"Générer des états et des rapports"
+					]
+				}
+			]
+		}
+	]
+}

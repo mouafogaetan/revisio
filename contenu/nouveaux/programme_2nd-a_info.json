@@ -1,0 +1,195 @@
+{
+  "idClasse": "2nd-a",
+  "labelClasse": "Seconde A",
+  "idMatiere": "info",
+  "labelMatiere": "Informatique",
+  "iconMatiere": "computer",
+  "chapitres": [
+    {
+      "idChapitre": "info.mise-en-uvre-de-l-ordinateur-et-production-de-documents-2nd-a",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Mise en œuvre de l'ordinateur et production de documents",
+      "competenceChapitre": "L'élève sera capable de gérer le matériel informatique, de configurer un ordinateur, d'entretenir les supports de stockage et de produire des documents (présentation, texte, feuille de calcul).",
+      "exercicesChapitre": "Exercices d'application sur : Gérer le matériel de l'ordinateur : présentation d'un PC ; Gérer le matériel de l'ordinateur : l'unité centrale ; Configurer un ordinateur : les logiciels ; Configurer un ordinateur : notion de fichier….",
+      "lessons": [
+        {
+          "idLesson": "info.mise-en-uvre-de-l-ordinateur-et-production-de-documents-2nd-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Gérer le matériel de l'ordinateur : présentation d'un PC",
+          "objectifsLesson": [
+            "Définir l'ordinateur (machine programmable capable de traiter automatiquement les informations).",
+            "Distinguer la partie matérielle (hardware) de la partie logicielle (software).",
+            "Identifier les composants de l'unité centrale (carte mère, processeur, mémoire vive, alimentation, cartes d'extension).",
+            "Classer les périphériques en trois groupes : périphériques d'entrée (clavier, souris, scanner), de sortie (écran, imprimante, haut-parleur) et de stockage (clé USB).",
+            "Identifier les ports externes d'un ordinateur (PS/2, série, VGA, parallèle, USB, réseau, son).",
+            "Identifier les ports internes (PCI, ISA, AGP).",
+            "Connecter et déconnecter des périphériques (vidéoprojecteur, souris/clavier, écran, imprimante)."
+          ]
+        },
+        {
+          "idLesson": "info.mise-en-uvre-de-l-ordinateur-et-production-de-documents-2nd-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Gérer le matériel de l'ordinateur : l'unité centrale",
+          "objectifsLesson": [
+            "Définir l'unité centrale (boîtier contenant les composants électroniques).",
+            "Décrire les composants internes : carte mère (cœur de l'ordinateur), microprocesseur (cerveau, composé de l'unité de commande et de l'UAL), mémoire RAM (volatile), disque dur (stockage permanent), lecteurs de disque (CD-ROM, DVD-ROM), cartes d'extension (carte son, carte graphique), bloc d'alimentation.",
+            "Identifier les caractéristiques matérielles déterminant le choix d'un ordinateur : processeur (marque, type, fréquence), RAM (type, capacité, vitesse d'accès), disque dur (capacité, vitesse de rotation), carte graphique (GPU, VRAM, largeur du BUS, connecteur, sorties DVI, VGA, HDMI, DP)."
+          ]
+        },
+        {
+          "idLesson": "info.mise-en-uvre-de-l-ordinateur-et-production-de-documents-2nd-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Configurer un ordinateur : les logiciels",
+          "objectifsLesson": [
+            "Définir logiciel système (système d'exploitation) et logiciel d'application.",
+            "Citer des exemples de systèmes d'exploitation (Windows, Unix, Linux, Mac OS, Android, iOS).",
+            "Citer des exemples de logiciels d'application : texteurs (Word, Works), tableurs (Excel, Loutis), navigateurs (Internet Explorer, Firefox, Opera), lecteurs multimédia (Real Player, Windows Media Player, VLC), logiciels de traitement d'image (Paint, Photoshop), logiciels de création d'animations (Flash, Gimps), logiciels de diaporamas (PowerPoint), logiciels de traitement vidéo, logiciels de jeux, logiciels de gestion de bases de données (SQL, Access), logiciels de messagerie (MSN, Yahoo Messenger), antivirus (Avast, AVG, Panda).",
+            "Distinguer les modes d'obtention des logiciels : propriétaire, freeware (gratuiciel), shareware (partagiciel), open source (logiciel libre).",
+            "Installer un programme à partir d'un support de stockage (CD-ROM, DVD) ou d'Internet.",
+            "Désinstaller un programme (Panneau de configuration → Programmes et fonctionnalités).",
+            "Mettre à jour un programme (correction d'anomalies, amélioration des performances)."
+          ]
+        },
+        {
+          "idLesson": "info.mise-en-uvre-de-l-ordinateur-et-production-de-documents-2nd-a.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Configurer un ordinateur : notion de fichier",
+          "objectifsLesson": [
+            "Définir fichier (ensemble d'informations numériques stockées sous un même nom).",
+            "Identifier les parties d'un fichier : nom et extension.",
+            "Classer les types de fichiers : fichiers texte (.txt), exécutables (.exe, .com), graphiques (.jpg, .png, .gif, .bmp), compressés (.zip, .rar), de données (.doc, .xls, .pdf).",
+            "Citer les caractéristiques d'un fichier : nom, type (format), taille, date de création, auteur.",
+            "Définir les attributs d'un fichier : lecture seule, archive, caché, système.",
+            "Compresser et décompresser un fichier (avec WinRAR, WinZip, 7-Zip)."
+          ]
+        },
+        {
+          "idLesson": "info.mise-en-uvre-de-l-ordinateur-et-production-de-documents-2nd-a.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Entretenir les supports de stockage",
+          "objectifsLesson": [
+            "Définir disque dur (HDD), support de stockage, maintenance de disque, optimisation de disque.",
+            "Énumérer les facteurs de dysfonctionnement d'un disque dur (pannes mécaniques : poussière, chocs, coupures électriques, usure ; pannes logiques : tables de partition corrompues, perte de partition, formatage, suppression de fichiers, attaque virale).",
+            "Effectuer le nettoyage d'un disque (manuel ou automatique).",
+            "Effectuer la sauvegarde (backup) des données.",
+            "Effectuer le scannage d'un disque (détection et suppression des agents malveillants).",
+            "Effectuer la défragmentation d'un disque (regroupement des fragments de fichiers pour réduire le temps d'accès).",
+            "Effectuer le formatage d'un disque (organisation des pistes et secteurs, perte des données).",
+            "Effectuer le partitionnement d'un disque (division en partitions, création d'un volume simple)."
+          ]
+        },
+        {
+          "idLesson": "info.mise-en-uvre-de-l-ordinateur-et-production-de-documents-2nd-a.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Produire un document de présentation (PréAO)",
+          "objectifsLesson": [
+            "Définir les concepts de PréAO : diaporama (succession d'images fixes), diapositive (page d'un document de présentation).",
+            "Citer des logiciels de PréAO : Microsoft PowerPoint, OpenOffice Impress, Keynote, Google Presentations, Xmind.",
+            "Identifier les parties de l'interface de PowerPoint : barre de titre, barre de menus, barres d'outils, barre règle, barre d'état.",
+            "Créer un document de présentation (nouvelle présentation, choix du format de diapositive).",
+            "Ajouter des effets visuels : transitions (passage d'une diapositive à l'autre), animations (ouvertures/entrées, fermetures/quitter, emphase/accentuation, trajectoire).",
+            "Insérer et modifier des objets (texte, images, etc.).",
+            "Utiliser les modes d'affichage : mode normal, mode trieuse de diapositives, mode page de commentaires, mode diaporama."
+          ]
+        },
+        {
+          "idLesson": "info.mise-en-uvre-de-l-ordinateur-et-production-de-documents-2nd-a.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Produire un document texte (traitement de texte)",
+          "objectifsLesson": [
+            "Définir traitement de texte (ensemble d'opérations de composition, mise en forme et mise en page) et texteur (logiciel permettant de saisir, corriger et imprimer des documents).",
+            "Citer des logiciels de traitement de texte : Microsoft Word, OpenOffice Writer, LibreOffice Writer, WordPerfect, Abiword, Wordpad.",
+            "Décrire la procédure de lancement d'un texteur (à partir du bureau ou du bouton Démarrer).",
+            "Citer quelques opérations applicables dans un texteur : saisie et mise en forme du texte, création d'une page de garde, génération d'une table des matières, pagination, insertion d'entêtes et pieds de page, insertion de sauts de page et de section, création et application de styles.",
+            "Mettre en forme un texte (police, taille, gras, italique, souligné, couleur, indice, exposant).",
+            "Créer et appliquer un style (ensemble de caractéristiques de mise en forme)."
+          ]
+        },
+        {
+          "idLesson": "info.mise-en-uvre-de-l-ordinateur-et-production-de-documents-2nd-a.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Produire une feuille de calculs (tableur)",
+          "objectifsLesson": [
+            "Définir tableur (logiciel permettant d'organiser les données sous forme de lignes et de colonnes).",
+            "Citer des logiciels tableurs : Microsoft Excel, OpenOffice Calc, Lotus 1-2-3, Corel Quattro Pro, KSpread.",
+            "Identifier les parties de l'interface d'un tableur : barre de titre, barre de menu, barre d'outils, barre de formule, feuille de calcul (lignes référencées par des chiffres, colonnes par des lettres, cellule = croisement ligne/colonne), barre d'état, onglet de feuille, barres de défilement, zone d'adresse.",
+            "Utiliser des fonctions simples : SOMME, PRODUIT, MOYENNE.",
+            "Utiliser les opérateurs arithmétiques (+, -, *, /).",
+            "Produire une facture simple ou un bulletin de notes."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.algorithmes-et-multimedia-2nd-a",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Algorithmes et multimédia",
+      "competenceChapitre": "L'élève sera capable de déterminer les besoins matériels et logiciels en infographie, d'utiliser les fichiers multimédias, d'utiliser les réseaux sociaux de façon responsable et d'exécuter des algorithmes.",
+      "exercicesChapitre": "Exercices d'application sur : Déterminer les besoins matériels et logiciels en infographie ; Utiliser les fichiers multimédias ; Utiliser les réseaux sociaux de façon responsable ; Exécuter des algorithmes.",
+      "lessons": [
+        {
+          "idLesson": "info.algorithmes-et-multimedia-2nd-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Déterminer les besoins matériels et logiciels en infographie",
+          "objectifsLesson": [
+            "Définir l'infographie (création d'images numériques assistée par ordinateur).",
+            "Distinguer infographie et graphisme (le graphisme désigne l'activité de création des éléments graphiques ; l'infographie utilise l'outil informatique).",
+            "Lister les domaines d'application de l'infographie : communication (publicité, audiovisuel, presse), médecine et biométrie (radio, vision 2D/3D/4D, identification biométrique), ingénierie (représentation d'astres, maquettes de bâtiments), transport et cartographie (panneaux du code de la route, conception de cartes).",
+            "Citer les matériels requis pour l'infographie : appareils d'acquisition d'images (scanner, smartphone, appareil photo numérique, webcam), autres appareils (crayon optique, tablette graphique, souris, palette graphique).",
+            "Déterminer les caractéristiques matérielles minimales pour l'infographie (processeur 2,5 GHz, bonne carte graphique, RAM 4 Go).",
+            "Citer des logiciels d'infographie : propriétaires (QuarkXPress, InDesign, Adobe PageMaker, Adobe FrameMaker, Microsoft Publisher) et libres (Scribus, LyX, Draw de OpenOffice)."
+          ]
+        },
+        {
+          "idLesson": "info.algorithmes-et-multimedia-2nd-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Utiliser les fichiers multimédias",
+          "objectifsLesson": [
+            "Identifier les types d'image : images matricielles (bitmap, décomposées en points : pixels pour la 2D, voxels pour la 3D) et images vectorielles (représentées par des formules géométriques).",
+            "Citer des exemples de formats d'images matricielles (BMP, GIF, JPEG, PCX, TIFF) et vectorielles (WMF, DXF, DWG).",
+            "Distinguer image matricielle et image vectorielle (zoom possible sans perte de qualité pour les images vectorielles).",
+            "Décrire les caractéristiques d'une image : définition (nombre de pixels en largeur et en hauteur), résolution (nombre de pixels par unité de longueur, en ppp ou dpi), taille sur disque (en Mo).",
+            "Citer des formats de fichiers : image (.bmp, .gif, .jpg, .png, .tif, .wmf), audio (.mp3, .wav, .wma, .aiff), vidéo (.avi, .mpeg, .wmv, .mp4).",
+            "Compresser un fichier image (réduction de la taille, avec logiciels comme JPEG Compression, Light Image Resizer, Caesium Image Compressor).",
+            "Effectuer un montage vidéo à partir de plusieurs images (numérisation, importation des photos, placement dans le banc de montage, titrage, insertion d'effets sonores, sauvegarde)."
+          ]
+        },
+        {
+          "idLesson": "info.algorithmes-et-multimedia-2nd-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Utiliser les réseaux sociaux de façon responsable",
+          "objectifsLesson": [
+            "Créer une adresse e-mail (structure : utilisateur@serveur.domaine, procédure d'inscription sur un serveur de messagerie).",
+            "Utiliser un compte de messagerie : lire un mail (boîte de réception), écrire un mail (destinataire, objet, message, pièces jointes), répondre à un mail.",
+            "Rechercher des informations sur Internet (moteurs de recherche : Google, Yahoo, Bing, processus de recherche, organisation de la recherche : marquage de page/signet, téléchargement).",
+            "Définir un réseau social (groupe de personnes et d'organisations reliées par des échanges sociaux).",
+            "Citer les fonctionnalités des réseaux sociaux : partage de contenus, partage de productions personnelles, interactions, messagerie de groupe, profil.",
+            "Classifier les réseaux sociaux : professionnels (LinkedIn, Viadeo), messagerie (WhatsApp, Messenger, Telegram), partage de photos (Instagram, Snapchat), vidéos (YouTube), musique (Spotify), questions/réponses (Quora).",
+            "Citer les avantages des réseaux sociaux (facilitent les communications, les échanges de contenus, gardent un lien avec des personnes éloignées, permettent de se regrouper par affinité).",
+            "Citer les dangers et risques des réseaux sociaux : surveillance privée abusive, désinformation, usurpation d'identité, harcèlement en ligne, narcissisme, abus de la liberté d'expression, addiction, perte de temps, phishing (hameçonnage).",
+            "Adopter un usage raisonné des réseaux sociaux : vérifier les informations avant de les publier, ne pas publier de contenus choquants, se méfier des utilisateurs mal intentionnés, n'accepter l'amitié qu'avec des personnes de bonne moralité.",
+            "Créer et administrer un groupe WhatsApp (création, ajout de participants, attribution d'un thème, invitation par lien, retrait de participants).",
+            "Utiliser les fonctionnalités de WhatsApp : suspension des notifications, vérification de la lecture des messages, désactivation de l'enregistrement automatique des photos, mise en forme des messages (*gras*, _italique_, ~barré~), partage de fichiers (documents, photos, audio, localisation, contact)."
+          ]
+        },
+        {
+          "idLesson": "info.algorithmes-et-multimedia-2nd-a.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Exécuter des algorithmes",
+          "objectifsLesson": [
+            "Définir les étapes de résolution d'un problème : rassembler les données (éléments nécessaires), identifier les résultats (attentes ou objectifs), définir la procédure de résolution.",
+            "Définir un algorithme (suite finie et ordonnée d'instructions permettant de résoudre un problème).",
+            "Citer les caractéristiques d'un bon algorithme : compréhensible, lisible, de haut niveau, précis, structuré, résout le problème posé, se termine.",
+            "Décrire la structure générale d'un algorithme : en-tête (Algorithme nom), déclaration des variables et constantes (CONST pour les constantes, VAR pour les variables), corps (instructions simples : affectation, affichage, lecture).",
+            "Identifier et déclarer les types d'objets : entier, réel, booléen, caractère, chaîne de caractères.",
+            "Utiliser les structures de contrôle conditionnelles : forme simple réduite (SI...ALORS...FINSI) et forme simple complète (SI...ALORS...SINON...FINSI).",
+            "Utiliser les structures de contrôle itératives : boucle POUR (itération complète, nombre de répétitions connu), boucle RÉPÉTER...JUSQU'À (itération à condition d'arrêt, exécution au moins une fois), boucle TANT QUE...FAIRE (itération à condition d'arrêt, exécution zéro ou plusieurs fois).",
+            "Construire un organigramme (représentation graphique d'un algorithme) : symbole de début/fin (ovale), instruction (rectangle), entrée/sortie (parallélogramme), test (losange)."
+          ]
+        }
+      ]
+    }
+  ]
+}

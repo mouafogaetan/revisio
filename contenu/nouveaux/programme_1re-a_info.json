@@ -1,0 +1,345 @@
+{
+  "idClasse": "1re-a",
+  "labelClasse": "Première A",
+  "idMatiere": "info",
+  "labelMatiere": "Informatique",
+  "iconMatiere": "computer",
+  "chapitres": [
+    {
+      "idChapitre": "info.ua-1-optimiser-un-environnement-de-travail-1ere-a",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "UA 1 : Optimiser un environnement de travail",
+      "competenceChapitre": "Maîtriser les bases de l'utilisation d'un ordinateur, optimiser son environnement de travail et protéger les données.",
+      "exercicesChapitre": "Exercices d'application sur : UE 1 : Optimiser un environnement de travail.",
+      "lessons": [
+        {
+          "idLesson": "info.ua-1-optimiser-un-environnement-de-travail-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "UE 1 : Optimiser un environnement de travail",
+          "objectifsLesson": [
+            "Définir les termes : partitionnement, pilote, formatage.",
+            "Expliquer l'utilité du partitionnement d'un disque dur (organisation des données, installation de plusieurs systèmes d'exploitation).",
+            "Citer les actions pour préparer un lecteur à recevoir des données (formatage, partitionnement)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.ua-2-decrire-les-concepts-et-pratiques-de-securite-informatique-1ere-a",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "UA 2 : Décrire les concepts et pratiques de sécurité informatique",
+      "competenceChapitre": "Maîtriser les bases de l'utilisation d'un ordinateur, optimiser son environnement de travail et protéger les données.",
+      "exercicesChapitre": "Exercices d'application sur : UE 2 : Les concepts généraux de la sécurité informatique ; UE 3 : Quelques actions de la sécurité informatique.",
+      "lessons": [
+        {
+          "idLesson": "info.ua-2-decrire-les-concepts-et-pratiques-de-securite-informatique-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "UE 2 : Les concepts généraux de la sécurité informatique",
+          "objectifsLesson": [
+            "Définir la sécurité informatique.",
+            "Énoncer les trois principes fondamentaux de la sécurité informatique : intégrité, confidentialité, disponibilité.",
+            "Définir les termes : antivirus, cryptage, authentification, mot de passe.",
+            "Donner des exemples de techniques de protection des données (mot de passe, cryptage, sauvegarde)."
+          ]
+        },
+        {
+          "idLesson": "info.ua-2-decrire-les-concepts-et-pratiques-de-securite-informatique-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "UE 3 : Quelques actions de la sécurité informatique",
+          "objectifsLesson": [
+            "Citer les avantages de la protection par mot de passe.",
+            "Proposer une procédure de sécurisation des données."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.ua-3-produire-une-feuille-de-calcul-1ere-a",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "UA 3 : Produire une feuille de calcul",
+      "competenceChapitre": "Maîtriser les bases de l'utilisation d'un ordinateur, optimiser son environnement de travail et protéger les données.",
+      "exercicesChapitre": "Exercices d'application sur : UE 4 : Rappels des généralités sur les tableurs ; UE 5 : Utilisation des formules et fonctions prédéfinies dans un tableur ; UE 6 : Insertion des graphiques et impression d'une feuille de calcul.",
+      "lessons": [
+        {
+          "idLesson": "info.ua-3-produire-une-feuille-de-calcul-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "UE 4 : Rappels des généralités sur les tableurs",
+          "objectifsLesson": [
+            "Définir une plage de cellules.",
+            "Identifier les éléments d'une feuille de calcul (cellule, ligne, colonne, feuille, classeur)."
+          ]
+        },
+        {
+          "idLesson": "info.ua-3-produire-une-feuille-de-calcul-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "UE 5 : Utilisation des formules et fonctions prédéfinies dans un tableur",
+          "objectifsLesson": [
+            "Utiliser des formules simples (addition, moyenne, etc.).",
+            "Utiliser des fonctions prédéfinies (NB.SI, SOMME, MOYENNE).",
+            "Interpréter le résultat d'une formule."
+          ]
+        },
+        {
+          "idLesson": "info.ua-3-produire-une-feuille-de-calcul-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "UE 6 : Insertion des graphiques et impression d'une feuille de calcul",
+          "objectifsLesson": [
+            "Insérer un graphique dans une feuille de calcul.",
+            "Décrire la procédure d'impression d'un document."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.ua-4-produire-une-presentation-1ere-a",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 1,
+      "titreChapitre": "UA 4 : Produire une présentation",
+      "competenceChapitre": "Maîtriser les bases de l'utilisation d'un ordinateur, optimiser son environnement de travail et protéger les données.",
+      "exercicesChapitre": "Exercices d'application sur : UE 7 : Introduction à la préAO (Préparation Assistée par Ordinateur) ; UE 8 : Étude d'un logiciel de préAO : Cas de MS PowerPoint.",
+      "lessons": [
+        {
+          "idLesson": "info.ua-4-produire-une-presentation-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "UE 7 : Introduction à la préAO (Préparation Assistée par Ordinateur)",
+          "objectifsLesson": [
+            "Définir la préAO.",
+            "Citer les usages des logiciels de présentation."
+          ]
+        },
+        {
+          "idLesson": "info.ua-4-produire-une-presentation-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "UE 8 : Étude d'un logiciel de préAO : Cas de MS PowerPoint",
+          "objectifsLesson": [
+            "Animer un objet dans une diapositive.",
+            "Maîtriser les fonctions de base pour créer une présentation."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.ua-5-utiliser-les-structures-de-controle-1ere-a",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 2,
+      "titreChapitre": "UA 5 : Utiliser les structures de contrôle",
+      "competenceChapitre": "Développer la pensée algorithmique et les compétences de base en programmation web (HTML).",
+      "exercicesChapitre": "Exercices d'application sur : UE 9 : Les structures de contrôle ; UE 10 : Les organigrammes.",
+      "lessons": [
+        {
+          "idLesson": "info.ua-5-utiliser-les-structures-de-controle-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "UE 9 : Les structures de contrôle",
+          "objectifsLesson": [
+            "Définir les termes : algorithme, variable, instruction, instruction d'affectation, instruction d'affichage.",
+            "Identifier les structures alternatives (si... alors... sinon...) et les structures répétitives (pour... faire...).",
+            "Lire, exécuter et comprendre un algorithme simple (calcul de moyenne, permutation de variables, comparaison de nombres).",
+            "Réaliser la trace d'exécution d'un algorithme."
+          ]
+        },
+        {
+          "idLesson": "info.ua-5-utiliser-les-structures-de-controle-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "UE 10 : Les organigrammes",
+          "objectifsLesson": [
+            "Représenter graphiquement un algorithme sous forme d'organigramme."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.ua-6-programmer-en-html-1ere-a",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 2,
+      "titreChapitre": "UA 6 : Programmer en HTML",
+      "competenceChapitre": "Développer la pensée algorithmique et les compétences de base en programmation web (HTML).",
+      "exercicesChapitre": "Exercices d'application sur : UE 11 : Généralités sur le HTML ; UE 12 : Mise en forme en HTML ; UE 13 : Insertion des liens, images, sons et vidéos en HTML ; UE 14 : Insertion d'un formulaire en HTML.",
+      "lessons": [
+        {
+          "idLesson": "info.ua-6-programmer-en-html-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "UE 11 : Généralités sur le HTML",
+          "objectifsLesson": [
+            "Définir : site web, page web, formulaire.",
+            "Citer les outils nécessaires à la création d'une page web (éditeur de texte, navigateur)."
+          ]
+        },
+        {
+          "idLesson": "info.ua-6-programmer-en-html-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "UE 12 : Mise en forme en HTML",
+          "objectifsLesson": [
+            "Connaître les balises de base : <H1> (titre), <BR> (saut de ligne).",
+            "Écrire la balise pour définir un titre de niveau 1.",
+            "Créer des listes non ordonnées (liste à puces) avec les balises <ul> et <li>."
+          ]
+        },
+        {
+          "idLesson": "info.ua-6-programmer-en-html-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "UE 13 : Insertion des liens, images, sons et vidéos en HTML",
+          "objectifsLesson": [
+            "Insérer des éléments multimédia dans une page web."
+          ]
+        },
+        {
+          "idLesson": "info.ua-6-programmer-en-html-1ere-a.l004",
+          "ordreLesson": 4,
+          "titreLesson": "UE 14 : Insertion d'un formulaire en HTML",
+          "objectifsLesson": [
+            "Définir la balise de création d'un formulaire : <form>.",
+            "Écrire la syntaxe minimale de la balise formulaire.",
+            "Créer des champs de saisie (nom, etc.) avec la balise <input>."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.ua-7-determiner-les-besoins-materiels-et-logiciels-en-infographie-1ere-a",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 2,
+      "titreChapitre": "UA 7 : Déterminer les besoins matériels et logiciels en infographie",
+      "competenceChapitre": "Maîtriser les bases de l'infographie, du traitement des sons et vidéos, et utiliser de manière responsable les services du numérique (réseaux sociaux, Cloud).",
+      "exercicesChapitre": "Exercices d'application sur : UE 15 : Besoins matériels et logiciels en infographie ; UE 16 : Présentation des outils d'un logiciel d'infographie : Adobe Photoshop.",
+      "lessons": [
+        {
+          "idLesson": "info.ua-7-determiner-les-besoins-materiels-et-logiciels-en-infographie-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "UE 15 : Besoins matériels et logiciels en infographie",
+          "objectifsLesson": [
+            "Définir la résolution d'une image.",
+            "Distinguer les deux types d'images : image matricielle (bitmap) et image vectorielle.",
+            "Citer les équipements d'acquisition d'images (scanner, appareil photo numérique, smartphone).",
+            "Citer les supports de stockage d'images (disque dur, clé USB, Cloud)."
+          ]
+        },
+        {
+          "idLesson": "info.ua-7-determiner-les-besoins-materiels-et-logiciels-en-infographie-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "UE 16 : Présentation des outils d'un logiciel d'infographie : Adobe Photoshop",
+          "objectifsLesson": [
+            "Citer les logiciels de traitement d'image (Photoshop, GIMP, etc.).",
+            "Lister les opérations infographiques courantes (recadrage, correction des imperfections, montage)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.ua-8-utiliser-les-fichiers-images-1ere-a",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 2,
+      "titreChapitre": "UA 8 : Utiliser les fichiers images",
+      "competenceChapitre": "Maîtriser les bases de l'infographie, du traitement des sons et vidéos, et utiliser de manière responsable les services du numérique (réseaux sociaux, Cloud).",
+      "exercicesChapitre": "Exercices d'application sur : UE 17 : Les concepts généraux des fichiers images ; UE 18 : Quelques actions sur les fichiers images.",
+      "lessons": [
+        {
+          "idLesson": "info.ua-8-utiliser-les-fichiers-images-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "UE 17 : Les concepts généraux des fichiers images",
+          "objectifsLesson": [
+            "Calculer la résolution d'une image (ex: largeur, hauteur, nombre de pixels).",
+            "Citer les formats de fichiers image (JPEG, PNG, GIF, etc.)."
+          ]
+        },
+        {
+          "idLesson": "info.ua-8-utiliser-les-fichiers-images-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "UE 18 : Quelques actions sur les fichiers images",
+          "objectifsLesson": [
+            "Réaliser des opérations simples de retouche d'image."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.ua-9-utiliser-les-fichiers-son-et-video-1ere-a",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 3,
+      "titreChapitre": "UA 9 : Utiliser les fichiers son et vidéo",
+      "competenceChapitre": "Maîtriser les bases de l'infographie, du traitement des sons et vidéos, et utiliser de manière responsable les services du numérique (réseaux sociaux, Cloud).",
+      "exercicesChapitre": "Exercices d'application sur : UE 19 : Traitement des sons ; UE 20 : Traitement des vidéos.",
+      "lessons": [
+        {
+          "idLesson": "info.ua-9-utiliser-les-fichiers-son-et-video-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "UE 19 : Traitement des sons",
+          "objectifsLesson": [
+            "Distinguer les types de son (audio, voix, musique).",
+            "Citer les formats de fichier son (MP3, WAV, etc.)."
+          ]
+        },
+        {
+          "idLesson": "info.ua-9-utiliser-les-fichiers-son-et-video-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "UE 20 : Traitement des vidéos",
+          "objectifsLesson": [
+            "Citer les formats de fichier vidéo (MP4, AVI, etc.).",
+            "Citer les logiciels de montage vidéo (Windows Movie Maker, etc.).",
+            "Connaître les étapes de base de la production d'une vidéo."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.ua-10-utiliser-les-reseaux-sociaux-1ere-a",
+      "ordreChapitre": 10,
+      "trimestreChapitre": 3,
+      "titreChapitre": "UA 10 : Utiliser les réseaux sociaux",
+      "competenceChapitre": "Maîtriser les bases de l'infographie, du traitement des sons et vidéos, et utiliser de manière responsable les services du numérique (réseaux sociaux, Cloud).",
+      "exercicesChapitre": "Exercices d'application sur : UE 21 : Usages des réseaux sociaux ; UE 22 : Création et administration d'un groupe dans un réseau social.",
+      "lessons": [
+        {
+          "idLesson": "info.ua-10-utiliser-les-reseaux-sociaux-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "UE 21 : Usages des réseaux sociaux",
+          "objectifsLesson": [
+            "Définir : profil, réseau social, blog.",
+            "Citer des exemples de réseaux sociaux (Facebook, Twitter, Instagram, etc.).",
+            "Donner les avantages et les inconvénients des réseaux sociaux.",
+            "Citer les services offerts par un réseau social et par un blog."
+          ]
+        },
+        {
+          "idLesson": "info.ua-10-utiliser-les-reseaux-sociaux-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "UE 22 : Création et administration d'un groupe dans un réseau social",
+          "objectifsLesson": [
+            "Créer un profil sur un réseau social.",
+            "Partager des photos et des vidéos en ligne."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.ua-11-enoncer-les-generalites-sur-le-cloud-et-la-virtualisation-1ere-a",
+      "ordreChapitre": 11,
+      "trimestreChapitre": 3,
+      "titreChapitre": "UA 11 : Énoncer les généralités sur le Cloud et la virtualisation",
+      "competenceChapitre": "Maîtriser les bases de l'infographie, du traitement des sons et vidéos, et utiliser de manière responsable les services du numérique (réseaux sociaux, Cloud).",
+      "exercicesChapitre": "Exercices d'application sur : UE 23 : Généralités sur le Cloud Computing ; UE 24 : Généralités sur la virtualisation.",
+      "lessons": [
+        {
+          "idLesson": "info.ua-11-enoncer-les-generalites-sur-le-cloud-et-la-virtualisation-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "UE 23 : Généralités sur le Cloud Computing",
+          "objectifsLesson": [
+            "Définir : Cloud (informatique en nuage), stockage en ligne.",
+            "Citer les services offerts par le Cloud (stockage, sauvegarde, partage).",
+            "Donner un avantage (accessibilité, partage) et un inconvénient (dépendance à Internet, sécurité) de l'utilisation d'un Cloud."
+          ]
+        },
+        {
+          "idLesson": "info.ua-11-enoncer-les-generalites-sur-le-cloud-et-la-virtualisation-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "UE 24 : Généralités sur la virtualisation",
+          "objectifsLesson": [
+            "Définir la virtualisation."
+          ]
+        }
+      ]
+    }
+  ]
+}

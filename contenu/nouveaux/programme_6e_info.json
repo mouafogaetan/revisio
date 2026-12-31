@@ -1,0 +1,297 @@
+{
+  "idClasse": "6e",
+  "labelClasse": "Sixième",
+  "idMatiere": "info",
+  "labelMatiere": "Informatique",
+  "iconMatiere": "computer",
+  "chapitres": [
+    {
+      "idChapitre": "info.decouverte-du-materiel-6e",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Découverte du materiel",
+      "competenceChapitre": "L'élève doit être capable d'identifier les différents éléments matériels d'un microordinateur.",
+      "exercicesChapitre": "Exercices d'application sur : Domaines d'utilisation d'un microordinateur ; Rôles des composants de base d'un microordinateur ; Classification des composants de base d'un microordinateur.",
+      "lessons": [
+        {
+          "idLesson": "info.decouverte-du-materiel-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Domaines d'utilisation d'un microordinateur",
+          "objectifsLesson": [
+            "Citer quelques domaines d'utilisation des microordinateurs."
+          ]
+        },
+        {
+          "idLesson": "info.decouverte-du-materiel-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Rôles des composants de base d'un microordinateur",
+          "objectifsLesson": [
+            "Identifier les principaux composants matériels de base d'un microordinateur.",
+            "Donner le rôle de chacun des composants."
+          ]
+        },
+        {
+          "idLesson": "info.decouverte-du-materiel-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Classification des composants de base d'un microordinateur",
+          "objectifsLesson": [
+            "Classer les composants par type (entrée, traitement, sortie).",
+            "Représenter les relations qui existent entre les composants par un schéma simplifié."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.decouverte-des-logiciels-6e",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Découverte des logiciels",
+      "competenceChapitre": "L'élève doit être capable d'identifier les différents types de logiciels.",
+      "exercicesChapitre": "Exercices d'application sur : Typologie des logiciels ; Découverte des logiciels d'application et système.",
+      "lessons": [
+        {
+          "idLesson": "info.decouverte-des-logiciels-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Typologie des logiciels",
+          "objectifsLesson": [
+            "Énumérer les différents types de logiciels (logiciels système et logiciels d'application).",
+            "Donner le rôle de chaque type de logiciels.",
+            "Citer des exemples de logiciels système.",
+            "Citer des exemples de logiciels d'application par catégorie."
+          ]
+        },
+        {
+          "idLesson": "info.decouverte-des-logiciels-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Découverte des logiciels d'application et système",
+          "objectifsLesson": [
+            "Donner le rôle de logiciels d'application (texteur, tableur, navigateur, ludiciel, didacticiel, réseau social)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.presentation-des-utilisateurs-6e",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Presentation des utilisateurs",
+      "competenceChapitre": "L'élève doit être capable de distinguer les différents types d'utilisateurs de logiciels.",
+      "exercicesChapitre": "Exercices d'application sur : Typologie des utilisateurs de logiciels.",
+      "lessons": [
+        {
+          "idLesson": "info.presentation-des-utilisateurs-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Typologie des utilisateurs de logiciels",
+          "objectifsLesson": [
+            "Citer les types d'utilisateurs (utilisateurs producteurs et utilisateurs consommateurs).",
+            "Donner les rôles des types d'utilisateurs.",
+            "Représenter le triangle des relations entre le matériel, le logiciel et les utilisateurs."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.exploration-des-composants-materiels-externes-6e",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Exploration des composants materiels externes",
+      "competenceChapitre": "L'élève doit être capable de décrire les composants externes à l'unité centrale et leurs interconnexions.",
+      "exercicesChapitre": "Exercices d'application sur : Notions de bases sur les composants d'un microordinateur ; Classification des supports de stockage ; Interconnexion des composants de base de l'ordinateur.",
+      "lessons": [
+        {
+          "idLesson": "info.exploration-des-composants-materiels-externes-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Notions de bases sur les composants d'un microordinateur",
+          "objectifsLesson": [
+            "Énumérer les différents types de composants (Entrée – Sortie – Entrée/Sortie).",
+            "Classer quelques composants (souris, clavier, imprimante, moniteur) suivant les types.",
+            "Citer les opérations faites avec la souris.",
+            "Identifier les différents ports de l'unité centrale (VGA, USB, HDMI, Série, Parallèle, PS2, réseau, DVI, alimentation).",
+            "Distinguer le bouton de démarrage des autres boutons d'interface."
+          ]
+        },
+        {
+          "idLesson": "info.exploration-des-composants-materiels-externes-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Classification des supports de stockage",
+          "objectifsLesson": [
+            "Citer quelques supports de stockage.",
+            "Classer les types de supports de stockage."
+          ]
+        },
+        {
+          "idLesson": "info.exploration-des-composants-materiels-externes-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Interconnexion des composants de base de l'ordinateur",
+          "objectifsLesson": [
+            "Interconnecter les composants de base d'un microordinateur."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.presentation-d-un-laboratoire-informatique-6e",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Presentation d'un laboratoire informatique",
+      "competenceChapitre": "L'élève doit être capable de présenter la configuration d'un laboratoire informatique et les règles de sécurité.",
+      "exercicesChapitre": "Exercices d'application sur : Equipements et logiciels d'un laboratoire informatique ; Sécurité dans un laboratoire informatique.",
+      "lessons": [
+        {
+          "idLesson": "info.presentation-d-un-laboratoire-informatique-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Equipements et logiciels d'un laboratoire informatique",
+          "objectifsLesson": [
+            "Lister les équipements nécessaires d'un laboratoire informatique.",
+            "Citer les différents logiciels indispensables."
+          ]
+        },
+        {
+          "idLesson": "info.presentation-d-un-laboratoire-informatique-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Sécurité dans un laboratoire informatique",
+          "objectifsLesson": [
+            "Citer les règles et attitudes à adopter dans un laboratoire informatique.",
+            "Citer les équipements de sécurité d'un laboratoire informatique (onduleur, régulateur de tension, disjoncteur, extincteur, parasurtenseur, paratonnerre)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.adoption-des-comportements-ethiques-face-au-numerique-6e",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Adoption des comportements ethiques face au numerique",
+      "competenceChapitre": "L'élève doit être capable de manifester un comportement citoyen en respectant les règles d'éthique face au numérique.",
+      "exercicesChapitre": "Exercices d'application sur : Sources et qualités d'une information ; Respect de la propriété intellectuelle.",
+      "lessons": [
+        {
+          "idLesson": "info.adoption-des-comportements-ethiques-face-au-numerique-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Sources et qualités d'une information",
+          "objectifsLesson": [
+            "Citer les qualités d'une information.",
+            "Identifier l'origine/source d'une information.",
+            "Vérifier l'exactitude de données saisies et envoyées."
+          ]
+        },
+        {
+          "idLesson": "info.adoption-des-comportements-ethiques-face-au-numerique-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Respect de la propriété intellectuelle",
+          "objectifsLesson": [
+            "Reconnaître et respecter la propriété intellectuelle.",
+            "Donner les modes d'acquisition d'un logiciel."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.utilisation-responsable-des-equipements-numeriques-6e",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Utilisation responsable des equipements numeriques",
+      "competenceChapitre": "L'élève doit être capable d'utiliser responsablement les équipements numériques.",
+      "exercicesChapitre": "Exercices d'application sur : Notions sur la maintenance informatique ; Utilisation responsable d'un équipement numérique.",
+      "lessons": [
+        {
+          "idLesson": "info.utilisation-responsable-des-equipements-numeriques-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Notions sur la maintenance informatique",
+          "objectifsLesson": [
+            "Assurer une maintenance préventive des équipements."
+          ]
+        },
+        {
+          "idLesson": "info.utilisation-responsable-des-equipements-numeriques-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Utilisation responsable d'un équipement numérique",
+          "objectifsLesson": [
+            "Citer les règles d'une utilisation responsable d'un équipement numérique.",
+            "Citer quelques conséquences de la mauvaise utilisation des équipements numériques."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.raisonnement-analytique-6e",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Raisonnement analytique",
+      "competenceChapitre": "L'élève doit être capable d'analyser un problème et d'en proposer une solution.",
+      "exercicesChapitre": "Exercices d'application sur : Notion de données ou de motifs d'un problème ; Classification des données d'un problème ; Résolution analytique d'un problème.",
+      "lessons": [
+        {
+          "idLesson": "info.raisonnement-analytique-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Notion de données ou de motifs d'un problème",
+          "objectifsLesson": [
+            "Identifier les données ou les motifs du problème.",
+            "Ressortir les similitudes et les différences des motifs."
+          ]
+        },
+        {
+          "idLesson": "info.raisonnement-analytique-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Classification des données d'un problème",
+          "objectifsLesson": [
+            "Classer les différents paramètres en entrée, intermédiaire et en sortie."
+          ]
+        },
+        {
+          "idLesson": "info.raisonnement-analytique-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Résolution analytique d'un problème",
+          "objectifsLesson": [
+            "Recenser les actions permettant de résoudre le problème.",
+            "Proposer une solution au problème."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "info.raisonnement-logique-6e",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Raisonnement logique",
+      "competenceChapitre": "L'élève doit être capable d'ordonner des actions pour résoudre un problème et de simuler des séquences logiques.",
+      "exercicesChapitre": "Exercices d'application sur : Notion de base sur la résolution logique d'un problème ; Ordonnancement des actions pour la résolution d'un problème ; Choix de la meilleure solution à un problème ; Simulation d'une séquence logique animée.",
+      "lessons": [
+        {
+          "idLesson": "info.raisonnement-logique-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Notion de base sur la résolution logique d'un problème",
+          "objectifsLesson": [
+            "Identifier dans la liste des actions, celles qui sont indispensables à la résolution du problème."
+          ]
+        },
+        {
+          "idLesson": "info.raisonnement-logique-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Ordonnancement des actions pour la résolution d'un problème",
+          "objectifsLesson": [
+            "Ordonnancer les actions indispensables à la résolution d'un problème."
+          ]
+        },
+        {
+          "idLesson": "info.raisonnement-logique-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Choix de la meilleure solution à un problème",
+          "objectifsLesson": [
+            "Déterminer la solution appropriée parmi plusieurs.",
+            "Rechercher le plus court et le plus long chemin suivant les critères (distance, durée, coût).",
+            "Pratiquer les jeux de classement."
+          ]
+        },
+        {
+          "idLesson": "info.raisonnement-logique-6e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Simulation d'une séquence logique animée",
+          "objectifsLesson": [
+            "Utiliser un logiciel (SCRATCH ou PIVOT) pour simuler une séquence logique animée."
+          ]
+        }
+      ]
+    }
+  ]
+}

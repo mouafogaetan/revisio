@@ -1,0 +1,690 @@
+{
+  "idClasse": "1re-a",
+  "labelClasse": "Première A",
+  "idMatiere": "anglais",
+  "labelMatiere": "Anglais",
+  "iconMatiere": "translate",
+  "chapitres": [
+    {
+      "idChapitre": "anglais.verb-tenses-1ere-a",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Verb tenses",
+      "competenceChapitre": "Master the use of different verb tenses to express time, habits, actions in progress, completed actions, and duration.",
+      "exercicesChapitre": "Exercices d'application sur : Present Simple and Present Continuous ; Past Simple and Past Continuous ; Present Perfect Simple ; Past Perfect….",
+      "lessons": [
+        {
+          "idLesson": "anglais.verb-tenses-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Present Simple and Present Continuous",
+          "objectifsLesson": [
+            "Use present simple for habits and general truths",
+            "Use present continuous for actions in progress",
+            "Distinguish between the two tenses"
+          ]
+        },
+        {
+          "idLesson": "anglais.verb-tenses-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Past Simple and Past Continuous",
+          "objectifsLesson": [
+            "Form and use past simple (completed past actions)",
+            "Use past continuous (actions in progress in the past)",
+            "Express interrupted actions (when + past simple, while + past continuous)"
+          ]
+        },
+        {
+          "idLesson": "anglais.verb-tenses-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Present Perfect Simple",
+          "objectifsLesson": [
+            "Use present perfect for experiences (ever/never)",
+            "Use it for recent actions (just)",
+            "Use it with for/since (duration)",
+            "Distinguish present perfect and past simple"
+          ]
+        },
+        {
+          "idLesson": "anglais.verb-tenses-1ere-a.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Past Perfect",
+          "objectifsLesson": [
+            "Use past perfect for an action before another past action",
+            "Master tense concordance in the past"
+          ]
+        },
+        {
+          "idLesson": "anglais.verb-tenses-1ere-a.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Future Tenses (will, going to, present continuous)",
+          "objectifsLesson": [
+            "Distinguish will (spontaneous decision, prediction) and going to (intention, evidence)",
+            "Use present continuous for planned future"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.modal-auxiliaries-1ere-a",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Modal auxiliaries",
+      "competenceChapitre": "Express ability, permission, obligation, advice, probability, and deduction using modal verbs.",
+      "exercicesChapitre": "Exercices d'application sur : Ability and Permission (can, could, may) ; Obligation and Advice (must, have to, should, ought to) ; Probability and Deduction (might, may, could, must).",
+      "lessons": [
+        {
+          "idLesson": "anglais.modal-auxiliaries-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Ability and Permission (can, could, may)",
+          "objectifsLesson": [
+            "Express ability (can, could)",
+            "Ask for and give permission (can, may, could)",
+            "Express prohibition (can't, mustn't)"
+          ]
+        },
+        {
+          "idLesson": "anglais.modal-auxiliaries-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Obligation and Advice (must, have to, should, ought to)",
+          "objectifsLesson": [
+            "Express obligation (must, have to)",
+            "Give advice (should, ought to)",
+            "Distinguish personal obligation (must) and external obligation (have to)"
+          ]
+        },
+        {
+          "idLesson": "anglais.modal-auxiliaries-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Probability and Deduction (might, may, could, must)",
+          "objectifsLesson": [
+            "Express probability (might, may, could)",
+            "Express certainty (must)",
+            "Make logical deductions"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.conditionals-1ere-a",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Conditionals",
+      "competenceChapitre": "Construct and use conditional sentences to express general truths, possible situations, hypothetical scenarios, and regrets.",
+      "exercicesChapitre": "Exercices d'application sur : Type 0 and Type 1 Conditionals ; Type 2 and Type 3 Conditionals ; Unless and Other If Substitutes.",
+      "lessons": [
+        {
+          "idLesson": "anglais.conditionals-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Type 0 and Type 1 Conditionals",
+          "objectifsLesson": [
+            "Use type 0 for general truths (if + present, present)",
+            "Use type 1 for possible situations (if + present, will + base verb)"
+          ]
+        },
+        {
+          "idLesson": "anglais.conditionals-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Type 2 and Type 3 Conditionals",
+          "objectifsLesson": [
+            "Use type 2 for hypothetical situations (if + past, would + base verb)",
+            "Use type 3 for regrets and unreal past situations (if + past perfect, would have + past participle)"
+          ]
+        },
+        {
+          "idLesson": "anglais.conditionals-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Unless and Other If Substitutes",
+          "objectifsLesson": [
+            "Use \"unless\" to mean \"except if\"",
+            "Master conditional inversions (Were I you...)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.reported-speech-1ere-a",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Reported speech",
+      "competenceChapitre": "Transform direct speech into indirect speech, including statements, questions, commands, and requests.",
+      "exercicesChapitre": "Exercices d'application sur : Reported Statements ; Reported Questions ; Reported Commands and Requests.",
+      "lessons": [
+        {
+          "idLesson": "anglais.reported-speech-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Reported Statements",
+          "objectifsLesson": [
+            "Transform direct statements into indirect speech",
+            "Master tense backshift (present → past, past → past perfect)",
+            "Adapt pronouns and time/place adverbs"
+          ]
+        },
+        {
+          "idLesson": "anglais.reported-speech-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Reported Questions",
+          "objectifsLesson": [
+            "Report questions (wh-questions and yes/no questions)",
+            "Master subject-verb inversion"
+          ]
+        },
+        {
+          "idLesson": "anglais.reported-speech-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Reported Commands and Requests",
+          "objectifsLesson": [
+            "Report orders (tell + to-infinitive)",
+            "Report requests (ask + to-infinitive)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.passive-voice-1ere-a",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Passive voice",
+      "competenceChapitre": "Form and use the passive voice appropriately in different tenses.",
+      "exercicesChapitre": "Exercices d'application sur : Formation of the Passive ; Uses of the Passive.",
+      "lessons": [
+        {
+          "idLesson": "anglais.passive-voice-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Formation of the Passive",
+          "objectifsLesson": [
+            "Form the passive in all tenses (be + past participle)",
+            "Transform an active sentence into passive",
+            "Identify the agent (by)"
+          ]
+        },
+        {
+          "idLesson": "anglais.passive-voice-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Uses of the Passive",
+          "objectifsLesson": [
+            "Use passive when the agent is unknown or unimportant",
+            "Distinguish contexts for passive use"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.relative-pronouns-1ere-a",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Relative pronouns",
+      "competenceChapitre": "Use relative pronouns correctly to connect clauses and provide additional information.",
+      "exercicesChapitre": "Exercices d'application sur : Who, Which, That, Whose ; Defining and Non-defining Relative Clauses.",
+      "lessons": [
+        {
+          "idLesson": "anglais.relative-pronouns-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Who, Which, That, Whose",
+          "objectifsLesson": [
+            "Use who for people",
+            "Use which for things",
+            "Use that for people and things",
+            "Use whose for possession"
+          ]
+        },
+        {
+          "idLesson": "anglais.relative-pronouns-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Defining and Non-defining Relative Clauses",
+          "objectifsLesson": [
+            "Distinguish defining and non-defining relative clauses",
+            "Master comma usage"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.question-tags-1ere-a",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Question tags",
+      "competenceChapitre": "Form and use question tags correctly in different contexts.",
+      "exercicesChapitre": "Exercices d'application sur : Formation of Question Tags ; Special Cases.",
+      "lessons": [
+        {
+          "idLesson": "anglais.question-tags-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Formation of Question Tags",
+          "objectifsLesson": [
+            "Form question tags (auxiliary + pronoun)",
+            "Master the rule: positive statement → negative tag, negative statement → positive tag"
+          ]
+        },
+        {
+          "idLesson": "anglais.question-tags-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Special Cases",
+          "objectifsLesson": [
+            "Use tags with I am (aren't I?)",
+            "Tags with let's (shall we?)",
+            "Tags with imperatives (will you?)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.specific-structures-1ere-a",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Specific structures",
+      "competenceChapitre": "Use correlative conjunctions, preference expressions, purpose clauses, and result clauses appropriately.",
+      "exercicesChapitre": "Exercices d'application sur : Either...or / Neither...nor / Not only...but also ; Would rather / Had better ; So / Such...that ; In order to / So as to.",
+      "lessons": [
+        {
+          "idLesson": "anglais.specific-structures-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Either...or / Neither...nor / Not only...but also",
+          "objectifsLesson": [
+            "Use either...or to express a choice",
+            "Use neither...nor for combined negation",
+            "Use not only...but also for emphatic addition"
+          ]
+        },
+        {
+          "idLesson": "anglais.specific-structures-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Would rather / Had better",
+          "objectifsLesson": [
+            "Use would rather to express preference",
+            "Use had better to give strong advice"
+          ]
+        },
+        {
+          "idLesson": "anglais.specific-structures-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "So / Such...that",
+          "objectifsLesson": [
+            "Use so + adjective/adverb + that",
+            "Use such + (adjective) + noun + that"
+          ]
+        },
+        {
+          "idLesson": "anglais.specific-structures-1ere-a.l004",
+          "ordreLesson": 4,
+          "titreLesson": "In order to / So as to",
+          "objectifsLesson": [
+            "Express purpose with in order to, so as to",
+            "Form the negative: in order not to, so as not to"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.adverbs-and-adjectives-1ere-a",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Adverbs and adjectives",
+      "competenceChapitre": "Compare qualities using degrees of comparison and form compound adjectives.",
+      "exercicesChapitre": "Exercices d'application sur : Degrees of Comparison ; Compound Adjectives.",
+      "lessons": [
+        {
+          "idLesson": "anglais.adverbs-and-adjectives-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Degrees of Comparison",
+          "objectifsLesson": [
+            "Form the comparative (er/more)",
+            "Form the superlative (est/most)",
+            "Use as...as for equality"
+          ]
+        },
+        {
+          "idLesson": "anglais.adverbs-and-adjectives-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Compound Adjectives",
+          "objectifsLesson": [
+            "Form and use compound adjectives (well-known, hard-working)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.social-themes-1ere-a",
+      "ordreChapitre": 10,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Social themes",
+      "competenceChapitre": "Acquire and use vocabulary related to governance, citizenship, human rights, and conflict resolution.",
+      "exercicesChapitre": "Exercices d'application sur : Good Governance and Citizenship ; Human Rights and Gender Equality ; Violence and Conflicts.",
+      "lessons": [
+        {
+          "idLesson": "anglais.social-themes-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Good Governance and Citizenship",
+          "objectifsLesson": [
+            "Master governance vocabulary (election, transparency, democracy)",
+            "Know citizenship terms (vote, candidate, polling station)"
+          ]
+        },
+        {
+          "idLesson": "anglais.social-themes-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Human Rights and Gender Equality",
+          "objectifsLesson": [
+            "Know human rights vocabulary (rights, discrimination, equality)",
+            "Master gender equality terms (gender, privileges, empowerment)"
+          ]
+        },
+        {
+          "idLesson": "anglais.social-themes-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Violence and Conflicts",
+          "objectifsLesson": [
+            "Know violence-related terms (violence, abuse, conflict, fight)",
+            "Master conflict resolution vocabulary (peace, negotiation, mediation)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.health-and-wellbeing-1ere-a",
+      "ordreChapitre": 11,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Health and wellbeing",
+      "competenceChapitre": "Discuss health issues, diseases, healthcare, and addiction using appropriate vocabulary.",
+      "exercicesChapitre": "Exercices d'application sur : Diseases and Health Issues ; Healthcare and Treatment ; Addiction and Substance Abuse.",
+      "lessons": [
+        {
+          "idLesson": "anglais.health-and-wellbeing-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Diseases and Health Issues",
+          "objectifsLesson": [
+            "Know disease vocabulary (Ebola, COVID-19, malaria, HIV/AIDS)",
+            "Master symptom terms (fever, headache, cough)"
+          ]
+        },
+        {
+          "idLesson": "anglais.health-and-wellbeing-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Healthcare and Treatment",
+          "objectifsLesson": [
+            "Know medical vocabulary (hospital, clinic, doctor, nurse)",
+            "Master treatment terms (vaccine, treatment, cure, medicine)"
+          ]
+        },
+        {
+          "idLesson": "anglais.health-and-wellbeing-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Addiction and Substance Abuse",
+          "objectifsLesson": [
+            "Know addiction vocabulary (addiction, alcohol, drugs)",
+            "Master consequences (health issues, liver disease, withdrawal)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.education-1ere-a",
+      "ordreChapitre": 12,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Education",
+      "competenceChapitre": "Use vocabulary related to school life, academic performance, and online learning.",
+      "exercicesChapitre": "Exercices d'application sur : School Life and Authorities ; Academic Performance ; Online and Distance Learning.",
+      "lessons": [
+        {
+          "idLesson": "anglais.education-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "School Life and Authorities",
+          "objectifsLesson": [
+            "Know school-related terms (principal, staff, subjects, classroom)",
+            "Master administrative vocabulary (bursar, discipline master, secretary)"
+          ]
+        },
+        {
+          "idLesson": "anglais.education-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Academic Performance",
+          "objectifsLesson": [
+            "Know assessment vocabulary (exam, test, grade, score)",
+            "Master success terms (success, outstanding, prize, scholarship)"
+          ]
+        },
+        {
+          "idLesson": "anglais.education-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Online and Distance Learning",
+          "objectifsLesson": [
+            "Know e-learning vocabulary (e-learning, online course)",
+            "Master technical terms (internet, computer, platform)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.technology-and-media-1ere-a",
+      "ordreChapitre": 13,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Technology and media",
+      "competenceChapitre": "Discuss modern technology, social media, and online shopping using accurate vocabulary.",
+      "exercicesChapitre": "Exercices d'application sur : Modern Technology ; Social Media and Communication ; Online Shopping.",
+      "lessons": [
+        {
+          "idLesson": "anglais.technology-and-media-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Modern Technology",
+          "objectifsLesson": [
+            "Know technology vocabulary (computer, internet, device, gadget)",
+            "Master usage terms (download, upload, browse, click)"
+          ]
+        },
+        {
+          "idLesson": "anglais.technology-and-media-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Social Media and Communication",
+          "objectifsLesson": [
+            "Know platforms (WhatsApp, Facebook, Instagram, Pinterest)",
+            "Master communication vocabulary (message, post, share, comment)"
+          ]
+        },
+        {
+          "idLesson": "anglais.technology-and-media-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Online Shopping",
+          "objectifsLesson": [
+            "Know e-commerce vocabulary (online shop, website, cart, checkout)",
+            "Master payment methods (credit card, transfer, mobile money)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.economy-and-finance-1ere-a",
+      "ordreChapitre": 14,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Economy and finance",
+      "competenceChapitre": "Use banking, financial, and employment vocabulary appropriately.",
+      "exercicesChapitre": "Exercices d'application sur : Banking and Financial Services ; Employment and Work.",
+      "lessons": [
+        {
+          "idLesson": "anglais.economy-and-finance-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Banking and Financial Services",
+          "objectifsLesson": [
+            "Know banking vocabulary (account, deposit, withdraw, loan)",
+            "Master financial terms (interest, credit, debit, ATM)"
+          ]
+        },
+        {
+          "idLesson": "anglais.economy-and-finance-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Employment and Work",
+          "objectifsLesson": [
+            "Know employment vocabulary (job, work, employee, employer)",
+            "Master career terms (profession, occupation, salary, wages)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.environment-1ere-a",
+      "ordreChapitre": 15,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Environment",
+      "competenceChapitre": "Discuss pollution, environmental issues, and protection measures.",
+      "exercicesChapitre": "Exercices d'application sur : Pollution and Environmental Issues ; Environmental Protection.",
+      "lessons": [
+        {
+          "idLesson": "anglais.environment-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Pollution and Environmental Issues",
+          "objectifsLesson": [
+            "Know pollution vocabulary (pollution, waste, chemicals)",
+            "Master types of pollution (air, water, soil, noise)"
+          ]
+        },
+        {
+          "idLesson": "anglais.environment-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Environmental Protection",
+          "objectifsLesson": [
+            "Know protection vocabulary (conservation, preservation, protection)",
+            "Master ecological actions (recycle, plant trees, reduce waste)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.culture-and-traditions-1ere-a",
+      "ordreChapitre": 16,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Culture and traditions",
+      "competenceChapitre": "Discuss traditional practices, ceremonies, and chieftaincy institutions.",
+      "exercicesChapitre": "Exercices d'application sur : Traditional Practices and Ceremonies ; Chieftaincy and Traditional Authorities.",
+      "lessons": [
+        {
+          "idLesson": "anglais.culture-and-traditions-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Traditional Practices and Ceremonies",
+          "objectifsLesson": [
+            "Know tradition vocabulary (custom, tradition, ceremony)",
+            "Master cultural terms (festival, ritual, celebration)"
+          ]
+        },
+        {
+          "idLesson": "anglais.culture-and-traditions-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Chieftaincy and Traditional Authorities",
+          "objectifsLesson": [
+            "Know traditional titles (chief, lamido, fon, king)",
+            "Master chieftaincy vocabulary (throne, succession, hereditary)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.youth-and-social-issues-1ere-a",
+      "ordreChapitre": 17,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Youth and social issues",
+      "competenceChapitre": "Discuss teenage pregnancy and juvenile delinquency with appropriate vocabulary.",
+      "exercicesChapitre": "Exercices d'application sur : Teenage Pregnancy ; Juvenile Delinquency.",
+      "lessons": [
+        {
+          "idLesson": "anglais.youth-and-social-issues-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Teenage Pregnancy",
+          "objectifsLesson": [
+            "Know pregnancy vocabulary (pregnancy, teenage mother)",
+            "Master causes and consequences (dropout, responsibility, marriage)"
+          ]
+        },
+        {
+          "idLesson": "anglais.youth-and-social-issues-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Juvenile Delinquency",
+          "objectifsLesson": [
+            "Know delinquency vocabulary (crime, violence, misbehavior)",
+            "Master discipline terms (suspension, punishment, rehabilitation)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.volunteerism-and-commitment-1ere-a",
+      "ordreChapitre": 18,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Volunteerism and commitment",
+      "competenceChapitre": "Discuss volunteerism, community service, and development actions.",
+      "exercicesChapitre": "Exercices d'application sur : Volunteerism ; Community Development.",
+      "lessons": [
+        {
+          "idLesson": "anglais.volunteerism-and-commitment-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Volunteerism",
+          "objectifsLesson": [
+            "Know volunteerism vocabulary (volunteer, voluntary, service)",
+            "Master motivations (solidarity, help, community, commitment)"
+          ]
+        },
+        {
+          "idLesson": "anglais.volunteerism-and-commitment-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Community Development",
+          "objectifsLesson": [
+            "Know development vocabulary (development, infrastructure)",
+            "Master community actions (clean-up, fundraising, awareness)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.transport-and-travel-1ere-a",
+      "ordreChapitre": 19,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Transport and travel",
+      "competenceChapitre": "Use vocabulary related to means of transport and travel.",
+      "exercicesChapitre": "Exercices d'application sur : Means of Transport.",
+      "lessons": [
+        {
+          "idLesson": "anglais.transport-and-travel-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Means of Transport",
+          "objectifsLesson": [
+            "Know transport modes (car, bus, train, plane, canoe)",
+            "Master travel vocabulary (trip, journey, travel, destination)"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "anglais.communication-and-expressions-1ere-a",
+      "ordreChapitre": 20,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Communication and expressions",
+      "competenceChapitre": "Use phrasal verbs, prepositions, conjunctions, and word formation strategies correctly.",
+      "exercicesChapitre": "Exercices d'application sur : Common Phrasal Verbs ; Prepositions and Conjunctions ; Word Formation.",
+      "lessons": [
+        {
+          "idLesson": "anglais.communication-and-expressions-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Common Phrasal Verbs",
+          "objectifsLesson": [
+            "Master frequent phrasal verbs (look up, give up, turn down, etc.)"
+          ]
+        },
+        {
+          "idLesson": "anglais.communication-and-expressions-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Prepositions and Conjunctions",
+          "objectifsLesson": [
+            "Master preposition usage (at, in, on, by, for)",
+            "Use conjunctions correctly (because, although, however, therefore)"
+          ]
+        },
+        {
+          "idLesson": "anglais.communication-and-expressions-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Word Formation",
+          "objectifsLesson": [
+            "Know suffixes to form nouns (-tion, -sion, -ment, -ness)",
+            "Know suffixes to form adjectives (-ful, -less, -ive, -ous)",
+            "Know negative prefixes (un-, in-, im-, dis-)"
+          ]
+        }
+      ]
+    }
+  ]
+}

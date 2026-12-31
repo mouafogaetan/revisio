@@ -1,0 +1,146 @@
+{
+  "idClasse": "1re-a",
+  "labelClasse": "Première A",
+  "idMatiere": "svt",
+  "labelMatiere": "SVTEEHB",
+  "iconMatiere": "science",
+  "chapitres": [
+    {
+      "idChapitre": "svt.nutrition-et-alimentation-1ere-a",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Nutrition et alimentation",
+      "competenceChapitre": "Comprendre les bases de la nutrition humaine, les besoins énergétiques et les conséquences d'une mauvaise alimentation",
+      "exercicesChapitre": "Exercices d'application sur : Les constituants des aliments ; Les maladies nutritionnelles ; L'équilibre alimentaire.",
+      "lessons": [
+        {
+          "idLesson": "svt.nutrition-et-alimentation-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les constituants des aliments",
+          "objectifsLesson": [
+            "Connaître les constituants des aliments (glucides, lipides, protides, vitamines, sels minéraux, eau) et leurs rôles",
+            "Distinguer les aliments simples des aliments composés",
+            "Connaître les tests de caractérisation des nutriments (Lugol, Fehling, Biuret, acide nitrique)"
+          ]
+        },
+        {
+          "idLesson": "svt.nutrition-et-alimentation-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les maladies nutritionnelles",
+          "objectifsLesson": [
+            "Classer les maladies nutritionnelles par carence (kwashiorkor, rachitisme, goitre, avitaminoses)",
+            "Classer les maladies nutritionnelles par excès (obésité, diabète, goutte, lithiases, maladies cardiovasculaires)"
+          ]
+        },
+        {
+          "idLesson": "svt.nutrition-et-alimentation-1ere-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "L'équilibre alimentaire",
+          "objectifsLesson": [
+            "Calculer la valeur énergétique d'un repas",
+            "Analyser la composition d'un aliment ou d'un repas",
+            "Évaluer l'équilibre d'un repas",
+            "Proposer un menu équilibré",
+            "Définir et comparer les besoins énergétiques selon l'âge, le sexe, l'activité physique, l'état de grossesse"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.genetique-et-heredite-1ere-a",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Génétique et hérédité",
+      "competenceChapitre": "Comprendre les bases de la transmission des caractères héréditaires, les anomalies géniques et chromosomiques",
+      "exercicesChapitre": "Exercices d'application sur : Le caryotype et les anomalies chromosomiques ; Les anomalies géniques.",
+      "lessons": [
+        {
+          "idLesson": "svt.genetique-et-heredite-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Le caryotype et les anomalies chromosomiques",
+          "objectifsLesson": [
+            "Connaître le caryotype humain normal",
+            "Identifier les anomalies chromosomiques (trisomie 21, monosomie)",
+            "Écrire les formules chromosomiques à partir d'un caryotype",
+            "Interpréter un caryotype pour déterminer le sexe et détecter une anomalie"
+          ]
+        },
+        {
+          "idLesson": "svt.genetique-et-heredite-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les anomalies géniques",
+          "objectifsLesson": [
+            "Définir la drépanocytose et connaître son mode de transmission",
+            "Définir le daltonisme et connaître son mode de transmission",
+            "Distinguer caractère dominant/récessif, autosome/gonosome",
+            "Analyser un arbre généalogique pour déterminer le mode de transmission d'un caractère",
+            "Écrire les génotypes et phénotypes à partir d'un arbre généalogique"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.immunologie-et-sante-reproductive-1ere-a",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Immunologie et santé reproductive",
+      "competenceChapitre": "Comprendre les mécanismes du système immunitaire, les infections (VIH/SIDA), la sexualité précoce et leurs conséquences",
+      "exercicesChapitre": "Exercices d'application sur : Le système immunitaire et le VIH/SIDA ; La santé reproductive.",
+      "lessons": [
+        {
+          "idLesson": "svt.immunologie-et-sante-reproductive-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Le système immunitaire et le VIH/SIDA",
+          "objectifsLesson": [
+            "Connaître les cellules immunitaires (lymphocytes B, T4, T8, phagocytes)",
+            "Comprendre le mode d'action du VIH",
+            "Connaître les modes de contamination du VIH",
+            "Connaître les maladies opportunistes",
+            "Identifier les cellules immunitaires à partir d'un schéma"
+          ]
+        },
+        {
+          "idLesson": "svt.immunologie-et-sante-reproductive-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La santé reproductive",
+          "objectifsLesson": [
+            "Distinguer les méthodes contraceptives",
+            "Connaître les conséquences de la sexualité précoce",
+            "Expliquer le rôle de la césarienne dans la prévention de la transmission mère-enfant du VIH"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "svt.environnement-et-developpement-durable-1ere-a",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Environnement et développement durable",
+      "competenceChapitre": "Comprendre les problèmes liés aux déchets ménagers et développer des comportements responsables",
+      "exercicesChapitre": "Exercices d'application sur : Les déchets ménagers ; La valorisation des déchets.",
+      "lessons": [
+        {
+          "idLesson": "svt.environnement-et-developpement-durable-1ere-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les déchets ménagers",
+          "objectifsLesson": [
+            "Classer les déchets ménagers (biodégradables et non biodégradables)",
+            "Connaître les conséquences de la mauvaise gestion des déchets",
+            "Classer des déchets selon leur dégradabilité"
+          ]
+        },
+        {
+          "idLesson": "svt.environnement-et-developpement-durable-1ere-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La valorisation des déchets",
+          "objectifsLesson": [
+            "Distinguer les méthodes de valorisation des déchets (compostage, recyclage, fermentation)",
+            "Expliquer la technique de fabrication du compost",
+            "Expliquer la fabrication du vinaigre à partir du vin",
+            "Expliquer la fabrication du vin à partir du raisin"
+          ]
+        }
+      ]
+    }
+  ]
+}

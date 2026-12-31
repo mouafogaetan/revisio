@@ -1,0 +1,656 @@
+{
+  "idClasse": "6e",
+  "labelClasse": "Sixième",
+  "idMatiere": "maths",
+  "labelMatiere": "Mathématiques",
+  "iconMatiere": "calculate",
+  "chapitres": [
+    {
+      "idChapitre": "maths.ensemble-in-des-entiers-naturels-6e",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Ensemble in des entiers naturels",
+      "competenceChapitre": "Maîtriser les propriétés des nombres entiers naturels, leurs multiples, diviseurs et l'ordre.",
+      "exercicesChapitre": "Exercices d'application sur : Entiers naturels ; lecture et écriture ; Entiers naturels et ordre - Entiers naturels consécutifs - Nombre d'entiers consécutifs entre deux entiers ; Addition, soustraction, multiplication et division de nombres entiers naturels ; Multiple et diviseur d'un nombre entier naturel….",
+      "lessons": [
+        {
+          "idLesson": "maths.ensemble-in-des-entiers-naturels-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Entiers naturels ; lecture et écriture",
+          "objectifsLesson": [
+            "Lire et écrire des nombres entiers naturels."
+          ]
+        },
+        {
+          "idLesson": "maths.ensemble-in-des-entiers-naturels-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Entiers naturels et ordre - Entiers naturels consécutifs - Nombre d'entiers consécutifs entre deux entiers",
+          "objectifsLesson": [
+            "Comparer des entiers naturels.",
+            "Identifier des entiers naturels consécutifs.",
+            "Déterminer le nombre d'entiers consécutifs entre deux entiers donnés."
+          ]
+        },
+        {
+          "idLesson": "maths.ensemble-in-des-entiers-naturels-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Addition, soustraction, multiplication et division de nombres entiers naturels",
+          "objectifsLesson": [
+            "Effectuer l'addition, la soustraction, la multiplication et la division d'entiers naturels."
+          ]
+        },
+        {
+          "idLesson": "maths.ensemble-in-des-entiers-naturels-6e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Multiple et diviseur d'un nombre entier naturel",
+          "objectifsLesson": [
+            "Déterminer les multiples et les diviseurs d'un nombre entier naturel."
+          ]
+        },
+        {
+          "idLesson": "maths.ensemble-in-des-entiers-naturels-6e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Critères de divisibilité par 10, 100, 1000 - Critère de divisibilité par 2, 3, 5, 9",
+          "objectifsLesson": [
+            "Utiliser les critères de divisibilité par 10, 100 et 1000.",
+            "Utiliser les critères de divisibilité par 2, 3, 5 et 9."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.droite-du-plan-6e",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Droite du plan",
+      "competenceChapitre": "Reconnaître, nommer et construire des droites et utiliser leurs propriétés.",
+      "exercicesChapitre": "Exercices d'application sur : Appartenance d'un point à une droite - Notation - Points alignés ; Droites passant par un point ; par deux points ; Régionnement du plan par une droite - Demi-droites ; Droites sécantes - Droites perpendiculaires….",
+      "lessons": [
+        {
+          "idLesson": "maths.droite-du-plan-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Appartenance d'un point à une droite - Notation - Points alignés",
+          "objectifsLesson": [
+            "Utiliser la notation des droites et l'appartenance des points.",
+            "Reconnaître des points alignés."
+          ]
+        },
+        {
+          "idLesson": "maths.droite-du-plan-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Droites passant par un point ; par deux points",
+          "objectifsLesson": [
+            "Construire une droite passant par un point.",
+            "Construire une droite passant par deux points.",
+            "Savoir qu'une droite passe par deux points distincts."
+          ]
+        },
+        {
+          "idLesson": "maths.droite-du-plan-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Régionnement du plan par une droite - Demi-droites",
+          "objectifsLesson": [
+            "Identifier le régionnement du plan par une droite.",
+            "Reconnaître et tracer des demi-droites."
+          ]
+        },
+        {
+          "idLesson": "maths.droite-du-plan-6e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Droites sécantes - Droites perpendiculaires",
+          "objectifsLesson": [
+            "Reconnaître des droites sécantes.",
+            "Construire des droites perpendiculaires.",
+            "Utiliser le symbolisme ⊥."
+          ]
+        },
+        {
+          "idLesson": "maths.droite-du-plan-6e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Droites parallèles",
+          "objectifsLesson": [
+            "Construire des droites parallèles.",
+            "Utiliser le symbolisme //.",
+            "Utiliser les propriétés : deux droites parallèles à une même droite sont parallèles ; deux droites perpendiculaires à une même droite sont parallèles."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.nombres-decimaux-arithmetiques-6e",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Nombres décimaux arithmétiques",
+      "competenceChapitre": "Lire, écrire, comparer et effectuer des opérations sur les nombres décimaux.",
+      "exercicesChapitre": "Exercices d'application sur : Lecture, écriture et comparaison des nombres décimaux ; Addition et soustraction des nombres décimaux ; Multiplication et division des nombres décimaux.",
+      "lessons": [
+        {
+          "idLesson": "maths.nombres-decimaux-arithmetiques-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Lecture, écriture et comparaison des nombres décimaux",
+          "objectifsLesson": [
+            "Lire et écrire des nombres décimaux.",
+            "Identifier la partie entière et la partie décimale.",
+            "Comparer des nombres décimaux."
+          ]
+        },
+        {
+          "idLesson": "maths.nombres-decimaux-arithmetiques-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Addition et soustraction des nombres décimaux",
+          "objectifsLesson": [
+            "Additionner des nombres décimaux.",
+            "Soustraire des nombres décimaux."
+          ]
+        },
+        {
+          "idLesson": "maths.nombres-decimaux-arithmetiques-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Multiplication et division des nombres décimaux",
+          "objectifsLesson": [
+            "Multiplier des nombres décimaux.",
+            "Diviser des nombres décimaux."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.nombres-decimaux-relatifs-6e",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Nombres décimaux relatifs",
+      "competenceChapitre": "Lire, écrire, comparer et additionner des nombres décimaux positifs et négatifs.",
+      "exercicesChapitre": "Exercices d'application sur : Présentation des nombres décimaux - Opposé d'un nombre décimal ; Comparaison des nombres décimaux relatifs ; Addition de deux nombres décimaux relatifs.",
+      "lessons": [
+        {
+          "idLesson": "maths.nombres-decimaux-relatifs-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Présentation des nombres décimaux - Opposé d'un nombre décimal",
+          "objectifsLesson": [
+            "Lire et écrire des nombres décimaux relatifs (positifs et négatifs).",
+            "Déterminer l'opposé d'un nombre décimal relatif."
+          ]
+        },
+        {
+          "idLesson": "maths.nombres-decimaux-relatifs-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Comparaison des nombres décimaux relatifs",
+          "objectifsLesson": [
+            "Comparer des nombres décimaux relatifs."
+          ]
+        },
+        {
+          "idLesson": "maths.nombres-decimaux-relatifs-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Addition de deux nombres décimaux relatifs",
+          "objectifsLesson": [
+            "Additionner deux nombres décimaux relatifs."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.segments-6e",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Segments",
+      "competenceChapitre": "Reconnaître, mesurer et utiliser les propriétés des segments.",
+      "exercicesChapitre": "Exercices d'application sur : Segments - support d'un segment - Longueur d'un segment et distance entre deux points ; Appartenance d'un point à un segment.",
+      "lessons": [
+        {
+          "idLesson": "maths.segments-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Segments - support d'un segment - Longueur d'un segment et distance entre deux points",
+          "objectifsLesson": [
+            "Identifier le support d'un segment.",
+            "Déterminer la longueur d'un segment.",
+            "Calculer la distance entre deux points."
+          ]
+        },
+        {
+          "idLesson": "maths.segments-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Appartenance d'un point à un segment",
+          "objectifsLesson": [
+            "Déterminer si un point appartient à un segment."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.cercle-6e",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Cercle",
+      "competenceChapitre": "Construire des cercles et calculer des périmètres et des aires.",
+      "exercicesChapitre": "Exercices d'application sur : Milieu d'un segment - Médiatrice d'un segment ; Cercle: rayon, diamètre, corde, arc - Disque ; Périmètre ou circonférence du cercle - Aire du disque ; Positions d'un point par rapport à un cercle - Régionnement du plan par un cercle.",
+      "lessons": [
+        {
+          "idLesson": "maths.cercle-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Milieu d'un segment - Médiatrice d'un segment",
+          "objectifsLesson": [
+            "Construire le milieu d'un segment.",
+            "Construire la médiatrice d'un segment.",
+            "Utiliser la propriété : Si M est le milieu de [AB], alors MA = MB = AB/2."
+          ]
+        },
+        {
+          "idLesson": "maths.cercle-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Cercle: rayon, diamètre, corde, arc - Disque",
+          "objectifsLesson": [
+            "Tracer un cercle.",
+            "Identifier les éléments : rayon, diamètre, corde, arc.",
+            "Distinguer cercle et disque."
+          ]
+        },
+        {
+          "idLesson": "maths.cercle-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Périmètre ou circonférence du cercle - Aire du disque",
+          "objectifsLesson": [
+            "Calculer le périmètre d'un cercle.",
+            "Calculer l'aire d'un disque."
+          ]
+        },
+        {
+          "idLesson": "maths.cercle-6e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Positions d'un point par rapport à un cercle - Régionnement du plan par un cercle",
+          "objectifsLesson": [
+            "Déterminer la position d'un point par rapport à un cercle.",
+            "Identifier le régionnement du plan par un cercle."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.fractions-6e",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Fractions",
+      "competenceChapitre": "Lire, écrire, simplifier, comparer et effectuer des opérations sur les fractions.",
+      "exercicesChapitre": "Exercices d'application sur : Numérateur, dénominateur, fractions égales - Inverse d'une fraction ; Écriture fractionnaire d'un nombre décimal et simplification ; Propriétés d'addition et de Multiplication des fractions (mêmes que dans IN) ; Comparaison des fractions ayant ou pas le même dénominateur.",
+      "lessons": [
+        {
+          "idLesson": "maths.fractions-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Numérateur, dénominateur, fractions égales - Inverse d'une fraction",
+          "objectifsLesson": [
+            "Identifier le numérateur et le dénominateur d'une fraction.",
+            "Reconnaître des fractions égales.",
+            "Déterminer l'inverse d'une fraction."
+          ]
+        },
+        {
+          "idLesson": "maths.fractions-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Écriture fractionnaire d'un nombre décimal et simplification",
+          "objectifsLesson": [
+            "Donner l'écriture fractionnaire d'un nombre décimal.",
+            "Simplifier une fraction."
+          ]
+        },
+        {
+          "idLesson": "maths.fractions-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Propriétés d'addition et de Multiplication des fractions (mêmes que dans IN)",
+          "objectifsLesson": [
+            "Additionner des fractions.",
+            "Multiplier des fractions.",
+            "Appliquer les propriétés de commutativité, associativité et distributivité."
+          ]
+        },
+        {
+          "idLesson": "maths.fractions-6e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Comparaison des fractions ayant ou pas le même dénominateur",
+          "objectifsLesson": [
+            "Comparer des fractions ayant le même dénominateur.",
+            "Comparer des fractions ayant des dénominateurs différents."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.angles-6e",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Angles",
+      "competenceChapitre": "Reconnaître, mesurer et construire des angles.",
+      "exercicesChapitre": "Exercices d'application sur : Notions d'angle ou de secteur angulaire - Angle saillant, nul, aigu, droit, obtus, plat, rentrant, plein ; Mesures (en degrés) et Bissectrice d'un angle.",
+      "lessons": [
+        {
+          "idLesson": "maths.angles-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Notions d'angle ou de secteur angulaire - Angle saillant, nul, aigu, droit, obtus, plat, rentrant, plein",
+          "objectifsLesson": [
+            "Identifier le sommet et les côtés d'un angle.",
+            "Reconnaître les types d'angles : nul, aigu, droit, obtus, plat, rentrant, plein."
+          ]
+        },
+        {
+          "idLesson": "maths.angles-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Mesures (en degrés) et Bissectrice d'un angle",
+          "objectifsLesson": [
+            "Mesurer un angle en degrés.",
+            "Construire la bissectrice d'un angle."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.triangles-6e",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Triangles",
+      "competenceChapitre": "Reconnaître, construire et calculer des éléments métriques des triangles.",
+      "exercicesChapitre": "Exercices d'application sur : Vocabulaire: sommets, angles, côtés - Triangles particuliers ; Droites particulières d'un triangle: hauteur, médiane, bissectrice, médiatrice d'un côté ; Périmètre et aire.",
+      "lessons": [
+        {
+          "idLesson": "maths.triangles-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Vocabulaire: sommets, angles, côtés - Triangles particuliers",
+          "objectifsLesson": [
+            "Nommer les sommets, angles et côtés d'un triangle.",
+            "Reconnaître les triangles particuliers : rectangle, isocèle, équilatéral."
+          ]
+        },
+        {
+          "idLesson": "maths.triangles-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Droites particulières d'un triangle: hauteur, médiane, bissectrice, médiatrice d'un côté",
+          "objectifsLesson": [
+            "Construire la hauteur d'un triangle.",
+            "Construire la médiane d'un triangle.",
+            "Construire la bissectrice d'un angle d'un triangle.",
+            "Construire la médiatrice d'un côté du triangle."
+          ]
+        },
+        {
+          "idLesson": "maths.triangles-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Périmètre et aire",
+          "objectifsLesson": [
+            "Calculer le périmètre d'un triangle.",
+            "Calculer l'aire d'un triangle."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.proportionnalites-6e",
+      "ordreChapitre": 10,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Proportionnalités",
+      "competenceChapitre": "Reconnaître et utiliser des situations de proportionnalité, calculer des pourcentages et utiliser des échelles.",
+      "exercicesChapitre": "Exercices d'application sur : Tableau de proportionnalité - Coefficients de proportionnalité ; Quatrième proportionnelle ; Pourcentage, échelle.",
+      "lessons": [
+        {
+          "idLesson": "maths.proportionnalites-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Tableau de proportionnalité - Coefficients de proportionnalité",
+          "objectifsLesson": [
+            "Reconnaître un tableau de proportionnalité.",
+            "Déterminer le coefficient de proportionnalité.",
+            "Compléter un tableau de proportionnalité."
+          ]
+        },
+        {
+          "idLesson": "maths.proportionnalites-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Quatrième proportionnelle",
+          "objectifsLesson": [
+            "Calculer la quatrième proportionnelle dans un tableau.",
+            "Utiliser la méthode du produit en croix."
+          ]
+        },
+        {
+          "idLesson": "maths.proportionnalites-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Pourcentage, échelle",
+          "objectifsLesson": [
+            "Calculer un pourcentage.",
+            "Appliquer un pourcentage à une quantité.",
+            "Utiliser une échelle."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.symetries-centrales-6e",
+      "ordreChapitre": 11,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Symétries centrales",
+      "competenceChapitre": "Construire des figures symétriques par rapport à un point et utiliser les propriétés de la symétrie centrale.",
+      "exercicesChapitre": "Exercices d'application sur : Points symétriques par rapport à un point - Figures symétriques par rapport à un point ; Conservation de l'alignement, des longueurs, des mesures des angles, des formes.",
+      "lessons": [
+        {
+          "idLesson": "maths.symetries-centrales-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Points symétriques par rapport à un point - Figures symétriques par rapport à un point",
+          "objectifsLesson": [
+            "Construire le symétrique d'un point par rapport à un point.",
+            "Construire le symétrique d'une figure par rapport à un point."
+          ]
+        },
+        {
+          "idLesson": "maths.symetries-centrales-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Conservation de l'alignement, des longueurs, des mesures des angles, des formes",
+          "objectifsLesson": [
+            "Utiliser les propriétés de conservation de la symétrie centrale : alignement, longueurs, angles, formes."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.parallelogramme-6e",
+      "ordreChapitre": 12,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Parallélogramme",
+      "competenceChapitre": "Reconnaître, construire et calculer des éléments métriques des parallélogrammes.",
+      "exercicesChapitre": "Exercices d'application sur : Parallélogramme, losange, rectangle, carré, périmètre et aire ; Longueur des côtés opposés, diagonales, angles aux sommets opposés.",
+      "lessons": [
+        {
+          "idLesson": "maths.parallelogramme-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Parallélogramme, losange, rectangle, carré, périmètre et aire",
+          "objectifsLesson": [
+            "Reconnaître un parallélogramme, un losange, un rectangle, un carré.",
+            "Calculer le périmètre d'un parallélogramme.",
+            "Calculer l'aire d'un parallélogramme."
+          ]
+        },
+        {
+          "idLesson": "maths.parallelogramme-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Longueur des côtés opposés, diagonales, angles aux sommets opposés",
+          "objectifsLesson": [
+            "Connaître les propriétés des côtés opposés d'un parallélogramme.",
+            "Connaître les propriétés des diagonales d'un parallélogramme.",
+            "Connaître les propriétés des angles opposés d'un parallélogramme."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.cube-et-pave-droit-6e",
+      "ordreChapitre": 13,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Cube et pavé droit",
+      "competenceChapitre": "Observer, décrire, fabriquer et calculer des éléments métriques du cube et du pavé droit.",
+      "exercicesChapitre": "Exercices d'application sur : Observation et description d'un cube et d'un pavé droit ; Patron d'un cube et d'un pavé droit ; Propriétés sur les faces, les arêtes et les sommets d'un cube et d'un pavé droit ; Aires et volume.",
+      "lessons": [
+        {
+          "idLesson": "maths.cube-et-pave-droit-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Observation et description d'un cube et d'un pavé droit",
+          "objectifsLesson": [
+            "Observer et décrire un cube.",
+            "Observer et décrire un pavé droit."
+          ]
+        },
+        {
+          "idLesson": "maths.cube-et-pave-droit-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Patron d'un cube et d'un pavé droit",
+          "objectifsLesson": [
+            "Réaliser le patron d'un cube.",
+            "Réaliser le patron d'un pavé droit."
+          ]
+        },
+        {
+          "idLesson": "maths.cube-et-pave-droit-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Propriétés sur les faces, les arêtes et les sommets d'un cube et d'un pavé droit",
+          "objectifsLesson": [
+            "Connaître les propriétés des faces d'un cube et d'un pavé droit.",
+            "Connaître les propriétés des arêtes d'un cube et d'un pavé droit.",
+            "Connaître les propriétés des sommets d'un cube et d'un pavé droit."
+          ]
+        },
+        {
+          "idLesson": "maths.cube-et-pave-droit-6e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Aires et volume",
+          "objectifsLesson": [
+            "Calculer l'aire latérale d'un cube et d'un pavé droit.",
+            "Calculer l'aire totale d'un cube et d'un pavé droit.",
+            "Calculer le volume d'un cube et d'un pavé droit."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.calcul-litteral-6e",
+      "ordreChapitre": 14,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Calcul littéral",
+      "competenceChapitre": "Utiliser des expressions littérales et appliquer les règles de priorité.",
+      "exercicesChapitre": "Exercices d'application sur : Expression littérale ; Règles de priorité des opérations avec parenthèses et sans parenthèses.",
+      "lessons": [
+        {
+          "idLesson": "maths.calcul-litteral-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Expression littérale",
+          "objectifsLesson": [
+            "Lire et écrire une expression littérale.",
+            "Simplifier une expression littérale."
+          ]
+        },
+        {
+          "idLesson": "maths.calcul-litteral-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Règles de priorité des opérations avec parenthèses et sans parenthèses",
+          "objectifsLesson": [
+            "Appliquer les règles de priorité dans une expression avec parenthèses.",
+            "Appliquer les règles de priorité dans une expression sans parenthèses."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.cylindre-de-revolution-6e",
+      "ordreChapitre": 15,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Cylindre de révolution",
+      "competenceChapitre": "Reconnaître, décrire, fabriquer et calculer des éléments métriques du cylindre de révolution.",
+      "exercicesChapitre": "Exercices d'application sur : Forme, éléments caractéristiques (base, hauteur, surface latérale, surface de base, axe, rayon) ; Calcul des éléments métriques (aire et volume) ; Patron d'un cylindre de révolution.",
+      "lessons": [
+        {
+          "idLesson": "maths.cylindre-de-revolution-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Forme, éléments caractéristiques (base, hauteur, surface latérale, surface de base, axe, rayon)",
+          "objectifsLesson": [
+            "Identifier les éléments caractéristiques d'un cylindre de révolution."
+          ]
+        },
+        {
+          "idLesson": "maths.cylindre-de-revolution-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Calcul des éléments métriques (aire et volume)",
+          "objectifsLesson": [
+            "Calculer l'aire latérale d'un cylindre de révolution.",
+            "Calculer l'aire totale d'un cylindre de révolution.",
+            "Calculer le volume d'un cylindre de révolution."
+          ]
+        },
+        {
+          "idLesson": "maths.cylindre-de-revolution-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Patron d'un cylindre de révolution",
+          "objectifsLesson": [
+            "Réaliser le patron d'un cylindre de révolution."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.reperage-d-un-point-sur-une-droite-6e",
+      "ordreChapitre": 16,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Repérage d'un point sur une droite",
+      "competenceChapitre": "Se repérer sur une droite graduée et calculer des distances.",
+      "exercicesChapitre": "Exercices d'application sur : Demi-droite graduée, droite graduée : Origine, unité, abscisse d'un point ; Milieu d'un segment ; Distance entre deux points d'abscisses données.",
+      "lessons": [
+        {
+          "idLesson": "maths.reperage-d-un-point-sur-une-droite-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Demi-droite graduée, droite graduée : Origine, unité, abscisse d'un point",
+          "objectifsLesson": [
+            "Construire une demi-droite graduée.",
+            "Construire une droite graduée.",
+            "Identifier l'origine et l'unité.",
+            "Déterminer l'abscisse d'un point."
+          ]
+        },
+        {
+          "idLesson": "maths.reperage-d-un-point-sur-une-droite-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Milieu d'un segment ; Distance entre deux points d'abscisses données",
+          "objectifsLesson": [
+            "Calculer la distance entre deux points d'abscisses données.",
+            "Déterminer l'abscisse du milieu d'un segment."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.symetries-orthogonales-6e",
+      "ordreChapitre": 17,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Symétries orthogonales",
+      "competenceChapitre": "Construire des figures symétriques par rapport à une droite et utiliser les propriétés de la symétrie orthogonale.",
+      "exercicesChapitre": "Exercices d'application sur : Points symétriques par rapport à une droite ; Figures symétriques par rapport à une droite ; Conservation de l'alignement, des longueurs, des mesures des angles, des formes.",
+      "lessons": [
+        {
+          "idLesson": "maths.symetries-orthogonales-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Points symétriques par rapport à une droite",
+          "objectifsLesson": [
+            "Construire le symétrique d'un point par rapport à une droite."
+          ]
+        },
+        {
+          "idLesson": "maths.symetries-orthogonales-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Figures symétriques par rapport à une droite",
+          "objectifsLesson": [
+            "Construire le symétrique d'une figure par rapport à une droite."
+          ]
+        },
+        {
+          "idLesson": "maths.symetries-orthogonales-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Conservation de l'alignement, des longueurs, des mesures des angles, des formes",
+          "objectifsLesson": [
+            "Utiliser les propriétés de conservation de la symétrie orthogonale : alignement, longueurs, angles, formes."
+          ]
+        }
+      ]
+    }
+  ]
+}

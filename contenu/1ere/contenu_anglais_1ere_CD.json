@@ -1,0 +1,650 @@
+{
+	"idClasse": "1re-c",
+	"labelClasse": "Première C",
+	"idMatiere": "anglais",
+	"labelMatiere": "Anglais",
+	"iconMatiere": "translate",
+	"chapitres": [
+		{
+			"idChapitre": "anglais.family-and-social-life",
+			"ordreChapitre": 1,
+			"trimestreChapitre": 1,
+			"titreChapitre": "Family and Social Life",
+			"competenceChapitre": "Communiquer oralement et par écrit sur la vie familiale et sociale, les célébrations communautaires, le travail communal et la résolution des conflits, en utilisant les modaux, les prépositions, les conditionnels et le vocabulaire approprié.",
+			"exercicesChapitre": "Exercices de grammaire sur les modaux (can/may, could, ought to, need, must), les conditionnels (types 1, 2, 3) et les prépositions ; exercices de vocabulaire sur les célébrations, le travail communal et les conflits ; compréhension orale et écrite ; production écrite de compositions.",
+			"lessons": [
+				{
+					"idLesson": "anglais.family-and-social-life.l001",
+					"ordreLesson": 1,
+					"titreLesson": "Speaking: Exchanges information about interacting with mates, neighbours, adults and school authorities on community celebrations/festivals",
+					"objectifsLesson": [
+						"Échanger des informations sur les interactions avec les camarades, voisins, adultes et autorités scolaires lors des célébrations communautaires",
+						"Utiliser un vocabulaire approprié pour parler des fêtes et célébrations"
+					]
+				},
+				{
+					"idLesson": "anglais.family-and-social-life.l002",
+					"ordreLesson": 2,
+					"titreLesson": "Grammar: Modals: can/may (permission), can/could (possibility), ought to/ought not to, need(n't), don't have to, should/ought to, must + deduction",
+					"objectifsLesson": [
+						"Maîtriser l'emploi des modaux pour exprimer la permission, la possibilité, l'obligation et la déduction",
+						"Distinguer les nuances entre can, may, could, ought to, need, must"
+					]
+				},
+				{
+					"idLesson": "anglais.family-and-social-life.l003",
+					"ordreLesson": 3,
+					"titreLesson": "Vocabulary: Words and expressions related to interacting with mates, neighbours, adults and school authorities on community celebrations/festivals",
+					"objectifsLesson": [
+						"Acquérir le lexique lié aux interactions sociales et aux célébrations communautaires",
+						"Réutiliser les expressions dans des contextes de communication"
+					]
+				},
+				{
+					"idLesson": "anglais.family-and-social-life.l004",
+					"ordreLesson": 4,
+					"titreLesson": "Listening: Texts about taking part in communal work",
+					"objectifsLesson": [
+						"Comprendre des textes oraux sur la participation au travail communautaire",
+						"Identifier les informations clés dans un message oral"
+					]
+				},
+				{
+					"idLesson": "anglais.family-and-social-life.l005",
+					"ordreLesson": 5,
+					"titreLesson": "Grammar: Expressing purpose/result/obligation/preference, etc., let's/let's not+bare infinitive. (The present/past perfect)",
+					"objectifsLesson": [
+						"Exprimer le but, le résultat, l'obligation et la préférence",
+						"Utiliser let's/let's not + infinitif sans to",
+						"Maîtriser le present perfect et le past perfect"
+					]
+				},
+				{
+					"idLesson": "anglais.family-and-social-life.l006",
+					"ordreLesson": 6,
+					"titreLesson": "Vocabulary: Words and expressions related to taking part in communal work",
+					"objectifsLesson": [
+						"Acquérir le lexique lié au travail communautaire",
+						"Employer les expressions dans des phrases correctes"
+					]
+				},
+				{
+					"idLesson": "anglais.family-and-social-life.l007",
+					"ordreLesson": 7,
+					"titreLesson": "Reading: Texts about settling community disputes",
+					"objectifsLesson": [
+						"Lire et comprendre des textes sur la résolution des conflits communautaires",
+						"Dégager les idées principales et les détails pertinents"
+					]
+				},
+				{
+					"idLesson": "anglais.family-and-social-life.l008",
+					"ordreLesson": 8,
+					"titreLesson": "Grammar: Prepositions and prepositional phrases (place, time, manner, and direction)",
+					"objectifsLesson": [
+						"Utiliser correctement les prépositions de lieu, de temps, de manière et de direction",
+						"Employer les groupes prépositionnels dans des contextes variés"
+					]
+				},
+				{
+					"idLesson": "anglais.family-and-social-life.l009",
+					"ordreLesson": 9,
+					"titreLesson": "Vocabulary: Words and expressions related to settling community disputes",
+					"objectifsLesson": [
+						"Acquérir le lexique lié à la résolution des conflits",
+						"Réutiliser le vocabulaire dans des échanges oraux et écrits"
+					]
+				},
+				{
+					"idLesson": "anglais.family-and-social-life.l010",
+					"ordreLesson": 10,
+					"titreLesson": "Grammar: Conditionals (1,2,3)",
+					"objectifsLesson": [
+						"Former et utiliser les conditionnels de type 1, 2 et 3",
+						"Distinguer les situations réelles, hypothétiques et irréelles"
+					]
+				},
+				{
+					"idLesson": "anglais.family-and-social-life.l011",
+					"ordreLesson": 11,
+					"titreLesson": "Vocabulary: Words and expressions related to taking part in recreational activities",
+					"objectifsLesson": [
+						"Acquérir le lexique lié aux activités récréatives",
+						"Employer ce vocabulaire dans des contextes de communication"
+					]
+				},
+				{
+					"idLesson": "anglais.family-and-social-life.l012",
+					"ordreLesson": 12,
+					"titreLesson": "Writing: Compositions about taking part in recreational activities",
+					"objectifsLesson": [
+						"Rédiger une composition sur la participation aux activités récréatives",
+						"Structurer un texte écrit de manière cohérente"
+					]
+				},
+				{
+					"idLesson": "anglais.family-and-social-life.l013",
+					"ordreLesson": 13,
+					"titreLesson": "Integration Activities, Evaluation, Remediation",
+					"objectifsLesson": [
+						"Intégrer les acquis du chapitre",
+						"Évaluer les compétences développées",
+						"Remédier aux difficultés identifiées"
+					]
+				}
+			]
+		},
+		{
+			"idChapitre": "anglais.economic-life-and-occupations",
+			"ordreChapitre": 2,
+			"trimestreChapitre": 1,
+			"titreChapitre": "Economic Life and Occupations",
+			"competenceChapitre": "Communiquer oralement et par écrit sur la vie économique, les achats, les services, la gestion des finances personnelles et les métiers, en utilisant les requêtes polies, les déterminants et quantifieurs, les partitifs et le vocabulaire approprié.",
+			"exercicesChapitre": "Exercices de grammaire sur les requêtes polies, les déterminants et quantifieurs, les adjectifs substantivés, les partitifs ; exercices de vocabulaire sur les achats, les services et les métiers ; compréhension orale et écrite ; production écrite de compositions.",
+			"lessons": [
+				{
+					"idLesson": "anglais.economic-life-and-occupations.l001",
+					"ordreLesson": 14,
+					"titreLesson": "Speaking: Exchanges information about buying and selling articles/foodstuff at a nearby store/market",
+					"objectifsLesson": [
+						"Échanger des informations sur l'achat et la vente d'articles et de produits alimentaires",
+						"Utiliser un vocabulaire commercial approprié"
+					]
+				},
+				{
+					"idLesson": "anglais.economic-life-and-occupations.l002",
+					"ordreLesson": 15,
+					"titreLesson": "Grammar: Polite requests/suggestions: let me + bare infinitive, please/could you (or can you)",
+					"objectifsLesson": [
+						"Formuler des requêtes et suggestions polies",
+						"Utiliser let me + infinitif sans to, please, could/can you"
+					]
+				},
+				{
+					"idLesson": "anglais.economic-life-and-occupations.l003",
+					"ordreLesson": 16,
+					"titreLesson": "Vocabulary: Words and expressions related to buying and selling articles/foodstuff at a nearby store/market",
+					"objectifsLesson": [
+						"Acquérir le lexique lié aux achats et ventes",
+						"Employer les expressions dans des situations de marché"
+					]
+				},
+				{
+					"idLesson": "anglais.economic-life-and-occupations.l004",
+					"ordreLesson": 17,
+					"titreLesson": "Listening: Texts about requesting for services",
+					"objectifsLesson": [
+						"Comprendre des textes oraux sur la demande de services",
+						"Identifier les informations essentielles dans un échange oral"
+					]
+				},
+				{
+					"idLesson": "anglais.economic-life-and-occupations.l005",
+					"ordreLesson": 18,
+					"titreLesson": "Grammar: Determiners and quantifiers: some (of), any (of), much, all (of), both (of), no, none (of), few, a few (of), little, a little (of), each, every, most (of), many, how much/how many",
+					"objectifsLesson": [
+						"Maîtriser l'emploi des déterminants et quantifieurs",
+						"Distinguer les quantifieurs dénombrables et indénombrables"
+					]
+				},
+				{
+					"idLesson": "anglais.economic-life-and-occupations.l006",
+					"ordreLesson": 19,
+					"titreLesson": "Vocabulary: Words and expressions related to requesting for services",
+					"objectifsLesson": [
+						"Acquérir le lexique lié à la demande de services",
+						"Réutiliser les expressions dans des contextes appropriés"
+					]
+				},
+				{
+					"idLesson": "anglais.economic-life-and-occupations.l007",
+					"ordreLesson": 20,
+					"titreLesson": "Reading: Texts on managing personal finances",
+					"objectifsLesson": [
+						"Lire et comprendre des textes sur la gestion des finances personnelles",
+						"Dégager les idées principales et les conseils pratiques"
+					]
+				},
+				{
+					"idLesson": "anglais.economic-life-and-occupations.l008",
+					"ordreLesson": 21,
+					"titreLesson": "Grammar: Adjectives as nouns: \"So do I\", \"neither did he\"",
+					"objectifsLesson": [
+						"Utiliser les adjectifs substantivés",
+						"Employer correctement les réponses avec so/neither"
+					]
+				},
+				{
+					"idLesson": "anglais.economic-life-and-occupations.l009",
+					"ordreLesson": 22,
+					"titreLesson": "Vocabulary: Words and expressions related to managing personal finances",
+					"objectifsLesson": [
+						"Acquérir le lexique lié à la gestion des finances personnelles",
+						"Employer ce vocabulaire dans des contextes financiers"
+					]
+				},
+				{
+					"idLesson": "anglais.economic-life-and-occupations.l010",
+					"ordreLesson": 23,
+					"titreLesson": "Grammar: Partitive articles, e.g. a bunch of..., a cup of...",
+					"objectifsLesson": [
+						"Utiliser les articles partitifs et les expressions de quantité",
+						"Employer correctement a bunch of, a cup of, etc."
+					]
+				},
+				{
+					"idLesson": "anglais.economic-life-and-occupations.l011",
+					"ordreLesson": 24,
+					"titreLesson": "Vocabulary: Words and expressions related to developing and sharing interest in a trade/job/profession",
+					"objectifsLesson": [
+						"Acquérir le lexique lié aux métiers et professions",
+						"Exprimer son intérêt pour un métier ou une profession"
+					]
+				},
+				{
+					"idLesson": "anglais.economic-life-and-occupations.l012",
+					"ordreLesson": 25,
+					"titreLesson": "Writing: Writes compositions about developing and sharing interests in a trade/job/profession",
+					"objectifsLesson": [
+						"Rédiger une composition sur un métier ou une profession",
+						"Structurer un texte argumentatif sur ses intérêts professionnels"
+					]
+				},
+				{
+					"idLesson": "anglais.economic-life-and-occupations.l013",
+					"ordreLesson": 26,
+					"titreLesson": "Integration Activities, Evaluation, Remediation",
+					"objectifsLesson": [
+						"Intégrer les acquis du chapitre",
+						"Évaluer les compétences développées",
+						"Remédier aux difficultés identifiées"
+					]
+				}
+			]
+		},
+		{
+			"idChapitre": "anglais.environment-wellbeing-and-health",
+			"ordreChapitre": 3,
+			"trimestreChapitre": 2,
+			"titreChapitre": "Environment, Wellbeing and Health",
+			"competenceChapitre": "Communiquer oralement et par écrit sur l'environnement, le bien-être et la santé, en utilisant used to, les question tags, la voix passive, les noms composés et le vocabulaire approprié.",
+			"exercicesChapitre": "Exercices de grammaire sur used to, les question tags, la voix passive et les noms composés ; exercices de vocabulaire sur le tourisme, le jardinage, la prévention des maladies et la communication sur la santé ; compréhension orale et écrite ; production écrite de compositions.",
+			"lessons": [
+				{
+					"idLesson": "anglais.environment-wellbeing-and-health.l001",
+					"ordreLesson": 27,
+					"titreLesson": "Speaking: Exchanges information on visiting tourist sites",
+					"objectifsLesson": [
+						"Échanger des informations sur la visite de sites touristiques",
+						"Utiliser un vocabulaire approprié au tourisme"
+					]
+				},
+				{
+					"idLesson": "anglais.environment-wellbeing-and-health.l002",
+					"ordreLesson": 28,
+					"titreLesson": "Grammar: Use to/didn't, use to/do to be used to something + (gerunds)",
+					"objectifsLesson": [
+						"Maîtriser l'emploi de used to et be used to + gérondif",
+						"Distinguer les habitudes passées et les habitudes présentes"
+					]
+				},
+				{
+					"idLesson": "anglais.environment-wellbeing-and-health.l003",
+					"ordreLesson": 29,
+					"titreLesson": "Vocabulary: Words and expressions related to visiting tourist sites",
+					"objectifsLesson": [
+						"Acquérir le lexique lié au tourisme et aux sites touristiques",
+						"Employer les expressions dans des contextes de voyage"
+					]
+				},
+				{
+					"idLesson": "anglais.environment-wellbeing-and-health.l004",
+					"ordreLesson": 30,
+					"titreLesson": "Listening: Texts on planting trees, gardening and protecting natural habitats",
+					"objectifsLesson": [
+						"Comprendre des textes oraux sur la plantation d'arbres, le jardinage et la protection des habitats naturels",
+						"Identifier les informations clés dans un message oral"
+					]
+				},
+				{
+					"idLesson": "anglais.environment-wellbeing-and-health.l005",
+					"ordreLesson": 31,
+					"titreLesson": "Grammar: Tag questions",
+					"objectifsLesson": [
+						"Former et utiliser les question tags",
+						"Maîtriser l'accord du tag avec la phrase principale"
+					]
+				},
+				{
+					"idLesson": "anglais.environment-wellbeing-and-health.l006",
+					"ordreLesson": 32,
+					"titreLesson": "Vocabulary: Words and expressions related to planting trees, gardening and protecting natural habitats",
+					"objectifsLesson": [
+						"Acquérir le lexique lié à l'environnement et au jardinage",
+						"Employer ce vocabulaire dans des contextes écologiques"
+					]
+				},
+				{
+					"idLesson": "anglais.environment-wellbeing-and-health.l007",
+					"ordreLesson": 33,
+					"titreLesson": "Reading: Texts about preventing communicable diseases",
+					"objectifsLesson": [
+						"Lire et comprendre des textes sur la prévention des maladies transmissibles",
+						"Dégager les mesures préventives et les recommandations"
+					]
+				},
+				{
+					"idLesson": "anglais.environment-wellbeing-and-health.l008",
+					"ordreLesson": 34,
+					"titreLesson": "Grammar: Passive and active voices",
+					"objectifsLesson": [
+						"Maîtriser la formation et l'emploi de la voix passive",
+						"Distinguer la voix active et la voix passive"
+					]
+				},
+				{
+					"idLesson": "anglais.environment-wellbeing-and-health.l009",
+					"ordreLesson": 35,
+					"titreLesson": "Vocabulary: Words and expressions related to preventing communicable diseases",
+					"objectifsLesson": [
+						"Acquérir le lexique lié à la prévention des maladies",
+						"Employer les expressions dans des contextes de santé"
+					]
+				},
+				{
+					"idLesson": "anglais.environment-wellbeing-and-health.l010",
+					"ordreLesson": 36,
+					"titreLesson": "Grammar: Compound nouns and their plurals",
+					"objectifsLesson": [
+						"Former et utiliser les noms composés",
+						"Maîtriser le pluriel des noms composés"
+					]
+				},
+				{
+					"idLesson": "anglais.environment-wellbeing-and-health.l011",
+					"ordreLesson": 37,
+					"titreLesson": "Vocabulary: Words and expressions related to communicating with others on health issues",
+					"objectifsLesson": [
+						"Acquérir le lexique lié à la communication sur les questions de santé",
+						"Employer les expressions dans des échanges sur la santé"
+					]
+				},
+				{
+					"idLesson": "anglais.environment-wellbeing-and-health.l012",
+					"ordreLesson": 38,
+					"titreLesson": "Writing: Writes compositions about communicating with others on health issues",
+					"objectifsLesson": [
+						"Rédiger une composition sur la communication en matière de santé",
+						"Structurer un texte informatif et persuasif"
+					]
+				},
+				{
+					"idLesson": "anglais.environment-wellbeing-and-health.l013",
+					"ordreLesson": 39,
+					"titreLesson": "Integration Activities, Evaluation, Remediation",
+					"objectifsLesson": [
+						"Intégrer les acquis du chapitre",
+						"Évaluer les compétences développées",
+						"Remédier aux difficultés identifiées"
+					]
+				}
+			]
+		},
+		{
+			"idChapitre": "anglais.citizenship-and-human-rights",
+			"ordreChapitre": 4,
+			"trimestreChapitre": 2,
+			"titreChapitre": "Citizenship and Human Rights",
+			"competenceChapitre": "Communiquer oralement et par écrit sur la citoyenneté et les droits humains, en utilisant les conjonctions de coordination et de subordination, les adverbes de négation, les verbes à particule et le vocabulaire approprié.",
+			"exercicesChapitre": "Exercices de grammaire sur les conjonctions, each/other/one another, les adverbes de négation et les verbes à particule ; exercices de vocabulaire sur le travail, les responsabilités civiques, la démocratie et les libertés fondamentales ; compréhension orale et écrite ; production écrite de compositions.",
+			"lessons": [
+				{
+					"idLesson": "anglais.citizenship-and-human-rights.l001",
+					"ordreLesson": 40,
+					"titreLesson": "Speaking: Exchanges information about developing a work culture and excellence at work",
+					"objectifsLesson": [
+						"Échanger des informations sur le développement d'une culture du travail et de l'excellence",
+						"Utiliser un vocabulaire approprié au monde professionnel"
+					]
+				},
+				{
+					"idLesson": "anglais.citizenship-and-human-rights.l002",
+					"ordreLesson": 41,
+					"titreLesson": "Grammar: Coordinating and subordinating conjunctions (since, for, yet, although, in spite of, despite, still, however, nevertheless etc.)",
+					"objectifsLesson": [
+						"Maîtriser l'emploi des conjonctions de coordination et de subordination",
+						"Distinguer les différents connecteurs logiques"
+					]
+				},
+				{
+					"idLesson": "anglais.citizenship-and-human-rights.l003",
+					"ordreLesson": 42,
+					"titreLesson": "Vocabulary: Words and expressions related to developing a work culture and excellence at work",
+					"objectifsLesson": [
+						"Acquérir le lexique lié à la culture du travail et à l'excellence professionnelle",
+						"Employer les expressions dans des contextes professionnels"
+					]
+				},
+				{
+					"idLesson": "anglais.citizenship-and-human-rights.l004",
+					"ordreLesson": 43,
+					"titreLesson": "Listening: Texts about promoting individual civic responsibilities",
+					"objectifsLesson": [
+						"Comprendre des textes oraux sur la promotion des responsabilités civiques individuelles",
+						"Identifier les devoirs et responsabilités du citoyen"
+					]
+				},
+				{
+					"idLesson": "anglais.citizenship-and-human-rights.l005",
+					"ordreLesson": 44,
+					"titreLesson": "Grammar: Each/Each other/one another, etc.",
+					"objectifsLesson": [
+						"Distinguer et utiliser each, each other et one another",
+						"Employer correctement les pronoms réciproques"
+					]
+				},
+				{
+					"idLesson": "anglais.citizenship-and-human-rights.l006",
+					"ordreLesson": 45,
+					"titreLesson": "Vocabulary: Words and expressions related to promoting individual civic responsibilities",
+					"objectifsLesson": [
+						"Acquérir le lexique lié aux responsabilités civiques",
+						"Employer ce vocabulaire dans des contextes citoyens"
+					]
+				},
+				{
+					"idLesson": "anglais.citizenship-and-human-rights.l007",
+					"ordreLesson": 46,
+					"titreLesson": "Reading: Texts about exercising democracy and tolerance",
+					"objectifsLesson": [
+						"Lire et comprendre des textes sur l'exercice de la démocratie et de la tolérance",
+						"Dégager les principes démocratiques et les valeurs de tolérance"
+					]
+				},
+				{
+					"idLesson": "anglais.citizenship-and-human-rights.l008",
+					"ordreLesson": 47,
+					"titreLesson": "Grammar: Adverbs of negation (hardly, scarcely, never)",
+					"objectifsLesson": [
+						"Utiliser correctement les adverbes de négation",
+						"Maîtriser l'inversion après les adverbes de négation"
+					]
+				},
+				{
+					"idLesson": "anglais.citizenship-and-human-rights.l009",
+					"ordreLesson": 48,
+					"titreLesson": "Vocabulary: Words and expressions related to exercising democracy and tolerance",
+					"objectifsLesson": [
+						"Acquérir le lexique lié à la démocratie et à la tolérance",
+						"Employer les expressions dans des débats citoyens"
+					]
+				},
+				{
+					"idLesson": "anglais.citizenship-and-human-rights.l010",
+					"ordreLesson": 49,
+					"titreLesson": "Grammar: Phrasal verbs",
+					"objectifsLesson": [
+						"Maîtriser l'emploi des verbes à particule",
+						"Distinguer les verbes à particule séparables et inséparables"
+					]
+				},
+				{
+					"idLesson": "anglais.citizenship-and-human-rights.l011",
+					"ordreLesson": 50,
+					"titreLesson": "Vocabulary: Words and expressions related to promoting basic freedoms",
+					"objectifsLesson": [
+						"Acquérir le lexique lié aux libertés fondamentales",
+						"Employer ce vocabulaire dans des contextes de défense des droits"
+					]
+				},
+				{
+					"idLesson": "anglais.citizenship-and-human-rights.l012",
+					"ordreLesson": 51,
+					"titreLesson": "Writing: Writes compositions on promoting basic freedoms",
+					"objectifsLesson": [
+						"Rédiger une composition sur la promotion des libertés fondamentales",
+						"Structurer un texte argumentatif sur les droits humains"
+					]
+				},
+				{
+					"idLesson": "anglais.citizenship-and-human-rights.l013",
+					"ordreLesson": 52,
+					"titreLesson": "Integration Activities, Evaluation, Remediation",
+					"objectifsLesson": [
+						"Intégrer les acquis du chapitre",
+						"Évaluer les compétences développées",
+						"Remédier aux difficultés identifiées"
+					]
+				}
+			]
+		},
+		{
+			"idChapitre": "anglais.media-and-communication",
+			"ordreChapitre": 5,
+			"trimestreChapitre": 3,
+			"titreChapitre": "Media and Communication",
+			"competenceChapitre": "Communiquer oralement et par écrit sur les médias et la communication, en utilisant used for/in + verbe-ing, les questions avec how, l'expression des préférences, le discours direct et indirect, la voix active et passive et le vocabulaire approprié.",
+			"exercicesChapitre": "Exercices de grammaire sur used for/in + verbe-ing, les questions avec how, les préférences, le discours direct et indirect et la voix active et passive ; exercices de vocabulaire sur les médias modernes, les TIC et la manipulation des appareils ; compréhension orale et écrite ; production écrite de compositions et d'essais argumentatifs.",
+			"lessons": [
+				{
+					"idLesson": "anglais.media-and-communication.l001",
+					"ordreLesson": 53,
+					"titreLesson": "Speaking: Exchanges information about exploiting verbal and nonverbal information in modern media",
+					"objectifsLesson": [
+						"Échanger des informations sur l'exploitation de l'information verbale et non verbale dans les médias modernes",
+						"Analyser les messages médiatiques"
+					]
+				},
+				{
+					"idLesson": "anglais.media-and-communication.l002",
+					"ordreLesson": 54,
+					"titreLesson": "Grammar: Used for/in + verb+ing, used with + noun",
+					"objectifsLesson": [
+						"Maîtriser l'emploi de used for/in + verbe-ing et used with + nom",
+						"Distinguer les différentes constructions avec used"
+					]
+				},
+				{
+					"idLesson": "anglais.media-and-communication.l003",
+					"ordreLesson": 55,
+					"titreLesson": "Vocabulary: Words and expressions related to exploiting verbal and nonverbal information in modern media",
+					"objectifsLesson": [
+						"Acquérir le lexique lié aux médias modernes",
+						"Employer les expressions dans l'analyse des messages médiatiques"
+					]
+				},
+				{
+					"idLesson": "anglais.media-and-communication.l004",
+					"ordreLesson": 56,
+					"titreLesson": "Listening: Texts about using the new Information and Communication Technologies (www., MP3, USB flash/pen drive, WhatsApp, viber, etc.)",
+					"objectifsLesson": [
+						"Comprendre des textes oraux sur l'utilisation des nouvelles technologies de l'information et de la communication",
+						"Identifier les outils et leurs usages"
+					]
+				},
+				{
+					"idLesson": "anglais.media-and-communication.l005",
+					"ordreLesson": 57,
+					"titreLesson": "Grammar: 'How' questions",
+					"objectifsLesson": [
+						"Former et utiliser les questions avec how",
+						"Maîtriser les différentes structures interrogatives avec how"
+					]
+				},
+				{
+					"idLesson": "anglais.media-and-communication.l006",
+					"ordreLesson": 58,
+					"titreLesson": "Vocabulary: Words and expressions related to the New Information and Communication Technologies",
+					"objectifsLesson": [
+						"Acquérir le lexique lié aux TIC",
+						"Employer ce vocabulaire dans des contextes technologiques"
+					]
+				},
+				{
+					"idLesson": "anglais.media-and-communication.l007",
+					"ordreLesson": 59,
+					"titreLesson": "Grammar: Expressing preferences, use of punctuation",
+					"objectifsLesson": [
+						"Exprimer ses préférences",
+						"Maîtriser l'usage de la ponctuation"
+					]
+				},
+				{
+					"idLesson": "anglais.media-and-communication.l008",
+					"ordreLesson": 60,
+					"titreLesson": "Vocabulary: Words and expressions related to handling/maintaining machines and gadgets",
+					"objectifsLesson": [
+						"Acquérir le lexique lié à la manipulation et à l'entretien des machines et gadgets",
+						"Employer les expressions dans des contextes techniques"
+					]
+				},
+				{
+					"idLesson": "anglais.media-and-communication.l009",
+					"ordreLesson": 61,
+					"titreLesson": "Writing: Writes compositions about handling/maintaining machines and gadgets",
+					"objectifsLesson": [
+						"Rédiger une composition sur la manipulation et l'entretien des machines et gadgets",
+						"Structurer un texte explicatif et technique"
+					]
+				},
+				{
+					"idLesson": "anglais.media-and-communication.l010",
+					"ordreLesson": 62,
+					"titreLesson": "Grammar: Review Direct and Indirect Speeches",
+					"objectifsLesson": [
+						"Réviser le discours direct et indirect",
+						"Maîtriser les transformations du discours direct au discours indirect"
+					]
+				},
+				{
+					"idLesson": "anglais.media-and-communication.l011",
+					"ordreLesson": 63,
+					"titreLesson": "Writing: Review argumentative essay",
+					"objectifsLesson": [
+						"Réviser la rédaction d'un essai argumentatif",
+						"Structurer une argumentation cohérente"
+					]
+				},
+				{
+					"idLesson": "anglais.media-and-communication.l012",
+					"ordreLesson": 64,
+					"titreLesson": "Grammar: Review active and passive voices",
+					"objectifsLesson": [
+						"Réviser la voix active et la voix passive",
+						"Maîtriser les transformations entre les deux voix"
+					]
+				},
+				{
+					"idLesson": "anglais.media-and-communication.l013",
+					"ordreLesson": 65,
+					"titreLesson": "Integration Activities, Evaluation, Remediation",
+					"objectifsLesson": [
+						"Intégrer les acquis du chapitre",
+						"Évaluer les compétences développées",
+						"Remédier aux difficultés identifiées"
+					]
+				}
+			]
+		}
+	]
+}

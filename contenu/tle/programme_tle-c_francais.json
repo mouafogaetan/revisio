@@ -1,0 +1,781 @@
+{
+  "idClasse": "tle-c",
+  "labelClasse": "Terminale C",
+  "idMatiere": "francais",
+  "labelMatiere": "Français",
+  "iconMatiere": "menu_book",
+  "chapitres": [
+    {
+      "idChapitre": "francais.trimestre-1-tle",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Trimestre 1",
+      "competenceChapitre": "Lire un texte intégral, maîtriser les outils de la langue et préparer un plan de dissertation.",
+      "exercicesChapitre": "Lectures méthodiques ; exercices de langue ; analyse de sujets ; recherche d'idées et plans.",
+      "lessons": [
+        {
+          "idLesson": "francais.trimestre-1-tle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Réception des textes : Étude des paratextes et lecture du texte ouvroir du Vieux nègre et la médaille de Ferdinand Léopold Oyono",
+          "objectifsLesson": [
+            "Analyser les éléments du paratexte",
+            "Lire le texte ouvroir",
+            "Formuler des hypothèses de lecture"
+          ]
+        },
+        {
+          "idLesson": "francais.trimestre-1-tle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Langue française : Communication : Le référent et ses substituts",
+          "objectifsLesson": [
+            "Identifier le référent d'un énoncé",
+            "Repérer les substituts lexicaux et grammaticaux",
+            "Employer les substituts pour assurer la cohérence"
+          ]
+        },
+        {
+          "idLesson": "francais.trimestre-1-tle.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Production des textes : Dissertation : Analyse du sujet et formulation de la problématique",
+          "objectifsLesson": [
+            "Identifier les mots clés et la consigne",
+            "Dégager le problème posé",
+            "Formuler une problématique"
+          ]
+        },
+        {
+          "idLesson": "francais.trimestre-1-tle.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Langue française : Morphosyntaxe : La valeur des modes et des temps : le mode subjonctif",
+          "objectifsLesson": [
+            "Former le subjonctif",
+            "Identifier ses valeurs",
+            "L'employer correctement"
+          ]
+        },
+        {
+          "idLesson": "francais.trimestre-1-tle.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Langue française : Stylistique/Rhétorique : Le texte narratif : caractéristiques et fonctions",
+          "objectifsLesson": [
+            "Identifier les caractéristiques du texte narratif",
+            "Déterminer ses fonctions"
+          ]
+        },
+        {
+          "idLesson": "francais.trimestre-1-tle.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Production des textes : Dissertation : Recherche des idées",
+          "objectifsLesson": [
+            "Mobiliser des connaissances sur le sujet",
+            "Rechercher arguments et exemples",
+            "Classer les idées"
+          ]
+        },
+        {
+          "idLesson": "francais.trimestre-1-tle.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Langue française : Sémantique/Lexicologie : La néologie de sens",
+          "objectifsLesson": [
+            "Définir la néologie de sens",
+            "Repérer les sens nouveaux de mots existants",
+            "Interpréter leur emploi en contexte"
+          ]
+        },
+        {
+          "idLesson": "francais.trimestre-1-tle.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Langue française : Stylistique/Rhétorique : Le texte narratif : les types de focalisations",
+          "objectifsLesson": [
+            "Distinguer les focalisations zéro, interne et externe",
+            "Analyser leurs effets"
+          ]
+        },
+        {
+          "idLesson": "francais.trimestre-1-tle.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Production des textes : Élaboration d'un plan détaillé de dissertation",
+          "objectifsLesson": [
+            "Choisir un type de plan",
+            "Organiser les idées en parties et sous-parties",
+            "Associer arguments et exemples"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.produire-le-plan-detaille-d-une-dissertation-tle",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Produire le plan détaillé d'une dissertation",
+      "competenceChapitre": "Produire le plan détaillé d'une dissertation.",
+      "exercicesChapitre": "Lectures méthodiques ; exercices de langue ; élaboration de plans ; rédaction d'introductions et de paragraphes.",
+      "lessons": [
+        {
+          "idLesson": "francais.produire-le-plan-detaille-d-une-dissertation-tle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Production des textes : Activités d'intégration sur la dissertation : analyse d'un sujet et recherche des idées",
+          "objectifsLesson": [
+            "Analyser un sujet",
+            "Formuler la problématique",
+            "Rechercher et classer les idées"
+          ]
+        },
+        {
+          "idLesson": "francais.produire-le-plan-detaille-d-une-dissertation-tle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Production des textes : Activités d'intégration sur la dissertation : élaboration d'un plan détaillé",
+          "objectifsLesson": [
+            "Élaborer un plan détaillé cohérent",
+            "Justifier l'organisation retenue"
+          ]
+        },
+        {
+          "idLesson": "francais.produire-le-plan-detaille-d-une-dissertation-tle.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Réception des textes : Négociation du projet d'étude du Vieux nègre et la médaille",
+          "objectifsLesson": [
+            "Identifier les axes d'étude de l'œuvre",
+            "Choisir les activités et les textes",
+            "Établir le calendrier d'étude"
+          ]
+        },
+        {
+          "idLesson": "francais.produire-le-plan-detaille-d-une-dissertation-tle.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Réception des textes : Le vieux nègre et la médaille : Lecture méthodique n°1",
+          "objectifsLesson": [
+            "Situer le passage de Le vieux nègre et la médaille",
+            "Formuler et vérifier des hypothèses de lecture",
+            "Analyser les outils de la langue pour construire le sens du texte"
+          ]
+        },
+        {
+          "idLesson": "francais.produire-le-plan-detaille-d-une-dissertation-tle.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Langue française : Communication : Les contenus manifestes et les contenus latents",
+          "objectifsLesson": [
+            "Distinguer contenu explicite et implicite",
+            "Identifier présupposés et sous-entendus",
+            "Interpréter l'implicite en contexte"
+          ]
+        },
+        {
+          "idLesson": "francais.produire-le-plan-detaille-d-une-dissertation-tle.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Production des textes : Dissertation : Rédaction de l'introduction",
+          "objectifsLesson": [
+            "Identifier les étapes de l'introduction",
+            "Rédiger l'amorce, la problématique et l'annonce du plan"
+          ]
+        },
+        {
+          "idLesson": "francais.produire-le-plan-detaille-d-une-dissertation-tle.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Réception des textes : Le vieux nègre et la médaille : Lecture méthodique n°2",
+          "objectifsLesson": [
+            "Situer le passage de Le vieux nègre et la médaille",
+            "Formuler et vérifier des hypothèses de lecture",
+            "Analyser les outils de la langue pour construire le sens du texte"
+          ]
+        },
+        {
+          "idLesson": "francais.produire-le-plan-detaille-d-une-dissertation-tle.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Langue française : Morphosyntaxe : Les outils de liaison dans la phrase (conjonctions de coordination et de subordination, pronoms relatifs)",
+          "objectifsLesson": [
+            "Identifier les outils de liaison",
+            "Préciser leurs valeurs",
+            "Les employer pour relier des propositions"
+          ]
+        },
+        {
+          "idLesson": "francais.produire-le-plan-detaille-d-une-dissertation-tle.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Production des textes : Dissertation : Rédaction d'un paragraphe",
+          "objectifsLesson": [
+            "Structurer un paragraphe argumentatif",
+            "Enchaîner idée, argument et exemple",
+            "Employer des connecteurs logiques"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.rediger-une-dissertation-tle",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Rédiger une dissertation",
+      "competenceChapitre": "Rédiger une dissertation.",
+      "exercicesChapitre": "Lectures méthodiques ; exercices de langue ; rédaction d'introductions, de paragraphes et de conclusions.",
+      "lessons": [
+        {
+          "idLesson": "francais.rediger-une-dissertation-tle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Réception des textes : Le vieux nègre et la médaille : Lecture méthodique n°3",
+          "objectifsLesson": [
+            "Situer le passage de Le vieux nègre et la médaille",
+            "Formuler et vérifier des hypothèses de lecture",
+            "Analyser les outils de la langue pour construire le sens du texte"
+          ]
+        },
+        {
+          "idLesson": "francais.rediger-une-dissertation-tle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Langue française : Stylistique/Rhétorique : Le texte argumentatif : stratégies",
+          "objectifsLesson": [
+            "Identifier la thèse et les arguments",
+            "Distinguer les stratégies (convaincre, persuader, délibérer, réfuter, concéder)"
+          ]
+        },
+        {
+          "idLesson": "francais.rediger-une-dissertation-tle.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Production des textes : Rédaction de la conclusion",
+          "objectifsLesson": [
+            "Faire le bilan de la réflexion",
+            "Répondre à la problématique",
+            "Proposer une ouverture"
+          ]
+        },
+        {
+          "idLesson": "francais.rediger-une-dissertation-tle.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Production des textes : Activités d'intégration sur la dissertation (rédaction d'une introduction)",
+          "objectifsLesson": [
+            "Rédiger une introduction complète",
+            "Évaluer et améliorer sa production"
+          ]
+        },
+        {
+          "idLesson": "francais.rediger-une-dissertation-tle.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Production des textes : Activités d'intégration sur la dissertation (rédaction d'un paragraphe justifiant ou réfutant un point de vue)",
+          "objectifsLesson": [
+            "Rédiger un paragraphe qui justifie ou réfute un point de vue",
+            "Appuyer le propos par des exemples"
+          ]
+        },
+        {
+          "idLesson": "francais.rediger-une-dissertation-tle.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Production des textes : Activités d'intégration sur la dissertation (rédaction d'une conclusion)",
+          "objectifsLesson": [
+            "Rédiger une conclusion complète",
+            "Évaluer et améliorer sa production"
+          ]
+        },
+        {
+          "idLesson": "francais.rediger-une-dissertation-tle.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Réception des textes : Le vieux nègre et la médaille : Lecture méthodique n°4",
+          "objectifsLesson": [
+            "Situer le passage de Le vieux nègre et la médaille",
+            "Formuler et vérifier des hypothèses de lecture",
+            "Analyser les outils de la langue pour construire le sens du texte"
+          ]
+        },
+        {
+          "idLesson": "francais.rediger-une-dissertation-tle.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Réception des textes : Le vieux nègre et la médaille : Lecture méthodique n°5",
+          "objectifsLesson": [
+            "Situer le passage de Le vieux nègre et la médaille",
+            "Formuler et vérifier des hypothèses de lecture",
+            "Analyser les outils de la langue pour construire le sens du texte"
+          ]
+        },
+        {
+          "idLesson": "francais.rediger-une-dissertation-tle.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Langue française : Sémantique/Lexicologie : Les emprunts",
+          "objectifsLesson": [
+            "Définir l'emprunt",
+            "Identifier l'origine des mots empruntés",
+            "Analyser leur intégration et leurs effets"
+          ]
+        },
+        {
+          "idLesson": "francais.rediger-une-dissertation-tle.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Production des textes : Contraction de texte : Structure argumentative du texte",
+          "objectifsLesson": [
+            "Dégager le thème et la thèse",
+            "Repérer les arguments et les connecteurs",
+            "Établir la structure du texte"
+          ]
+        },
+        {
+          "idLesson": "francais.rediger-une-dissertation-tle.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Réception des textes : Le vieux nègre et la médaille : Exposé",
+          "objectifsLesson": [
+            "Préparer un exposé sur un aspect de l'œuvre",
+            "Présenter oralement son travail",
+            "Répondre aux questions"
+          ]
+        },
+        {
+          "idLesson": "francais.rediger-une-dissertation-tle.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Langue française : Communication : Les énoncés constatifs et les énoncés performatifs",
+          "objectifsLesson": [
+            "Distinguer les deux types d'énoncés",
+            "Identifier les conditions de réussite du performatif"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.contraction-de-texte-produire-un-resume-tle",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Contraction de texte : produire un résumé",
+      "competenceChapitre": "Produire le résumé d'un texte argumentatif.",
+      "exercicesChapitre": "Lectures méthodiques ; exercices de langue ; analyse de la structure argumentative ; reformulation ; résumés.",
+      "lessons": [
+        {
+          "idLesson": "francais.contraction-de-texte-produire-un-resume-tle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Production des textes : Contraction de texte : Technique de réduction",
+          "objectifsLesson": [
+            "Repérer les idées essentielles",
+            "Appliquer les techniques de réduction",
+            "Reformuler sans déformer"
+          ]
+        },
+        {
+          "idLesson": "francais.contraction-de-texte-produire-un-resume-tle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Réception des textes : Le vieux nègre et la médaille : Inscription de l'œuvre dans son contexte",
+          "objectifsLesson": [
+            "Situer l'auteur et l'œuvre",
+            "Présenter le contexte colonial et littéraire",
+            "Relier l'œuvre à son contexte"
+          ]
+        },
+        {
+          "idLesson": "francais.contraction-de-texte-produire-un-resume-tle.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Langue française : Stylistique/Rhétorique : Le texte descriptif : caractéristiques et fonctions",
+          "objectifsLesson": [
+            "Identifier les caractéristiques du texte descriptif",
+            "Déterminer ses fonctions"
+          ]
+        },
+        {
+          "idLesson": "francais.contraction-de-texte-produire-un-resume-tle.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Production des textes : Contraction de texte : Rédaction du résumé",
+          "objectifsLesson": [
+            "Rédiger un résumé fidèle",
+            "Respecter la longueur demandée et le système d'énonciation"
+          ]
+        },
+        {
+          "idLesson": "francais.contraction-de-texte-produire-un-resume-tle.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Réception des textes : Le vieux nègre et la médaille : Bilan de l'étude de l'œuvre",
+          "objectifsLesson": [
+            "Faire la synthèse des thèmes, personnages et procédés",
+            "Porter un jugement argumenté sur l'œuvre"
+          ]
+        },
+        {
+          "idLesson": "francais.contraction-de-texte-produire-un-resume-tle.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Production des textes : Activités d'intégration sur la contraction de texte : structure argumentative et reformulation des idées essentielles",
+          "objectifsLesson": [
+            "Dégager la structure argumentative",
+            "Reformuler les idées essentielles"
+          ]
+        },
+        {
+          "idLesson": "francais.contraction-de-texte-produire-un-resume-tle.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Production des textes : Activités d'intégration sur la contraction de texte : rédaction du résumé",
+          "objectifsLesson": [
+            "Rédiger un résumé complet",
+            "Évaluer et améliorer sa production"
+          ]
+        },
+        {
+          "idLesson": "francais.contraction-de-texte-produire-un-resume-tle.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Réception des textes : Les activités augurales de Ngum a Jemea et lecture du texte ouvroir",
+          "objectifsLesson": [
+            "Analyser le paratexte de l'œuvre de David Mbanga Eyombwan",
+            "Lire le texte ouvroir",
+            "Formuler des hypothèses de lecture"
+          ]
+        },
+        {
+          "idLesson": "francais.contraction-de-texte-produire-un-resume-tle.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Langue française : Communication : Les actes locutoire, illocutoire et perlocutoire",
+          "objectifsLesson": [
+            "Distinguer les trois actes de langage",
+            "Analyser l'intention et l'effet d'un énoncé"
+          ]
+        },
+        {
+          "idLesson": "francais.contraction-de-texte-produire-un-resume-tle.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Langue française : Morphosyntaxe : Les liaisons dans la phrase : adverbe, locution adverbiale, préposition",
+          "objectifsLesson": [
+            "Identifier ces outils de liaison",
+            "Préciser leurs valeurs",
+            "Les employer correctement"
+          ]
+        },
+        {
+          "idLesson": "francais.contraction-de-texte-produire-un-resume-tle.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Production des textes : Contraction de texte : Structure argumentative du texte",
+          "objectifsLesson": [
+            "Dégager la thèse et les arguments",
+            "Représenter l'organisation logique du texte"
+          ]
+        },
+        {
+          "idLesson": "francais.contraction-de-texte-produire-un-resume-tle.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Langue française : Sémantique/Lexicologie : L'hyperonymie, l'hyponymie",
+          "objectifsLesson": [
+            "Distinguer hyperonyme et hyponyme",
+            "Les employer pour éviter les répétitions"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.contraction-de-texte-produire-une-analyse-tle",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Contraction de texte : produire une analyse",
+      "competenceChapitre": "Produire l'analyse d'un texte argumentatif.",
+      "exercicesChapitre": "Lectures méthodiques ; exercices de langue ; reformulation ; rédaction d'analyses ; recherche d'idées de discussion.",
+      "lessons": [
+        {
+          "idLesson": "francais.contraction-de-texte-produire-une-analyse-tle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Production des textes : Contraction de texte : Technique d'analyse",
+          "objectifsLesson": [
+            "Distinguer analyse et résumé",
+            "Présenter la thèse et la démarche de l'auteur au discours rapporté"
+          ]
+        },
+        {
+          "idLesson": "francais.contraction-de-texte-produire-une-analyse-tle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Réception des textes : Ngum a Jemea : Négociation du projet d'étude",
+          "objectifsLesson": [
+            "Identifier les axes d'étude de l'œuvre",
+            "Choisir les activités et les textes",
+            "Établir le calendrier d'étude"
+          ]
+        },
+        {
+          "idLesson": "francais.contraction-de-texte-produire-une-analyse-tle.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Langue française : Stylistique/Rhétorique : Le texte théâtral : monologue, dialogue, tirade",
+          "objectifsLesson": [
+            "Distinguer monologue, dialogue et tirade",
+            "Analyser leurs fonctions dramatiques"
+          ]
+        },
+        {
+          "idLesson": "francais.contraction-de-texte-produire-une-analyse-tle.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Production des textes : Contraction de texte : Rédaction de l'analyse",
+          "objectifsLesson": [
+            "Rédiger une analyse ordonnée et fidèle",
+            "Respecter la longueur demandée"
+          ]
+        },
+        {
+          "idLesson": "francais.contraction-de-texte-produire-une-analyse-tle.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Réception des textes : Ngum a Jemea : Lecture méthodique n°1",
+          "objectifsLesson": [
+            "Situer le passage de Ngum a Jemea",
+            "Formuler et vérifier des hypothèses de lecture",
+            "Analyser les outils de la langue pour construire le sens du texte"
+          ]
+        },
+        {
+          "idLesson": "francais.contraction-de-texte-produire-une-analyse-tle.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Production des textes : Activités d'intégration sur la contraction de texte : structure argumentative et reformulation des idées essentielles",
+          "objectifsLesson": [
+            "Dégager la structure argumentative",
+            "Reformuler les idées essentielles en vue d'une analyse"
+          ]
+        },
+        {
+          "idLesson": "francais.contraction-de-texte-produire-une-analyse-tle.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Production des textes : Activités d'intégration sur la contraction de texte : rédaction de l'analyse",
+          "objectifsLesson": [
+            "Rédiger une analyse complète",
+            "Évaluer et améliorer sa production"
+          ]
+        },
+        {
+          "idLesson": "francais.contraction-de-texte-produire-une-analyse-tle.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Langue française : Morphosyntaxe : La valeur des temps et des modes : l'impératif",
+          "objectifsLesson": [
+            "Former l'impératif",
+            "Identifier ses valeurs",
+            "L'employer correctement"
+          ]
+        },
+        {
+          "idLesson": "francais.contraction-de-texte-produire-une-analyse-tle.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Réception des textes : Ngum a Jemea : Lecture méthodique n°2",
+          "objectifsLesson": [
+            "Situer le passage de Ngum a Jemea",
+            "Formuler et vérifier des hypothèses de lecture",
+            "Analyser les outils de la langue pour construire le sens du texte"
+          ]
+        },
+        {
+          "idLesson": "francais.contraction-de-texte-produire-une-analyse-tle.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Langue française : Sémantique/Lexicologie : Synonymie, antonymie",
+          "objectifsLesson": [
+            "Distinguer synonymes et antonymes",
+            "Choisir le terme adapté au contexte"
+          ]
+        },
+        {
+          "idLesson": "francais.contraction-de-texte-produire-une-analyse-tle.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Production des textes : Discussion : Analyse d'un sujet de discussion",
+          "objectifsLesson": [
+            "Identifier le thème, la thèse et la consigne",
+            "Formuler le problème à discuter"
+          ]
+        },
+        {
+          "idLesson": "francais.contraction-de-texte-produire-une-analyse-tle.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Réception des textes : Ngum a Jemea : Lecture méthodique n°3",
+          "objectifsLesson": [
+            "Situer le passage de Ngum a Jemea",
+            "Formuler et vérifier des hypothèses de lecture",
+            "Analyser les outils de la langue pour construire le sens du texte"
+          ]
+        },
+        {
+          "idLesson": "francais.contraction-de-texte-produire-une-analyse-tle.l013",
+          "ordreLesson": 13,
+          "titreLesson": "Langue française : Stylistique/Rhétorique : Les tonalités tragique, dramatique et satirique",
+          "objectifsLesson": [
+            "Identifier les procédés de chaque tonalité",
+            "Analyser les effets produits"
+          ]
+        },
+        {
+          "idLesson": "francais.contraction-de-texte-produire-une-analyse-tle.l014",
+          "ordreLesson": 14,
+          "titreLesson": "Production des textes : Discussion : Recherche des idées",
+          "objectifsLesson": [
+            "Rechercher des arguments pour et contre",
+            "Illustrer par des exemples",
+            "Classer les idées"
+          ]
+        },
+        {
+          "idLesson": "francais.contraction-de-texte-produire-une-analyse-tle.l015",
+          "ordreLesson": 15,
+          "titreLesson": "Réception des textes : Ngum a Jemea : Lecture méthodique n°4",
+          "objectifsLesson": [
+            "Situer le passage de Ngum a Jemea",
+            "Formuler et vérifier des hypothèses de lecture",
+            "Analyser les outils de la langue pour construire le sens du texte"
+          ]
+        },
+        {
+          "idLesson": "francais.contraction-de-texte-produire-une-analyse-tle.l016",
+          "ordreLesson": 16,
+          "titreLesson": "Langue française : Sémantique/Lexicologie : Abréviations : troncation, contraction, siglaison",
+          "objectifsLesson": [
+            "Distinguer les procédés d'abréviation",
+            "Identifier sigles et acronymes",
+            "Employer les abréviations à bon escient"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.discussion-produire-le-plan-detaille-tle",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Discussion : produire le plan détaillé",
+      "competenceChapitre": "Produire le plan détaillé d'une discussion.",
+      "exercicesChapitre": "Lectures méthodiques ; exercices de langue ; analyse de sujets ; plans détaillés ; rédaction guidée.",
+      "lessons": [
+        {
+          "idLesson": "francais.discussion-produire-le-plan-detaille-tle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Production des textes : Discussion : Élaboration d'un plan détaillé",
+          "objectifsLesson": [
+            "Choisir un plan adapté à la consigne",
+            "Organiser arguments et exemples"
+          ]
+        },
+        {
+          "idLesson": "francais.discussion-produire-le-plan-detaille-tle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Langue française : Stylistique/Rhétorique : Les tonalités épique et polémique",
+          "objectifsLesson": [
+            "Identifier les procédés de chaque tonalité",
+            "Analyser les effets produits"
+          ]
+        },
+        {
+          "idLesson": "francais.discussion-produire-le-plan-detaille-tle.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Production des textes : Activités d'intégration : analyse d'un sujet de discussion et recherche des idées",
+          "objectifsLesson": [
+            "Analyser un sujet de discussion",
+            "Rechercher et classer les idées"
+          ]
+        },
+        {
+          "idLesson": "francais.discussion-produire-le-plan-detaille-tle.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Production des textes : Activités d'intégration : élaboration d'un plan détaillé",
+          "objectifsLesson": [
+            "Élaborer un plan détaillé cohérent",
+            "Justifier l'organisation retenue"
+          ]
+        },
+        {
+          "idLesson": "francais.discussion-produire-le-plan-detaille-tle.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Réception des textes : Ngum a Jemea : Lecture méthodique n°5",
+          "objectifsLesson": [
+            "Situer le passage de Ngum a Jemea",
+            "Formuler et vérifier des hypothèses de lecture",
+            "Analyser les outils de la langue pour construire le sens du texte"
+          ]
+        },
+        {
+          "idLesson": "francais.discussion-produire-le-plan-detaille-tle.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Réception des textes : Exposé sur un thème de Ngum a Jemea",
+          "objectifsLesson": [
+            "Préparer un exposé sur un thème de l'œuvre",
+            "Présenter oralement son travail",
+            "Répondre aux questions"
+          ]
+        },
+        {
+          "idLesson": "francais.discussion-produire-le-plan-detaille-tle.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Langue française : Sémantique/Lexicologie : Les relations lexicales : paronymie, antonymie",
+          "objectifsLesson": [
+            "Distinguer paronymes et antonymes",
+            "Éviter les confusions entre paronymes"
+          ]
+        },
+        {
+          "idLesson": "francais.discussion-produire-le-plan-detaille-tle.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Production des textes : Discussion : Rédaction de l'introduction",
+          "objectifsLesson": [
+            "Présenter le thème et le problème",
+            "Annoncer le plan"
+          ]
+        },
+        {
+          "idLesson": "francais.discussion-produire-le-plan-detaille-tle.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Réception des textes : Ngum a Jemea : Inscription de l'œuvre dans son contexte",
+          "objectifsLesson": [
+            "Situer l'auteur et l'œuvre",
+            "Présenter le contexte historique de la résistance de Rudolf Duala Manga Bell",
+            "Relier l'œuvre à son contexte"
+          ]
+        },
+        {
+          "idLesson": "francais.discussion-produire-le-plan-detaille-tle.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Production des textes : Discussion : Rédaction du paragraphe",
+          "objectifsLesson": [
+            "Structurer un paragraphe argumentatif",
+            "Défendre ou réfuter un point de vue"
+          ]
+        },
+        {
+          "idLesson": "francais.discussion-produire-le-plan-detaille-tle.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Réception des textes : Ngum a Jemea : Bilan de l'étude de l'œuvre",
+          "objectifsLesson": [
+            "Faire la synthèse des thèmes, personnages et procédés",
+            "Porter un jugement argumenté sur l'œuvre"
+          ]
+        },
+        {
+          "idLesson": "francais.discussion-produire-le-plan-detaille-tle.l012",
+          "ordreLesson": 12,
+          "titreLesson": "Langue française : Stylistique/Rhétorique : Le texte explicatif : caractéristiques et visées",
+          "objectifsLesson": [
+            "Identifier les caractéristiques du texte explicatif",
+            "Déterminer sa visée"
+          ]
+        },
+        {
+          "idLesson": "francais.discussion-produire-le-plan-detaille-tle.l013",
+          "ordreLesson": 13,
+          "titreLesson": "Production des textes : Discussion : Rédaction de la conclusion",
+          "objectifsLesson": [
+            "Faire le bilan de la discussion",
+            "Donner une réponse et une ouverture"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "francais.discussion-rediger-une-discussion-tle",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Discussion : rédiger une discussion",
+      "competenceChapitre": "Rédiger une discussion.",
+      "exercicesChapitre": "Rédaction d'introductions, de paragraphes et de conclusions.",
+      "lessons": [
+        {
+          "idLesson": "francais.discussion-rediger-une-discussion-tle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Production des textes : Activités d'intégration : rédaction de l'introduction d'un sujet de discussion",
+          "objectifsLesson": [
+            "Rédiger une introduction complète",
+            "Évaluer et améliorer sa production"
+          ]
+        },
+        {
+          "idLesson": "francais.discussion-rediger-une-discussion-tle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Production des textes : Activités d'intégration : rédaction du paragraphe",
+          "objectifsLesson": [
+            "Rédiger un paragraphe argumenté",
+            "Évaluer et améliorer sa production"
+          ]
+        },
+        {
+          "idLesson": "francais.discussion-rediger-une-discussion-tle.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Production des textes : Activités d'intégration : rédaction de la conclusion",
+          "objectifsLesson": [
+            "Rédiger une conclusion complète",
+            "Évaluer et améliorer sa production"
+          ]
+        }
+      ]
+    }
+  ]
+}

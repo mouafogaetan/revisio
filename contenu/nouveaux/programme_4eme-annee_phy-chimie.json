@@ -1,0 +1,145 @@
+{
+  "idClasse": "4eme-annee",
+  "labelClasse": "4ème année (enseignement technique)",
+  "idMatiere": "phy-chimie",
+  "labelMatiere": "Physique-Chimie",
+  "iconMatiere": "bolt",
+  "chapitres": [
+    {
+      "idChapitre": "phy-chimie.la-matiere-ses-proprietes-et-ses-transformations-4eme-annee",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "La matière : ses propriétés et ses transformations",
+      "competenceChapitre": "Étudier les hydrocarbures (alcanes, alcènes, alcynes) et la métallurgie.",
+      "exercicesChapitre": "Exercices d'application sur : Les alcanes ; Les alcènes et les alcynes ; La métallurgie.",
+      "lessons": [
+        {
+          "idLesson": "phy-chimie.la-matiere-ses-proprietes-et-ses-transformations-4eme-annee.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les alcanes",
+          "objectifsLesson": [
+            "Définir les alcanes et leur formule générale.",
+            "Nommer les alcanes selon la nomenclature IUPAC.",
+            "Identifier les propriétés physiques et chimiques des alcanes."
+          ]
+        },
+        {
+          "idLesson": "phy-chimie.la-matiere-ses-proprietes-et-ses-transformations-4eme-annee.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les alcènes et les alcynes",
+          "objectifsLesson": [
+            "Définir les alcènes et les alcynes.",
+            "Nommer les alcènes et les alcynes.",
+            "Identifier les propriétés et les réactions caractéristiques des alcènes et alcynes."
+          ]
+        },
+        {
+          "idLesson": "phy-chimie.la-matiere-ses-proprietes-et-ses-transformations-4eme-annee.l003",
+          "ordreLesson": 3,
+          "titreLesson": "La métallurgie",
+          "objectifsLesson": [
+            "Définir la métallurgie.",
+            "Décrire les étapes de l'extraction des métaux.",
+            "Expliquer les procédés métallurgiques (pyrométallurgie, hydrométallurgie, électrométallurgie)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "phy-chimie.energie-4eme-annee",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Énergie",
+      "competenceChapitre": "Étudier les dipôles générateurs, les composants électroniques, les lois des réseaux, le courant alternatif, la dynamique et l'énergie mécanique.",
+      "exercicesChapitre": "Exercices d'application sur : Étude d'un dipôle générateur ; Quelques composants électroniques usuels ; Lois des réseaux ; Le courant alternatif….",
+      "lessons": [
+        {
+          "idLesson": "phy-chimie.energie-4eme-annee.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Étude d'un dipôle générateur",
+          "objectifsLesson": [
+            "Définir un dipôle générateur.",
+            "Déterminer les caractéristiques d'un générateur (force électromotrice, résistance interne).",
+            "Établir la relation entre la tension et le courant pour un générateur."
+          ]
+        },
+        {
+          "idLesson": "phy-chimie.energie-4eme-annee.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Quelques composants électroniques usuels",
+          "objectifsLesson": [
+            "Identifier les composants électroniques usuels (résistance, condensateur, diode, transistor).",
+            "Décrire le rôle de chaque composant dans un circuit."
+          ]
+        },
+        {
+          "idLesson": "phy-chimie.energie-4eme-annee.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Lois des réseaux",
+          "objectifsLesson": [
+            "Appliquer les lois de Kirchhoff (loi des nœuds, loi des mailles).",
+            "Analyser des circuits électriques en série et en parallèle."
+          ]
+        },
+        {
+          "idLesson": "phy-chimie.energie-4eme-annee.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Le courant alternatif",
+          "objectifsLesson": [
+            "Définir le courant alternatif.",
+            "Décrire les caractéristiques du courant alternatif (fréquence, période, valeur efficace)."
+          ]
+        },
+        {
+          "idLesson": "phy-chimie.energie-4eme-annee.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Dynamique",
+          "objectifsLesson": [
+            "Énoncer les lois de Newton.",
+            "Appliquer les lois de Newton à des problèmes simples."
+          ]
+        },
+        {
+          "idLesson": "phy-chimie.energie-4eme-annee.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Énergie mécanique",
+          "objectifsLesson": [
+            "Définir l'énergie cinétique et l'énergie potentielle.",
+            "Appliquer le principe de conservation de l'énergie mécanique.",
+            "Résoudre des problèmes liés à l'énergie mécanique."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "phy-chimie.chimie-et-protection-de-l-environnement-4eme-annee",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Chimie et protection de l'environnement",
+      "competenceChapitre": "Étudier les pétroles et les matières plastiques.",
+      "exercicesChapitre": "Exercices d'application sur : Les pétroles ; Les matières plastiques.",
+      "lessons": [
+        {
+          "idLesson": "phy-chimie.chimie-et-protection-de-l-environnement-4eme-annee.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les pétroles",
+          "objectifsLesson": [
+            "Définir le pétrole et sa composition.",
+            "Décrire les étapes du raffinage du pétrole.",
+            "Identifier les principaux produits dérivés du pétrole."
+          ]
+        },
+        {
+          "idLesson": "phy-chimie.chimie-et-protection-de-l-environnement-4eme-annee.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les matières plastiques",
+          "objectifsLesson": [
+            "Définir les matières plastiques.",
+            "Classer les matières plastiques (thermoplastiques, thermodurcissables).",
+            "Identifier les avantages et les inconvénients des matières plastiques."
+          ]
+        }
+      ]
+    }
+  ]
+}

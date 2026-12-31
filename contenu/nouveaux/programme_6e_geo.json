@@ -1,0 +1,259 @@
+{
+  "idClasse": "6e",
+  "labelClasse": "Sixième",
+  "idMatiere": "geo",
+  "labelMatiere": "Géographie",
+  "iconMatiere": "public",
+  "chapitres": [
+    {
+      "idChapitre": "geo.s-adapter-aux-influences-cosmiques-6e",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "S'adapter aux influences cosmiques",
+      "competenceChapitre": "L'élève est capable de situer la Terre dans l'univers, d'utiliser les outils de localisation et de comprendre les mouvements terrestres.",
+      "exercicesChapitre": "Exercices d'application sur : La géographie ; Notre planète la terre ; Localiser un lieu sur la carte ; La terre, une planète en mouvement dans l'espace….",
+      "lessons": [
+        {
+          "idLesson": "geo.s-adapter-aux-influences-cosmiques-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La géographie",
+          "objectifsLesson": [
+            "Définir la géographie comme la science qui étudie la Terre, ses paysages et les sociétés humaines.",
+            "Distinguer les domaines de la géographie (physique, humaine) et ses outils (cartes, croquis, données statistiques).",
+            "Identifier les échelles d'étude (locale, régionale, mondiale)."
+          ]
+        },
+        {
+          "idLesson": "geo.s-adapter-aux-influences-cosmiques-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Notre planète la terre",
+          "objectifsLesson": [
+            "Décrire la forme et la structure de la Terre (noyau, manteau, croûte terrestre).",
+            "Identifier les différents milieux (continents, océans).",
+            "Lire la répartition des terres et des mers sur un globe terrestre."
+          ]
+        },
+        {
+          "idLesson": "geo.s-adapter-aux-influences-cosmiques-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Localiser un lieu sur la carte",
+          "objectifsLesson": [
+            "Utiliser les points cardinaux (Nord, Sud, Est, Ouest) pour s'orienter.",
+            "Identifier et se repérer grâce aux lignes imaginaires (équateur, tropiques, cercles polaires).",
+            "Lire et utiliser les coordonnées géographiques (parallèles, méridiens)."
+          ]
+        },
+        {
+          "idLesson": "geo.s-adapter-aux-influences-cosmiques-6e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "La terre, une planète en mouvement dans l'espace",
+          "objectifsLesson": [
+            "Expliquer la rotation de la Terre sur elle-même et la succession des jours et des nuits.",
+            "Expliquer le mouvement de révolution autour du Soleil et la succession des saisons.",
+            "Schématiser les mouvements terrestres."
+          ]
+        },
+        {
+          "idLesson": "geo.s-adapter-aux-influences-cosmiques-6e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Le calcul de l'heure",
+          "objectifsLesson": [
+            "Comprendre la notion de fuseaux horaires et leur lien avec la rotation terrestre.",
+            "Calculer l'heure dans différentes villes du monde (décalage horaire).",
+            "Identifier le rôle de la ligne de changement de date."
+          ]
+        },
+        {
+          "idLesson": "geo.s-adapter-aux-influences-cosmiques-6e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Les formes de représentations de la terre",
+          "objectifsLesson": [
+            "Différencier les avantages et inconvénients des globes et des cartes.",
+            "Distinguer les différents types de projections et leurs déformations.",
+            "Utiliser la légende et l'échelle d'une carte."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "geo.s-adapter-aux-changements-climatiques-6e",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 2,
+      "titreChapitre": "S'adapter aux changements climatiques",
+      "competenceChapitre": "L'élève est capable de caractériser l'environnement, d'expliquer les interactions entre climat et végétation au Cameroun, et d'adopter des comportements responsables.",
+      "exercicesChapitre": "Exercices d'application sur : La notion de l'environnement ; Les milieux bioclimatiques du Cameroun ; Diagramme ombrothermique ; Les agressions contre les milieux bioclimatiques du Cameroun….",
+      "lessons": [
+        {
+          "idLesson": "geo.s-adapter-aux-changements-climatiques-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La notion de l'environnement",
+          "objectifsLesson": [
+            "Définir l'environnement (milieu naturel, cadre de vie).",
+            "Distinguer les composantes physiques, biologiques et humaines de l'environnement.",
+            "Identifier l'impact des activités humaines sur la nature."
+          ]
+        },
+        {
+          "idLesson": "geo.s-adapter-aux-changements-climatiques-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les milieux bioclimatiques du Cameroun",
+          "objectifsLesson": [
+            "Identifier les grandes zones climatiques du Cameroun (subéquatorial, tropical, soudano-sahélien).",
+            "Associer chaque climat à un type de végétation (forêt dense, savane, steppe).",
+            "Lire une carte bioclimatique du Cameroun."
+          ]
+        },
+        {
+          "idLesson": "geo.s-adapter-aux-changements-climatiques-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Diagramme ombrothermique",
+          "objectifsLesson": [
+            "Construire un diagramme ombrothermique à partir de données climatiques.",
+            "Interpréter les courbes des températures et des précipitations.",
+            "Distinguer les saisons des pluies et les saisons sèches."
+          ]
+        },
+        {
+          "idLesson": "geo.s-adapter-aux-changements-climatiques-6e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Les agressions contre les milieux bioclimatiques du Cameroun",
+          "objectifsLesson": [
+            "Identifier les principales menaces (déforestation, feux de brousse, braconnage).",
+            "Expliquer les causes et les conséquences de la déforestation.",
+            "Discuter des effets de la pollution sur l'environnement proche."
+          ]
+        },
+        {
+          "idLesson": "geo.s-adapter-aux-changements-climatiques-6e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Les agressions contre les milieux bioclimatiques de la localité où se trouve l'établissement",
+          "objectifsLesson": [
+            "Mener une observation directe ou une enquête sur l'environnement local.",
+            "Identifier les nuisances et agressions spécifiques à son quartier ou son village.",
+            "Restituer les résultats de l'observation."
+          ]
+        },
+        {
+          "idLesson": "geo.s-adapter-aux-changements-climatiques-6e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "La gestion des déchets",
+          "objectifsLesson": [
+            "Classer les déchets (organiques, plastiques, métaux, verre).",
+            "Expliquer l'importance du tri, de la collecte et du recyclage.",
+            "Proposer des solutions simples pour réduire les déchets à l'école et à la maison."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "geo.gerer-les-catastrophes-6e",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Gérer les catastrophes",
+      "competenceChapitre": "L'élève est capable d'expliquer les phénomènes atmosphériques et géologiques violents, d'en mesurer les conséquences et d'identifier les mesures de prévention.",
+      "exercicesChapitre": "Exercices d'application sur : L'atmosphère ; La circulation atmosphérique ; Les perturbations atmosphériques ; Les perturbations atmosphériques au Cameroun….",
+      "lessons": [
+        {
+          "idLesson": "geo.gerer-les-catastrophes-6e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "L'atmosphère",
+          "objectifsLesson": [
+            "Définir l'atmosphère et ses différentes couches (troposphère, stratosphère).",
+            "Identifier le rôle de l'atmosphère (protection contre les UV, maintien de la chaleur).",
+            "Mesurer et comprendre la notion de pression atmosphérique."
+          ]
+        },
+        {
+          "idLesson": "geo.gerer-les-catastrophes-6e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La circulation atmosphérique",
+          "objectifsLesson": [
+            "Expliquer les mouvements de l'air (vents, alizés, moussons).",
+            "Identifier les zones de hautes et basses pressions.",
+            "Schématiser la circulation générale de l'atmosphère."
+          ]
+        },
+        {
+          "idLesson": "geo.gerer-les-catastrophes-6e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les perturbations atmosphériques",
+          "objectifsLesson": [
+            "Définir les phénomènes météorologiques violents (tempêtes, cyclones, tornades).",
+            "Expliquer la formation d'un cyclone.",
+            "Identifier les dégâts causés par les tempêtes et les cyclones."
+          ]
+        },
+        {
+          "idLesson": "geo.gerer-les-catastrophes-6e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Les perturbations atmosphériques au Cameroun",
+          "objectifsLesson": [
+            "Identifier les phénomènes violents locaux (vents de sable, fortes pluies, inondations).",
+            "Décrire les conséquences de ces perturbations sur les populations et l'agriculture.",
+            "Localiser sur une carte les régions les plus exposées."
+          ]
+        },
+        {
+          "idLesson": "geo.gerer-les-catastrophes-6e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Les mécanismes de la pluie",
+          "objectifsLesson": [
+            "Expliquer le cycle de formation d'une goutte de pluie (évaporation, condensation, précipitations).",
+            "Distinguer les différents types de pluies (orages, pluies fines).",
+            "Utiliser un pluviomètre."
+          ]
+        },
+        {
+          "idLesson": "geo.gerer-les-catastrophes-6e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Les changements climatiques et leurs conséquences",
+          "objectifsLesson": [
+            "Définir le changement climatique (réchauffement planétaire).",
+            "Identifier les causes humaines (émissions de gaz à effet de serre).",
+            "Décrire les conséquences globales (fonte des glaces, montée des eaux, sécheresses)."
+          ]
+        },
+        {
+          "idLesson": "geo.gerer-les-catastrophes-6e.l007",
+          "ordreLesson": 7,
+          "titreLesson": "La structure interne du globe",
+          "objectifsLesson": [
+            "Décrire les différentes couches de la Terre (croûte, manteau, noyau).",
+            "Identifier les caractéristiques de chaque couche (température, composition, état).",
+            "Schématiser la structure interne du globe."
+          ]
+        },
+        {
+          "idLesson": "geo.gerer-les-catastrophes-6e.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Les mouvements des plaques",
+          "objectifsLesson": [
+            "Définir les plaques tectoniques et leurs mouvements.",
+            "Distinguer les mouvements de divergence, convergence et coulissage.",
+            "Situer les grandes zones de rencontre des plaques."
+          ]
+        },
+        {
+          "idLesson": "geo.gerer-les-catastrophes-6e.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Les conséquences de l'instabilité de l'écorce terrestre",
+          "objectifsLesson": [
+            "Expliquer la formation des séismes (faille, ondes sismiques).",
+            "Expliquer la formation des volcans (magma, éruption).",
+            "Identifier les dégâts causés par ces phénomènes (tsunamis, coulées de lave)."
+          ]
+        },
+        {
+          "idLesson": "geo.gerer-les-catastrophes-6e.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Que faire en cas de séisme ou d'éruption volcanique",
+          "objectifsLesson": [
+            "Identifier les signes annonciateurs d'une éruption ou d'un séisme.",
+            "Expliquer les consignes de sécurité à adopter en cas de catastrophe.",
+            "Décrire les systèmes d'alerte et d'évacuation."
+          ]
+        }
+      ]
+    }
+  ]
+}

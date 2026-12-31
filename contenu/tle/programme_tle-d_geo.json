@@ -1,0 +1,269 @@
+{
+  "idClasse": "tle-d",
+  "labelClasse": "Terminale D",
+  "idMatiere": "geo",
+  "labelMatiere": "Géographie",
+  "iconMatiere": "public",
+  "chapitres": [
+    {
+      "idChapitre": "geo.promouvoir-le-developpement-integre-tle",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Promouvoir le développement intégré",
+      "competenceChapitre": "Analyser les potentialités et les activités du Cameroun en vue d'un développement intégré.",
+      "exercicesChapitre": "Localisation sur cartes ; construction de cartes et de diagrammes ; analyse de documents et de statistiques ; études de dossiers.",
+      "lessons": [
+        {
+          "idLesson": "geo.promouvoir-le-developpement-integre-tle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La diversité physique du Cameroun",
+          "objectifsLesson": [
+            "Identifier et localiser les zones climatiques",
+            "Décrire les principaux reliefs (montagnes, plateaux, plaines)",
+            "Localiser les principaux fleuves et cours d'eau"
+          ]
+        },
+        {
+          "idLesson": "geo.promouvoir-le-developpement-integre-tle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "TP : Construction d'une carte physique du Cameroun",
+          "objectifsLesson": [
+            "Réaliser une carte légendée des reliefs et des cours d'eau",
+            "Maîtriser les techniques de localisation et de légendage"
+          ]
+        },
+        {
+          "idLesson": "geo.promouvoir-le-developpement-integre-tle.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les grands groupes humains",
+          "objectifsLesson": [
+            "Distinguer les grands groupes ethniques et linguistiques",
+            "Analyser leur répartition sur le territoire",
+            "Interpréter les densités de population"
+          ]
+        },
+        {
+          "idLesson": "geo.promouvoir-le-developpement-integre-tle.l004",
+          "ordreLesson": 4,
+          "titreLesson": "TP : Construction et lecture de la carte de la répartition de la population du Cameroun",
+          "objectifsLesson": [
+            "Construire une carte des densités de population",
+            "Lire et interpréter la carte",
+            "Expliquer les inégalités de répartition"
+          ]
+        },
+        {
+          "idLesson": "geo.promouvoir-le-developpement-integre-tle.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Les villes du Cameroun",
+          "objectifsLesson": [
+            "Localiser et classer les principales villes",
+            "Expliquer la croissance urbaine et ses causes",
+            "Identifier les problèmes urbains et proposer des solutions"
+          ]
+        },
+        {
+          "idLesson": "geo.promouvoir-le-developpement-integre-tle.l006",
+          "ordreLesson": 6,
+          "titreLesson": "L'agriculture traditionnelle : de grandes améliorations",
+          "objectifsLesson": [
+            "Décrire les caractéristiques de l'agriculture traditionnelle",
+            "Analyser les améliorations apportées",
+            "Identifier les difficultés persistantes"
+          ]
+        },
+        {
+          "idLesson": "geo.promouvoir-le-developpement-integre-tle.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Les transformations de l'élevage et de la pêche traditionnelle",
+          "objectifsLesson": [
+            "Décrire l'élevage et la pêche traditionnels",
+            "Analyser leurs transformations vers des formes modernes",
+            "Identifier leurs enjeux économiques"
+          ]
+        },
+        {
+          "idLesson": "geo.promouvoir-le-developpement-integre-tle.l008",
+          "ordreLesson": 8,
+          "titreLesson": "Dossier : Le rôle de l'État dans le développement des activités agropastorales et piscicoles au Cameroun",
+          "objectifsLesson": [
+            "Identifier les actions et les organismes publics d'appui",
+            "Évaluer leurs résultats et leurs limites"
+          ]
+        },
+        {
+          "idLesson": "geo.promouvoir-le-developpement-integre-tle.l009",
+          "ordreLesson": 9,
+          "titreLesson": "L'évolution de l'artisanat",
+          "objectifsLesson": [
+            "Montrer l'importance de l'artisanat dans l'économie",
+            "Identifier les filières artisanales",
+            "Analyser son adaptation face à la concurrence industrielle"
+          ]
+        },
+        {
+          "idLesson": "geo.promouvoir-le-developpement-integre-tle.l010",
+          "ordreLesson": 10,
+          "titreLesson": "L'agriculture des grandes plantations",
+          "objectifsLesson": [
+            "Caractériser le système des grandes plantations",
+            "Identifier les cultures de rente et leurs acteurs",
+            "Analyser leur impact économique"
+          ]
+        },
+        {
+          "idLesson": "geo.promouvoir-le-developpement-integre-tle.l011",
+          "ordreLesson": 11,
+          "titreLesson": "Dossier : La main-d'œuvre dans les grandes plantations",
+          "objectifsLesson": [
+            "Décrire l'origine et la composition de la main-d'œuvre",
+            "Analyser ses conditions de travail et de vie"
+          ]
+        },
+        {
+          "idLesson": "geo.promouvoir-le-developpement-integre-tle.l012",
+          "ordreLesson": 12,
+          "titreLesson": "L'industrie",
+          "objectifsLesson": [
+            "Identifier les types d'industries au Cameroun",
+            "Localiser les principaux foyers industriels",
+            "Analyser les atouts et les obstacles de l'industrialisation"
+          ]
+        },
+        {
+          "idLesson": "geo.promouvoir-le-developpement-integre-tle.l013",
+          "ordreLesson": 13,
+          "titreLesson": "TP : Construction d'un cercle",
+          "objectifsLesson": [
+            "Convertir des données statistiques en angles",
+            "Construire un diagramme circulaire légendé",
+            "Analyser les données représentées"
+          ]
+        },
+        {
+          "idLesson": "geo.promouvoir-le-developpement-integre-tle.l014",
+          "ordreLesson": 14,
+          "titreLesson": "Les échanges inter-régionaux au Cameroun",
+          "objectifsLesson": [
+            "Identifier les produits échangés entre les régions",
+            "Analyser les voies et les moyens de communication",
+            "Montrer leur rôle dans l'intégration nationale"
+          ]
+        },
+        {
+          "idLesson": "geo.promouvoir-le-developpement-integre-tle.l015",
+          "ordreLesson": 15,
+          "titreLesson": "TP : Carte des flux inter-régionaux au Cameroun",
+          "objectifsLesson": [
+            "Représenter les flux par des figurés adaptés",
+            "Lire et interpréter la carte réalisée"
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "geo.participer-a-la-mondialisation-tle",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Participer à la mondialisation",
+      "competenceChapitre": "Comprendre la mondialisation et situer la place du Cameroun dans les échanges mondiaux.",
+      "exercicesChapitre": "Analyse de cartes, de tableaux et de textes ; cartographie des foyers et des flux ; études de dossiers ; débats.",
+      "lessons": [
+        {
+          "idLesson": "geo.participer-a-la-mondialisation-tle.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les facteurs de la mondialisation",
+          "objectifsLesson": [
+            "Identifier les facteurs technologiques, économiques et politiques",
+            "Expliquer leur rôle dans la mondialisation"
+          ]
+        },
+        {
+          "idLesson": "geo.participer-a-la-mondialisation-tle.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Le fonctionnement de la mondialisation",
+          "objectifsLesson": [
+            "Décrire les acteurs de la mondialisation",
+            "Analyser les flux de marchandises, de capitaux, d'informations et de personnes"
+          ]
+        },
+        {
+          "idLesson": "geo.participer-a-la-mondialisation-tle.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Dossier : Le commerce équitable",
+          "objectifsLesson": [
+            "Définir le commerce équitable",
+            "Analyser ses objectifs et ses limites"
+          ]
+        },
+        {
+          "idLesson": "geo.participer-a-la-mondialisation-tle.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Dossier : Les problèmes liés à la mondialisation",
+          "objectifsLesson": [
+            "Discuter des effets négatifs de la mondialisation",
+            "Analyser les inégalités et la marginalisation de l'Afrique"
+          ]
+        },
+        {
+          "idLesson": "geo.participer-a-la-mondialisation-tle.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Les foyers moteurs de l'économie mondiale",
+          "objectifsLesson": [
+            "Localiser les foyers moteurs (Amérique du Nord, Europe occidentale, Asie orientale)",
+            "Expliquer les facteurs de leur puissance",
+            "Analyser leur poids dans l'économie mondiale"
+          ]
+        },
+        {
+          "idLesson": "geo.participer-a-la-mondialisation-tle.l006",
+          "ordreLesson": 6,
+          "titreLesson": "Les foyers économiques en expansion",
+          "objectifsLesson": [
+            "Identifier et localiser les économies émergentes",
+            "Expliquer les facteurs de leur essor",
+            "Analyser leurs limites"
+          ]
+        },
+        {
+          "idLesson": "geo.participer-a-la-mondialisation-tle.l007",
+          "ordreLesson": 7,
+          "titreLesson": "Les pays au décollage économique difficile",
+          "objectifsLesson": [
+            "Identifier et localiser ces pays",
+            "Expliquer les obstacles à leur développement",
+            "Proposer des solutions"
+          ]
+        },
+        {
+          "idLesson": "geo.participer-a-la-mondialisation-tle.l008",
+          "ordreLesson": 8,
+          "titreLesson": "TP : Les foyers de la mondialisation",
+          "objectifsLesson": [
+            "Réaliser une carte légendée des foyers de la mondialisation",
+            "Représenter les principaux flux"
+          ]
+        },
+        {
+          "idLesson": "geo.participer-a-la-mondialisation-tle.l009",
+          "ordreLesson": 9,
+          "titreLesson": "Les échanges du Cameroun avec l'extérieur",
+          "objectifsLesson": [
+            "Analyser la balance commerciale",
+            "Identifier les produits échangés et les principaux partenaires"
+          ]
+        },
+        {
+          "idLesson": "geo.participer-a-la-mondialisation-tle.l010",
+          "ordreLesson": 10,
+          "titreLesson": "Dossier : Les marchés frontaliers du Cameroun",
+          "objectifsLesson": [
+            "Localiser les principaux marchés frontaliers",
+            "Analyser leur impact économique et social",
+            "Identifier les difficultés des échanges transfrontaliers"
+          ]
+        }
+      ]
+    }
+  ]
+}

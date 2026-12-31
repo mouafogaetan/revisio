@@ -1,0 +1,119 @@
+{
+  "idClasse": "5e",
+  "labelClasse": "Cinquième",
+  "idMatiere": "geo",
+  "labelMatiere": "Géographie",
+  "iconMatiere": "public",
+  "chapitres": [
+    {
+      "idChapitre": "geo.module-i-l-homme-dans-son-milieu-de-vie-5e",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Module i : l'homme dans son milieu de vie",
+      "competenceChapitre": "L'élève est capable d'expliquer les relations entre les hommes et l'exploitation des ressources naturelles dans les grands milieux bioclimatiques.",
+      "exercicesChapitre": "Exercices d'application sur : La croissance rapide de la population mondiale ; L'inégale répartition de la population mondiale ; L'Homme en milieu équatorial ; L'Homme en milieu tropical….",
+      "lessons": [
+        {
+          "idLesson": "geo.module-i-l-homme-dans-son-milieu-de-vie-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La croissance rapide de la population mondiale",
+          "objectifsLesson": [
+            "Lire et interpréter un graphique de l'évolution de la population mondiale.",
+            "Identifier les périodes de forte croissance démographique.",
+            "Expliquer les facteurs de la croissance démographique actuelle."
+          ]
+        },
+        {
+          "idLesson": "geo.module-i-l-homme-dans-son-milieu-de-vie-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "L'inégale répartition de la population mondiale",
+          "objectifsLesson": [
+            "Décrire la répartition de la population à l'échelle mondiale.",
+            "Identifier les foyers de peuplement et les déserts humains.",
+            "Expliquer les facteurs physiques et humains de cette inégale répartition."
+          ]
+        },
+        {
+          "idLesson": "geo.module-i-l-homme-dans-son-milieu-de-vie-5e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "L'Homme en milieu équatorial",
+          "objectifsLesson": [
+            "Caractériser le climat et la végétation du milieu équatorial.",
+            "Décrire les activités agricoles (plantation, cueillette, chasse).",
+            "Identifier les contraintes du milieu (maladies, pluviométrie) et les adaptations."
+          ]
+        },
+        {
+          "idLesson": "geo.module-i-l-homme-dans-son-milieu-de-vie-5e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "L'Homme en milieu tropical",
+          "objectifsLesson": [
+            "Caractériser le climat tropical (saisons des pluies et sèche).",
+            "Identifier les cultures vivrières et de rente associées.",
+            "Expliquer les risques de dégradation des sols (érosion, épuisement)."
+          ]
+        },
+        {
+          "idLesson": "geo.module-i-l-homme-dans-son-milieu-de-vie-5e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "L'Homme en milieu désertique",
+          "objectifsLesson": [
+            "Décrire les contraintes du milieu désertique (pénurie d'eau, fortes chaleurs).",
+            "Présenter les modes de vie nomades (élevage) et sédentaires (oasis).",
+            "Identifier les enjeux liés à la désertification."
+          ]
+        },
+        {
+          "idLesson": "geo.module-i-l-homme-dans-son-milieu-de-vie-5e.l006",
+          "ordreLesson": 6,
+          "titreLesson": "L'Homme en milieu méditerranéen",
+          "objectifsLesson": [
+            "Caractériser le climat méditerranéen (étés secs et chauds).",
+            "Décrire les activités agricoles spécifiques (olivier, vigne, agrumes).",
+            "Expliquer les aménagements liés au tourisme et à l'urbanisation."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "geo.module-ii-l-occupation-de-l-espace-5e",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Module ii : l'occupation de l'espace",
+      "competenceChapitre": "L'élève est capable d'analyser l'organisation de l'espace africain à travers les relations entre villes et campagnes.",
+      "exercicesChapitre": "Exercices d'application sur : Les campagnes d'Afrique ; Les villes d'Afrique ; Les relations entre villes et campagnes.",
+      "lessons": [
+        {
+          "idLesson": "geo.module-ii-l-occupation-de-l-espace-5e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Les campagnes d'Afrique",
+          "objectifsLesson": [
+            "Décrire les paysages ruraux en Afrique.",
+            "Identifier les différentes formes d'habitat rural (dispersé, groupé).",
+            "Présenter les activités économiques dominantes (agriculture, élevage, artisanat)."
+          ]
+        },
+        {
+          "idLesson": "geo.module-ii-l-occupation-de-l-espace-5e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les villes d'Afrique",
+          "objectifsLesson": [
+            "Définir la croissance urbaine et l'urbanisation en Afrique.",
+            "Identifier les caractéristiques des paysages urbains (centres, quartiers d'affaires, périphéries).",
+            "Décrire les fonctions des villes (administrative, économique, culturelle)."
+          ]
+        },
+        {
+          "idLesson": "geo.module-ii-l-occupation-de-l-espace-5e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Les relations entre villes et campagnes",
+          "objectifsLesson": [
+            "Expliquer la complémentarité entre l'espace rural et l'espace urbain.",
+            "Analyser les flux de biens, de personnes et d'informations.",
+            "Identifier les problèmes liés à l'exode rural et au ravitaillement des villes."
+          ]
+        }
+      ]
+    }
+  ]
+}

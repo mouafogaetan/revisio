@@ -1,0 +1,548 @@
+{
+  "idClasse": "4e",
+  "labelClasse": "Quatrième",
+  "idMatiere": "maths",
+  "labelMatiere": "Mathématiques",
+  "iconMatiere": "calculate",
+  "chapitres": [
+    {
+      "idChapitre": "maths.arithmetique-4e",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Arithmétique",
+      "competenceChapitre": "L'élève sera capable d'effectuer des opérations sur les nombres entiers naturels et de résoudre des problèmes de la vie courante liés au PGCD et au PPCM.",
+      "exercicesChapitre": "Exercices d'application sur : Décomposition en produit de facteurs premiers ; PGCD de deux entiers naturels ; PPCM de deux entiers naturels.",
+      "lessons": [
+        {
+          "idLesson": "maths.arithmetique-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Décomposition en produit de facteurs premiers",
+          "objectifsLesson": [
+            "Décomposer un nombre entier naturel en produit de facteurs premiers en utilisant les critères de divisibilité.",
+            "Écrire un nombre sous la forme de puissances de nombres premiers.",
+            "Utiliser la décomposition en produit de facteurs premiers pour déterminer le PGCD et le PPCM."
+          ]
+        },
+        {
+          "idLesson": "maths.arithmetique-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "PGCD de deux entiers naturels",
+          "objectifsLesson": [
+            "Déterminer le PGCD de deux entiers naturels par la décomposition en produit de facteurs premiers.",
+            "Résoudre des problèmes concrets (partage, découpage, formation de groupes) faisant appel au PGCD.",
+            "Reconnaître une situation de recherche de PGCD (plus grand nombre de paquets, plus grande dimension possible)."
+          ]
+        },
+        {
+          "idLesson": "maths.arithmetique-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "PPCM de deux entiers naturels",
+          "objectifsLesson": [
+            "Déterminer le PPCM de deux entiers naturels par la décomposition en produit de facteurs premiers.",
+            "Résoudre des problèmes concrets (coïncidence de phénomènes périodiques, rencontre) faisant appel au PPCM.",
+            "Reconnaître une situation de recherche de PPCM (plus petit commun multiple, événements simultanés)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.les-nombres-rationnels-4e",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Les nombres rationnels",
+      "competenceChapitre": "L'élève sera capable de reconnaître, comparer, effectuer des opérations sur les nombres rationnels et de les utiliser dans des situations de la vie courante.",
+      "exercicesChapitre": "Exercices d'application sur : Introduction de l'ensemble des nombres rationnels ; Opérations dans l'ensemble des nombres rationnels ; Comparaison de nombres rationnels ; Encadrement d'un nombre rationnel….",
+      "lessons": [
+        {
+          "idLesson": "maths.les-nombres-rationnels-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Introduction de l'ensemble des nombres rationnels",
+          "objectifsLesson": [
+            "Reconnaître un nombre rationnel (quotient de deux entiers relatifs).",
+            "Déterminer l'opposé d'un nombre rationnel.",
+            "Reconnaître un nombre rationnel non décimal (écriture décimale infinie et périodique).",
+            "Distinguer les ensembles N, Z, D et Q."
+          ]
+        },
+        {
+          "idLesson": "maths.les-nombres-rationnels-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Opérations dans l'ensemble des nombres rationnels",
+          "objectifsLesson": [
+            "Effectuer la somme, la différence, le produit et le quotient de deux nombres rationnels.",
+            "Maîtriser la règle de suppression des parenthèses.",
+            "Utiliser les propriétés de l'addition et de la multiplication (commutativité, associativité, distributivité).",
+            "Connaître et utiliser la notion d'inverse d'un nombre rationnel non nul."
+          ]
+        },
+        {
+          "idLesson": "maths.les-nombres-rationnels-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Comparaison de nombres rationnels",
+          "objectifsLesson": [
+            "Comparer deux nombres rationnels en les réduisant au même dénominateur (utilisation du PPCM).",
+            "Utiliser les propriétés de comparaison (a < b signifie a - b < 0).",
+            "Ranger des nombres rationnels dans l'ordre croissant ou décroissant."
+          ]
+        },
+        {
+          "idLesson": "maths.les-nombres-rationnels-4e.l004",
+          "ordreLesson": 4,
+          "titreLesson": "Encadrement d'un nombre rationnel",
+          "objectifsLesson": [
+            "Encadrer un nombre rationnel entre deux nombres décimaux consécutifs.",
+            "Donner un encadrement d'une somme, d'un produit ou d'un quotient de nombres rationnels.",
+            "Utiliser l'addition membre à membre d'inégalités de même sens."
+          ]
+        },
+        {
+          "idLesson": "maths.les-nombres-rationnels-4e.l005",
+          "ordreLesson": 5,
+          "titreLesson": "Troncature et arrondi d'un nombre rationnel",
+          "objectifsLesson": [
+            "Déterminer la troncature d'ordre n d'un nombre rationnel.",
+            "Déterminer l'arrondi d'ordre n d'un nombre rationnel.",
+            "Distinguer la troncature de l'arrondi."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.puissance-entiere-d-un-nombre-rationnel-4e",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Puissance entière d'un nombre rationnel",
+      "competenceChapitre": "L'élève sera capable de calculer une puissance d'un nombre rationnel et d'utiliser l'écriture scientifique.",
+      "exercicesChapitre": "Exercices d'application sur : Puissance d'un nombre rationnel d'exposant entier relatif ; Écriture scientifique d'un nombre décimal.",
+      "lessons": [
+        {
+          "idLesson": "maths.puissance-entiere-d-un-nombre-rationnel-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Puissance d'un nombre rationnel d'exposant entier relatif",
+          "objectifsLesson": [
+            "Calculer a^n où a est un nombre rationnel et n un entier relatif.",
+            "Utiliser les propriétés des puissances (produit, quotient, puissance de puissance).",
+            "Connaître l'inverse d'une puissance et les puissances négatives.",
+            "Utiliser les rappels : a^0 = 1 et a^1 = a."
+          ]
+        },
+        {
+          "idLesson": "maths.puissance-entiere-d-un-nombre-rationnel-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Écriture scientifique d'un nombre décimal",
+          "objectifsLesson": [
+            "Écrire un nombre décimal sous forme a x 10^n (a décimal, n entier relatif).",
+            "Donner l'écriture scientifique d'un nombre (un seul chiffre non nul avant la virgule).",
+            "Utiliser les puissances de 10 pour effectuer des calculs de façon performante."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.calcul-litteral-4e",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Calcul littéral",
+      "competenceChapitre": "L'élève sera capable de développer, réduire, factoriser une expression littérale et d'utiliser les identités remarquables.",
+      "exercicesChapitre": "Exercices d'application sur : Expressions littérales ; Développement et factorisation d'une expression littérale.",
+      "lessons": [
+        {
+          "idLesson": "maths.calcul-litteral-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Expressions littérales",
+          "objectifsLesson": [
+            "Reconnaître une expression littérale.",
+            "Calculer la valeur numérique d'une expression littérale pour des valeurs données des variables.",
+            "Utiliser les variables pour modéliser une situation concrète."
+          ]
+        },
+        {
+          "idLesson": "maths.calcul-litteral-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Développement et factorisation d'une expression littérale",
+          "objectifsLesson": [
+            "Développer une expression littérale en utilisant la distributivité (simple et double).",
+            "Réduire et ordonner une expression littérale.",
+            "Factoriser une expression littérale en trouvant un facteur commun.",
+            "Utiliser les identités remarquables : (a+b)², (a-b)², (a+b)(a-b)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.equations-et-inequations-4e",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Équations et inéquations",
+      "competenceChapitre": "L'élève sera capable de résoudre des équations et inéquations du premier degré à une inconnue et de résoudre des problèmes s'y ramenant.",
+      "exercicesChapitre": "Exercices d'application sur : Équations du type ax + b = 0 ; Inéquations du type ax + b > 0, ax + b ≥ 0, ax + b < 0, ax + b ≤ 0.",
+      "lessons": [
+        {
+          "idLesson": "maths.equations-et-inequations-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Équations du type ax + b = 0",
+          "objectifsLesson": [
+            "Vérifier qu'un nombre rationnel est solution d'une équation.",
+            "Résoudre une équation du type ax + b = 0.",
+            "Résoudre une équation de la forme cx + d = ex + f (en la ramenant à ax + b = 0).",
+            "Résoudre des problèmes se ramenant à une équation du premier degré (choix de l'inconnue, mise en équation, résolution, vérification)."
+          ]
+        },
+        {
+          "idLesson": "maths.equations-et-inequations-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Inéquations du type ax + b > 0, ax + b ≥ 0, ax + b < 0, ax + b ≤ 0",
+          "objectifsLesson": [
+            "Connaître les règles sur les inégalités (addition, multiplication par un nombre positif ou négatif).",
+            "Résoudre une inéquation du premier degré à une inconnue.",
+            "Représenter les solutions d'une inéquation sur une droite graduée.",
+            "Résoudre des problèmes se ramenant à une inéquation."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.proportionnalite-4e",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Proportionnalité",
+      "competenceChapitre": "L'élève sera capable de reconnaître une situation de proportionnalité, d'utiliser les tableaux, les pourcentages, les échelles et la vitesse.",
+      "exercicesChapitre": "Exercices d'application sur : Suites de nombres proportionnels - Coefficient de proportionnalité ; Tableau de proportionnalité - Représentations graphiques ; Problèmes portant sur les proportionnalités.",
+      "lessons": [
+        {
+          "idLesson": "maths.proportionnalite-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Suites de nombres proportionnels - Coefficient de proportionnalité",
+          "objectifsLesson": [
+            "Reconnaître deux suites de nombres proportionnels.",
+            "Déterminer le coefficient de proportionnalité.",
+            "Compléter un tableau de proportionnalité."
+          ]
+        },
+        {
+          "idLesson": "maths.proportionnalite-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Tableau de proportionnalité - Représentations graphiques",
+          "objectifsLesson": [
+            "Compléter un tableau de proportionnalité à l'aide du produit en croix.",
+            "Reconnaître une situation de proportionnalité à partir d'un graphique (points alignés avec l'origine).",
+            "Utiliser les propriétés de la proportionnalité (addition et multiplication de colonnes)."
+          ]
+        },
+        {
+          "idLesson": "maths.proportionnalite-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Problèmes portant sur les proportionnalités",
+          "objectifsLesson": [
+            "Calculer un pourcentage (t% d'un nombre).",
+            "Utiliser la notion d'échelle (E = d/D).",
+            "Utiliser la relation entre distance, temps et vitesse (d = v x t)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.statistiques-4e",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Statistiques",
+      "competenceChapitre": "L'élève sera capable d'organiser, de représenter et d'exploiter une série statistique.",
+      "exercicesChapitre": "Exercices d'application sur : Vocabulaire de la statistique ; Tableau des effectifs ou des fréquences - Mode et moyenne ; Diagrammes à bâtons, à bandes, pictogrammes.",
+      "lessons": [
+        {
+          "idLesson": "maths.statistiques-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Vocabulaire de la statistique",
+          "objectifsLesson": [
+            "Définir la population, l'individu, le caractère (qualitatif/quantitatif) et la modalité.",
+            "Distinguer un caractère quantitatif d'un caractère qualitatif."
+          ]
+        },
+        {
+          "idLesson": "maths.statistiques-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Tableau des effectifs ou des fréquences - Mode et moyenne",
+          "objectifsLesson": [
+            "Construire un tableau statistique (effectifs, fréquences).",
+            "Calculer la fréquence d'une modalité (en fraction ou en pourcentage).",
+            "Déterminer le mode d'une série statistique (la modalité ayant le plus grand effectif).",
+            "Calculer la moyenne d'une série statistique (somme des (modalité x effectif) / effectif total)."
+          ]
+        },
+        {
+          "idLesson": "maths.statistiques-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Diagrammes à bâtons, à bandes, pictogrammes",
+          "objectifsLesson": [
+            "Construire un diagramme à bâtons.",
+            "Construire un diagramme à bandes.",
+            "Construire un pictogramme.",
+            "Lire et interpréter un diagramme statistique (mode, moyenne, effectifs)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.distances-et-cercles-4e",
+      "ordreChapitre": 8,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Distances et cercles",
+      "competenceChapitre": "L'élève sera capable de déterminer la distance d'un point à une droite, entre deux droites parallèles, et d'étudier la position d'une droite par rapport à un cercle.",
+      "exercicesChapitre": "Exercices d'application sur : Distances ; Cercles.",
+      "lessons": [
+        {
+          "idLesson": "maths.distances-et-cercles-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Distances",
+          "objectifsLesson": [
+            "Déterminer la distance d'un point à une droite (le pied de la perpendiculaire).",
+            "Déterminer la distance entre deux droites parallèles.",
+            "Utiliser la caractérisation de la bissectrice d'un angle (point à égale distance des côtés).",
+            "Utiliser la propriété de la médiatrice d'un segment."
+          ]
+        },
+        {
+          "idLesson": "maths.distances-et-cercles-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Cercles",
+          "objectifsLesson": [
+            "Étudier la position relative d'une droite et d'un cercle en comparant la distance du centre à la droite et le rayon (sécante, tangente, disjointe).",
+            "Construire la tangente à un cercle en un point donné.",
+            "Calculer la longueur d'un arc de cercle (L = R x α en radian ou L = πRα/180° en degré)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.triangles-4e",
+      "ordreChapitre": 9,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Triangles",
+      "competenceChapitre": "L'élève sera capable d'utiliser les propriétés des droites remarquables d'un triangle, le théorème de Pythagore et ses réciproques.",
+      "exercicesChapitre": "Exercices d'application sur : Droites et milieux ; Droites particulières dans un triangle ; Le triangle rectangle : Propriété directe et réciproque de Pythagore.",
+      "lessons": [
+        {
+          "idLesson": "maths.triangles-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Droites et milieux",
+          "objectifsLesson": [
+            "Utiliser la propriété de la droite des milieux (parallélisme et longueur).",
+            "Démontrer qu'une droite passe par le milieu d'un côté d'un triangle."
+          ]
+        },
+        {
+          "idLesson": "maths.triangles-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Droites particulières dans un triangle",
+          "objectifsLesson": [
+            "Construire les médianes et situer le centre de gravité (aux 2/3 de la médiane à partir du sommet).",
+            "Construire les hauteurs et situer l'orthocentre.",
+            "Construire les bissectrices et situer le centre du cercle inscrit."
+          ]
+        },
+        {
+          "idLesson": "maths.triangles-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Le triangle rectangle : Propriété directe et réciproque de Pythagore",
+          "objectifsLesson": [
+            "Utiliser la propriété directe de Pythagore pour calculer une longueur dans un triangle rectangle.",
+            "Utiliser la propriété réciproque de Pythagore pour démontrer qu'un triangle est rectangle.",
+            "Utiliser la relation métrique : AB x AC = BC x h (hauteur issue de l'angle droit)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.vecteurs-4e",
+      "ordreChapitre": 10,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Vecteurs",
+      "competenceChapitre": "L'élève sera capable de caractériser un vecteur, de reconnaître des vecteurs égaux, colinéaires, opposés et d'additionner des vecteurs.",
+      "exercicesChapitre": "Exercices d'application sur : Notion de vecteur ; Les propriétés des vecteurs ; Addition des vecteurs.",
+      "lessons": [
+        {
+          "idLesson": "maths.vecteurs-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Notion de vecteur",
+          "objectifsLesson": [
+            "Caractériser un vecteur par sa direction, son sens et sa norme (longueur).",
+            "Construire un vecteur à partir de son origine et de son extrémité.",
+            "Reconnaître l'origine et l'extrémité d'un vecteur."
+          ]
+        },
+        {
+          "idLesson": "maths.vecteurs-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Les propriétés des vecteurs",
+          "objectifsLesson": [
+            "Reconnaître deux vecteurs égaux (même direction, sens, longueur).",
+            "Reconnaître deux vecteurs colinéaires (même direction).",
+            "Utiliser les vecteurs pour caractériser un parallélogramme.",
+            "Reconnaître le vecteur nul et le vecteur opposé."
+          ]
+        },
+        {
+          "idLesson": "maths.vecteurs-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Addition des vecteurs",
+          "objectifsLesson": [
+            "Utiliser la relation de Chasles (AB + BC = AC).",
+            "Utiliser la caractérisation vectorielle du milieu d'un segment (IA + IB = 0).",
+            "Construire la somme de deux vecteurs."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.translations-4e",
+      "ordreChapitre": 11,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Translations",
+      "competenceChapitre": "L'élève sera capable de définir une translation à partir d'un vecteur et de déterminer l'image d'une figure simple par une translation.",
+      "exercicesChapitre": "Exercices d'application sur : Notions de translation – Vecteur de translation ; Image d'une figure simple par une translation et propriétés.",
+      "lessons": [
+        {
+          "idLesson": "maths.translations-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Notions de translation – Vecteur de translation",
+          "objectifsLesson": [
+            "Définir une translation à partir d'un vecteur.",
+            "Construire l'image (le translaté) d'un point par une translation (t_AB(M) = M' signifie MM' = AB).",
+            "Caractériser une translation comme un déplacement rectiligne."
+          ]
+        },
+        {
+          "idLesson": "maths.translations-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Image d'une figure simple par une translation et propriétés",
+          "objectifsLesson": [
+            "Construire l'image d'un segment, d'une droite, d'un angle, d'un cercle par une translation.",
+            "Utiliser les propriétés de conservation des translations (longueurs, angles, parallélisme, perpendicularité).",
+            "Démontrer une égalité de distance ou d'angle à l'aide d'une translation."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.reperages-4e",
+      "ordreChapitre": 12,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Repérages",
+      "competenceChapitre": "L'élève sera capable de se repérer dans le plan et de lire ou placer des points dans un repère.",
+      "exercicesChapitre": "Exercices d'application sur : Repérages.",
+      "lessons": [
+        {
+          "idLesson": "maths.reperages-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Repérages",
+          "objectifsLesson": [
+            "Définir un repère du plan (O, I, J).",
+            "Distinguer un repère quelconque, orthogonal et orthonormé.",
+            "Lire les coordonnées (abscisse, ordonnée) d'un point dans un repère.",
+            "Placer un point dans un repère connaissant ses coordonnées."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.droites-et-plans-de-l-espace-4e",
+      "ordreChapitre": 13,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Droites et plans de l'espace",
+      "competenceChapitre": "L'élève sera capable de reconnaître la position relative de droites, de plans, et d'une droite par rapport à un plan dans l'espace.",
+      "exercicesChapitre": "Exercices d'application sur : Droites et plans de l'espace.",
+      "lessons": [
+        {
+          "idLesson": "maths.droites-et-plans-de-l-espace-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Droites et plans de l'espace",
+          "objectifsLesson": [
+            "Reconnaître des droites parallèles, sécantes, confondues ou non coplanaires.",
+            "Reconnaître des plans parallèles, sécants ou confondus.",
+            "Reconnaître si une droite est orthogonale à un plan (orthogonale à deux droites sécantes du plan).",
+            "Reconnaître des plans perpendiculaires (l'un contient une droite perpendiculaire à l'autre)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.pyramides-4e",
+      "ordreChapitre": 14,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Pyramides",
+      "competenceChapitre": "L'élève sera capable de reconnaître, décrire, construire le patron d'une pyramide et de calculer son volume.",
+      "exercicesChapitre": "Exercices d'application sur : Reconnaissance et description d'une pyramide ; Patron d'une pyramide ; Aire totale et volume d'une pyramide.",
+      "lessons": [
+        {
+          "idLesson": "maths.pyramides-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Reconnaissance et description d'une pyramide",
+          "objectifsLesson": [
+            "Reconnaître une pyramide (base polygonale, faces latérales triangulaires, sommet).",
+            "Distinguer une pyramide régulière (base régulière, faces latérales isocèles superposables).",
+            "Définir la hauteur d'une pyramide."
+          ]
+        },
+        {
+          "idLesson": "maths.pyramides-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Patron d'une pyramide",
+          "objectifsLesson": [
+            "Réaliser le patron d'une pyramide (base + faces latérales).",
+            "Reconnaître que la hauteur d'une face latérale (apothème) est différente de la hauteur de la pyramide.",
+            "Fabriquer une pyramide à partir de son patron."
+          ]
+        },
+        {
+          "idLesson": "maths.pyramides-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Aire totale et volume d'une pyramide",
+          "objectifsLesson": [
+            "Calculer l'aire latérale d'une pyramide (somme des aires des faces latérales).",
+            "Calculer l'aire totale d'une pyramide (aire latérale + aire de la base).",
+            "Calculer le volume d'une pyramide (V = (Abase x h) / 3)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "maths.cones-de-revolution-4e",
+      "ordreChapitre": 15,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Cônes de révolution",
+      "competenceChapitre": "L'élève sera capable de reconnaître, décrire, construire le patron d'un cône de révolution et de calculer son volume.",
+      "exercicesChapitre": "Exercices d'application sur : Reconnaissance et description d'un cône de révolution ; Patron d'un cône de révolution ; Aire totale et volume d'un cône de révolution.",
+      "lessons": [
+        {
+          "idLesson": "maths.cones-de-revolution-4e.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Reconnaissance et description d'un cône de révolution",
+          "objectifsLesson": [
+            "Reconnaître un cône de révolution (base circulaire, sommet, face latérale courbe).",
+            "Définir la hauteur et la génératrice d'un cône de révolution."
+          ]
+        },
+        {
+          "idLesson": "maths.cones-de-revolution-4e.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Patron d'un cône de révolution",
+          "objectifsLesson": [
+            "Réaliser le patron d'un cône de révolution (disque de base + secteur angulaire).",
+            "Calculer la mesure de l'angle du secteur à partir du rayon de base et de la génératrice (ou l'inverse).",
+            "Utiliser le théorème de Pythagore pour calculer la génératrice (g² = h² + r²)."
+          ]
+        },
+        {
+          "idLesson": "maths.cones-de-revolution-4e.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Aire totale et volume d'un cône de révolution",
+          "objectifsLesson": [
+            "Calculer l'aire latérale d'un cône (Al = π x r x g).",
+            "Calculer l'aire totale d'un cône (Al + Abase).",
+            "Calculer le volume d'un cône de révolution (V = (Abase x h) / 3)."
+          ]
+        }
+      ]
+    }
+  ]
+}

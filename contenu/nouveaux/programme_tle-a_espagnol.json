@@ -1,0 +1,254 @@
+{
+  "idClasse": "tle-a",
+  "labelClasse": "Terminale A",
+  "idMatiere": "espagnol",
+  "labelMatiere": "Espagnol",
+  "iconMatiere": "translate",
+  "chapitres": [
+    {
+      "idChapitre": "espagnol.la-familia-y-sus-desafios-tle-a",
+      "ordreChapitre": 1,
+      "trimestreChapitre": 1,
+      "titreChapitre": "La familia y sus desafíos",
+      "competenceChapitre": "Reflexionar sobre las estructuras familiares, los desafíos contemporáneos y las desigualdades de género.",
+      "exercicesChapitre": "Exercices d'application sur : La familia y sus problemas ; Discriminaciones y violencias contra las mujeres ; Derechos de las mujeres y de las minorías.",
+      "lessons": [
+        {
+          "idLesson": "espagnol.la-familia-y-sus-desafios-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "La familia y sus problemas",
+          "objectifsLesson": [
+            "Leer y comprender textos sobre los problemas familiares contemporáneos (comunicación, conflictos generacionales, organización, sucesión).",
+            "Expresar su opinión y describir su propia experiencia familiar.",
+            "Identificar las causas y consecuencias de los conflictos sucesorios."
+          ]
+        },
+        {
+          "idLesson": "espagnol.la-familia-y-sus-desafios-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Discriminaciones y violencias contra las mujeres",
+          "objectifsLesson": [
+            "Analizar documentos (artículos, testimonios) sobre las desigualdades y violencias de género.",
+            "Debatir sobre las causas (prejuicios, estereotipos) y las posibles soluciones."
+          ]
+        },
+        {
+          "idLesson": "espagnol.la-familia-y-sus-desafios-tle-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Derechos de las mujeres y de las minorías",
+          "objectifsLesson": [
+            "Estudiar la evolución de los derechos de las mujeres y de las minorías en el mundo hispanohablante.",
+            "Comparar con la situación en otros países.",
+            "Presentar figuras emblemáticas de la lucha por la igualdad.",
+            "Comprender la relación entre igualdad de género y desarrollo de una sociedad."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "espagnol.impacto-humano-en-el-medio-ambiente-tle-a",
+      "ordreChapitre": 2,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Impacto humano en el medio ambiente",
+      "competenceChapitre": "Comprender el impacto humano en el medio ambiente y las medidas de protección y preservación.",
+      "exercicesChapitre": "Exercices d'application sur : Impacto de las actividades humanas en el medio ambiente y la salud de las poblaciones ; Tipos de residuos, su recogida y reciclaje ; Contaminación industrial y preservación del medio ambiente.",
+      "lessons": [
+        {
+          "idLesson": "espagnol.impacto-humano-en-el-medio-ambiente-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Impacto de las actividades humanas en el medio ambiente y la salud de las poblaciones",
+          "objectifsLesson": [
+            "Comprender reportajes o artículos sobre la contaminación (aire, agua, suelo), la deforestación o las enfermedades relacionadas con el medio ambiente.",
+            "Discutir sobre las responsabilidades individuales y colectivas.",
+            "Identificar los contaminantes de origen antropogénico."
+          ]
+        },
+        {
+          "idLesson": "espagnol.impacto-humano-en-el-medio-ambiente-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Tipos de residuos, su recogida y reciclaje",
+          "objectifsLesson": [
+            "Descubrir los sistemas de gestión de residuos en los países hispanohablantes.",
+            "Comparar con las prácticas locales.",
+            "Proponer soluciones para mejorar el reciclaje (reducir, reutilizar, reciclar)."
+          ]
+        },
+        {
+          "idLesson": "espagnol.impacto-humano-en-el-medio-ambiente-tle-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Contaminación industrial y preservación del medio ambiente",
+          "objectifsLesson": [
+            "Analizar documentos sobre las consecuencias de la industrialización.",
+            "Estudiar iniciativas de protección del medio ambiente (energías renovables, áreas protegidas, conciencia ambiental colectiva)."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "espagnol.literatura-y-artes-escenicas-tle-a",
+      "ordreChapitre": 3,
+      "trimestreChapitre": 1,
+      "titreChapitre": "Literatura y artes escénicas",
+      "competenceChapitre": "Descubrir y analizar manifestaciones artísticas y literarias del mundo hispanohablante.",
+      "exercicesChapitre": "Exercices d'application sur : El teatro y el cuento ; La poesía.",
+      "lessons": [
+        {
+          "idLesson": "espagnol.literatura-y-artes-escenicas-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "El teatro y el cuento",
+          "objectifsLesson": [
+            "Leer y analizar fragmentos de obras de teatro o cuentos hispanohablantes.",
+            "Estudiar las características de estos géneros literarios.",
+            "Iniciarse en la expresión dramática."
+          ]
+        },
+        {
+          "idLesson": "espagnol.literatura-y-artes-escenicas-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La poesía",
+          "objectifsLesson": [
+            "Descubrir poemas de autores hispanohablantes.",
+            "Analizar el lenguaje poético (metáforas, ritmo, imágenes).",
+            "Intentar la escritura poética sencilla."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "espagnol.sistemas-politicos-y-relaciones-internacionales-tle-a",
+      "ordreChapitre": 4,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Sistemas políticos y relaciones internacionales",
+      "competenceChapitre": "Comprender los sistemas políticos, las relaciones internacionales y los problemas del mundo laboral.",
+      "exercicesChapitre": "Exercices d'application sur : Los sistemas políticos ; Las relaciones Norte-Sur ; Las ayudas al desarrollo.",
+      "lessons": [
+        {
+          "idLesson": "espagnol.sistemas-politicos-y-relaciones-internacionales-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Los sistemas políticos",
+          "objectifsLesson": [
+            "Comprender textos sencillos sobre los diferentes sistemas políticos (democracia, monarquía, etc.) en el mundo hispanohablante.",
+            "Adquirir el vocabulario político básico."
+          ]
+        },
+        {
+          "idLesson": "espagnol.sistemas-politicos-y-relaciones-internacionales-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Las relaciones Norte-Sur",
+          "objectifsLesson": [
+            "Analizar documentos sobre las desigualdades de desarrollo, la cooperación internacional y los intercambios entre países del Norte y del Sur."
+          ]
+        },
+        {
+          "idLesson": "espagnol.sistemas-politicos-y-relaciones-internacionales-tle-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Las ayudas al desarrollo",
+          "objectifsLesson": [
+            "Estudiar los diferentes tipos de ayudas (humanitaria, financiera, técnica) y su impacto.",
+            "Discutir sobre la eficacia y los límites de estas ayudas."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "espagnol.economia-y-mundo-laboral-tle-a",
+      "ordreChapitre": 5,
+      "trimestreChapitre": 2,
+      "titreChapitre": "Economía y mundo laboral",
+      "competenceChapitre": "Comprender los sistemas económicos y los desafíos del mundo laboral en el siglo XXI.",
+      "exercicesChapitre": "Exercices d'application sur : Intercambios comerciales y valor de la moneda ; Los problemas del mundo laboral en el siglo XXI.",
+      "lessons": [
+        {
+          "idLesson": "espagnol.economia-y-mundo-laboral-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Intercambios comerciales y valor de la moneda",
+          "objectifsLesson": [
+            "Comprender documentos sobre el comercio internacional, la importación/exportación y los tipos de cambio.",
+            "Iniciarse en los conceptos económicos básicos."
+          ]
+        },
+        {
+          "idLesson": "espagnol.economia-y-mundo-laboral-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Los problemas del mundo laboral en el siglo XXI",
+          "objectifsLesson": [
+            "Analizar textos sobre el desempleo, la precariedad, las nuevas formas de trabajo, el equilibrio vida laboral/personal.",
+            "Expresar sus aspiraciones profesionales."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "espagnol.medios-de-comunicacion-y-nuevas-tecnologias-tle-a",
+      "ordreChapitre": 6,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Medios de comunicación y nuevas tecnologías",
+      "competenceChapitre": "Reflexionar sobre el impacto de las nuevas tecnologías y los medios de comunicación en la sociedad.",
+      "exercicesChapitre": "Exercices d'application sur : Internet y las nuevas tecnologías ; La libertad de expresión ; El cuarto poder, la cultura de la paz y la libertad de expresión.",
+      "lessons": [
+        {
+          "idLesson": "espagnol.medios-de-comunicacion-y-nuevas-tecnologias-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Internet y las nuevas tecnologías",
+          "objectifsLesson": [
+            "Discutir sobre el impacto de Internet y las redes sociales en la sociedad, la comunicación y el acceso a la información.",
+            "Debatir sobre las ventajas (acceso a la información, comunicación) y los peligros (adicción digital, ciberdelincuencia, violencia, desinformación)."
+          ]
+        },
+        {
+          "idLesson": "espagnol.medios-de-comunicacion-y-nuevas-tecnologias-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "La libertad de expresión",
+          "objectifsLesson": [
+            "Estudiar el concepto de libertad de expresión a través de ejemplos concretos.",
+            "Analizar sus límites y sus desafíos en diferentes contextos."
+          ]
+        },
+        {
+          "idLesson": "espagnol.medios-de-comunicacion-y-nuevas-tecnologias-tle-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "El cuarto poder, la cultura de la paz y la libertad de expresión",
+          "objectifsLesson": [
+            "Profundizar en el papel de los medios de comunicación (cuarto poder) en la construcción de la opinión pública.",
+            "Vincular los conceptos de libertad de expresión y cultura de paz."
+          ]
+        }
+      ]
+    },
+    {
+      "idChapitre": "espagnol.sintesis-y-preparacion-para-examenes-tle-a",
+      "ordreChapitre": 7,
+      "trimestreChapitre": 3,
+      "titreChapitre": "Síntesis y preparación para exámenes",
+      "competenceChapitre": "Sintetizar los conocimientos y prepararse para los exámenes.",
+      "exercicesChapitre": "Exercices d'application sur : Actividades de integración total ; Mini sesiones de revisión ; Evaluaciones finales.",
+      "lessons": [
+        {
+          "idLesson": "espagnol.sintesis-y-preparacion-para-examenes-tle-a.l001",
+          "ordreLesson": 1,
+          "titreLesson": "Actividades de integración total",
+          "objectifsLesson": [
+            "Realizar proyectos de síntesis (creación de una campaña de sensibilización, simulación de creación de empresa, debate, exposición) movilizando las competencias y conocimientos adquiridos."
+          ]
+        },
+        {
+          "idLesson": "espagnol.sintesis-y-preparacion-para-examenes-tle-a.l002",
+          "ordreLesson": 2,
+          "titreLesson": "Mini sesiones de revisión",
+          "objectifsLesson": [
+            "Repasar puntos clave de gramática y vocabulario.",
+            "Prepararse para los exámenes parciales y finales."
+          ]
+        },
+        {
+          "idLesson": "espagnol.sintesis-y-preparacion-para-examenes-tle-a.l003",
+          "ordreLesson": 3,
+          "titreLesson": "Evaluaciones finales",
+          "objectifsLesson": [
+            "Evaluar el conjunto de las competencias adquiridas durante el año (comprensión de textos, traducción, expresión escrita)."
+          ]
+        }
+      ]
+    }
+  ]
+}
